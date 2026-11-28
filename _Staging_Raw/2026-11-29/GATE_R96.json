@@ -1,0 +1,1095 @@
+{
+ "round": "R96",
+ "verdicts": [
+  {
+   "name": "FC_DL_ImpedancePosCorrCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_ImpedanceParamCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。R19①记账：fDampOut 通路无边值双判，Inf 由 L88 夹取比较兜底（NaN 需 0*Inf 不可达），建议补双判。"
+  },
+  {
+   "name": "FC_DL_AdmittanceFilterStep",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_ContactDetectHystCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。★滞环方向争议判定：物理正确方向 thrOn>thrOff；S3 的 NOT(thrOn>thrOff) 与派单 thrOn<=thrOff 报故障逻辑等价，S3 无偏差，不需改。"
+  },
+  {
+   "name": "FC_DL_ContactStiffnessEstCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_ComplianceRampProfileCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。R19①：fInPosBand(L25) 无 (x<>x) 双判，仅 L60 min-check；NaN 时 bInPos 恒 FALSE（安全侧退化，不污染 REAL 出口）→ 记账，S6 本轮补。"
+  },
+  {
+   "name": "FC_DL_ComplianceOffsetLimitCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_ImpedanceReversalGuardCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。R19①：fRevThr(L23) 无 (x<>x) 双判，仅 L63 (<=0)；NaN/Inf 阈值将使跳闸恒 FALSE = 保护功能被静默禁用（失效方向错误）→ S6 优先补。"
+  },
+  {
+   "name": "FC_DL_AssemblyTiltFromTorqueCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FB_DL_ComplianceInsertSeq",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。R19③：_nAttempt 撤使能未清(L182-190，复位沿已清)。R19⑤：段7撤使能置Idle后，段8仍以残留 tonPhase.Q(L192) 置 _bFault 并走 CASE ELSE 报 1315 相外超时 → 使能门未阻断后段置故障。建议段8加 AND bEnable。"
+  },
+  {
+   "name": "FC_DL_MsaRepeatabilityCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_MsaReproducibilityCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_MsaGrrRatioCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。签名核验：4 入参(fEv,fAv,fPv,fTv)+%GRR/%PV 出口齐备，TV>0 闸 L45,满足派单；registry 2081 件无同名，E004=0，签名不撞在册件。"
+  },
+  {
+   "name": "FC_DL_MsaPartVariationCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_MsaTotalVariationCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_MsaNdcCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_MsaBiasCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_MsaLinearityCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "R19-NF-EXIT",
+   "verdict": "FAIL",
+   "note": "FAIL(R19-NF-EXIT)。L63-70 元素只查有限性不查量级；L83 平方和可溢出 Inf；L87 (Inf<=0) 为假放行；L92 Inf/Inf=NaN；L93-94 fIntercept/fPctLin 为 NaN；L96 返回 NaN 直达 REAL 实值出口。L1/L2 均 PASS（编译闸不可捕）。最小修复：L94 后补 _fSlope/fIntercept/fPctLin 三项双判并回 0 + RETURN。",
+   "blocking": true
+  },
+  {
+   "name": "FC_DL_MsaStabilityChk",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FB_DL_MsaGrrStudySeq",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。R19③：_nPart/_nAppr/_nTrial 撤使能未清(L174-181)。R19⑤：段7 tonPhase.Q(L188) 撤使能后可报 1414。另 _nPlan INT 溢出无饱和闸(L161-163)，nPartCnt>3640 时回绕。"
+  },
+  {
+   "name": "FC_DL_OneHotEncodeWord",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。行数 50，超派单上限（不属编译错误，仅备注）。SHL 首参为变量 wTmp(L45-46)，合规。"
+  },
+  {
+   "name": "FC_DL_OneHotDecodeWord",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_OneHotMultiChk",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_BinaryToThermometerWord",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_ThermometerToBinaryWord",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_ThermometerMonoChk",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_OneHotStairPairCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_OneHotStepShift",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_BitDensityCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FB_DL_OneHotSelectorSeq",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。R19③：_nIdx 撤使能未清(L167-174)。另 L126 未闸「方向-区间一致性」，start>end 且 bDirUp 时会在起止间 livelock 永不 bDone（组态合法但无进展）→ 建议补一致性闸。"
+  },
+  {
+   "name": "FC_DL_SsiFrameParityCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_SsiFrameAssemble",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。R23 发现：头部手算例 udSingle=16#1234 作 12 位字段有误（bit12 置位需 13 位），代码 L69 正确判 bOverflow 并返 0；正确例值应为 16#0234（拼帧得 0x5234）。仅注释错，MINOR。"
+  },
+  {
+   "name": "FC_DL_SsiPosFieldExtract",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_SsiBitLenValidChk",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_SsiPosJumpChk",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_BissCrc6Calc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_BissFrameTimeCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "R19-NF-EXIT",
+   "verdict": "FAIL",
+   "note": "FAIL(R19-NF-EXIT)。已数值实证：阈值 fClockHz < nBitLen*1e6/REAL_MAX = 1.175e-31。取 fClockHz=1e-32,nBitLen=40 -> L67 _fSec=4e33(有限,过L55-56双判与L62闸) -> L72 (x-x)!=0 为假放行 -> L68 _fUs=4e39 溢出 Inf,L70 _fTUs=Inf -> L72-77 双判只覆盖 _fSec/_fTMs -> L93 fFrameUs=Inf,L94 fTimeUs=Inf 直达 REAL 实值出口。实测 1e-30 不触发(_fUs=4e37),临界点 ~1.17e-31。最小修复：把 L72 条件扩展覆盖 _fUs/_fTUs(及 _fMs)。",
+   "blocking": true
+  },
+  {
+   "name": "FC_DL_SsiTurnSplitCalc",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。L1 红线/CASE-ELSE/配平/枚举唯一 全部干净；L2 真编译通过；R19 五项无不合格。"
+  },
+  {
+   "name": "FC_DL_BissAckBitChk",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。MINOR：N_BITS_MAX(L31) 声明后零引用，L48 用字面量 32（R526_CONST_ZERO_REF）→ S6 清死码或改用常量。"
+  },
+  {
+   "name": "FB_DL_SsiReadSeq",
+   "l1": "pass",
+   "l2": "pass",
+   "code": "-",
+   "verdict": "PASS",
+   "note": "PASS。出口闸为 4 个 FB 中最完备：故障时 L187-189 显式强制 udPosOut=0 且 bValid=FALSE，非仅置标志位。"
+  }
+ ],
+ "stats": {
+  "round": "R96",
+  "date": "2026-11-29",
+  "compiler": "RuSTy plc.exe 1.0.8 (d1f14ee)",
+  "l2_mode": "serial jobs=1, --no-cache (cache rebuilt, no cached PASS reused)",
+  "total": 40,
+  "l1": {
+   "checked": 40,
+   "pass": 40,
+   "fail": 0,
+   "block": 0,
+   "major": 0,
+   "minor_systemic": "VER_HEADER 40/40 (中文「版本：v1.0.0」，ASCII VERSION: 正则不识别)"
+  },
+  "l2": {
+   "checked": 40,
+   "pass": 40,
+   "fail": 0,
+   "exempt": 0,
+   "unverified": 0,
+   "pass_rate": 100.0,
+   "iface_prescreen_ok": 22,
+   "iface_prescreen_excluded": 0
+  },
+  "l3_exitgate": {
+   "r19_1_double_bound": {
+    "fail": 4,
+    "items": [
+     "FC_DL_ComplianceRampProfileCalc:fInPosBand",
+     "FC_DL_ImpedanceReversalGuardCalc:fRevThr",
+     "FC_DL_MsaLinearityCalc:result",
+     "FC_DL_BissFrameTimeCalc:_fUs/_fTUs"
+    ]
+   },
+   "r19_2_same_source": {
+    "fail": 0,
+    "items": []
+   },
+   "r19_3_reset_clear": {
+    "fail": 3,
+    "items": [
+     "FB_DL_ComplianceInsertSeq:_nAttempt",
+     "FB_DL_MsaGrrStudySeq:_nPart/_nAppr/_nTrial",
+     "FB_DL_OneHotSelectorSeq:_nIdx"
+    ]
+   },
+   "r19_4_safe_init": {
+    "fail": 0,
+    "items": []
+   },
+   "r19_5_no_overwrite": {
+    "fail": 2,
+    "items": [
+     "FB_DL_ComplianceInsertSeq:seg8 tonPhase.Q after enable gate",
+     "FB_DL_MsaGrrStudySeq:seg7 tonPhase.Q after enable gate"
+    ]
+   }
+  },
+  "r23_dimension": {
+   "checked": 12,
+   "pass": 11,
+   "doc_error": 1,
+   "doc_error_item": "FC_DL_SsiFrameAssemble header example 0x1234 as 12-bit field",
+   "note_f2_proof": "fClockHz=1e-32 触发；1e-30 不触发，临界 1.17e-31（已数值实证）"
+  },
+  "verdict": {
+   "PASS": 38,
+   "FAIL": 2,
+   "EXEMPT": 0,
+   "UNVERIFIED": 0,
+   "release_rate": 95.0
+  },
+  "timing": {
+   "l2_total_sec": 15.8,
+   "per_file_sec": 0.4
+  },
+  "negative_control": {
+   "samples": 11,
+   "hit": 10,
+   "hit_rate": 90.9,
+   "compile_detectable": {
+    "samples": 10,
+    "hit": 10,
+    "hit_rate": 100.0
+   },
+   "gate_blind_spot": [
+    "N11 runtime-NaN passthrough (syntactically legal) -> L2 PASS; R19 exit gate is the only defense"
+   ]
+  },
+  "systemic": [
+   "40/40 缺 ASCII VERSION: 头（中文「版本：v1.0.0」），VER_MISMATCH 全批失效",
+   "2/4 FB 撤使能后 tonPhase.Q 残留可置虚假故障（相外超时误报）",
+   "dl_gate.py 无 --numeric；selftest 仅 5 正例；不查 E037/SHL字面量/R7条件调用",
+   "定长数组族索引防护完备，但中间量溢出（Inf/NaN）仅部分件做结果双判"
+  ],
+  "failing": [
+   {
+    "name": "FC_DL_MsaLinearityCalc",
+    "code": "R19-NF-EXIT",
+    "file": "DL_Algo/FC_DL_MsaLinearityCalc.st"
+   },
+   {
+    "name": "FC_DL_BissFrameTimeCalc",
+    "code": "R19-NF-EXIT",
+    "file": "DL_Device/FC_DL_BissFrameTimeCalc.st"
+   }
+  ]
+ },
+ "recheck": {
+  "ts": "2026-11-29",
+  "scope": "全部 40 件（重点 7 件 S6 返修件 + 33 件波及面确认）",
+  "l2_mode": "serial jobs=1, --no-cache (interface prescreen cache REBUILT; zero cached PASS reused)",
+  "l2_cmd": "python C:/Library/_tools/l2_check.py --no-cache --out _l2_r96_recheck.json $(tr -d '\\r' < _l2_cmd_recheck.txt)",
+  "l1": {
+   "checked": 40,
+   "pass": 40,
+   "block": 0,
+   "major": 0
+  },
+  "l2": {
+   "checked": 40,
+   "pass": 40,
+   "fail": 0,
+   "unverified": 0,
+   "exempt": 0
+  },
+  "l3": {
+   "checked": 40,
+   "pass": 38,
+   "fail": 2,
+   "failing": [
+    "FC_DL_ComplianceRampProfileCalc:R19-NF-IN",
+    "FB_DL_OneHotSelectorSeq:R146-LIVELOCK"
+   ]
+  },
+  "r19_three_set": {
+   "real_files": 21,
+   "no_leak": 20,
+   "leak": 1,
+   "leak_item": "FC_DL_ComplianceRampProfileCalc:fInPosBand",
+   "direct_full_gate": 4,
+   "indirect_covered": 16,
+   "na": 19
+  },
+  "enum_uniqueness": {
+   "E_DL_ComplInsertPhase": 1,
+   "E_DL_MsaGrrStudyPhase": 1,
+   "E_DL_OneHotSelPhase": 1,
+   "E_DL_SsiReadPhase": 1
+  },
+  "out_no_assign": 0,
+  "r23_header_recalc": "7/7 一致（#10/#20/#30 头部无算例，改用状态机轨迹核验）",
+  "negctl": {
+   "samples": 6,
+   "poison_hit": 5,
+   "hit_rate": "5/5 = 100%",
+   "known_blind": "N6 运行期 NaN 直穿（编译器能力边界，符合预期）"
+  },
+  "new_defect_from_fix": {
+   "introduced": [],
+   "fix_ineffective": [
+    "FB_DL_OneHotSelectorSeq: 环形 MOD 归一未配边界判据改造，交叉区间+回绕 12/20 组态静默卡死"
+   ],
+   "unfulfilled_ledger": [
+    "FC_DL_ComplianceRampProfileCalc: fInPosBand 记账未执行"
+   ],
+   "verified_ok": [
+    "FC_DL_MsaLinearityCalc",
+    "FC_DL_BissFrameTimeCalc",
+    "FC_DL_ImpedanceReversalGuardCalc",
+    "FB_DL_ComplianceInsertSeq",
+    "FB_DL_MsaGrrStudySeq",
+    "FC_DL_BinaryToThermometerWord"
+   ]
+  },
+  "tool_incident": "首轮 L2 复裁因本席命令清单 CRLF 产生 39 假 FAIL（错误码全空、耗时 7s）；已诊断并重跑得 40/40，未采信异常结果",
+  "results": [
+   {
+    "no": 1,
+    "name": "FC_DL_ImpedancePosCorrCalc",
+    "category": "DL_Motion",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "三集合：REAL 入参 4/4 直闸；中间量 _fNum/_fK 经 _fCorr 闸(L70)间接覆盖；出口单点裁定。无泄漏路径",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 2,
+    "name": "FC_DL_ImpedanceParamCalc",
+    "category": "DL_Motion",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "MINOR 记账 R19-INDIRECT",
+    "note": "入参 5/5 直闸；_fC 无直接双判但 Inf 被 L90 clamp 兜底，NaN 需 0*Inf（fMass>0 已闸）不可达",
+    "action": "入库 + S6 补 _fC 双判",
+    "key7": false
+   },
+   {
+    "no": 3,
+    "name": "FC_DL_AdmittanceFilterStep",
+    "category": "DL_Motion",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "MINOR 记账 R19-INDIRECT",
+    "note": "入参 6/6 直闸；_fVelSi 闸(L95)→_fVel 即使 Inf 也被 L102-110 clamp 兜底",
+    "action": "入库 + S6 补 _fVel 双判",
+    "key7": false
+   },
+   {
+    "no": 4,
+    "name": "FC_DL_ContactDetectHystCalc",
+    "category": "DL_Motion",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无中间量、无实值出口；滞环方向 thrOn>thrOff 物理正确（首裁 §4.2 结论维持）",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 5,
+    "name": "FC_DL_ContactStiffnessEstCalc",
+    "category": "DL_Motion",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "MINOR 记账 R19-INDIRECT",
+    "note": "入参 8 项中 fStiffMin/fStiffMax 未直闸，但 NaN 被 NOT(fMax>fMin) 覆盖、fMax=Inf 无害；_fK 直闸(L96)",
+    "action": "入库 + S6 补两阈值双判",
+    "key7": false
+   },
+   {
+    "no": 6,
+    "name": "FC_DL_ComplianceRampProfileCalc",
+    "category": "DL_Motion",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "FAIL",
+    "verdict": "FAIL",
+    "code": "R19-NF-IN",
+    "note": "★fInPosBand 既不在 L48-55 非有限闸内，L60 只判 <0.0；取 +Inf 时 L100 判据恒真→bInPos 恒为 TRUE（误报到位，非安全侧）",
+    "action": "交 S6",
+    "key7": false
+   },
+   {
+    "no": 7,
+    "name": "FC_DL_ComplianceOffsetLimitCalc",
+    "category": "DL_Motion",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "入参 4/4 直闸；_fOffset/_fVel 经包络/限速 clamp 有界；先判后夹（R24）",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 8,
+    "name": "FC_DL_ImpedanceReversalGuardCalc",
+    "category": "DL_Motion",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "✅修复验证：fRevThr 已纳入 L63-65 双判；正常组态 fRevThr=2.0/dt=0.001 数值实证不误跳（4 组全 bTrip=FALSE）；异常阈值按保守侧跳闸（fail-safe，已注释）；_fDf 经 _fSlope 闸(L87)",
+    "action": "入库",
+    "key7": true
+   },
+   {
+    "no": 9,
+    "name": "FC_DL_AssemblyTiltFromTorqueCalc",
+    "category": "DL_Motion",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "入参 4/4 直闸；_fRadX/_fRadY 经 _fDegX/_fDegY 闸(L75-76)；三实值出口（fTiltX/fTiltY/fTiltMag）全分支有安全值",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 10,
+    "name": "FB_DL_ComplianceInsertSeq",
+    "category": "DL_Motion",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "✅修复验证：_nAttempt 撤使能清零(L186)、tonPhase.IN:=FALSE(L188)、超时判据串 bEnable(L194)。正常运行 bEnable=TRUE 时判据等价于 tonPhase.Q，超时照常触发（真值表 4/4 验）；R19 入参 6/6 + 出口 _fForceCmd(L219) 全闸",
+    "action": "入库 + S6 记 MINOR：fPosAct-fDepthTarget 差可能溢 Inf（仅致判据漏，有看门狗兜底）",
+    "key7": true
+   },
+   {
+    "no": 11,
+    "name": "FC_DL_MsaRepeatabilityCalc",
+    "category": "DL_Algo",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "三集合逐名直闸，无泄漏",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 12,
+    "name": "FC_DL_MsaReproducibilityCalc",
+    "category": "DL_Algo",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "MINOR 记账 R19-INDIRECT",
+    "note": "入参 3/3 直闸；_fRad 直闸(L54)→_fAv=SQRT(有限非负) 数学有界；出口单点",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 13,
+    "name": "FC_DL_MsaGrrRatioCalc",
+    "category": "DL_Algo",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "三集合逐名直闸；TV>0 闸先于除法",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 14,
+    "name": "FC_DL_MsaPartVariationCalc",
+    "category": "DL_Algo",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "入参 fMeanRange 直闸；afK3Tab 元素经 _fK3 闸(L63)覆盖（机检假阴性已人工澄清）",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 15,
+    "name": "FC_DL_MsaTotalVariationCalc",
+    "category": "DL_Algo",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "三集合逐名直闸",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 16,
+    "name": "FC_DL_MsaNdcCalc",
+    "category": "DL_Algo",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "入参 3/3 直闸；_fV 闸(L49) 后 fNdcRaw:=_fV，出口无泄漏（机检假阴性已澄清）",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 17,
+    "name": "FC_DL_MsaBiasCalc",
+    "category": "DL_Algo",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "MINOR 记账 R19-INDIRECT",
+    "note": "入参 5/5 直闸；_fSe 经 fTStat 闸(L61-63)；出口 fPctBias/fTStat 回安全值",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 18,
+    "name": "FC_DL_MsaLinearityCalc",
+    "category": "DL_Algo",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "✅修复验证（首裁 F1 已闭合）：L88-98 中间量闸（_fSxx/_fSxy/_fMeanX/_fMeanY）+ L109-118 出口复检（_fSlope/fIntercept/fPctLin），两处都把返回值与两实值出口写 0.0。数值实证：SLOPE=2/-2/0.01/1e-6 全部算对（无回归误判），1.84e19 溢出投毒 5 类全部回 0+bBad，NaN/Inf 零直穿",
+    "action": "入库",
+    "key7": true
+   },
+   {
+    "no": 19,
+    "name": "FC_DL_MsaStabilityChk",
+    "category": "DL_Algo",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "入参 afMean 元素在循环内闸(L67)（机检假阴性已澄清）；_fDrift 闸(L77)",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 20,
+    "name": "FB_DL_MsaGrrStudySeq",
+    "category": "DL_Algo",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "MINOR 记账（遗留）",
+    "note": "✅修复验证：三层号 _nPart/_nAppr/_nTrial 撤使能清(L178-180)、两看门狗 IN 复位(L182-183)、两超时判据串 bEnable(L190/L195)；正常 bEnable=TRUE 时两判据等价原式，漏采/相超时照常触发。**遗留**：_nPlan 与 nPartCnt+1-_nPart 无溢出饱和（S6 本轮未做）",
+    "action": "入库 + S6 补 _nPlan 饱和",
+    "key7": true
+   },
+   {
+    "no": 21,
+    "name": "FC_DL_OneHotEncodeWord",
+    "category": "DL_Base",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL，R19 N/A；位域闸齐全",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 22,
+    "name": "FC_DL_OneHotDecodeWord",
+    "category": "DL_Base",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL，R19 N/A；零热/多热双出口显式报错",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 23,
+    "name": "FC_DL_OneHotMultiChk",
+    "category": "DL_Base",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL，R19 N/A",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 24,
+    "name": "FC_DL_BinaryToThermometerWord",
+    "category": "DL_Base",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "MINOR 口径待裁",
+    "note": "✅修复验证：INT_MAX 不再走 nIdx+1 回绕（L57-63 满量程直取 nWidth）。四边界实测 nWidth=8：nIdx=0→16#0001 ／ 7→16#00FF ／ 8→16#00FF+bSat ／ INT_MAX→16#00FF+bSat；nWidth=16 时 nIdx=15→16#FFFF。**「0→全0」不成立**：本族口径为 n→n+1 个 1（L5-6 明示），与 #25 解码（连续 1 个数−1）互逆自洽，非缺陷但需 S0 裁定",
+    "action": "入库 + S0 确认温度计码口径",
+    "key7": true
+   },
+   {
+    "no": 25,
+    "name": "FC_DL_ThermometerToBinaryWord",
+    "category": "DL_Base",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL，R19 N/A；与 #24 互逆自洽（0x0001→0）",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 26,
+    "name": "FC_DL_ThermometerMonoChk",
+    "category": "DL_Base",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL，R19 N/A",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 27,
+    "name": "FC_DL_OneHotStairPairCalc",
+    "category": "DL_Base",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL，R19 N/A；零热/多热闸齐全",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 28,
+    "name": "FC_DL_OneHotStepShift",
+    "category": "DL_Base",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL，R19 N/A；SHL 首参为变量",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 29,
+    "name": "FC_DL_BitDensityCalc",
+    "category": "DL_Base",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "宽度 1..16 闸保证 _fDen>=1 无除零；_fDen2 闸(L58) 含值域 [0,1]",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 30,
+    "name": "FB_DL_OneHotSelectorSeq",
+    "category": "DL_Base",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "FAIL",
+    "verdict": "FAIL",
+    "code": "R146-LIVELOCK",
+    "note": "★方向-区间闸**不误杀**合法降序（7→0/bDirUp=FALSE 回绕与饱和两模式均可推进、饱和可达 bDone）；MOD 归一在**顺向**组态无副作用；但**交叉区间+回绕**组态静默卡死：nWidth=16 穷举 40 组中 12 组步数=0、位号冻结在起点（升序需起点恰为 nWidth-1、降序需起点恰为 0 才可推进），且不置任何故障码。根因：L146 边界判据仍用 _nIdx > nEndBit 的线性比较，环形区间首步 start+1 即越界→立即回绕。**S6 本轮修复未生效（非新引入）**",
+    "action": "交 S6",
+    "key7": true
+   },
+   {
+    "no": 31,
+    "name": "FC_DL_SsiFrameParityCalc",
+    "category": "DL_Device",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL，R19 N/A",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 32,
+    "name": "FC_DL_SsiFrameAssemble",
+    "category": "DL_Device",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL；首裁 §4.5 头部例值错（MINOR，非阻断）仍未改",
+    "action": "入库 + S6 改注释",
+    "key7": false
+   },
+   {
+    "no": 33,
+    "name": "FC_DL_SsiPosFieldExtract",
+    "category": "DL_Device",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL；移位量结构性 <32",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 34,
+    "name": "FC_DL_SsiBitLenValidChk",
+    "category": "DL_Device",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 35,
+    "name": "FC_DL_SsiPosJumpChk",
+    "category": "DL_Device",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL；差值先归一再比阈",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 36,
+    "name": "FC_DL_BissCrc6Calc",
+    "category": "DL_Device",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL；多项式常量为变量",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 37,
+    "name": "FC_DL_BissFrameTimeCalc",
+    "category": "DL_Device",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "✅修复验证（首裁 F2 已闭合）：频域闸 L65-70 与五中间量闸 L77-81。数值实证：合法 BiSS 时钟 100k/200k/500k/1M/2.5M/5M/10M 全部 bOk=TRUE 且 µs 值正确（1MHz/40bit→40/60µs，与头部一致），区间闸 [1e3,1e9] 完整包含 100k~10M；投毒 0/999/1.0001e9/1e-32/1e-31/位长0/4097/ratio=0/ratio=3e38/Inf/NaN 全 11 类均拒且零非有限直穿。四时间出口只在故障分支写 T#0MS，正常路径按实算赋值，无污染",
+    "action": "入库",
+    "key7": true
+   },
+   {
+    "no": 38,
+    "name": "FC_DL_SsiTurnSplitCalc",
+    "category": "DL_Device",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL",
+    "action": "入库",
+    "key7": false
+   },
+   {
+    "no": 39,
+    "name": "FC_DL_BissAckBitChk",
+    "category": "DL_Device",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL；首裁 MINOR 死常量 N_BITS_MAX 仍在",
+    "action": "入库 + S6 清死码",
+    "key7": false
+   },
+   {
+    "no": 40,
+    "name": "FB_DL_SsiReadSeq",
+    "category": "DL_Device",
+    "l1": "PASS",
+    "l2": "PASS",
+    "l3": "PASS",
+    "verdict": "PASS",
+    "code": "—",
+    "note": "无 REAL/LREAL；出口闸最完备（4 个 FB 之首）",
+    "action": "入库",
+    "key7": false
+   }
+  ]
+ },
+ "final": {
+  "round": "R96",
+  "date": "2026-11-29",
+  "stage": "recheck(final)",
+  "total": 40,
+  "pass": 38,
+  "fail": 2,
+  "exempt": 0,
+  "unverified": 0,
+  "layered": {
+   "l1": "40/40",
+   "l2": "40/40",
+   "l3": "38/40"
+  },
+  "verdict": "BLOCK-PARTIAL",
+  "entryable": [
+   "FC_DL_ImpedancePosCorrCalc",
+   "FC_DL_ImpedanceParamCalc",
+   "FC_DL_AdmittanceFilterStep",
+   "FC_DL_ContactDetectHystCalc",
+   "FC_DL_ContactStiffnessEstCalc",
+   "FC_DL_ComplianceOffsetLimitCalc",
+   "FC_DL_ImpedanceReversalGuardCalc",
+   "FC_DL_AssemblyTiltFromTorqueCalc",
+   "FB_DL_ComplianceInsertSeq",
+   "FC_DL_MsaRepeatabilityCalc",
+   "FC_DL_MsaReproducibilityCalc",
+   "FC_DL_MsaGrrRatioCalc",
+   "FC_DL_MsaPartVariationCalc",
+   "FC_DL_MsaTotalVariationCalc",
+   "FC_DL_MsaNdcCalc",
+   "FC_DL_MsaBiasCalc",
+   "FC_DL_MsaLinearityCalc",
+   "FC_DL_MsaStabilityChk",
+   "FB_DL_MsaGrrStudySeq",
+   "FC_DL_OneHotEncodeWord",
+   "FC_DL_OneHotDecodeWord",
+   "FC_DL_OneHotMultiChk",
+   "FC_DL_BinaryToThermometerWord",
+   "FC_DL_ThermometerToBinaryWord",
+   "FC_DL_ThermometerMonoChk",
+   "FC_DL_OneHotStairPairCalc",
+   "FC_DL_OneHotStepShift",
+   "FC_DL_BitDensityCalc",
+   "FC_DL_SsiFrameParityCalc",
+   "FC_DL_SsiFrameAssemble",
+   "FC_DL_SsiPosFieldExtract",
+   "FC_DL_SsiBitLenValidChk",
+   "FC_DL_SsiPosJumpChk",
+   "FC_DL_BissCrc6Calc",
+   "FC_DL_BissFrameTimeCalc",
+   "FC_DL_SsiTurnSplitCalc",
+   "FC_DL_BissAckBitChk",
+   "FB_DL_SsiReadSeq"
+  ],
+  "quarantine": [
+   {
+    "name": "FC_DL_ComplianceRampProfileCalc",
+    "code": "R19-NF-IN",
+    "note": "★fInPosBand 既不在 L48-55 非有限闸内，L60 只判 <0.0；取 +Inf 时 L100 判据恒真→bInPos 恒为 TRUE（误报到位，非安全侧）"
+   },
+   {
+    "name": "FB_DL_OneHotSelectorSeq",
+    "code": "R146-LIVELOCK",
+    "note": "★方向-区间闸**不误杀**合法降序（7→0/bDirUp=FALSE 回绕与饱和两模式均可推进、饱和可达 bDone）；MOD 归一在**顺向**组态无副作用；但**交叉区间+回绕**组态静默卡死：nWidth=16 穷举 40 组中 12 组步数=0、位号冻结在起点（升序需起点恰为 nWidth-1、降序需起点恰为 0 才可推进），且不置任何故障码。根因：L146 边界判据仍用 _nIdx > nEndBit 的线性比较，环形区间首步 start+1 即越界→立即回绕。**S6 本轮修复未生效（非新引入）**"
+   }
+  ],
+  "next": "38 件按本表入库；2 件隔离并派 S6（不经 S3）；修完回本席 --no-cache 复裁"
+ }
+}

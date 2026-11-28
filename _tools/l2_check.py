@@ -299,7 +299,10 @@ def main():
 
     # 目标若是 I_DL_*.st，改用降级桩：RuSTy 不支持 INTERFACE 内 PROPERTY/METHOD，
     # 原文件必然 E006/E007（编译器缺口，非代码缺陷）。桩与源同名，报告不易混淆。
+    # 【2026-11-29 口径修正】桩替代 = 原文件**未被编译**，不得计入 PASS。
+    # 历史事故：接口目标被静默换成桩后计入 PASS，导致「40/40 全绿」长期掩盖真缺陷。
     subbed = 0
+    subbed_names = set()
     if os.path.isdir(STUB_DIR):
         for idx, t in enumerate(targets):
             base = os.path.basename(t)
@@ -308,9 +311,10 @@ def main():
                 if os.path.exists(cand):
                     targets[idx] = cand
                     subbed += 1
+                    subbed_names.add(base)   # name 字段口径 = 含扩展名的 basename
     if subbed:
         print("接口目标 %d 个已切换为降级桩（INTERFACE PROPERTY/METHOD 为 RuSTy 硬缺口）"
-              % subbed)
+              " → 标记为「未验证」，不计入 PASS 率" % subbed)
 
     ifaces, iface_excluded = all_interfaces(use_cache=use_cache, force=force_cache)
     print("接口预筛: 可用 %d / 排除(PROPERTY 等覆盖面缺口) %d | 并行 %d 进程 | 缓存 %s"
@@ -320,19 +324,32 @@ def main():
         print("⚠ 警告: jobs>1 时 RuSTy 并发会产生 E004 假阳性，本批结果不可信，仅供调试。")
 
     res = run_batch(targets, reg, ifaces, jobs)
-    npass = sum(1 for r in res if r["pass"])
+    # 桩替代件打「未验证」标记，并从 PASS 率分母中剔除（但仍单列统计）
     for r in res:
-        if not r["pass"]:
+        if r.get("name") in subbed_names:
+            r["verified"] = False
+            r["note"] = "iface_stub_substituted"
+    verified = [r for r in res if r.get("verified", True)]
+    npass = sum(1 for r in verified if r["pass"])
+    nunv = len(res) - len(verified)
+    for r in res:
+        if not r["pass"] and r.get("verified", True):
             print("FAIL %-40s %s" % (r["name"], r["first_error"]))
-    print("PASS=%d FAIL=%d TOTAL=%d" % (npass, len(res) - npass, len(res)))
+    print("PASS=%d FAIL=%d TOTAL=%d" % (npass, len(verified) - npass, len(res)))
+    if nunv:
+        print("未验证(桩替代)=%d  %s  ← 这些接口文件本体从未被编译"
+              % (nunv, ",".join(sorted(subbed_names))))
+        print("PASS率口径: %d/%d = %.1f%%（分母已剔除未验证件）"
+              % (npass, len(verified), 100.0 * npass / max(1, len(verified))))
     if out_path:
         with open(out_path, "w", encoding="utf-8") as f:
-            json.dump({"total": len(res), "pass": npass, "fail": len(res) - npass,
+            json.dump({"total": len(res), "pass": npass, "fail": len(verified) - npass,
+                       "verified_total": len(verified), "unverified": nunv,
                        "seed": seed, "jobs": jobs,
                        "iface_excluded": [os.path.basename(x) for x in iface_excluded],
                        "results": res}, f, ensure_ascii=False, indent=1)
         print("written", out_path)
-    return 0 if npass == len(res) else 1
+    return 0 if npass == len(verified) else 1
 
 
 if __name__ == "__main__":

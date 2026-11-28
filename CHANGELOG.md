@@ -1,3 +1,30 @@
+## v2.88.0 — R96（2026-11-29 当日第 1 轮）+ 产线停摆复盘
+
+### Fixed（产线级事故：任务被暂停致 3 天零产出）
+- 自动化任务「批处理巡检」状态为 **PAUSED**，rrule 仍 2 小时但不再触发 → 2026-11-26 / 11-27 / 11-28 连续 3 天零产出（最后成功轮 R95 收尾于 11-27 01:20）。
+- 处置：改回 ACTIVE；并在自动化提示词新增 **「阶段零：每日开工自检」**——每个新一天首轮强制检查任务状态、上一轮收尾完整性、质量口径、工具链，任一异常先补再开产。
+
+### Fixed（统计口径自欺，R95 遗留 P0）
+- **`_tools/l2_check.py` 桩替代计入 PASS**：`I_DL_*.st` 目标被静默替换成「降级桩」编译，原文件从未被编译却算 PASS —— 这是 11-25「40/40 全绿」虚高的技术根因。改为标记 `verified=False`、从 PASS 率分母剔除、单列「未验证(桩替代)=N」，JSON 新增 `verified_total`/`unverified`。
+
+### Added
+- 38 件新组件（复杂 3 / 简单 35），4 个词根饱和度全 0 的真空域族，总库 2,081 → **2,119（21.19%）**，SFT 2,120 → **2,158**。
+- 族 A `DL_Motion` 力控柔顺与装配接触（205→214）：阻抗模型位置修正、阻抗参数反算、导纳滤波单步、接触检测滞环、接触刚度估计、柔顺偏置限幅、反向保护、转矩反算装配倾角 + `FB_DL_ComplianceInsertSeq`。
+- 族 B `DL_Algo` 测量系统分析 MSA/Gage R&R（207→217）：重复性、再现性、GRR 比、零件变异、总变异、ndc、偏倚、线性度、稳定性 + `FB_DL_MsaGrrStudySeq`。
+- 族 C `DL_Base` 独热码与温度计码（243→252）：独热编码/解码、多路校验、二进制↔温度计互转、单调校验、阶梯对、步进移位、位密度。
+- 族 D `DL_Device` 绝对式串行编码器帧 SSI/BiSS-C（362→372）：SSI 奇偶、帧组装、位置域提取、位长校验、跳变闸、BiSS CRC-6、帧时基、多圈拆分、应答位校验 + `FB_DL_SsiReadSeq`。
+
+### Fixed（本轮实抓的 7 处出口闸缺陷）
+- `FC_DL_MsaLinearityCalc`：平方和溢出 `Inf` → `Inf/Inf=NaN` 直达出口 → 中间量三集合非有限闸。
+- `FC_DL_BissFrameTimeCalc`：`fClockHz=1e-32` 致 µs 溢出 `Inf` → 频率双端闸 + 五中间量闸 + 四出口写 T#0MS。
+- `FC_DL_ImpedanceReversalGuardCalc`：`fRevThr` 漏闸致保护静默失效 → 纳入双判并按保守侧跳闸。
+- `FB_DL_ComplianceInsertSeq` / `FB_DL_MsaGrrStudySeq`：超时判据缺 `AND bEnable` → 撤使能后虚假故障码锁存。
+- `FC_DL_BinaryToThermometerWord`：`nIdx+1` 在 INT_MAX 回绕 → 满量程输出全 0（饱和语义反转）。
+- `FB_DL_OneHotSelectorSeq`：环形步进边界部分收口（余项入隔离）。
+
+### Quarantined
+- `_quarantine/R96/`：`FC_DL_ComplianceRampProfileCalc`（缺入参非有限闸，误报到位）、`FB_DL_OneHotSelectorSeq`（环形步进 12 组静默卡死）。附 `DEFECT_R96.md` 写明一行修法，R97 收口后重新登记。
+
 ## v2.87.0 — R95（2026-11-25 当日第 8 轮）+ CI 故障修复（2026-11-26）
 
 ### Fixed（CI 红色流水线根因，2026-11-25 master 构建失败）

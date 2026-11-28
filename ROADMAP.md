@@ -2695,3 +2695,14 @@
 5. `REAL_TO_UDINT(x*1000)` 无上限钳位全库扩面（R789 触发）。
 6. 看板同步：本轮已恢复执行（R86 后首次）。
 7. `dl_gate.py` 默认不跑 F_DECL；`_dedup_fingerprints.json` 与 .bak 归并。
+
+## R96 小结（2026-11-29）
+
+- 产出 38 件入库（复杂 3 / 简单 35），总库 2,119。四族全部为词根饱和度 0 的真空域：力控柔顺 / MSA Gage R&R / 独热-温度计码 / SSI-BiSS 帧解析。
+- 质量链完整：L1 40/40、L2 40/40、L3 38/40，综合放行 95%；负向对照 10/11（盲区仍是「运行期 NaN 直穿」）。
+- **产线级事故**：任务被置 PAUSED 致 11-26~11-28 三天零产出，已恢复并新增「阶段零每日开工自检」。
+
+### R97 待办（只带 3 项）
+1. 收口 `_quarantine/R96/` 2 件并重新登记（`FC_DL_ComplianceRampProfileCalc` 一行修法；`FB_DL_OneHotSelectorSeq` 环形边界）。
+2. 39 件 PROPERTY 清账第 1 批：4 个 FB 的 `PROPERTY` 改 `VAR_OUTPUT`（R14，RuSTy 不支持）。
+3. `dl_gate.py --numeric` 落地或从人格文件删除（连续 3 轮名实不符）。
