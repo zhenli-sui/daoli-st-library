@@ -1,0 +1,322 @@
+[
+ {
+  "i": 1,
+  "name": "FC_DL_CrusherThroughputCalc",
+  "cat": "DL_Process",
+  "func": "颚式/圆锥破碎机产能与循环负荷率(给料粒度-排矿口-硬度三因数)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 2,
+  "name": "FC_DL_ScreenEfficiencyCalc",
+  "cat": "DL_Process",
+  "func": "振动筛筛分效率(筛下实际/理想透过率)",
+  "cx": "C1",
+  "band": "复杂"
+ },
+ {
+  "i": 3,
+  "name": "FC_DL_ThickenerSettlingAreaCalc",
+  "cat": "DL_Process",
+  "func": "浓密机沉降面积与上升流速校核",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 4,
+  "name": "FB_DL_CrusherGapAdjustSeq",
+  "cat": "DL_Process",
+  "func": "破碎机排矿口液压调整顺序(卸压-调整-锁定)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 5,
+  "name": "FB_DL_ScreenPanelWearMonitor",
+  "cat": "DL_Process",
+  "func": "筛板磨损量与换板预警(累计过料量法)",
+  "cx": "C1",
+  "band": "复杂"
+ },
+ {
+  "i": 6,
+  "name": "FC_DL_BallMillPowerDrawCalc",
+  "cat": "DL_Process",
+  "func": "球磨机轴功率与比能耗(kWh/t)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 7,
+  "name": "FB_DL_ThickenerFlocDoseCtrl",
+  "cat": "DL_Process",
+  "func": "浓密机絮凝剂投加比例控制(给矿量前馈+底流浓度反馈)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 8,
+  "name": "FC_DL_UnderflowDensityCalc",
+  "cat": "DL_Process",
+  "func": "底流质量浓度由压力/密度换算",
+  "cx": "C1",
+  "band": "复杂"
+ },
+ {
+  "i": 9,
+  "name": "FB_DL_CrusherLubeInterlockSeq",
+  "cat": "DL_Process",
+  "func": "破碎机润滑站启动联锁顺序(油压-流量-回油温度三重确认)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 10,
+  "name": "FC_DL_StripTensionRefCalc",
+  "cat": "DL_Device",
+  "func": "带钢张力设定(单位张力×断面)",
+  "cx": "C1",
+  "band": "复杂"
+ },
+ {
+  "i": 11,
+  "name": "FC_DL_SlitterKnifeClearanceCalc",
+  "cat": "DL_Device",
+  "func": "分条圆盘刀侧间隙(按厚度与强度)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 12,
+  "name": "FB_DL_CoilCarIndexSeq",
+  "cat": "DL_Device",
+  "func": "钢卷小车行走定位顺序(快进-慢进-落卷)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 13,
+  "name": "FB_DL_CoilTaperTensionSeq",
+  "cat": "DL_Algo",
+  "func": "卷取锥度张力斜坡控制序列",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 14,
+  "name": "FC_DL_StripLengthAccumCalc",
+  "cat": "DL_Device",
+  "func": "带长累计(编码器脉冲+辊径磨损补偿)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 15,
+  "name": "FB_DL_ShearBladeGapSeq",
+  "cat": "DL_Device",
+  "func": "剪切刀间隙调整与锁定顺序",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 16,
+  "name": "FC_DL_CoilWeightEstCalc",
+  "cat": "DL_Device",
+  "func": "钢卷重量估算(带长×断面×密度)",
+  "cx": "C1",
+  "band": "复杂"
+ },
+ {
+  "i": 17,
+  "name": "FB_DL_UncoilerMandrelSeq",
+  "cat": "DL_Device",
+  "func": "开卷机卷筒胀缩与压辊顺序",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 18,
+  "name": "FC_DL_StripCrownCalc",
+  "cat": "DL_Device",
+  "func": "板凸度与平直度指数计算",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 19,
+  "name": "FC_DL_ForgeBilletHeatTimeCalc",
+  "cat": "DL_Process",
+  "func": "坯料加热时间(透热厚度经验式)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 20,
+  "name": "FC_DL_AnnealSoakTimeCalc",
+  "cat": "DL_Process",
+  "func": "退火保温时间(厚度+装炉系数)",
+  "cx": "C1",
+  "band": "复杂"
+ },
+ {
+  "i": 21,
+  "name": "FB_DL_FurnaceZoneHeatSeq",
+  "cat": "DL_Process",
+  "func": "多区加热炉分区升温顺序(防热应力)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 22,
+  "name": "FC_DL_ForgeLoadTonCalc",
+  "cat": "DL_Process",
+  "func": "锻造载荷(投影面积×变形抗力)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 23,
+  "name": "FB_DL_AnnealCoolRateCtrl",
+  "cat": "DL_Process",
+  "func": "退火冷却速率控制(分段降温+超温保护)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 24,
+  "name": "FC_DL_BilletTempUniformCalc",
+  "cat": "DL_Process",
+  "func": "坯料截面温度均匀性(表心温差)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 25,
+  "name": "FB_DL_ForgeDieLubeSeq",
+  "cat": "DL_Process",
+  "func": "锻模润滑喷涂顺序(吹扫-喷涂-吹干)",
+  "cx": "C1",
+  "band": "复杂"
+ },
+ {
+  "i": 26,
+  "name": "FC_DL_QuenchDelayCalc",
+  "cat": "DL_Process",
+  "func": "淬火转移延迟允许上限(防止过冷)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 27,
+  "name": "FB_DL_FurnaceDoorInterlockSeq",
+  "cat": "DL_Process",
+  "func": "炉门与气氛/温度联锁开关顺序",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 28,
+  "name": "FC_DL_PaintFilmThicknessCalc",
+  "cat": "DL_Device",
+  "func": "漆膜厚度(流量×固含/面积)",
+  "cx": "C1",
+  "band": "复杂"
+ },
+ {
+  "i": 29,
+  "name": "FC_DL_SprayFlowRateCalc",
+  "cat": "DL_Device",
+  "func": "喷枪流量与雾化压力匹配",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 30,
+  "name": "FB_DL_BoothExhaustDamperSeq",
+  "cat": "DL_Device",
+  "func": "喷房排风风门开度顺序(起机-生产-清洗)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 31,
+  "name": "FC_DL_PaintConsumptionCalc",
+  "cat": "DL_Device",
+  "func": "单件涂料消耗与利用率",
+  "cx": "C1",
+  "band": "复杂"
+ },
+ {
+  "i": 32,
+  "name": "FB_DL_OvenCureProfileSeq",
+  "cat": "DL_Device",
+  "func": "烘干炉固化温度曲线执行顺序(升温-保温-冷却)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 33,
+  "name": "FC_DL_ElectrostaticVoltageCalc",
+  "cat": "DL_Device",
+  "func": "静电喷涂电压-电流-距离关系校核",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 34,
+  "name": "FB_DL_ColorChangeSeq",
+  "cat": "DL_Device",
+  "func": "换色清洗顺序(吹扫-溶剂-吹干-试喷)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 35,
+  "name": "FC_DL_BoothFilterLifeCalc",
+  "cat": "DL_Device",
+  "func": "过滤棉剩余寿命(压差累积法)",
+  "cx": "C1",
+  "band": "复杂"
+ },
+ {
+  "i": 36,
+  "name": "FB_DL_PaintRobotPathSeq",
+  "cat": "DL_Device",
+  "func": "喷涂机器人轨迹段执行顺序(含枪距补偿)",
+  "cx": "C2",
+  "band": "复杂"
+ },
+ {
+  "i": 37,
+  "name": "FB_DL_RotaryKnifeCutSyncCtrl",
+  "cat": "DL_Motion",
+  "func": "旋转刀同步定尺剪切:虚轴跟随+刀轴相位锁+剪切窗口判定",
+  "cx": "C5",
+  "band": "复杂"
+ },
+ {
+  "i": 38,
+  "name": "FB_DL_ElectronicLineShaftSeq",
+  "cat": "DL_Motion",
+  "func": "电子线轴多从站同步:主轴相位广播+从轴偏置+使能时序",
+  "cx": "C4",
+  "band": "复杂"
+ },
+ {
+  "i": 39,
+  "name": "FB_DL_CamSlavePhaseOffsetSeq",
+  "cat": "DL_Motion",
+  "func": "凸轮从动相位偏置在线切换:偏置斜坡+接合点判定",
+  "cx": "C4",
+  "band": "复杂"
+ },
+ {
+  "i": 40,
+  "name": "FC_DL_SCurveTimeOptCalc",
+  "cat": "DL_Algo",
+  "func": "S 曲线七段最短时间规划(含速度/加速度/加加速度三重约束)",
+  "cx": "C3",
+  "band": "复杂"
+ }
+]

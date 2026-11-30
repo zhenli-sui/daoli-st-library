@@ -1,0 +1,362 @@
+[
+ {
+  "name": "FC_DL_ReExtractionFactorCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "分配比D与单级萃取率E计算（E=D/(D+O/A)）",
+  "source": "DLF-A-REEXT",
+  "complexity": "C2",
+  "batch": 1
+ },
+ {
+  "name": "FC_DL_ReTheoreticalStagesCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "逆流萃取Kremser理论级数",
+  "source": "DLF-A-REEXT",
+  "complexity": "C3",
+  "batch": 1
+ },
+ {
+  "name": "FC_DL_ReSaponificationRateCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "皂化率=实际皂化碱/理论碱",
+  "source": "DLF-A-REEXT",
+  "complexity": "C2",
+  "batch": 1
+ },
+ {
+  "name": "FC_DL_ReOrganicLoadingCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "有机相稀土负载 g/L",
+  "source": "DLF-A-REEXT",
+  "complexity": "C2",
+  "batch": 1
+ },
+ {
+  "name": "FC_DL_RePhaseRatioCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "相比O/A与总流量核算",
+  "source": "DLF-A-REEXT",
+  "complexity": "C2",
+  "batch": 1
+ },
+ {
+  "name": "FC_DL_ReStageEfficiencyCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "单级萃取效率（实际/平衡）",
+  "source": "DLF-A-REEXT",
+  "complexity": "C2",
+  "batch": 1
+ },
+ {
+  "name": "FC_DL_ReStripAcidDosageCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "反萃酸耗当量法",
+  "source": "DLF-A-REEXT",
+  "complexity": "C2",
+  "batch": 1
+ },
+ {
+  "name": "FC_DL_ReWashRatioCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "洗涤液配比与洗涤级数",
+  "source": "DLF-A-REEXT",
+  "complexity": "C2",
+  "batch": 1
+ },
+ {
+  "name": "FC_DL_ReProductPurityCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "产品纯度与杂质扣减",
+  "source": "DLF-A-REEXT",
+  "complexity": "C2",
+  "batch": 1
+ },
+ {
+  "name": "FB_DL_ReMixerSettlerSeq",
+  "category": "DL_Process",
+  "prefix": "FB_DL_",
+  "function": "混合澄清槽多级串级状态机",
+  "source": "DLF-A-REEXT",
+  "complexity": "C4",
+  "batch": 1
+ },
+ {
+  "name": "FC_DL_CathodeLiExcessCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "锂配比Li/M摩尔比与过量率",
+  "source": "DLF-B-CATHODE",
+  "complexity": "C2",
+  "batch": 2
+ },
+ {
+  "name": "FC_DL_CathodeSinterSoakCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "烧结保温时间（扩散长度）",
+  "source": "DLF-B-CATHODE",
+  "complexity": "C2",
+  "batch": 2
+ },
+ {
+  "name": "FC_DL_CathodeO2PartialPressureCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "氧分压由O2浓度与总压计算",
+  "source": "DLF-B-CATHODE",
+  "complexity": "C2",
+  "batch": 2
+ },
+ {
+  "name": "FC_DL_CathodeSaggerLoadCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "匣钵装载量与层数",
+  "source": "DLF-B-CATHODE",
+  "complexity": "C2",
+  "batch": 2
+ },
+ {
+  "name": "FC_DL_CathodeMillThroughputCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "粉碎分级产能",
+  "source": "DLF-B-CATHODE",
+  "complexity": "C2",
+  "batch": 2
+ },
+ {
+  "name": "FC_DL_CathodeTapDensityCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "振实密度",
+  "source": "DLF-B-CATHODE",
+  "complexity": "C2",
+  "batch": 2
+ },
+ {
+  "name": "FC_DL_CathodeMoistureSpecCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "水分限值与干燥时间",
+  "source": "DLF-B-CATHODE",
+  "complexity": "C2",
+  "batch": 2
+ },
+ {
+  "name": "FC_DL_CathodeCapacityFadeCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "容量衰减随循环数",
+  "source": "DLF-B-CATHODE",
+  "complexity": "C2",
+  "batch": 2
+ },
+ {
+  "name": "FC_DL_CathodeD50TargetCalc",
+  "category": "DL_Process",
+  "prefix": "FC_DL_",
+  "function": "目标D50与分级轮转速",
+  "source": "DLF-B-CATHODE",
+  "complexity": "C2",
+  "batch": 2
+ },
+ {
+  "name": "FB_DL_CathodeKilnZoneSeq",
+  "category": "DL_Process",
+  "prefix": "FB_DL_",
+  "function": "辊道窑多温区升温曲线执行状态机",
+  "source": "DLF-B-CATHODE",
+  "complexity": "C4",
+  "batch": 2
+ },
+ {
+  "name": "FC_DL_WebGuideOffsetCalc",
+  "category": "DL_Motion",
+  "prefix": "FC_DL_",
+  "function": "纠偏偏移量（边缘/中心模式）",
+  "source": "DLF-C-WEBGUIDE",
+  "complexity": "C2",
+  "batch": 3
+ },
+ {
+  "name": "FC_DL_WebGuideCamberCalc",
+  "category": "DL_Motion",
+  "prefix": "FC_DL_",
+  "function": "卷材镰刀弯曲率",
+  "source": "DLF-C-WEBGUIDE",
+  "complexity": "C2",
+  "batch": 3
+ },
+ {
+  "name": "FC_DL_WebTensionFromDancerCalc",
+  "category": "DL_Motion",
+  "prefix": "FC_DL_",
+  "function": "浮辊位置换算张力",
+  "source": "DLF-C-WEBGUIDE",
+  "complexity": "C2",
+  "batch": 3
+ },
+ {
+  "name": "FC_DL_WebSagCalc",
+  "category": "DL_Motion",
+  "prefix": "FC_DL_",
+  "function": "卷材跨距垂度",
+  "source": "DLF-C-WEBGUIDE",
+  "complexity": "C2",
+  "batch": 3
+ },
+ {
+  "name": "FC_DL_WebGuideDeadbandCalc",
+  "category": "DL_Motion",
+  "prefix": "FC_DL_",
+  "function": "随速度缩放的纠偏死区",
+  "source": "DLF-C-WEBGUIDE",
+  "complexity": "C2",
+  "batch": 3
+ },
+ {
+  "name": "FC_DL_WebRewindTaperCalc",
+  "category": "DL_Motion",
+  "prefix": "FC_DL_",
+  "function": "收卷锥度张力设定",
+  "source": "DLF-C-WEBGUIDE",
+  "complexity": "C2",
+  "batch": 3
+ },
+ {
+  "name": "FC_DL_WebAccumulatorCapacityCalc",
+  "category": "DL_Motion",
+  "prefix": "FC_DL_",
+  "function": "储料架容量与缓冲时间",
+  "source": "DLF-C-WEBGUIDE",
+  "complexity": "C2",
+  "batch": 3
+ },
+ {
+  "name": "FC_DL_WebGuideRateLimitCalc",
+  "category": "DL_Motion",
+  "prefix": "FC_DL_",
+  "function": "纠偏执行速率限幅",
+  "source": "DLF-C-WEBGUIDE",
+  "complexity": "C2",
+  "batch": 3
+ },
+ {
+  "name": "FC_DL_WebSlitWidthCalc",
+  "category": "DL_Motion",
+  "prefix": "FC_DL_",
+  "function": "分切宽度与边料量",
+  "source": "DLF-C-WEBGUIDE",
+  "complexity": "C2",
+  "batch": 3
+ },
+ {
+  "name": "FB_DL_WebGuideEpcSeq",
+  "category": "DL_Motion",
+  "prefix": "FB_DL_",
+  "function": "EPC纠偏闭环状态机",
+  "source": "DLF-C-WEBGUIDE",
+  "complexity": "C4",
+  "batch": 3
+ },
+ {
+  "name": "FC_DL_PipeInsulationLossCalc",
+  "category": "DL_Base",
+  "prefix": "FC_DL_",
+  "function": "圆筒管道保温散热损失",
+  "source": "DLF-D-INSUL",
+  "complexity": "C2",
+  "batch": 4
+ },
+ {
+  "name": "FC_DL_InsulationCriticalRadiusCalc",
+  "category": "DL_Base",
+  "prefix": "FC_DL_",
+  "function": "临界保温半径",
+  "source": "DLF-D-INSUL",
+  "complexity": "C2",
+  "batch": 4
+ },
+ {
+  "name": "FC_DL_FlatWallHeatLossCalc",
+  "category": "DL_Base",
+  "prefix": "FC_DL_",
+  "function": "平壁复合导热散热",
+  "source": "DLF-D-INSUL",
+  "complexity": "C2",
+  "batch": 4
+ },
+ {
+  "name": "FC_DL_SurfaceConvectionCalc",
+  "category": "DL_Base",
+  "prefix": "FC_DL_",
+  "function": "表面自然/强制对流换热系数",
+  "source": "DLF-D-INSUL",
+  "complexity": "C2",
+  "batch": 4
+ },
+ {
+  "name": "FC_DL_InsulationThicknessCalc",
+  "category": "DL_Base",
+  "prefix": "FC_DL_",
+  "function": "按允许热损反求保温层厚度",
+  "source": "DLF-D-INSUL",
+  "complexity": "C3",
+  "batch": 4
+ },
+ {
+  "name": "FC_DL_TankHeatLossCalc",
+  "category": "DL_Base",
+  "prefix": "FC_DL_",
+  "function": "立式储罐散热",
+  "source": "DLF-D-INSUL",
+  "complexity": "C2",
+  "batch": 4
+ },
+ {
+  "name": "FC_DL_HeatTracePowerCalc",
+  "category": "DL_Base",
+  "prefix": "FC_DL_",
+  "function": "电伴热功率需求",
+  "source": "DLF-D-INSUL",
+  "complexity": "C2",
+  "batch": 4
+ },
+ {
+  "name": "FC_DL_ThermalBridgeFactorCalc",
+  "category": "DL_Base",
+  "prefix": "FC_DL_",
+  "function": "热桥线性修正系数",
+  "source": "DLF-D-INSUL",
+  "complexity": "C2",
+  "batch": 4
+ },
+ {
+  "name": "FC_DL_DewPointSurfaceRiskCalc",
+  "category": "DL_Base",
+  "prefix": "FC_DL_",
+  "function": "表面结露风险判定",
+  "source": "DLF-D-INSUL",
+  "complexity": "C2",
+  "batch": 4
+ },
+ {
+  "name": "FB_DL_HeatTraceCtrlSeq",
+  "category": "DL_Base",
+  "prefix": "FB_DL_",
+  "function": "电伴热温控状态机",
+  "source": "DLF-D-INSUL",
+  "complexity": "C4",
+  "batch": 4
+ }
+]

@@ -1,0 +1,371 @@
+[
+ {
+  "name": "FB_DL_AnalogInput",
+  "suggest_category": "DL_Device",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "source_url": "https://github.com/eponce00/TcForge/blob/713d028787784cd00fb1be3248966664bb38c5c6/TcForge-main/TwinCAT/TcForge/POUs/IO/AnalogInput/FB_AnalogInput.TcPOU",
+  "commit": "713d028787784cd00fb1be3248966664bb38c5c6",
+  "extraction_point": "UNION 原始字到类型选择、质量门、量程钳位、工程单位换算、一阶 LPF 的一体化模拟量调理链（质量门先于换算，钳位先于滤波）",
+  "signature": "inRaw:U_IoRaw_In, cfg:ST_AnalogInput_Cfg, inpQuality:E_IO_Quality",
+  "loc": 311,
+  "dialect": [
+   "TwinCAT3",
+   "OPC_UA_DA"
+  ],
+  "defense_gaps": [
+   "cfg.inputType 分支缺 ELSE 兜底会得错标度",
+   "raw 到工程单位换算含裸除法，需除子闸",
+   "OPC.UA 属性注解需剥离后再移植",
+   "含平台方言依赖，clean-room 须剥离"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 FB_AnalogInput",
+  "fp": "dc743fdf297e3979",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ },
+ {
+  "name": "FB_DL_IOQualityMonitor",
+  "suggest_category": "DL_Device",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "source_url": "https://github.com/eponce00/TcForge/blob/713d028787784cd00fb1be3248966664bb38c5c6/eponce00_TcForge\\TcForge-main\\TwinCAT\\TcForge\\POUs\\IO\\Common\\FB_IOQualityMonitor.TcPOU",
+  "commit": "713d028787784cd00fb1be3248966664bb38c5c6",
+  "extraction_point": "四源（通信/设备/样本有效/样本序号）合成 IO 质量码，超时降级，原因枚举起因归类；序号不前进即判样本陈旧",
+  "signature": "enabled:BOOL, communicationGood:BOOL, deviceGood:BOOL, sampleValid:BOOL, sampleSequence:ULINT, timeout:TIME",
+  "loc": 70,
+  "dialect": [
+   "TwinCAT3"
+  ],
+  "defense_gaps": [
+   "首扫即计时，超时判定缺初始化闸会误报",
+   "无样本与超时共用等待原因，根因分辨会丢",
+   "超时入参 TIME 未做零值守卫"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 FB_IOQualityMonitor",
+  "fp": "2297c5e153434448",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ },
+ {
+  "name": "FB_DL_AlarmRateOfChange",
+  "suggest_category": "DL_Algo",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "source_url": "https://github.com/eponce00/TcForge/blob/713d028787784cd00fb1be3248966664bb38c5c6/eponce00_TcForge\\TcForge-main\\TwinCAT\\TcForge\\POUs\\Alarms\\RateOfChange\\FB_AlarmRateOfChange.TcPOU",
+  "commit": "713d028787784cd00fb1be3248966664bb38c5c6",
+  "extraction_point": "斜率越限报警：变化率按任务周期归一为 EU/s，首扫抑制防误跳，PV 有效性门内才推进历史",
+  "signature": "inpValid:BOOL, cfg:ST_AlarmRateOfChange_Cfg, inpPv:REAL",
+  "loc": 104,
+  "dialect": [
+   "TwinCAT3",
+   "OPC_UA_DA"
+  ],
+  "defense_gaps": [
+   "dt 取自 F_GetTaskCycleTime，移植须换固定周期入参",
+   "斜率阈值为 0 时裸除法无闸",
+   "首扫抑制依赖 bInit 单点，任务重启重入需复核"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 FB_AlarmRateOfChange",
+  "fp": "8b6cbd434bd4e26d",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ },
+ {
+  "name": "FB_DL_SwitchingPvPid",
+  "suggest_category": "DL_Algo",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "source_url": "https://github.com/eponce00/TcForge/blob/713d028787784cd00fb1be3248966664bb38c5c6/eponce00_TcForge\\TcForge-main\\TwinCAT\\TcForge\\POUs\\Control\\SwitchingPV\\FB_SwitchingPvPid.TcPOU",
+  "commit": "713d028787784cd00fb1be3248966664bb38c5c6",
+  "extraction_point": "双通道独立整定的 PID 择一驱动同一 CV，源切换时跟踪上一拍有效 CV 实现无扰迁移",
+  "signature": "enable:BOOL, source:E_PvSource, pv1:REAL, quality1:E_IO_Quality, setpoint1:REAL, pv2:REAL, quality2:E_IO_Quality, setpoint2:REAL, manual:BOOL, manualCv:REAL",
+  "loc": 137,
+  "dialect": [
+   "TwinCAT3"
+  ],
+  "defense_gaps": [
+   "无扰跟踪仅保一拍，切换瞬间微分冲击需人工闸",
+   "两通道历史每拍清空，切回时积分重建易过冲",
+   "源权威属应用层，本块不校验 source 与 quality 一致性"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 FB_SwitchingPvPid",
+  "fp": "25b8df49bbe93ba6",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ },
+ {
+  "name": "FB_DL_TwoPosActuator",
+  "suggest_category": "DL_Device",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "source_url": "https://github.com/eponce00/TcForge/blob/713d028787784cd00fb1be3248966664bb38c5c6/eponce00_TcForge\\TcForge-main\\TwinCAT\\TcForge\\POUs\\Devices\\Pneumatics\\TwoPosActuator\\FB_TwoPosActuator.TcPOU",
+  "commit": "713d028787784cd00fb1be3248966664bb38c5c6",
+  "extraction_point": "双位执行器（推进/退回）状态机：双侧许可校验、配置变更检测、中止挂起、反馈不一致与行程超时故障",
+  "signature": "inAdvanced:BOOL, inRetracted:BOOL, cfg:ST_TwoPosActuator_Cfg, cfgAdvancePermissives:ST_Permissive_Config, cfgRetractPermissives:ST_Permissive_Config",
+  "loc": 536,
+  "dialect": [
+   "TwinCAT3",
+   "OPC_UA_DA"
+  ],
+  "defense_gaps": [
+   "配置逐拍比对，配置抖动会反复触发 inhibit",
+   "中止挂起无超时闸，永久 abort 即卡死",
+   "进/退反馈同时为真时无显式冲突态"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 FB_TwoPosActuator",
+  "fp": "3afe561a87238baa",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ },
+ {
+  "name": "FB_DL_OperatorMailbox",
+  "suggest_category": "DL_Base",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "source_url": "https://github.com/eponce00/TcForge/blob/713d028787784cd00fb1be3248966664bb38c5c6/eponce00_TcForge\\TcForge-main\\TwinCAT\\TcForge\\POUs\\Base\\FB_OperatorMailbox.TcPOU",
+  "commit": "713d028787784cd00fb1be3248966664bb38c5c6",
+  "extraction_point": "单挂起命令加 8 条有界结果记录的操作员邮箱，TestAndSet 保护，按任务拥有者识别所有权冲突，请求 ID 要求跨重启唯一",
+  "signature": "",
+  "loc": 123,
+  "dialect": [
+   "TwinCAT3"
+  ],
+  "defense_gaps": [
+   "无持久化，非 exactly-once，断电重放需上层幂等",
+   "记录槽满无显式溢出计数，可能静默丢结果",
+   "所有权冲突仅置标志不自复位，需外部清除"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 FB_OperatorMailbox",
+  "fp": "1de26338f1a0a4e3",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ },
+ {
+  "name": "FC_DL_ValidateRequester",
+  "suggest_category": "DL_Base",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "source_url": "https://github.com/eponce00/TcForge/blob/713d028787784cd00fb1be3248966664bb38c5c6/eponce00_TcForge\\TcForge-main\\TwinCAT\\TcForge\\POUs\\Base\\F_ValidateRequester.TcPOU",
+  "commit": "713d028787784cd00fb1be3248966664bb38c5c6",
+  "extraction_point": "RPC 命令门禁：源锁定期拒 OPERATOR 调用，故障期全拒；复位与确认类方法不得复用此函数",
+  "signature": "eRequester:E_Requester, bSourceLocked:BOOL, bFaulted:BOOL",
+  "loc": 31,
+  "dialect": [
+   "TwinCAT3"
+  ],
+  "defense_gaps": [
+   "单一返回枚举，无法区分锁定与故障两种拒因",
+   "无请求者优先级仲裁，仅二值判定"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 F_ValidateRequester",
+  "fp": "f408e90356b0ac95",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ },
+ {
+  "name": "FC_DL_ConvertTicksToUnixTimestamp",
+  "suggest_category": "DL_Base",
+  "kind": "FC",
+  "tier": "green",
+  "license": "BSD-3-Clause",
+  "source_url": "https://github.com/pcdshub/lcls-twincat-general/blob/071073654b7b9118ea7882df0070901093ffb7d0/pcdshub_lcls-twincat-general\\lcls-twincat-general-master\\LCLSGeneral\\LCLSGeneral\\POUs\\Functions\\F_ConvertTicksToUnixTimestamp.TcPOU",
+  "commit": "071073654b7b9118ea7882df0070901093ffb7d0",
+  "extraction_point": "Windows 100ns 计时 ticks 转 Unix 秒，含 1601 到 1970 的 11644473600 秒 epoch 偏移",
+  "signature": "nTimestamp:ULINT",
+  "loc": 19,
+  "dialect": [
+   "TwinCAT3"
+  ],
+  "defense_gaps": [
+   "ULINT 直转 LREAL 超过 2^53 后丢精度，秒级会抖",
+   "无负值与零值守卫，epoch 前时间得负秒",
+   "常量硬编码未参数化"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 F_ConvertTicksToUnixTimestamp",
+  "fp": "398dcc54f8ff904f",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ },
+ {
+  "name": "FB_DL_UnixTimeStamp",
+  "suggest_category": "DL_Base",
+  "kind": "FB",
+  "tier": "green",
+  "license": "BSD-3-Clause",
+  "source_url": "https://github.com/pcdshub/lcls-twincat-general/blob/071073654b7b9118ea7882df0070901093ffb7d0/pcdshub_lcls-twincat-general\\lcls-twincat-general-master\\LCLSGeneral\\LCLSGeneral\\POUs\\Functions\\FB_UnixTimeStamp.TcPOU",
+  "commit": "071073654b7b9118ea7882df0070901093ffb7d0",
+  "extraction_point": "PLC 本地系统时间经时区换算输出 Unix 秒/毫秒/浮点秒四形态，bValid 门控输出可用性",
+  "signature": "bExecute:BOOL",
+  "loc": 58,
+  "dialect": [
+   "TwinCAT3",
+   "Tc2_System"
+  ],
+  "defense_gaps": [
+   "依赖 FB_LocalSystemTime 与 FB_GetTimeZoneInformation，移植须整体替换",
+   "注释自陈算法取自 StackOverflow，须 clean-room 重写",
+   "bValid 为假时输出归 0 而非保持，消费侧易误读为 1970"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 FB_UnixTimeStamp",
+  "fp": "ca8e95251d644072",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ },
+ {
+  "name": "FB_DL_ECATAutoRestart",
+  "suggest_category": "DL_Base",
+  "kind": "FB",
+  "tier": "green",
+  "license": "BSD-3-Clause",
+  "source_url": "https://github.com/pcdshub/lcls-twincat-general/blob/071073654b7b9118ea7882df0070901093ffb7d0/pcdshub_lcls-twincat-general\\lcls-twincat-general-master\\LCLSGeneral\\LCLSGeneral\\POUs\\Hardware\\FB_ECATAutoRestart.TcPOU",
+  "commit": "071073654b7b9118ea7882df0070901093ffb7d0",
+  "extraction_point": "EtherCAT 从站状态自愈：读状态、置态、失败计数，累计 5 次后停试并置错误码",
+  "signature": "sNetId:T_AmsNetId, nSlaveAddr:UINT, bEnable:BOOL, nMaxErrorCount:INT",
+  "loc": 185,
+  "dialect": [
+   "TwinCAT3",
+   "Tc2_System"
+  ],
+  "defense_gaps": [
+   "错误计数只增不清，恢复后不自动归零",
+   "置态与读态间无退避延时，密集重试会加剧总线抖动",
+   "实现体为空仅声明骨，需 clean-room 补齐",
+   "含平台方言依赖，clean-room 须剥离"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 FB_ECATAutoRestart",
+  "fp": "8a8b0380a930fef2",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ },
+ {
+  "name": "FB_DL_HomeRoutine_CalibrationCam",
+  "suggest_category": "DL_Motion",
+  "kind": "FB",
+  "tier": "green",
+  "license": "0BSD",
+  "source_url": "https://github.com/Beckhoff-USA-Community/SPT_V4_Samples/blob/470ce0f0acc28ac16e5237a60fb8259e9c456722/Beckhoff-USA-Community_SPT_V4_Samples\\SPT_V4_Samples-main\\SPT_AxisHoming\\PLC\\POUs\\Function Blocks\\FB_HomeRoutine_CalibrationCam.TcPOU",
+  "commit": "470ce0f0acc28ac16e5237a60fb8259e9c456722",
+  "extraction_point": "基于标定凸轮的 MC_Home 回零相序骨：标定位、凸轮捕获、位置锁定、完成；实现体分散在 Property/Method",
+  "signature": "",
+  "loc": 134,
+  "dialect": [
+   "TwinCAT3",
+   "MC2_Motion"
+  ],
+  "defense_gaps": [
+   "实现体为空仅声明与相序变量，需 clean-room 补齐",
+   "依赖 MC_Home 与 I_BasicAxis，属运动方言",
+   "相序缺终止与超程兜底分支",
+   "含平台方言依赖，clean-room 须剥离"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 FB_HomeRoutine_CalibrationCam",
+  "fp": "1cf2a6723d11bb8d",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ },
+ {
+  "name": "E_DL_ECAT_STATES",
+  "suggest_category": "DL_Base",
+  "kind": "TYPE",
+  "tier": "green",
+  "license": "BSD-3-Clause",
+  "source_url": "https://github.com/pcdshub/lcls-twincat-general/blob/071073654b7b9118ea7882df0070901093ffb7d0/pcdshub_lcls-twincat-general\\lcls-twincat-general-master\\LCLSGeneral\\LCLSGeneral\\DUTs\\E_ECAT_STATES.TcDUT",
+  "commit": "071073654b7b9118ea7882df0070901093ffb7d0",
+  "extraction_point": "EtherCAT 设备状态枚举 INIT/PREOP/SAFEOP/OP，strict 加 qualified_only 加 to_string 映射至平台常量",
+  "signature": "",
+  "loc": 18,
+  "dialect": [
+   "TwinCAT3"
+  ],
+  "defense_gaps": [
+   "枚举值绑定 EC_DEVICE_STATE_* 平台常量，非 IEC 标准编号",
+   "无非法态兜底分支",
+   "纯类型定义无行为，单独使用增量有限",
+   "含平台方言依赖，clean-room 须剥离"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "new",
+   "semantic": "new"
+  },
+  "priority": 1,
+  "note": "绿区可改写；保留原版权声明写入 NOTICE；provenance mode=rewrite；源块名 E_ECAT_STATES",
+  "fp": "78f30154ccbdfcf4",
+  "harvested_at": "2026-11-25T02:32:56+08:00",
+  "code_excerpt": null
+ }
+]

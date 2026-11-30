@@ -1,0 +1,52 @@
+{
+ "round": "R88",
+ "call": "recheck-2",
+ "date": "2026-11-25",
+ "serial_jobs": 1,
+ "recheck": [
+  {
+   "name": "FB_DL_HoneHeadExpansionSeq",
+   "cat": "DL_Motion",
+   "l2": "PASS",
+   "rc": 0,
+   "errors": 0,
+   "codes": [],
+   "nocache": "PASS",
+   "fix_anchor": "L288-292/L298-299/L301-305"
+  },
+  {
+   "name": "FB_DL_ElectrolyzerStackPurgeSeq",
+   "cat": "DL_Process",
+   "l2": "PASS",
+   "rc": 0,
+   "errors": 0,
+   "codes": [],
+   "nocache": "PASS",
+   "fix_anchor": "L170/L233/L263"
+  },
+  {
+   "name": "FC_DL_GearSpanMeasurementCalc",
+   "cat": "DL_MathData",
+   "l2": "PASS",
+   "rc": 0,
+   "errors": 0,
+   "codes": [],
+   "nocache": "PASS",
+   "fix_anchor": "L50"
+  }
+ ],
+ "regression": {
+  "total": 40,
+  "pass": 40,
+  "fail": 0,
+  "exempt": 0,
+  "cmd": "python _tools/l2_check.py --jobs 1 <40 files>"
+ },
+ "l3": {
+  "status": "not-covered",
+  "reason": "_TESTS/ 无该三件向量文件（现有仅 README.md）"
+ },
+ "new_error_codes": [],
+ "source_mutated": 0,
+ "verdict": "PASS"
+}

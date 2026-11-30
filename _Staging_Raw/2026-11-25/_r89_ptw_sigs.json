@@ -1,0 +1,169 @@
+[
+ {
+  "file": "FB_AnnealingOven.TcPOU",
+  "name": "FB_AnnealingOven",
+  "inputs": [],
+  "outputs": [
+   "bStatusOn_ExhaustGas:BOOL",
+   "bStatusOn_Sealing:BOOL"
+  ],
+  "loc": 56,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [],
+  "phys": false
+ },
+ {
+  "file": "FB_AnnealingOvenExhaustGasSystem.TcPOU",
+  "name": "FB_AnnealingOvenExhaustGasSystem",
+  "inputs": [],
+  "outputs": [],
+  "loc": 199,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [
+   "System."
+  ],
+  "phys": false
+ },
+ {
+  "file": "FB_AnnealingOvenSealingSystem.TcPOU",
+  "name": "FB_AnnealingOvenSealingSystem",
+  "inputs": [],
+  "outputs": [],
+  "loc": 197,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [
+   "System."
+  ],
+  "phys": false
+ },
+ {
+  "file": "FB_CHP.TcPOU",
+  "name": "FB_CHP",
+  "inputs": [
+   "nControlModeAutomatic:E_CHPControlMode",
+   "fExternalFeedTemperature:REAL",
+   "sIPAddress:STRING"
+  ],
+  "outputs": [
+   "fReturnTemperature:REAL",
+   "bError:BOOL"
+  ],
+  "loc": 279,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [],
+  "phys": true
+ },
+ {
+  "file": "FB_CondensingBoiler.TcPOU",
+  "name": "FB_CondensingBoiler",
+  "inputs": [],
+  "outputs": [
+   "bError:BOOL"
+  ],
+  "loc": 120,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [],
+  "phys": true
+ },
+ {
+  "file": "FB_HeatPump.TcPOU",
+  "name": "FB_HeatPump",
+  "inputs": [],
+  "outputs": [
+   "bError:BOOL"
+  ],
+  "loc": 120,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [],
+  "phys": true
+ },
+ {
+  "file": "FB_HNHT_CentralMachineHeating.TcPOU",
+  "name": "FB_HNHT_CentralMachineHeating",
+  "inputs": [],
+  "outputs": [],
+  "loc": 232,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [],
+  "phys": false
+ },
+ {
+  "file": "FB_StaticHeatingSystem.TcPOU",
+  "name": "FB_StaticHeatingSystem",
+  "inputs": [
+   "stAmbientState:ST_AmbientState"
+  ],
+  "outputs": [],
+  "loc": 230,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [
+   "System."
+  ],
+  "phys": false
+ },
+ {
+  "file": "FB_CHPSystem.TcPOU",
+  "name": "FB_CHPSystem",
+  "inputs": [
+   "aHeatCounterTelegramm:ARRAY",
+   "aElectricityMeterTelegramm:ARRAY",
+   "aGasMeterTelegramm:ARRAY",
+   "sIPAddressCHP:STRING"
+  ],
+  "outputs": [
+   "bSetStatusOnFeedback:BOOL"
+  ],
+  "loc": 294,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [
+   "System."
+  ],
+  "phys": false
+ },
+ {
+  "file": "FB_CondensingBoilerSystem.TcPOU",
+  "name": "FB_CondensingBoilerSystem",
+  "inputs": [],
+  "outputs": [],
+  "loc": 232,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [
+   "System."
+  ],
+  "phys": false
+ },
+ {
+  "file": "FB_HeatExchanger1System.TcPOU",
+  "name": "FB_HeatExchanger1System",
+  "inputs": [],
+  "outputs": [],
+  "loc": 245,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [
+   "System."
+  ],
+  "phys": false
+ },
+ {
+  "file": "FB_HeatPumpSystem_CN.TcPOU",
+  "name": "FB_HeatPumpSystem_CN",
+  "inputs": [],
+  "outputs": [],
+  "loc": 224,
+  "has_case": false,
+  "has_else": false,
+  "dialect": [],
+  "phys": false
+ }
+]

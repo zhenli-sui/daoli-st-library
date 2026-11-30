@@ -1,0 +1,1094 @@
+[
+ {
+  "name": "FB_DL_GantryCraneAnchoringSeq",
+  "category": "DL_Motion",
+  "type": "FB",
+  "file_path": "C:\\Library\\DL_Motion\\FB_DL_GantryCraneAnchoringSeq.st",
+  "function_tags": [
+   "motion",
+   "r93",
+   "factory",
+   "port-crane",
+   "fb_dl"
+  ],
+  "complexity": 4,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 255,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "大车自动锚定与防风防滑序列（风速分级→减速→夹轨→锚定→解除）"
+ },
+ {
+  "name": "FC_DL_TrolleyPendulumAngleCalc",
+  "category": "DL_Motion",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Motion\\FC_DL_TrolleyPendulumAngleCalc.st",
+  "function_tags": [
+   "motion",
+   "r93",
+   "factory",
+   "port-crane",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 79,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "小车加减速引起的单摆等效摆角估算"
+ },
+ {
+  "name": "FC_DL_TrolleyAccelProfileCalc",
+  "category": "DL_Motion",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Motion\\FC_DL_TrolleyAccelProfileCalc.st",
+  "function_tags": [
+   "motion",
+   "r93",
+   "factory",
+   "port-crane",
+   "fc_dl"
+  ],
+  "complexity": 1,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 76,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "小车梯形加速度给定规划（加加速限幅）"
+ },
+ {
+  "name": "FC_DL_HoistSyncSpeedCalc",
+  "category": "DL_Motion",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Motion\\FC_DL_HoistSyncSpeedCalc.st",
+  "function_tags": [
+   "motion",
+   "r93",
+   "factory",
+   "port-crane",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 73,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "双卷筒起升同步速度给定与偏差分配"
+ },
+ {
+  "name": "FC_DL_SpreaderTwistLockChk",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_SpreaderTwistLockChk.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "port-crane",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 86,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "吊具旋锁四角到位互锁判定"
+ },
+ {
+  "name": "FC_DL_StsCraneRailClampChk",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_StsCraneRailClampChk.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "port-crane",
+   "fc_dl"
+  ],
+  "complexity": 1,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 46,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "夹轨器/顶轨器状态与联锁判定"
+ },
+ {
+  "name": "FC_DL_CraneWindSpeedLimitChk",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_CraneWindSpeedLimitChk.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "port-crane",
+   "fc_dl"
+  ],
+  "complexity": 1,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 89,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "风速分级作业限幅判定（作业/降速/停工）"
+ },
+ {
+  "name": "FC_DL_ContainerStackHeightCalc",
+  "category": "DL_Algo",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Algo\\FC_DL_ContainerStackHeightCalc.st",
+  "function_tags": [
+   "algo",
+   "r93",
+   "factory",
+   "port-crane",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 70,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "堆场贝位层高与箱位换算"
+ },
+ {
+  "name": "FC_DL_CraneCycleTimeEstimate",
+  "category": "DL_Algo",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Algo\\FC_DL_CraneCycleTimeEstimate.st",
+  "function_tags": [
+   "algo",
+   "r93",
+   "factory",
+   "port-crane",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 106,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "单箱作业循环时间估算（分工序）"
+ },
+ {
+  "name": "FC_DL_CraneLoadMomentCalc",
+  "category": "DL_Algo",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Algo\\FC_DL_CraneLoadMomentCalc.st",
+  "function_tags": [
+   "algo",
+   "r93",
+   "factory",
+   "port-crane",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 84,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "载荷力矩与抗倾覆安全裕度"
+ },
+ {
+  "name": "FB_DL_TobaccoCuttingLineSeq",
+  "category": "DL_Process",
+  "type": "FB",
+  "file_path": "C:\\Library\\DL_Process\\FB_DL_TobaccoCuttingLineSeq.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "tobacco-primary",
+   "fb_dl"
+  ],
+  "complexity": 4,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 257,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "制丝线切丝-烘丝-掺配工段序列控制"
+ },
+ {
+  "name": "FC_DL_CutTobaccoWidthCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_CutTobaccoWidthCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "tobacco-primary",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 75,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "切丝宽度与丝宽合格率（刀辊/线速）"
+ },
+ {
+  "name": "FC_DL_StemExpansionRateCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_StemExpansionRateCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "tobacco-primary",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 51,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "梗丝膨胀率（蒸汽/CO2 膨胀）"
+ },
+ {
+  "name": "FC_DL_DryerMoistureRemovalCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_DryerMoistureRemovalCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "tobacco-primary",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 73,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "烘丝水分去除量（进出口含水率）"
+ },
+ {
+  "name": "FC_DL_CasingRateCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_CasingRateCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "tobacco-primary",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 70,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "叶片加料比例与料液流量"
+ },
+ {
+  "name": "FC_DL_FlavorDosingCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_FlavorDosingCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "tobacco-primary",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 65,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "加香比例与香精瞬时流量"
+ },
+ {
+  "name": "FC_DL_TobaccoComponentRatioCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_TobaccoComponentRatioCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "tobacco-primary",
+   "fc_dl"
+  ],
+  "complexity": 1,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 73,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "叶丝/梗丝/膨胀丝掺配比例"
+ },
+ {
+  "name": "FC_DL_LeafConditioningMoistureCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_LeafConditioningMoistureCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "tobacco-primary",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 81,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "松散回潮出口水分与温度给定"
+ },
+ {
+  "name": "FC_DL_TobaccoFillValueCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_TobaccoFillValueCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "tobacco-primary",
+   "fc_dl"
+  ],
+  "complexity": 1,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 61,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "烟丝填充值（膨胀后单位质量体积）"
+ },
+ {
+  "name": "FC_DL_CutTobaccoFinesCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_CutTobaccoFinesCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "tobacco-primary",
+   "fc_dl"
+  ],
+  "complexity": 1,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 78,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "碎丝率（≤0.5mm 占比）与整丝率"
+ },
+ {
+  "name": "FB_DL_CrahGroupEconomizerSeq",
+  "category": "DL_Device",
+  "type": "FB",
+  "file_path": "C:\\Library\\DL_Device\\FB_DL_CrahGroupEconomizerSeq.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "data-center-cooling",
+   "fb_dl"
+  ],
+  "complexity": 4,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 275,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "机房群控自然冷却切换序列（焓差→新风→混合→机械）"
+ },
+ {
+  "name": "FC_DL_CrahCoolingCapacityCalc",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_CrahCoolingCapacityCalc.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "data-center-cooling",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 68,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "精密空调显热制冷量与显热比"
+ },
+ {
+  "name": "FC_DL_RackAirflowDemandCalc",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_RackAirflowDemandCalc.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "data-center-cooling",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 62,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "机柜风量需求（热负荷/温升）"
+ },
+ {
+  "name": "FC_DL_ChilledWaterDeltaTCalc",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_ChilledWaterDeltaTCalc.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "data-center-cooling",
+   "fc_dl"
+  ],
+  "complexity": 1,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 73,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "冷冻水温差与流量换算（Q=cmΔT）"
+ },
+ {
+  "name": "FC_DL_CrahSupplyTempResetCalc",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_CrahSupplyTempResetCalc.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "data-center-cooling",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 72,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "送风温度重置曲线（最不利机柜反馈）"
+ },
+ {
+  "name": "FC_DL_PueInstantCalc",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_PueInstantCalc.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "data-center-cooling",
+   "fc_dl"
+  ],
+  "complexity": 1,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 66,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "瞬时 PUE 与 IT 负载占比"
+ },
+ {
+  "name": "FC_DL_AisleLeakageMixCalc",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_AisleLeakageMixCalc.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "data-center-cooling",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 64,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "冷热通道旁通泄漏混合温度"
+ },
+ {
+  "name": "FC_DL_UpsLoadRateCalc",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_UpsLoadRateCalc.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "data-center-cooling",
+   "fc_dl"
+  ],
+  "complexity": 1,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 72,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "UPS 负载率与 N+1 冗余度"
+ },
+ {
+  "name": "FC_DL_BatteryBackupTimeCalc",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_BatteryBackupTimeCalc.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "data-center-cooling",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 71,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "电池恒功率放电后备时间"
+ },
+ {
+  "name": "FC_DL_FreeCoolingHoursCalc",
+  "category": "DL_Device",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Device\\FC_DL_FreeCoolingHoursCalc.st",
+  "function_tags": [
+   "device",
+   "r93",
+   "factory",
+   "data-center-cooling",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 81,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "焓差法自然冷却可用小时数"
+ },
+ {
+  "name": "FB_DL_MoldingLineSandSeq",
+  "category": "DL_Process",
+  "type": "FB",
+  "file_path": "C:\\Library\\DL_Process\\FB_DL_MoldingLineSandSeq.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "foundry-sand",
+   "fb_dl"
+  ],
+  "complexity": 4,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 280,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "造型线砂处理与合型浇注序列"
+ },
+ {
+  "name": "FC_DL_GreenSandMoistureTargetCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_GreenSandMoistureTargetCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "foundry-sand",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 70,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "湿型砂水分目标（紧实率反算）"
+ },
+ {
+  "name": "FC_DL_SandToMetalRatioCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_SandToMetalRatioCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "foundry-sand",
+   "fc_dl"
+  ],
+  "complexity": 1,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 51,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "砂铁比与砂循环量"
+ },
+ {
+  "name": "FC_DL_MullerBatchWeightCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_MullerBatchWeightCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "foundry-sand",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 87,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "混砂机批量配比（新砂/旧砂/辅料）"
+ },
+ {
+  "name": "FC_DL_BentoniteAdditiveCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_BentoniteAdditiveCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "foundry-sand",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 79,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "膨润土补加量（亚甲基蓝当量）"
+ },
+ {
+  "name": "FC_DL_GreenSandCompactabilityCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_GreenSandCompactabilityCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "foundry-sand",
+   "fc_dl"
+  ],
+  "complexity": 1,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 64,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "紧实率与含水量换算"
+ },
+ {
+  "name": "FC_DL_MoldClampForceCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_MoldClampForceCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "foundry-sand",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 59,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "合型压铁力与抬箱裕度"
+ },
+ {
+  "name": "FC_DL_PouringTimeCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_PouringTimeCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "foundry-sand",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 65,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "浇注时间（浇口杯/阻流断面）"
+ },
+ {
+  "name": "FC_DL_CoreSandBakeCurveCalc",
+  "category": "DL_Process",
+  "type": "FC",
+  "file_path": "C:\\Library\\DL_Process\\FC_DL_CoreSandBakeCurveCalc.st",
+  "function_tags": [
+   "process",
+   "r93",
+   "factory",
+   "foundry-sand",
+   "fc_dl"
+  ],
+  "complexity": 2,
+  "version": "1.0.0",
+  "registered_at": "2026-11-25T16:19:37+08:00",
+  "line_count": 68,
+  "code_segment": "",
+  "source": "r93-plan",
+  "origin": {
+   "mode": "internal",
+   "source": "道莅原创（clean-room 自研，行业工艺公式）",
+   "license": "MIT",
+   "ref_tag": "R93-V"
+  },
+  "l2_status": "l2-pass",
+  "round": "R93",
+  "description": "芯砂烘干升温曲线与残余水分"
+ }
+]

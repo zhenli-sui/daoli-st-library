@@ -2706,3 +2706,15 @@
 1. 收口 `_quarantine/R96/` 2 件并重新登记（`FC_DL_ComplianceRampProfileCalc` 一行修法；`FB_DL_OneHotSelectorSeq` 环形边界）。
 2. 39 件 PROPERTY 清账第 1 批：4 个 FB 的 `PROPERTY` 改 `VAR_OUTPUT`（R14，RuSTy 不支持）。
 3. `dl_gate.py --numeric` 落地或从人格文件删除（连续 3 轮名实不符）。
+
+
+## R98 收尾补齐（2026-11-30）
+
+- R97 遗留 44 件收口：31 件 S4/S5 双 PASS 已入库（总库 2,150）；2 件语义重复拒收隔离；11 件 BLOCK/MAJOR 交 S6 定点修复复裁。
+- 僵尸锁 42h 清除，写 R98 锁。第一瓶颈：任务 ACTIVE 却未触发的调度停摆（需外部看门狗）。
+- 语料库不暂停（压力体检结论：秒级开销、不占子代理预算）；S2 人格文件过时已升级。
+
+### R99 待办（3 项）
+1. S6 修复 11 件的独立复裁（S4 l2_check --no-cache 串行 + S5 复检），PASS 的补入库。
+2. 给采集任务加「净增 0 连续 N 天」告警 + Gitee/Codeberg 通道可达性诊断。
+3. 把「消费开源存量」升级为 S1 规划硬 KPI（每轮 ≥6 件带溯源标签），打通采→用闭环。

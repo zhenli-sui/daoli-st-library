@@ -1,0 +1,33 @@
+feat(R96): +38 components (compliant assembly / MSA GRR / one-hot-thermometer / SSI-BiSS), total 2119
+
+产线事故恢复:
+- 自动化任务被置 PAUSED 致 2026-11-26~11-28 连续 3 天零产出
+- 已恢复 ACTIVE, 并在提示词新增「阶段零: 每日开工自检」
+
+统计口径修复 (R95 遗留 P0):
+- _tools/l2_check.py: I_DL_*.st 目标被静默替换为降级桩后仍计 PASS
+  -> 标记 verified=False, 从 PASS 率分母剔除, 单列「未验证(桩替代)」
+  -> JSON 新增 verified_total / unverified
+  -> 这是 11-25「40/40 全绿」虚高的技术根因
+
+新增 38 件 (复杂 3 / 简单 35), 4 个词根饱和度 0 的真空域:
+- DL_Motion 力控柔顺与装配接触 (205->214)
+- DL_Algo  测量系统分析 MSA/Gage R&R (207->217)
+- DL_Base  独热码与温度计码变换 (243->252)
+- DL_Device 绝对式串行编码器帧 SSI/BiSS-C (362->372)
+
+质量: L1 40/40 | L2 40/40 (串行 jobs=1, --no-cache) | L3 38/40
+综合放行 95% | 拒收 0 / 豁免 0 / 未验证 0 | 负向对照 10/11
+
+出口闸修复 7 处 (单列不计产出):
+- FC_DL_MsaLinearityCalc 平方和溢出 Inf -> Inf/Inf=NaN 直达出口
+- FC_DL_BissFrameTimeCalc fClockHz=1e-32 致 us 溢出 Inf
+- FC_DL_ImpedanceReversalGuardCalc fRevThr 漏闸致保护静默失效
+- FB_DL_ComplianceInsertSeq / FB_DL_MsaGrrStudySeq 超时缺 AND bEnable
+- FC_DL_BinaryToThermometerWord nIdx+1 在 INT_MAX 回绕 (饱和语义反转)
+- FB_DL_OneHotSelectorSeq 方向-区间一致性 + 出口位号上限 (部分收口)
+
+隔离 2 件 (_quarantine/R96/ 附 DEFECT_R96.md, R97 收口):
+- FC_DL_ComplianceRampProfileCalc / FB_DL_OneHotSelectorSeq
+
+对账: registry 2119 == disk 2119 (差集 0); JSONL 2158 (+39 遗留)

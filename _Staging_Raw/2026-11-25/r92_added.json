@@ -1,0 +1,362 @@
+[
+ {
+  "name": "FC_DL_MecanumWheelInverseCalc",
+  "cat": "DL_Motion",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "A",
+  "lines": 76,
+  "func": "麦轮底盘逆运动学：给定vx/vy/omega求四轮线速度"
+ },
+ {
+  "name": "FC_DL_MecanumWheelForwardCalc",
+  "cat": "DL_Motion",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "A",
+  "lines": 64,
+  "func": "麦轮底盘正运动学：四轮线速度合成底盘速度"
+ },
+ {
+  "name": "FC_DL_DiffDriveOdometryCalc",
+  "cat": "DL_Motion",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "A",
+  "lines": 83,
+  "func": "差速轮里程计增量：左右轮增量求位姿增量"
+ },
+ {
+  "name": "FC_DL_PurePursuitCurvatureCalc",
+  "cat": "DL_Motion",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "A",
+  "lines": 78,
+  "func": "纯追踪曲率：预瞄点横向偏差求曲率"
+ },
+ {
+  "name": "FC_DL_StanleySteerAngleCalc",
+  "cat": "DL_Motion",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "A",
+  "lines": 71,
+  "func": "Stanley前轮转角：航向偏差加横向偏差"
+ },
+ {
+  "name": "FC_DL_AckermannSteerPairCalc",
+  "cat": "DL_Motion",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "A",
+  "lines": 79,
+  "func": "阿克曼内外轮转角分解"
+ },
+ {
+  "name": "FC_DL_WheelSlipRatioCalc",
+  "cat": "DL_Motion",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "A",
+  "lines": 62,
+  "func": "轮速滑移率与打滑判定"
+ },
+ {
+  "name": "FC_DL_AgvSpeedLimitProfileCalc",
+  "cat": "DL_Motion",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "A",
+  "lines": 61,
+  "func": "路径曲率限速包络"
+ },
+ {
+  "name": "FC_DL_AgvChargeDockAlignCalc",
+  "cat": "DL_Motion",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "A",
+  "lines": 85,
+  "func": "充电桩对接横向与角度偏差及对准量"
+ },
+ {
+  "name": "FB_DL_AgvPathTrackSeq",
+  "cat": "DL_Motion",
+  "cx": "C4",
+  "tier": "复杂",
+  "fam": "A",
+  "lines": 238,
+  "func": "AGV路径跟踪状态机：对准/跟踪/避让/对接/故障"
+ },
+ {
+  "name": "FC_DL_PotlineBathRatioCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "B",
+  "lines": 67,
+  "func": "铝电解电解质分子比NaF/AlF3折算"
+ },
+ {
+  "name": "FC_DL_PotlineAluminaFeedRateCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "B",
+  "lines": 64,
+  "func": "氧化铝下料速率：按电流与效应余量"
+ },
+ {
+  "name": "FC_DL_PotlineAnodeEffectEnergyCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "B",
+  "lines": 64,
+  "func": "阳极效应能耗与效应系数折算"
+ },
+ {
+  "name": "FC_DL_PotlineCellVoltageBudgetCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "B",
+  "lines": 71,
+  "func": "槽电压分解：极化/欧姆/反电动势"
+ },
+ {
+  "name": "FC_DL_PotlineCurrentEfficiencyCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "B",
+  "lines": 62,
+  "func": "铝电解电流效率（法拉第）"
+ },
+ {
+  "name": "FC_DL_PotlineBathTempDeviationCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "B",
+  "lines": 67,
+  "func": "槽温偏离与过热度"
+ },
+ {
+  "name": "FC_DL_PotlineMetalLevelCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "B",
+  "lines": 66,
+  "func": "铝水平与结壳厚度推算"
+ },
+ {
+  "name": "FC_DL_PotlineBusbarShuntCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "B",
+  "lines": 60,
+  "func": "母线分流与单槽电流分配"
+ },
+ {
+  "name": "FC_DL_PotlineCrustBreakerEnergyCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "B",
+  "lines": 63,
+  "func": "打壳锤头单次冲击能耗"
+ },
+ {
+  "name": "FB_DL_PotlineAnodeChangeSeq",
+  "cat": "DL_Process",
+  "cx": "C5",
+  "tier": "复杂",
+  "fam": "B",
+  "lines": 274,
+  "func": "换极作业序列：定位/松夹/提升/退出/下极/压实/电流确认"
+ },
+ {
+  "name": "FC_DL_BushingTempZoneCalc",
+  "cat": "DL_Device",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "C",
+  "lines": 59,
+  "func": "漏板分区温度设定与梯度"
+ },
+ {
+  "name": "FC_DL_BushingDwellFlowCalc",
+  "cat": "DL_Device",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "C",
+  "lines": 70,
+  "func": "漏板孔口流量（泊肃叶）"
+ },
+ {
+  "name": "FC_DL_FiberDiameterFromDrawRateCalc",
+  "cat": "DL_Device",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "C",
+  "lines": 67,
+  "func": "拉丝速度与纤维直径换算"
+ },
+ {
+  "name": "FC_DL_WinderTraversePitchCalc",
+  "cat": "DL_Device",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "C",
+  "lines": 70,
+  "func": "络纱排线节距与换向点"
+ },
+ {
+  "name": "FC_DL_SizeApplicatorPickupCalc",
+  "cat": "DL_Device",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "C",
+  "lines": 62,
+  "func": "浸润剂上胶率"
+ },
+ {
+  "name": "FC_DL_StrandTensionAtWinderCalc",
+  "cat": "DL_Device",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "C",
+  "lines": 63,
+  "func": "卷绕段丝束张力"
+ },
+ {
+  "name": "FC_DL_BushingPowerBalanceCalc",
+  "cat": "DL_Device",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "C",
+  "lines": 85,
+  "func": "漏板电功率平衡与热损"
+ },
+ {
+  "name": "FC_DL_FiberCoolingAirflowCalc",
+  "cat": "DL_Device",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "C",
+  "lines": 58,
+  "func": "纤维冷却风量与换热"
+ },
+ {
+  "name": "FC_DL_CakeMoistureDryCalc",
+  "cat": "DL_Device",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "C",
+  "lines": 81,
+  "func": "原丝饼含水率与干燥时间"
+ },
+ {
+  "name": "FB_DL_BushingDrawStartSeq",
+  "cat": "DL_Device",
+  "cx": "C4",
+  "tier": "复杂",
+  "fam": "C",
+  "lines": 240,
+  "func": "拉丝启动序列：升温/滴料/引丝/上卷/提速/断丝回退"
+ },
+ {
+  "name": "FC_DL_MashStepInfusionCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "D",
+  "lines": 65,
+  "func": "糖化升温步序热量与蒸汽量"
+ },
+ {
+  "name": "FC_DL_WortAerationRateCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "D",
+  "lines": 69,
+  "func": "冷麦汁充氧量与酵母供氧"
+ },
+ {
+  "name": "FC_DL_WortBoilEvaporationCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "D",
+  "lines": 60,
+  "func": "麦汁煮沸蒸发强度"
+ },
+ {
+  "name": "FC_DL_FermentAttenuationCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "D",
+  "lines": 63,
+  "func": "发酵表观降糖度"
+ },
+ {
+  "name": "FC_DL_YeastPitchRateCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "D",
+  "lines": 78,
+  "func": "酵母接种率与活菌数"
+ },
+ {
+  "name": "FC_DL_DiacetylRestWindowCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "D",
+  "lines": 66,
+  "func": "双乙酰还原窗口时长"
+ },
+ {
+  "name": "FC_DL_KegFillingCounterPressureCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "D",
+  "lines": 69,
+  "func": "桶装背压与CO2溶解度"
+ },
+ {
+  "name": "FC_DL_CipCausticStrengthCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "D",
+  "lines": 75,
+  "func": "CIP碱液浓度与温度折算"
+ },
+ {
+  "name": "FC_DL_BeerCoolingLoadCalc",
+  "cat": "DL_Process",
+  "cx": "C2",
+  "tier": "简单",
+  "fam": "D",
+  "lines": 63,
+  "func": "啤酒冷负荷"
+ },
+ {
+  "name": "FB_DL_BrewFermentTempRampSeq",
+  "cat": "DL_Process",
+  "cx": "C4",
+  "tier": "复杂",
+  "fam": "D",
+  "lines": 238,
+  "func": "发酵温度阶梯序列：接种/主酵/后熟/降温/双还原"
+ }
+]

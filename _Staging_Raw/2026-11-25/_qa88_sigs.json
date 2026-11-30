@@ -1,0 +1,2066 @@
+[
+ {
+  "name": "FB_DL_GearHobAxialShiftSeq",
+  "cat": "DL_Motion",
+  "kind": "复杂",
+  "cmplx": 4,
+  "nin": 14,
+  "nout": 11,
+  "ins": [
+   [
+    "xEnable",
+    "BOOL"
+   ],
+   [
+    "xStart",
+    "BOOL"
+   ],
+   [
+    "xAbort",
+    "BOOL"
+   ],
+   [
+    "xReset",
+    "BOOL"
+   ],
+   [
+    "fShiftStepMm",
+    "LREAL"
+   ],
+   [
+    "fTotalShiftMm",
+    "LREAL"
+   ],
+   [
+    "fAxisPosMm",
+    "LREAL"
+   ],
+   [
+    "xAxisInPos",
+    "BOOL"
+   ],
+   [
+    "xClampClosed",
+    "BOOL"
+   ],
+   [
+    "xClampOpen",
+    "BOOL"
+   ],
+   [
+    "tMoveTimeout",
+    "TIME"
+   ],
+   [
+    "tSettleTime",
+    "TIME"
+   ],
+   [
+    "fPosTolMm",
+    "LREAL"
+   ],
+   [
+    "fMaxTravelMm",
+    "LREAL"
+   ]
+  ],
+  "outs": [
+   [
+    "xCmdMove",
+    "BOOL"
+   ],
+   [
+    "fCmdPosMm",
+    "LREAL"
+   ],
+   [
+    "xClampCmd",
+    "BOOL"
+   ],
+   [
+    "xUnclampCmd",
+    "BOOL"
+   ],
+   [
+    "bRunning",
+    "BOOL"
+   ],
+   [
+    "bDone",
+    "BOOL"
+   ],
+   [
+    "bError",
+    "BOOL"
+   ],
+   [
+    "nErrCode",
+    "UDINT"
+   ],
+   [
+    "fShiftUsedMm",
+    "LREAL"
+   ],
+   [
+    "nShiftCount",
+    "UDINT"
+   ],
+   [
+    "xTravelLimit",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "BOOL|BOOL|BOOL|BOOL|LREAL|LREAL|LREAL|BOOL|BOOL|BOOL|TIME|TIME|LREAL|LREAL",
+  "seq_out": "BOOL|LREAL|BOOL|BOOL|BOOL|BOOL|BOOL|UDINT|LREAL|UDINT|BOOL",
+  "sig": "BOOL|BOOL|BOOL|BOOL|LREAL|LREAL|LREAL|BOOL|BOOL|BOOL|TIME|TIME|LREAL|LREAL||BOOL|LREAL|BOOL|BOOL|BOOL|BOOL|BOOL|UDINT|LREAL|UDINT|BOOL",
+  "fp": "f18c1d3a0003",
+  "loc": 319,
+  "path": "C:/Library/DL_Motion/FB_DL_GearHobAxialShiftSeq.st"
+ },
+ {
+  "name": "FB_DL_HoneHeadExpansionSeq",
+  "cat": "DL_Motion",
+  "kind": "复杂",
+  "cmplx": 4,
+  "nin": 13,
+  "nout": 10,
+  "ins": [
+   [
+    "xEnable",
+    "BOOL"
+   ],
+   [
+    "xStart",
+    "BOOL"
+   ],
+   [
+    "xAbort",
+    "BOOL"
+   ],
+   [
+    "xReset",
+    "BOOL"
+   ],
+   [
+    "fTargetPressBar",
+    "LREAL"
+   ],
+   [
+    "fPressFbBar",
+    "LREAL"
+   ],
+   [
+    "fRampRateBarPerS",
+    "LREAL"
+   ],
+   [
+    "tDwellTime",
+    "TIME"
+   ],
+   [
+    "tRetractTime",
+    "TIME"
+   ],
+   [
+    "fStoneWearUmPerPc",
+    "LREAL"
+   ],
+   [
+    "nPieceCount",
+    "UDINT"
+   ],
+   [
+    "fMaxExpandUm",
+    "LREAL"
+   ],
+   [
+    "tPressTimeout",
+    "TIME"
+   ]
+  ],
+  "outs": [
+   [
+    "fPressCmdBar",
+    "LREAL"
+   ],
+   [
+    "xExpandCmd",
+    "BOOL"
+   ],
+   [
+    "xRetractCmd",
+    "BOOL"
+   ],
+   [
+    "bRunning",
+    "BOOL"
+   ],
+   [
+    "bDone",
+    "BOOL"
+   ],
+   [
+    "bError",
+    "BOOL"
+   ],
+   [
+    "nErrCode",
+    "UDINT"
+   ],
+   [
+    "fExpandUm",
+    "LREAL"
+   ],
+   [
+    "fWearCompUm",
+    "LREAL"
+   ],
+   [
+    "xOverExpand",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "BOOL|BOOL|BOOL|BOOL|LREAL|LREAL|LREAL|TIME|TIME|LREAL|UDINT|LREAL|TIME",
+  "seq_out": "LREAL|BOOL|BOOL|BOOL|BOOL|BOOL|UDINT|LREAL|LREAL|BOOL",
+  "sig": "BOOL|BOOL|BOOL|BOOL|LREAL|LREAL|LREAL|TIME|TIME|LREAL|UDINT|LREAL|TIME||LREAL|BOOL|BOOL|BOOL|BOOL|BOOL|UDINT|LREAL|LREAL|BOOL",
+  "fp": "b2aa0ca884ff",
+  "loc": 321,
+  "path": "C:/Library/DL_Motion/FB_DL_HoneHeadExpansionSeq.st"
+ },
+ {
+  "name": "FB_DL_ElectrolyzerStackPurgeSeq",
+  "cat": "DL_Process",
+  "kind": "复杂",
+  "cmplx": 4,
+  "nin": 14,
+  "nout": 9,
+  "ins": [
+   [
+    "xEnable",
+    "BOOL"
+   ],
+   [
+    "xStart",
+    "BOOL"
+   ],
+   [
+    "xAbort",
+    "BOOL"
+   ],
+   [
+    "xReset",
+    "BOOL"
+   ],
+   [
+    "fO2Pct",
+    "LREAL"
+   ],
+   [
+    "fStackPressBar",
+    "LREAL"
+   ],
+   [
+    "fTargetPressBar",
+    "LREAL"
+   ],
+   [
+    "fN2FlowNm3h",
+    "LREAL"
+   ],
+   [
+    "fStackVolM3",
+    "LREAL"
+   ],
+   [
+    "fLeakDropBarPerMin",
+    "LREAL"
+   ],
+   [
+    "fLeakLimitBarPerMin",
+    "LREAL"
+   ],
+   [
+    "tPurgeMaxTime",
+    "TIME"
+   ],
+   [
+    "tHoldTime",
+    "TIME"
+   ],
+   [
+    "tPressTimeout",
+    "TIME"
+   ]
+  ],
+  "outs": [
+   [
+    "xN2ValveCmd",
+    "BOOL"
+   ],
+   [
+    "xVentValveCmd",
+    "BOOL"
+   ],
+   [
+    "xH2ValveCmd",
+    "BOOL"
+   ],
+   [
+    "bRunning",
+    "BOOL"
+   ],
+   [
+    "bDone",
+    "BOOL"
+   ],
+   [
+    "bError",
+    "BOOL"
+   ],
+   [
+    "nErrCode",
+    "UDINT"
+   ],
+   [
+    "fPurgeVolRatio",
+    "LREAL"
+   ],
+   [
+    "nPurgeCount",
+    "UDINT"
+   ]
+  ],
+  "seq_in": "BOOL|BOOL|BOOL|BOOL|LREAL|LREAL|LREAL|LREAL|LREAL|LREAL|LREAL|TIME|TIME|TIME",
+  "seq_out": "BOOL|BOOL|BOOL|BOOL|BOOL|BOOL|UDINT|LREAL|UDINT",
+  "sig": "BOOL|BOOL|BOOL|BOOL|LREAL|LREAL|LREAL|LREAL|LREAL|LREAL|LREAL|TIME|TIME|TIME||BOOL|BOOL|BOOL|BOOL|BOOL|BOOL|UDINT|LREAL|UDINT",
+  "fp": "609dd7adf295",
+  "loc": 321,
+  "path": "C:/Library/DL_Process/FB_DL_ElectrolyzerStackPurgeSeq.st"
+ },
+ {
+  "name": "FB_DL_SputterTargetBurnInSeq",
+  "cat": "DL_Process",
+  "kind": "复杂",
+  "cmplx": 4,
+  "nin": 16,
+  "nout": 10,
+  "ins": [
+   [
+    "xEnable",
+    "BOOL"
+   ],
+   [
+    "xStart",
+    "BOOL"
+   ],
+   [
+    "xAbort",
+    "BOOL"
+   ],
+   [
+    "xReset",
+    "BOOL"
+   ],
+   [
+    "fChamberPressPa",
+    "LREAL"
+   ],
+   [
+    "fPressSetPa",
+    "LREAL"
+   ],
+   [
+    "fPressTolPa",
+    "LREAL"
+   ],
+   [
+    "fPowerKW",
+    "LREAL"
+   ],
+   [
+    "fPowerSetKW",
+    "LREAL"
+   ],
+   [
+    "fRampKWperS",
+    "LREAL"
+   ],
+   [
+    "fBurnEnergyKWh",
+    "LREAL"
+   ],
+   [
+    "nArcCount",
+    "UDINT"
+   ],
+   [
+    "nArcLimit",
+    "UDINT"
+   ],
+   [
+    "tGasStabTime",
+    "TIME"
+   ],
+   [
+    "tRampTimeout",
+    "TIME"
+   ],
+   [
+    "tBurnTimeout",
+    "TIME"
+   ]
+  ],
+  "outs": [
+   [
+    "fPowerCmdKW",
+    "LREAL"
+   ],
+   [
+    "xArValveCmd",
+    "BOOL"
+   ],
+   [
+    "xShutterCmd",
+    "BOOL"
+   ],
+   [
+    "bRunning",
+    "BOOL"
+   ],
+   [
+    "bDone",
+    "BOOL"
+   ],
+   [
+    "bError",
+    "BOOL"
+   ],
+   [
+    "nErrCode",
+    "UDINT"
+   ],
+   [
+    "fEnergyKWh",
+    "LREAL"
+   ],
+   [
+    "nArcTotal",
+    "UDINT"
+   ],
+   [
+    "xArcTrip",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "BOOL|BOOL|BOOL|BOOL|LREAL|LREAL|LREAL|LREAL|LREAL|LREAL|LREAL|UDINT|UDINT|TIME|TIME|TIME",
+  "seq_out": "LREAL|BOOL|BOOL|BOOL|BOOL|BOOL|UDINT|LREAL|UDINT|BOOL",
+  "sig": "BOOL|BOOL|BOOL|BOOL|LREAL|LREAL|LREAL|LREAL|LREAL|LREAL|LREAL|UDINT|UDINT|TIME|TIME|TIME||LREAL|BOOL|BOOL|BOOL|BOOL|BOOL|UDINT|LREAL|UDINT|BOOL",
+  "fp": "276d3a77b190",
+  "loc": 321,
+  "path": "C:/Library/DL_Process/FB_DL_SputterTargetBurnInSeq.st"
+ },
+ {
+  "name": "FC_DL_GearModuleFromCpCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 3,
+  "nout": 2,
+  "ins": [
+   [
+    "fCpMm",
+    "REAL"
+   ],
+   [
+    "fModuleMin",
+    "REAL"
+   ],
+   [
+    "fModuleMax",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fModuleMm",
+    "REAL"
+   ],
+   [
+    "xInRange",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL||REAL|BOOL",
+  "fp": "7b717d085861",
+  "loc": 53,
+  "path": "C:/Library/DL_MathData/FC_DL_GearModuleFromCpCalc.st"
+ },
+ {
+  "name": "FC_DL_GearAddendumCircleCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 3,
+  "nout": 2,
+  "ins": [
+   [
+    "fModuleMm",
+    "REAL"
+   ],
+   [
+    "nTeeth",
+    "DINT"
+   ],
+   [
+    "fAddFactor",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fDaMm",
+    "REAL"
+   ],
+   [
+    "fPitchDiaMm",
+    "REAL"
+   ]
+  ],
+  "seq_in": "REAL|DINT|REAL",
+  "seq_out": "REAL|REAL",
+  "sig": "REAL|DINT|REAL||REAL|REAL",
+  "fp": "dd14a575d2d8",
+  "loc": 60,
+  "path": "C:/Library/DL_MathData/FC_DL_GearAddendumCircleCalc.st"
+ },
+ {
+  "name": "FC_DL_GearRootCircleCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 3,
+  "nout": 2,
+  "ins": [
+   [
+    "fModuleMm",
+    "REAL"
+   ],
+   [
+    "nTeeth",
+    "DINT"
+   ],
+   [
+    "fDedFactor",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fDfMm",
+    "REAL"
+   ],
+   [
+    "fDedendumMm",
+    "REAL"
+   ]
+  ],
+  "seq_in": "REAL|DINT|REAL",
+  "seq_out": "REAL|REAL",
+  "sig": "REAL|DINT|REAL||REAL|REAL",
+  "fp": "dd14a575d2d8",
+  "loc": 63,
+  "path": "C:/Library/DL_MathData/FC_DL_GearRootCircleCalc.st"
+ },
+ {
+  "name": "FC_DL_GearBaseCircleCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 3,
+  "nout": 2,
+  "ins": [
+   [
+    "fModuleMm",
+    "REAL"
+   ],
+   [
+    "nTeeth",
+    "DINT"
+   ],
+   [
+    "fPressureDeg",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fDbMm",
+    "REAL"
+   ],
+   [
+    "fPitchDiaMm",
+    "REAL"
+   ]
+  ],
+  "seq_in": "REAL|DINT|REAL",
+  "seq_out": "REAL|REAL",
+  "sig": "REAL|DINT|REAL||REAL|REAL",
+  "fp": "dd14a575d2d8",
+  "loc": 66,
+  "path": "C:/Library/DL_MathData/FC_DL_GearBaseCircleCalc.st"
+ },
+ {
+  "name": "FC_DL_GearSpanMeasurementCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 3,
+  "nout": 2,
+  "ins": [
+   [
+    "fModuleMm",
+    "REAL"
+   ],
+   [
+    "nTeeth",
+    "DINT"
+   ],
+   [
+    "fPressureDeg",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fWkMm",
+    "REAL"
+   ],
+   [
+    "nSpanTeeth",
+    "REAL"
+   ]
+  ],
+  "seq_in": "REAL|DINT|REAL",
+  "seq_out": "REAL|REAL",
+  "sig": "REAL|DINT|REAL||REAL|REAL",
+  "fp": "dd14a575d2d8",
+  "loc": 71,
+  "path": "C:/Library/DL_MathData/FC_DL_GearSpanMeasurementCalc.st"
+ },
+ {
+  "name": "FC_DL_GearToothThicknessCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 3,
+  "nout": 2,
+  "ins": [
+   [
+    "fModuleMm",
+    "REAL"
+   ],
+   [
+    "nTeeth",
+    "DINT"
+   ],
+   [
+    "fHalfAngleMaxRad",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fChordThkMm",
+    "REAL"
+   ],
+   [
+    "fArcThkMm",
+    "REAL"
+   ]
+  ],
+  "seq_in": "REAL|DINT|REAL",
+  "seq_out": "REAL|REAL",
+  "sig": "REAL|DINT|REAL||REAL|REAL",
+  "fp": "dd14a575d2d8",
+  "loc": 69,
+  "path": "C:/Library/DL_MathData/FC_DL_GearToothThicknessCalc.st"
+ },
+ {
+  "name": "FC_DL_GearBacklashAllowCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 6,
+  "nout": 2,
+  "ins": [
+   [
+    "fBaseMm",
+    "REAL"
+   ],
+   [
+    "fCentreDistMm",
+    "REAL"
+   ],
+   [
+    "fThermalExpPerK",
+    "REAL"
+   ],
+   [
+    "fDeltaTK",
+    "REAL"
+   ],
+   [
+    "fMinUm",
+    "REAL"
+   ],
+   [
+    "fMaxUm",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fBacklashUm",
+    "REAL"
+   ],
+   [
+    "xInBand",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "9d07be26f632",
+  "loc": 66,
+  "path": "C:/Library/DL_Algo/FC_DL_GearBacklashAllowCalc.st"
+ },
+ {
+  "name": "FC_DL_GearContactRatioCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 6,
+  "nout": 2,
+  "ins": [
+   [
+    "fModule1Mm",
+    "REAL"
+   ],
+   [
+    "nTeeth1",
+    "DINT"
+   ],
+   [
+    "fModule2Mm",
+    "REAL"
+   ],
+   [
+    "nTeeth2",
+    "DINT"
+   ],
+   [
+    "fCentreDistMm",
+    "REAL"
+   ],
+   [
+    "fPressureDeg",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fEpsAlpha",
+    "REAL"
+   ],
+   [
+    "xAccept",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|DINT|REAL|DINT|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|DINT|REAL|DINT|REAL|REAL||REAL|BOOL",
+  "fp": "2dac27f81691",
+  "loc": 69,
+  "path": "C:/Library/DL_Algo/FC_DL_GearContactRatioCalc.st"
+ },
+ {
+  "name": "FC_DL_GearUndercutLimitCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 3,
+  "nout": 2,
+  "ins": [
+   [
+    "fAddFactor",
+    "REAL"
+   ],
+   [
+    "fPressureDeg",
+    "REAL"
+   ],
+   [
+    "nTeeth",
+    "DINT"
+   ]
+  ],
+  "outs": [
+   [
+    "fZmin",
+    "REAL"
+   ],
+   [
+    "xSafe",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|DINT",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|DINT||REAL|BOOL",
+  "fp": "0acc7d515edf",
+  "loc": 66,
+  "path": "C:/Library/DL_Algo/FC_DL_GearUndercutLimitCalc.st"
+ },
+ {
+  "name": "FC_DL_HoneCrosshatchAngleCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 4,
+  "nout": 2,
+  "ins": [
+   [
+    "fRecipSpeedMPerMin",
+    "REAL"
+   ],
+   [
+    "fRotSpeedMPerMin",
+    "REAL"
+   ],
+   [
+    "fBandMinDeg",
+    "REAL"
+   ],
+   [
+    "fBandMaxDeg",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fAngleDeg",
+    "REAL"
+   ],
+   [
+    "xInBand",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "8239aa148f86",
+  "loc": 67,
+  "path": "C:/Library/DL_MathData/FC_DL_HoneCrosshatchAngleCalc.st"
+ },
+ {
+  "name": "FC_DL_HoneStonePressureCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 6,
+  "nout": 2,
+  "ins": [
+   [
+    "fForceN",
+    "REAL"
+   ],
+   [
+    "nStoneCount",
+    "DINT"
+   ],
+   [
+    "fStoneLengthMm",
+    "REAL"
+   ],
+   [
+    "fStoneWidthMm",
+    "REAL"
+   ],
+   [
+    "fMinBar",
+    "REAL"
+   ],
+   [
+    "fMaxBar",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fPressBar",
+    "REAL"
+   ],
+   [
+    "xInBand",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|DINT|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|DINT|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "28a32bd72518",
+  "loc": 66,
+  "path": "C:/Library/DL_Algo/FC_DL_HoneStonePressureCalc.st"
+ },
+ {
+  "name": "FC_DL_GrindWheelPeripheralSpeedCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 3,
+  "nout": 2,
+  "ins": [
+   [
+    "fDiaMm",
+    "REAL"
+   ],
+   [
+    "fRpm",
+    "REAL"
+   ],
+   [
+    "fLimitMPerS",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fSpeedMPerS",
+    "REAL"
+   ],
+   [
+    "xOverLimit",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL||REAL|BOOL",
+  "fp": "7b717d085861",
+  "loc": 60,
+  "path": "C:/Library/DL_MathData/FC_DL_GrindWheelPeripheralSpeedCalc.st"
+ },
+ {
+  "name": "FC_DL_GrindSpecificEnergyCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 5,
+  "nout": 2,
+  "ins": [
+   [
+    "fPowerKW",
+    "REAL"
+   ],
+   [
+    "fAeMm",
+    "REAL"
+   ],
+   [
+    "fVfMmPerS",
+    "REAL"
+   ],
+   [
+    "fWidthMm",
+    "REAL"
+   ],
+   [
+    "fHighLimitJPerMm3",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fEnergyJPerMm3",
+    "REAL"
+   ],
+   [
+    "xHigh",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "17a61a267ff4",
+  "loc": 68,
+  "path": "C:/Library/DL_MathData/FC_DL_GrindSpecificEnergyCalc.st"
+ },
+ {
+  "name": "FC_DL_BoreRoundnessCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 5,
+  "nout": 2,
+  "ins": [
+   [
+    "fR0Um",
+    "REAL"
+   ],
+   [
+    "fR1Um",
+    "REAL"
+   ],
+   [
+    "fR2Um",
+    "REAL"
+   ],
+   [
+    "fR3Um",
+    "REAL"
+   ],
+   [
+    "fTolUm",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fRoundnessUm",
+    "REAL"
+   ],
+   [
+    "xPass",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "17a61a267ff4",
+  "loc": 62,
+  "path": "C:/Library/DL_Algo/FC_DL_BoreRoundnessCalc.st"
+ },
+ {
+  "name": "FC_DL_BoreCylindricityCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 10,
+  "nout": 2,
+  "ins": [
+   [
+    "fR0Um",
+    "REAL"
+   ],
+   [
+    "fR1Um",
+    "REAL"
+   ],
+   [
+    "fR2Um",
+    "REAL"
+   ],
+   [
+    "fR3Um",
+    "REAL"
+   ],
+   [
+    "fS0Um",
+    "REAL"
+   ],
+   [
+    "fS1Um",
+    "REAL"
+   ],
+   [
+    "fS2Um",
+    "REAL"
+   ],
+   [
+    "fS3Um",
+    "REAL"
+   ],
+   [
+    "fAxisDevUm",
+    "REAL"
+   ],
+   [
+    "fTolUm",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fCylUm",
+    "REAL"
+   ],
+   [
+    "xPass",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL|REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL|REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "331782f94093",
+  "loc": 70,
+  "path": "C:/Library/DL_Algo/FC_DL_BoreCylindricityCalc.st"
+ },
+ {
+  "name": "FC_DL_PolishPadPressureCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 4,
+  "nout": 2,
+  "ins": [
+   [
+    "fForceN",
+    "REAL"
+   ],
+   [
+    "fDiaMm",
+    "REAL"
+   ],
+   [
+    "fMinKPa",
+    "REAL"
+   ],
+   [
+    "fMaxKPa",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fPressKPa",
+    "REAL"
+   ],
+   [
+    "xInBand",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "8239aa148f86",
+  "loc": 64,
+  "path": "C:/Library/DL_Algo/FC_DL_PolishPadPressureCalc.st"
+ },
+ {
+  "name": "FC_DL_DeburrBrushSpeedCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 5,
+  "nout": 2,
+  "ins": [
+   [
+    "fDiaMm",
+    "REAL"
+   ],
+   [
+    "fRpm",
+    "REAL"
+   ],
+   [
+    "fFeedMmPerS",
+    "REAL"
+   ],
+   [
+    "fContactDeg",
+    "REAL"
+   ],
+   [
+    "fLimitMPerS",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fSpeedMPerS",
+    "REAL"
+   ],
+   [
+    "xOverLimit",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "17a61a267ff4",
+  "loc": 71,
+  "path": "C:/Library/DL_MathData/FC_DL_DeburrBrushSpeedCalc.st"
+ },
+ {
+  "name": "FC_DL_SurfaceRoughnessRzFromRaCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 4,
+  "nout": 2,
+  "ins": [
+   [
+    "fRaUm",
+    "REAL"
+   ],
+   [
+    "fProcessFactor",
+    "REAL"
+   ],
+   [
+    "fMinFactor",
+    "REAL"
+   ],
+   [
+    "fMaxFactor",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fRzUm",
+    "REAL"
+   ],
+   [
+    "xInBand",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "8239aa148f86",
+  "loc": 64,
+  "path": "C:/Library/DL_Algo/FC_DL_SurfaceRoughnessRzFromRaCalc.st"
+ },
+ {
+  "name": "FC_DL_ElectrolyzerH2RateCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 4,
+  "nout": 2,
+  "ins": [
+   [
+    "fCurrentA",
+    "REAL"
+   ],
+   [
+    "fCells",
+    "REAL"
+   ],
+   [
+    "fFaradEff",
+    "REAL"
+   ],
+   [
+    "fCellAreaCm2",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fH2Nm3h",
+    "REAL"
+   ],
+   [
+    "fCurrentDensityAPerCm2",
+    "REAL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|REAL",
+  "sig": "REAL|REAL|REAL|REAL||REAL|REAL",
+  "fp": "3495ba2b025a",
+  "loc": 67,
+  "path": "C:/Library/DL_MathData/FC_DL_ElectrolyzerH2RateCalc.st"
+ },
+ {
+  "name": "FC_DL_ElectrolyzerCellVoltageCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 6,
+  "nout": 2,
+  "ins": [
+   [
+    "fUrevV",
+    "REAL"
+   ],
+   [
+    "fRohmOhmCm2",
+    "REAL"
+   ],
+   [
+    "fCurrentDensityAPerCm2",
+    "REAL"
+   ],
+   [
+    "fTafelSlopeV",
+    "REAL"
+   ],
+   [
+    "fExchangeCurrentDensityAPerCm2",
+    "REAL"
+   ],
+   [
+    "fLimitV",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fCellV",
+    "REAL"
+   ],
+   [
+    "xOverLimit",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "9d07be26f632",
+  "loc": 66,
+  "path": "C:/Library/DL_MathData/FC_DL_ElectrolyzerCellVoltageCalc.st"
+ },
+ {
+  "name": "FC_DL_ElectrolyzerEfficiencyHHVCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 4,
+  "nout": 2,
+  "ins": [
+   [
+    "fCellV",
+    "REAL"
+   ],
+   [
+    "fAuxPowerKW",
+    "REAL"
+   ],
+   [
+    "fStackPowerKW",
+    "REAL"
+   ],
+   [
+    "fAcceptPct",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fEffPct",
+    "REAL"
+   ],
+   [
+    "xAccept",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "8239aa148f86",
+  "loc": 67,
+  "path": "C:/Library/DL_Algo/FC_DL_ElectrolyzerEfficiencyHHVCalc.st"
+ },
+ {
+  "name": "FC_DL_ElectrolyzerKohConcCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 3,
+  "nout": 2,
+  "ins": [
+   [
+    "fDensityGcm3",
+    "REAL"
+   ],
+   [
+    "fSlopeGcm3PerPct",
+    "REAL"
+   ],
+   [
+    "fCondCoeffSPerCm",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fMassPct",
+    "REAL"
+   ],
+   [
+    "fCondSPerCm",
+    "REAL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL",
+  "seq_out": "REAL|REAL",
+  "sig": "REAL|REAL|REAL||REAL|REAL",
+  "fp": "ad67775ef233",
+  "loc": 66,
+  "path": "C:/Library/DL_MathData/FC_DL_ElectrolyzerKohConcCalc.st"
+ },
+ {
+  "name": "FC_DL_FuelCellStoichAirCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 4,
+  "nout": 2,
+  "ins": [
+   [
+    "fCurrentA",
+    "REAL"
+   ],
+   [
+    "fCells",
+    "REAL"
+   ],
+   [
+    "fAirFlowKgH",
+    "REAL"
+   ],
+   [
+    "fLambdaMin",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fLambda",
+    "REAL"
+   ],
+   [
+    "xLean",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "8239aa148f86",
+  "loc": 67,
+  "path": "C:/Library/DL_MathData/FC_DL_FuelCellStoichAirCalc.st"
+ },
+ {
+  "name": "FC_DL_FuelCellWaterBalanceCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 4,
+  "nout": 2,
+  "ins": [
+   [
+    "fCurrentA",
+    "REAL"
+   ],
+   [
+    "fCells",
+    "REAL"
+   ],
+   [
+    "fExhaustWaterKgH",
+    "REAL"
+   ],
+   [
+    "fFloodThrKgH",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fWaterNetKgH",
+    "REAL"
+   ],
+   [
+    "xFloodRisk",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "8239aa148f86",
+  "loc": 69,
+  "path": "C:/Library/DL_Algo/FC_DL_FuelCellWaterBalanceCalc.st"
+ },
+ {
+  "name": "FC_DL_H2PurgeIntervalCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 5,
+  "nout": 2,
+  "ins": [
+   [
+    "fAnodeVolL",
+    "REAL"
+   ],
+   [
+    "fImpurityRatePct",
+    "REAL"
+   ],
+   [
+    "fPurgeEffPct",
+    "REAL"
+   ],
+   [
+    "fH2FlowLpm",
+    "REAL"
+   ],
+   [
+    "fMaxMin",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fIntervalMin",
+    "REAL"
+   ],
+   [
+    "xTooLong",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "17a61a267ff4",
+  "loc": 63,
+  "path": "C:/Library/DL_Algo/FC_DL_H2PurgeIntervalCalc.st"
+ },
+ {
+  "name": "FC_DL_H2LeakRateCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 5,
+  "nout": 2,
+  "ins": [
+   [
+    "fVolL",
+    "REAL"
+   ],
+   [
+    "fDropPa",
+    "REAL"
+   ],
+   [
+    "fDurS",
+    "REAL"
+   ],
+   [
+    "fLimitNmlMin",
+    "REAL"
+   ],
+   [
+    "fPatmPa",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fLeakNmlMin",
+    "REAL"
+   ],
+   [
+    "xOverLimit",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "17a61a267ff4",
+  "loc": 62,
+  "path": "C:/Library/DL_MathData/FC_DL_H2LeakRateCalc.st"
+ },
+ {
+  "name": "FC_DL_ElectrolyzerStackThermalCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 1,
+  "nin": 7,
+  "nout": 3,
+  "ins": [
+   [
+    "fCurrentA",
+    "REAL"
+   ],
+   [
+    "fCells",
+    "REAL"
+   ],
+   [
+    "fCellV",
+    "REAL"
+   ],
+   [
+    "fThermoneutralV",
+    "REAL"
+   ],
+   [
+    "fCoolantDeltaTK",
+    "REAL"
+   ],
+   [
+    "fCpKjPerKgK",
+    "REAL"
+   ],
+   [
+    "fLimitKW",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fHeatKW",
+    "REAL"
+   ],
+   [
+    "fCoolantFlowLpm",
+    "REAL"
+   ],
+   [
+    "xOverHeat",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL|REAL|REAL||REAL|REAL|BOOL",
+  "fp": "d2a0edc49c27",
+  "loc": 69,
+  "path": "C:/Library/DL_MathData/FC_DL_ElectrolyzerStackThermalCalc.st"
+ },
+ {
+  "name": "FC_DL_SputterDepositionRateCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 6,
+  "nout": 2,
+  "ins": [
+   [
+    "fSputterYield",
+    "REAL"
+   ],
+   [
+    "fPowerKW",
+    "REAL"
+   ],
+   [
+    "fTargetAreaCm2",
+    "REAL"
+   ],
+   [
+    "fDensityGcm3",
+    "REAL"
+   ],
+   [
+    "fMinNmMin",
+    "REAL"
+   ],
+   [
+    "fMaxNmMin",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fRateNmMin",
+    "REAL"
+   ],
+   [
+    "xInBand",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "9d07be26f632",
+  "loc": 64,
+  "path": "C:/Library/DL_MathData/FC_DL_SputterDepositionRateCalc.st"
+ },
+ {
+  "name": "FC_DL_SputterTargetUtilCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 5,
+  "nout": 2,
+  "ins": [
+   [
+    "fTargetRmm",
+    "REAL"
+   ],
+   [
+    "fErosionRmm",
+    "REAL"
+   ],
+   [
+    "fErosionDepthMm",
+    "REAL"
+   ],
+   [
+    "fTargetThkMm",
+    "REAL"
+   ],
+   [
+    "fReplacePct",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fUtilPct",
+    "REAL"
+   ],
+   [
+    "xReplace",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "17a61a267ff4",
+  "loc": 69,
+  "path": "C:/Library/DL_Algo/FC_DL_SputterTargetUtilCalc.st"
+ },
+ {
+  "name": "FC_DL_EpitaxyGrowthRateCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 4,
+  "nout": 2,
+  "ins": [
+   [
+    "fThkUm",
+    "REAL"
+   ],
+   [
+    "fDurMin",
+    "REAL"
+   ],
+   [
+    "fTempC",
+    "REAL"
+   ],
+   [
+    "fEaEV",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fRateUmMin",
+    "REAL"
+   ],
+   [
+    "fArrheniusFactor",
+    "REAL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|REAL",
+  "sig": "REAL|REAL|REAL|REAL||REAL|REAL",
+  "fp": "3495ba2b025a",
+  "loc": 69,
+  "path": "C:/Library/DL_MathData/FC_DL_EpitaxyGrowthRateCalc.st"
+ },
+ {
+  "name": "FC_DL_CvdFilmStressCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 6,
+  "nout": 2,
+  "ins": [
+   [
+    "fSubstModulusGPa",
+    "REAL"
+   ],
+   [
+    "fSubstThkUm",
+    "REAL"
+   ],
+   [
+    "fPoissonNu",
+    "REAL"
+   ],
+   [
+    "fFilmThkUm",
+    "REAL"
+   ],
+   [
+    "fCurvRadiusM",
+    "REAL"
+   ],
+   [
+    "fLimitMPa",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fStressMPa",
+    "REAL"
+   ],
+   [
+    "xOverLimit",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "9d07be26f632",
+  "loc": 70,
+  "path": "C:/Library/DL_MathData/FC_DL_CvdFilmStressCalc.st"
+ },
+ {
+  "name": "FC_DL_FilmSheetResistanceCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 4,
+  "nout": 2,
+  "ins": [
+   [
+    "fResistivityOhmCm",
+    "REAL"
+   ],
+   [
+    "fThkNm",
+    "REAL"
+   ],
+   [
+    "fMinOhmSq",
+    "REAL"
+   ],
+   [
+    "fMaxOhmSq",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fSheetOhmSq",
+    "REAL"
+   ],
+   [
+    "xInBand",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "8239aa148f86",
+  "loc": 67,
+  "path": "C:/Library/DL_MathData/FC_DL_FilmSheetResistanceCalc.st"
+ },
+ {
+  "name": "FC_DL_DepositionUniformityCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 6,
+  "nout": 2,
+  "ins": [
+   [
+    "fT1",
+    "REAL"
+   ],
+   [
+    "fT2",
+    "REAL"
+   ],
+   [
+    "fT3",
+    "REAL"
+   ],
+   [
+    "fT4",
+    "REAL"
+   ],
+   [
+    "fT5",
+    "REAL"
+   ],
+   [
+    "fTolPct",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fUniformityPct",
+    "REAL"
+   ],
+   [
+    "xPass",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "9d07be26f632",
+  "loc": 66,
+  "path": "C:/Library/DL_Algo/FC_DL_DepositionUniformityCalc.st"
+ },
+ {
+  "name": "FC_DL_PlasmaPowerDensityCalc",
+  "cat": "DL_MathData",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 4,
+  "nout": 2,
+  "ins": [
+   [
+    "fPowerW",
+    "REAL"
+   ],
+   [
+    "fAreaCm2",
+    "REAL"
+   ],
+   [
+    "fMinWPerCm2",
+    "REAL"
+   ],
+   [
+    "fMaxWPerCm2",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fDensityWPerCm2",
+    "REAL"
+   ],
+   [
+    "xInBand",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "8239aa148f86",
+  "loc": 64,
+  "path": "C:/Library/DL_MathData/FC_DL_PlasmaPowerDensityCalc.st"
+ },
+ {
+  "name": "FC_DL_VacuumPumpdownTimeCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 5,
+  "nout": 2,
+  "ins": [
+   [
+    "fVolL",
+    "REAL"
+   ],
+   [
+    "fPumpSpeedLps",
+    "REAL"
+   ],
+   [
+    "fPStartPa",
+    "REAL"
+   ],
+   [
+    "fPEndPa",
+    "REAL"
+   ],
+   [
+    "fLimitS",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fTimeS",
+    "REAL"
+   ],
+   [
+    "xTooLong",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL|REAL||REAL|BOOL",
+  "fp": "17a61a267ff4",
+  "loc": 66,
+  "path": "C:/Library/DL_Algo/FC_DL_VacuumPumpdownTimeCalc.st"
+ },
+ {
+  "name": "FC_DL_WaferThermalBudgetCalc",
+  "cat": "DL_Algo",
+  "kind": "简单",
+  "cmplx": 2,
+  "nin": 4,
+  "nout": 3,
+  "ins": [
+   [
+    "fTempC",
+    "REAL"
+   ],
+   [
+    "fDurMin",
+    "REAL"
+   ],
+   [
+    "fLimitDegCmin",
+    "REAL"
+   ],
+   [
+    "fRefTempC",
+    "REAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fBudgetDegCmin",
+    "REAL"
+   ],
+   [
+    "fEquiv1000Cs",
+    "REAL"
+   ],
+   [
+    "xOverLimit",
+    "BOOL"
+   ]
+  ],
+  "seq_in": "REAL|REAL|REAL|REAL",
+  "seq_out": "REAL|REAL|BOOL",
+  "sig": "REAL|REAL|REAL|REAL||REAL|REAL|BOOL",
+  "fp": "6263981bf6e9",
+  "loc": 62,
+  "path": "C:/Library/DL_Algo/FC_DL_WaferThermalBudgetCalc.st"
+ }
+]

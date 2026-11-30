@@ -1,0 +1,140 @@
+{
+ "new_enums": {
+  "E_DL_GcAnchorPhase": [
+   "IDLE",
+   "WIND_WARN",
+   "DECEL",
+   "CLAMPING",
+   "ANCHORING",
+   "ANCHORED",
+   "RELEASING",
+   "FAULT"
+  ],
+  "E_DL_TobCutPhase": [
+   "IDLE",
+   "FEEDING",
+   "CUTTING",
+   "DRYING",
+   "COOLING",
+   "BLENDING",
+   "DONE",
+   "FAULT"
+  ],
+  "E_DL_EconMode": [
+   "MECH",
+   "PARTIAL",
+   "FREE",
+   "MIXED",
+   "FAULT"
+  ],
+  "E_DL_SandLinePhase": [
+   "IDLE",
+   "RETURN_SAND",
+   "MAGNET",
+   "COOLING",
+   "MULLING",
+   "AERATING",
+   "MOLDING",
+   "POURING",
+   "FAULT"
+  ]
+ },
+ "new_enum_count": 4,
+ "new_member_total": 30,
+ "new_member_distinct": 24,
+ "library_st_files": 2039,
+ "library_st_with_type": 1047,
+ "existing_enum_count": 1126,
+ "type_name_dups": [],
+ "type_name_dup_count": 0,
+ "member_dups": [
+  {
+   "enum": "E_DL_GcAnchorPhase",
+   "member": "IDLE",
+   "existing_in": [
+    "E_DL_AgvTrackState",
+    "E_DL_AnodeChangePhase",
+    "E_DL_DrawStartPhase",
+    "E_DL_FermentRampPhase"
+   ]
+  },
+  {
+   "enum": "E_DL_GcAnchorPhase",
+   "member": "FAULT",
+   "existing_in": [
+    "E_DL_AgvTrackState",
+    "E_DL_AnodeChangePhase",
+    "E_DL_DrawStartPhase",
+    "E_DL_FermentRampPhase"
+   ]
+  },
+  {
+   "enum": "E_DL_TobCutPhase",
+   "member": "IDLE",
+   "existing_in": [
+    "E_DL_AgvTrackState",
+    "E_DL_AnodeChangePhase",
+    "E_DL_DrawStartPhase",
+    "E_DL_FermentRampPhase"
+   ]
+  },
+  {
+   "enum": "E_DL_TobCutPhase",
+   "member": "FAULT",
+   "existing_in": [
+    "E_DL_AgvTrackState",
+    "E_DL_AnodeChangePhase",
+    "E_DL_DrawStartPhase",
+    "E_DL_FermentRampPhase"
+   ]
+  },
+  {
+   "enum": "E_DL_EconMode",
+   "member": "FAULT",
+   "existing_in": [
+    "E_DL_AgvTrackState",
+    "E_DL_AnodeChangePhase",
+    "E_DL_DrawStartPhase",
+    "E_DL_FermentRampPhase"
+   ]
+  },
+  {
+   "enum": "E_DL_SandLinePhase",
+   "member": "IDLE",
+   "existing_in": [
+    "E_DL_AgvTrackState",
+    "E_DL_AnodeChangePhase",
+    "E_DL_DrawStartPhase",
+    "E_DL_FermentRampPhase"
+   ]
+  },
+  {
+   "enum": "E_DL_SandLinePhase",
+   "member": "FAULT",
+   "existing_in": [
+    "E_DL_AgvTrackState",
+    "E_DL_AnodeChangePhase",
+    "E_DL_DrawStartPhase",
+    "E_DL_FermentRampPhase"
+   ]
+  }
+ ],
+ "member_dup_count": 7,
+ "intra_new_member_dups": {
+  "IDLE": [
+   "E_DL_GcAnchorPhase",
+   "E_DL_TobCutPhase",
+   "E_DL_SandLinePhase"
+  ],
+  "FAULT": [
+   "E_DL_GcAnchorPhase",
+   "E_DL_TobCutPhase",
+   "E_DL_EconMode",
+   "E_DL_SandLinePhase"
+  ],
+  "COOLING": [
+   "E_DL_TobCutPhase",
+   "E_DL_SandLinePhase"
+  ]
+ }
+}

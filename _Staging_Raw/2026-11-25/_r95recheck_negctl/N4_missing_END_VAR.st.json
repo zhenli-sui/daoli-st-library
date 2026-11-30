@@ -1,0 +1,42 @@
+{
+ "round": "MANUAL",
+ "ts": "2026-11-26T23:38:54+08:00",
+ "total": 1,
+ "pass": 0,
+ "major": 0,
+ "block": 1,
+ "results": [
+  {
+   "file": "N4_missing_END_VAR.st",
+   "name": "N4_missing_END_VAR",
+   "issues": [
+    {
+     "level": "BLOCK",
+     "code": "SYN_STRAY_END",
+     "line": 82,
+     "detail": "END_FUNCTION 无匹配开块"
+    },
+    {
+     "level": "BLOCK",
+     "code": "SYN_UNCLOSED",
+     "line": 14,
+     "detail": "FUNCTION 未闭合"
+    },
+    {
+     "level": "BLOCK",
+     "code": "SYN_UNCLOSED",
+     "line": 15,
+     "detail": "VAR_INPUT 未闭合"
+    },
+    {
+     "level": "MINOR",
+     "code": "VER_HEADER",
+     "line": 0,
+     "detail": "文件头缺 VERSION: x.y.z"
+    }
+   ],
+   "verdict": "BLOCK",
+   "lines": 83
+  }
+ ]
+}

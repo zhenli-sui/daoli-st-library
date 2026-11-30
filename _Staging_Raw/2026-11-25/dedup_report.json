@@ -1,0 +1,1105 @@
+{
+ "round": "R93",
+ "date": "2026-11-25",
+ "reviewer": "QA & Dedup Officer",
+ "method": "道1 名称(difflib 全量 1962) + 道2 签名指纹(实时 1962 + 指纹库 1549) + 道3 语义(IO 契约交集/判据式比对)",
+ "totals": {
+  "name_effective_hits": 0,
+  "fp_raw_pairs": 115,
+  "fp_effective_hits": 0,
+  "semantic_reject": 1,
+  "semantic_hold": 1,
+  "pass": 35,
+  "block": 0,
+  "major": 2,
+  "minor": 2,
+  "reject": 1,
+  "findings": {
+   "BLOCK": 0,
+   "MAJOR": 5,
+   "MINOR": 10,
+   "spec_debt": 1,
+   "hold_for_review": 3
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "name": "FB_DL_GantryCraneAnchoringSeq",
+   "category": "DL_Motion",
+   "complexity": "C4",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "MAJOR",
+   "defects": [
+    "相驻留超时强制升级(天车 13.8~20 m/s 持续即永久锚定)",
+    "xEnable 不闸执行命令；故障清除用电平非下降沿"
+   ]
+  },
+  {
+   "no": 2,
+   "name": "FC_DL_TrolleyPendulumAngleCalc",
+   "category": "DL_Motion",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "FB_DL_CraneAntiSway",
+    "similarity": 0.4,
+    "note": "AntiSway 以摆角为输入做输入整形；本件产出摆角/周期 → 互补件，非重复"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 3,
+   "name": "FC_DL_TrolleyAccelProfileCalc",
+   "category": "DL_Motion",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 4,
+   "name": "FC_DL_HoistSyncSpeedCalc",
+   "category": "DL_Motion",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 5,
+   "name": "FC_DL_SpreaderTwistLockChk",
+   "category": "DL_Device",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 6,
+   "name": "FC_DL_StsCraneRailClampChk",
+   "category": "DL_Device",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "MINOR",
+   "defects": [
+    "xAnchorFb 并入 xRailOk 使 9203 在顶轨器到位时不可达（设计已声明，存疑）"
+   ]
+  },
+  {
+   "no": 7,
+   "name": "FC_DL_CraneWindSpeedLimitChk",
+   "category": "DL_Device",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 8,
+   "name": "FC_DL_ContainerStackHeightCalc",
+   "category": "DL_Algo",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 9,
+   "name": "FC_DL_CraneCycleTimeEstimate",
+   "category": "DL_Algo",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 10,
+   "name": "FC_DL_CraneLoadMomentCalc",
+   "category": "DL_Algo",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 11,
+   "name": "FB_DL_TobaccoCuttingLineSeq",
+   "category": "DL_Process",
+   "complexity": "C4",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 12,
+   "name": "FC_DL_CutTobaccoWidthCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 13,
+   "name": "FC_DL_StemExpansionRateCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 14,
+   "name": "FC_DL_DryerMoistureRemovalCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "FC_DL_LeafConditioningMoistureCalc(#18)",
+    "similarity": 0.7,
+    "note": "同式 Gd·Δw/(100−w2) 符号相反(去水/加水)；工序不同(烘丝 vs 松散回潮) → 有效变体"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 15,
+   "name": "FC_DL_CasingRateCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [
+     {
+      "name": "FC_DL_MovingRangeCalc",
+      "similarity": 0.78,
+      "effective": false,
+      "reason": "后缀形近，IO 契约无交集"
+     }
+    ],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "FC_DL_FlavorDosingCalc(#16)",
+    "similarity": 0.7,
+    "note": "比例=辅料/主料×100 与体积流量=质量/密度同式互逆；工序不同(叶片加料固定ρ=1.05 vs 加香ρ为入参) → 有效变体"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 16,
+   "name": "FC_DL_FlavorDosingCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 17,
+   "name": "FC_DL_TobaccoComponentRatioCalc",
+   "category": "DL_Process",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 18,
+   "name": "FC_DL_LeafConditioningMoistureCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 19,
+   "name": "FC_DL_TobaccoFillValueCalc",
+   "category": "DL_Process",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 20,
+   "name": "FC_DL_CutTobaccoFinesCalc",
+   "category": "DL_Process",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 21,
+   "name": "FB_DL_CrahGroupEconomizerSeq",
+   "category": "DL_Device",
+   "complexity": "C4",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "FB_DL_EnthalpyChangeover / FB_DL_EnthalpyCompareCtrl",
+    "similarity": 0.65,
+    "note": "焓差+滞环+驻留判据在册已有 2 实现，本件为第 3 次；新增机组台数分配/过渡相/故障分级 → 存疑放行"
+   },
+   "verdict": "MAJOR",
+   "defects": [
+    "xEnable 全程不参与出口（使能实为复位沿）",
+    "9602 码位映射错（参数非法→比焓）；9605 仅兜底可达"
+   ]
+  },
+  {
+   "no": 22,
+   "name": "FC_DL_CrahCoolingCapacityCalc",
+   "category": "DL_Device",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "FC_DL_SludgeAgeCalc",
+     "FC_DL_PaddingPickupCalc",
+     "FC_DL_StenterHeatSetCalc",
+     "FC_DL_StackerMastSwayCalc",
+     "FC_DL_CompactionPressureCalc"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "FC_DL_FiberCoolingAirflowCalc",
+    "similarity": 0.75,
+    "note": "跨轮逆算对：Q=ρcpV̇ΔT 与 V̇=Q/(ρcpΔT)；方向不同(性能核算 vs 选型反算) → 有效变体，须补邻件声明"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 23,
+   "name": "FC_DL_RackAirflowDemandCalc",
+   "category": "DL_Device",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "FC_DL_WeighNetFromGross",
+     "FC_DL_WeighCreepCompensate",
+     "FC_DL_AirReceiverSizingCalc"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 24,
+   "name": "FC_DL_ChilledWaterDeltaTCalc",
+   "category": "DL_Device",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "FC_DL_PneuLeakRateCalc",
+     "FC_DL_AirLeakRateCalc",
+     "FC_DL_TireCureMoldCycleTimeCalc"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": [
+    "（spec 公式差 1000 倍，件内按正确量纲实现）"
+   ]
+  },
+  {
+   "no": 25,
+   "name": "FC_DL_CrahSupplyTempResetCalc",
+   "category": "DL_Device",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 26,
+   "name": "FC_DL_PueInstantCalc",
+   "category": "DL_Device",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 27,
+   "name": "FC_DL_AisleLeakageMixCalc",
+   "category": "DL_Device",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [
+     {
+      "name": "FC_DL_AirLeakRateCalc",
+      "similarity": 0.783,
+      "effective": false,
+      "reason": "后缀形近，IO 契约无交集"
+     }
+    ],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 28,
+   "name": "FC_DL_UpsLoadRateCalc",
+   "category": "DL_Device",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [
+     {
+      "name": "FC_DL_H2LeakRateCalc",
+      "similarity": 0.78,
+      "effective": false,
+      "reason": "后缀形近，IO 契约无交集"
+     }
+    ],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "MINOR",
+   "defects": [
+    "xRedundancyOk 在合法域恒 TRUE，无判别力"
+   ]
+  },
+  {
+   "no": 29,
+   "name": "FC_DL_BatteryBackupTimeCalc",
+   "category": "DL_Device",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "FC_DL_PneuLeakRateCalc",
+     "FC_DL_AirLeakRateCalc"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 30,
+   "name": "FC_DL_FreeCoolingHoursCalc",
+   "category": "DL_Device",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [
+     {
+      "name": "FC_DL_BeerCoolingLoadCalc",
+      "similarity": 0.784,
+      "effective": false,
+      "reason": "后缀形近，IO 契约无交集"
+     }
+    ],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 31,
+   "name": "FB_DL_MoldingLineSandSeq",
+   "category": "DL_Process",
+   "complexity": "C4",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": [
+    "推进与超时同源（相时长=超时），存疑"
+   ]
+  },
+  {
+   "no": 32,
+   "name": "FC_DL_GreenSandMoistureTargetCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 33,
+   "name": "FC_DL_SandToMetalRatioCalc",
+   "category": "DL_Process",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [
+     {
+      "name": "FC_DL_MethaneRatioCalc",
+      "similarity": 0.792,
+      "effective": false,
+      "reason": "后缀形近，IO 契约无交集"
+     }
+    ],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 34,
+   "name": "FC_DL_MullerBatchWeightCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 35,
+   "name": "FC_DL_BentoniteAdditiveCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 36,
+   "name": "FC_DL_GreenSandCompactabilityCalc",
+   "category": "DL_Process",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "FC_DL_GreenSandMoistureTargetCalc(#32)",
+    "similarity": 0.8,
+    "note": "同轮正反算对：w=a+b·CB 与 CB=(w−a)/b，系数同源；输出语义不同(目标水分 vs 紧实率+带宽判定) → 有效变体"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 37,
+   "name": "FC_DL_MoldClampForceCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 38,
+   "name": "FC_DL_PouringTimeCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "FC_DL_CastingSolidificationTimeCalc",
+     "FC_DL_QuenchDelayCalc",
+     "FC_DL_LehrAnnealingScheduleCalc"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  },
+  {
+   "no": 39,
+   "name": "FC_DL_ShakeoutCoolingTimeCalc",
+   "category": "DL_Process",
+   "complexity": "C1",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "FC_DL_FlocDilutionRatio",
+     "FC_DL_PolymerDoseCalc"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "FC_DL_CastingSolidificationTimeCalc",
+    "similarity": 0.85,
+    "note": "同式 t=B·(V/A)²、同三入参语义(V cm³/A cm²/B)、同中间量模数；差异仅 B 单位(min vs s)与冷铁判据 → 判重"
+   },
+   "verdict": "REJECT",
+   "defects": [
+    "物理标签错：Chvorinov 为凝固时间，非落砂后冷却时间",
+    "与在册 FC_DL_CastingSolidificationTimeCalc 同式同契约"
+   ]
+  },
+  {
+   "no": 40,
+   "name": "FC_DL_CoreSandBakeCurveCalc",
+   "category": "DL_Process",
+   "complexity": "C2",
+   "name_hit": {
+    "exact": false,
+    "fuzzy": [],
+    "effective": 0
+   },
+   "fp_hit": {
+    "sig_raw": [
+     "(全REAL 桶，命中 若干 在册 FC)"
+    ],
+    "jaccard_max": 0.0,
+    "effective": 0,
+    "excluded_by": "R722 全REAL桶+参数名重合≤0.17",
+    "checked_against": "INDEX_REGISTRY 实时 1962 件 + _dedup_fingerprints.json.bak_R93 1549 件"
+   },
+   "semantic": {
+    "nearest": "",
+    "similarity": 0.0,
+    "note": "库内在册同族 0 命中（新行业域）"
+   },
+   "verdict": "PASS",
+   "defects": []
+  }
+ ]
+}

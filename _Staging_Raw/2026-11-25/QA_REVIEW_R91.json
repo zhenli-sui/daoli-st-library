@@ -1,0 +1,98 @@
+{
+  "round": "R91",
+  "date": "2026-11-25",
+  "reviewer": "QA & Dedup Officer (independent)",
+  "scope": {"targets": 40, "reviewed": 40, "sampling": "full"},
+  "pass": 24,
+  "block": [
+    {
+      "file": "FB_DL_LyoShelfTempRampCtrl.st",
+      "line": 239,
+      "level": "BLOCK",
+      "finding": "故障侧 fSetpointC := fActualC，而 fActualC 正是非有限值闸的被检入参。PT100 断线/超量程 -> fActualC=NaN -> _bFinOk=FALSE -> _bFault 锁存 -> 出口仍取 fActualC，NaN 直穿 fSetpointC 进入温控回路 SP，下游 PID 偏差恒 NaN，加热/冷却执行器输出不确定（可能全开）。属 R19「闸只写判据不闸实值通路」同型。",
+      "fix": "IF _bFault THEN\n    IF _bFinOk THEN fSetpointC := fActualC;  (* 仅有限值才回落实测 *)\n    ELSE fSetpointC := 0.0; END_IF           (* 非有限：给安全常数 *)\nELSE fSetpointC := _fSpC; END_IF",
+      "inplace_fix": false,
+      "reason_no_inplace": "修复改变 NaN 工况下的输出行为，超出 R333 行为零变更例外，挂 R92"
+    },
+    {
+      "file": "FB_DL_JiggerBatchRecipeSeq.st",
+      "line": 387,
+      "level": "BLOCK",
+      "finding": "同型：故障侧 fTempSpC := fTempC，fTempC=NaN 时 NaN 直穿温度设定值出口；且 L372-375 内部兜底 _fSpC := fTempC（回落源即污染源）后再 LIMIT，LIMIT 对 NaN 无定义，兜底链全断。",
+      "fix": "L387 处改为：IF _bFault THEN IF _bFinOk THEN fTempSpC := fTempC; ELSE fTempSpC := 0.0; END_IF ELSE fTempSpC := _fSpC; END_IF；同时 L373 兜底改为 _fSpC := 0.0（不得回落到 fTempC）。",
+      "inplace_fix": false,
+      "reason_no_inplace": "同上，行为变更，挂 R92"
+    }
+  ],
+  "major": [],
+  "minor": [
+    {
+      "file": "multiple(9 files)",
+      "line": "FB_DL_GrateCoolerStrokeWatch:80; FB_DL_GrateCoolerStartupSeq:106,107; FB_DL_LyoShelfTempRampCtrl:75; FB_DL_LyoPressureRiseTestSeq:95; FB_DL_LyoVacuumPullSeq:105; FB_DL_TireCureMoldTempWatch:84; FB_DL_TireCureBlowdownWatch:83; FB_DL_TireCurePressSeq:134,135; FB_DL_MercerCausticConcWatch:77; FB_DL_JiggerBatchRecipeSeq:133,134",
+      "level": "MINOR",
+      "finding": "_eState/_eStatePrev 等内部状态量声明行仅有中文注释，缺英文半边（R5），共 13 处。",
+      "fix": "各补 \" / <English>\"。FC_DL_OverflowDyeFlowCalc:58 复核为工具误报（英文半边 Pi [-]），维持豁免。"
+    },
+    {
+      "file": "FC_DL_GrateCoolerBedResistanceCalc.st",
+      "line": 110,
+      "level": "MINOR",
+      "finding": "xValid 判据（L110-115）未含穿孔风速上限，fOpenVelMs 在 L119 被静默钳到 DL_VEL_HI_MS=100 m/s 后仍可能 xValid=TRUE；同类件 FC_DL_PreheaterCyclonePressureCalc:80 将「风速超上限」判 xValid=FALSE，族内口径分裂。",
+      "fix": "段 4 增一条 AND (_fOpenVelRawMs <= DL_VEL_HI_MS)，与预热器件对齐。"
+    }
+  ],
+  "dedup": {
+    "d1": 0,
+    "d2": 0,
+    "d3": 0,
+    "rejects": [],
+    "d1_detail": {
+      "registry_size": 1882,
+      "exact_norm_hits": 0,
+      "ratio_ge_090": 0,
+      "relaxed_ge_082": [
+        {"pair": ["FC_DL_JiggerLiquorRatioCalc", "FC_DL_DyeLiquorRatioCalc"], "ratio": 0.821, "verdict": "非重复（正算液量 vs 反算实际浴比，输入输出契约无交集）"}
+      ]
+    },
+    "d2_detail": {
+      "raw_bucket_hits": 17,
+      "excluded_as_all_real_fp": 17,
+      "non_allreal_hits": 0,
+      "rule": "全 REAL 入参 + 同数量输出桶整体排除（R90 已知假阳规则）"
+    },
+    "d3_detail": [
+      {"a": "FC_DL_JiggerLiquorRatioCalc", "b": "FC_DL_DyeLiquorRatioCalc", "verdict": "非重复", "evidence": "输入 (V,m,Lo,Hi) vs (kg,ratio,现有量,流量)；输出 (fRatioLkg,fDevLkg) vs (fTotalL,fAddL,fAddMin)；算法反向，文件头 L7-9 自证"},
+      {"a": "FC_DL_MercerShrinkageCalc", "b": "FC_DL_SinterShrinkageCalc", "verdict": "非重复", "evidence": "经纬密度比→收缩率(4入5出) vs 烧结密度比→线收缩+模具尺寸(3入4出)，量纲与行业约束不同"},
+      {"a": "FC_DL_DyeExhaustionCalc", "b": "FC_DL_MolassesExhaustionCalc", "verdict": "非重复", "evidence": "(C0-C1)/C0 浓度法 vs 糖蜜纯度差法；同输出名 fExhaustPct 但输入语义与算法不同，建议入库补 function_tags 区分"},
+      {"a": "FB_DL_JiggerBatchRecipeSeq", "b": "FB_DL_DyeBatchRecipeSeq", "verdict": "非重复（存疑放行）", "evidence": "21入/11出 7相离散步序 vs 17入/12出 分段配方执行(afSegTarget/anSegDose/bDoseAck)；正文相似度 0.772，契约完全不同"}
+    ]
+  },
+  "scan_matrix": {
+    "1_finite_gate_cuts_value_path": {"hits": 2, "level": "BLOCK"},
+    "2_criterion_same_source_R24": {"hits": 0, "note": "40 件全部 原始值→判据→后 LIMIT；入参零改写（全库 0 处赋入参）"},
+    "3_cold_start_safe_init_R25": {"hits": 0, "note": "命令位由状态导出且故障侧 AND (NOT _bFault)；StartupSeq:332-336 未开篦床即 0.0 指令"},
+    "4_division_zero_gate": {"hits": 0, "note": "41 处分母全部有闸，含 BlowdownWatch:166 防 _iAccumAct=0"},
+    "5_physical_domain_judgement": {"hits": 1, "level": "MINOR"},
+    "6_dimension_consistency": {"hits": 0},
+    "7_state_machine_integrity": {"hits": 0, "note": "10 个 FB 全带 CASE ELSE 兜底、双门控迁移、故障复位路径可达"},
+    "8_timer_edge_unconditional_R7": {"hits": 0, "note": "87 处实例均 CASE 前无条件调用"},
+    "9_output_single_point_R26": {"hits": 0},
+    "10_cycle_input_R21": {"hits": 0},
+    "11_comment_bilingual_R5": {"hits": 13, "level": "MINOR"},
+    "12_cross_file_enum_R17": {"hits": 0, "note": "新增 10 个 ENUM 均为 E_DL_{Gcs|Lyo|Tcs|Jbs}* 族前缀，0 冲突，命名法一致"}
+  },
+  "carry_over_R92": [
+    "FB_DL_LyoShelfTempRampCtrl:239 NaN 直穿（BLOCK）",
+    "FB_DL_JiggerBatchRecipeSeq:387/373 兜底源=污染源（BLOCK）",
+    "机检锚点候选：故障侧 REAL 输出右值不得为非有限闸的被检入参本身（同型 2 件 <3，未触发扩面复审）",
+    "FC_DL_GrateCoolerBedResistanceCalc 风速上限判据补齐",
+    "R5 13 处英文半边",
+    "L3 向量门 40 件均无 _TESTS/<Name>.json，入库前必须补"
+  ],
+  "metrics": {
+    "block_rate_pct": 5.0,
+    "minor_count": 14,
+    "pass_count": 24,
+    "false_kill_doubt_released": 3
+  }
+}

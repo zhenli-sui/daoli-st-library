@@ -1,0 +1,36 @@
+{
+ "round": "MANUAL",
+ "ts": "2026-11-25T05:30:15+08:00",
+ "total": 1,
+ "pass": 1,
+ "major": 0,
+ "block": 0,
+ "results": [
+  {
+   "file": "FB_DL_ElectronicLineShaftSeq.st",
+   "name": "FB_DL_ElectronicLineShaftSeq",
+   "issues": [
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 43,
+     "detail": "类型未识别：E_DL_ElsPhase"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 58,
+     "detail": "类型未识别：R_TRIG"
+    },
+    {
+     "level": "WARN",
+     "code": "R526_CONST_ZERO_REF",
+     "line": 61,
+     "detail": "常量 DL_ELS_EPS 声明后零引用"
+    }
+   ],
+   "verdict": "PASS",
+   "lines": 206
+  }
+ ]
+}

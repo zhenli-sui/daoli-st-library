@@ -1,0 +1,1695 @@
+[
+ {
+  "name": "FB_DL_GantryCraneAnchoringSeq",
+  "kind": "FB",
+  "sig": "53b00263610117c9",
+  "api": "171683304b96d0ad",
+  "ins": [
+   "BOOL",
+   "BOOL",
+   "REAL",
+   "BOOL",
+   "BOOL",
+   "REAL"
+  ],
+  "outs": [
+   "BOOL",
+   "BOOL",
+   "E_DL_GCANCHORPHASE",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": true,
+  "in_n": 6,
+  "out_n": 7,
+  "tokens": [
+   "anchoring",
+   "crane",
+   "gantry"
+  ],
+  "inames": [
+   "xEnable",
+   "xRelease",
+   "rWindMs",
+   "xRailClampFb",
+   "xAnchorFb",
+   "rTimeoutS"
+  ],
+  "onames": [
+   "xClampCmd",
+   "xAnchorCmd",
+   "ePhase",
+   "xPermitTravel",
+   "xPermitFullSpeed",
+   "xFault",
+   "nFaultCode"
+  ],
+  "file": "DL_Motion/FB_DL_GantryCraneAnchoringSeq.st",
+  "no": 1
+ },
+ {
+  "name": "FC_DL_TrolleyPendulumAngleCalc",
+  "kind": "FC",
+  "sig": "a7181edf3e9c532a",
+  "api": "4e538e635fd58821",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 6,
+  "tokens": [
+   "angle",
+   "pendulum",
+   "trolley"
+  ],
+  "inames": [
+   "rAccelMps2",
+   "rRopeLenM",
+   "rGravity",
+   "rAccelLimit"
+  ],
+  "onames": [
+   "rSwayAngleDeg",
+   "rPeriodS",
+   "xOverAccel",
+   "xValid",
+   "xFault",
+   "nFaultCode"
+  ],
+  "file": "DL_Motion/FC_DL_TrolleyPendulumAngleCalc.st",
+  "no": 2
+ },
+ {
+  "name": "FC_DL_TrolleyAccelProfileCalc",
+  "kind": "FC",
+  "sig": "88c13cea80ebcd15",
+  "api": "855aa747c7675796",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 6,
+  "tokens": [
+   "accel",
+   "profile",
+   "trolley"
+  ],
+  "inames": [
+   "rDistM",
+   "rVmaxMps",
+   "rAccMps2"
+  ],
+  "onames": [
+   "rTAccS",
+   "rTCruiseS",
+   "rVPeakMps",
+   "xTriangular",
+   "xReachable",
+   "xValid"
+  ],
+  "file": "DL_Motion/FC_DL_TrolleyAccelProfileCalc.st",
+  "no": 3
+ },
+ {
+  "name": "FC_DL_HoistSyncSpeedCalc",
+  "kind": "FC",
+  "sig": "cd1f5ae2e5d3d416",
+  "api": "ac604d2edd1377d3",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 6,
+  "tokens": [
+   "hoist",
+   "speed",
+   "sync"
+  ],
+  "inames": [
+   "rVMasterMps",
+   "rVSlaveMps",
+   "rKp",
+   "rTrimMaxMps",
+   "rDevLimitMps"
+  ],
+  "onames": [
+   "rSlaveTrimMps",
+   "rDevMps",
+   "rAbsDevMps",
+   "xInSync",
+   "xTrimSaturated",
+   "xValid"
+  ],
+  "file": "DL_Motion/FC_DL_HoistSyncSpeedCalc.st",
+  "no": 4
+ },
+ {
+  "name": "FC_DL_SpreaderTwistLockChk",
+  "kind": "FC",
+  "sig": "29cb993d9bd0bce9",
+  "api": "a8467da0f1424801",
+  "ins": [
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL"
+  ],
+  "outs": [
+   "INT",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "INT",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 8,
+  "out_n": 6,
+  "tokens": [
+   "lock",
+   "spreader",
+   "twist"
+  ],
+  "inames": [
+   "xLockFL",
+   "xLockFR",
+   "xLockRL",
+   "xLockRR",
+   "xUnlockFL",
+   "xUnlockFR",
+   "xUnlockRL",
+   "xUnlockRR"
+  ],
+  "onames": [
+   "nLockState",
+   "xLockedOk",
+   "xUnlockedOk",
+   "xFault",
+   "nFaultCode",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_SpreaderTwistLockChk.st",
+  "no": 5
+ },
+ {
+  "name": "FC_DL_StsCraneRailClampChk",
+  "kind": "FC",
+  "sig": "6d84dc907e6676f4",
+  "api": "e6fd0e70fc6ee4be",
+  "ins": [
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL"
+  ],
+  "outs": [
+   "BOOL",
+   "BOOL",
+   "INT",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 5,
+  "tokens": [
+   "clamp",
+   "crane",
+   "rail",
+   "sts"
+  ],
+  "inames": [
+   "xClampCmd",
+   "xClampFb",
+   "xRailPresent",
+   "xAnchorFb"
+  ],
+  "onames": [
+   "xClampOk",
+   "xIllegal",
+   "nFaultCode",
+   "xRailOk",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_StsCraneRailClampChk.st",
+  "no": 6
+ },
+ {
+  "name": "FC_DL_CraneWindSpeedLimitChk",
+  "kind": "FC",
+  "sig": "ce5ea0271bf13b03",
+  "api": "1589f296e5220682",
+  "ins": [
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "INT",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 2,
+  "out_n": 6,
+  "tokens": [
+   "crane",
+   "limit",
+   "speed",
+   "wind"
+  ],
+  "inames": [
+   "rWindMs",
+   "rGustMs"
+  ],
+  "onames": [
+   "nLevel",
+   "xPermitWork",
+   "xPermitTravel",
+   "xRequireAnchor",
+   "xPermitFullSpeed",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_CraneWindSpeedLimitChk.st",
+  "no": 7
+ },
+ {
+  "name": "FC_DL_ContainerStackHeightCalc",
+  "kind": "FC",
+  "sig": "4cae9f4df21c5e76",
+  "api": "6b2c61581353e212",
+  "ins": [
+   "INT",
+   "INT",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "INT",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 5,
+  "tokens": [
+   "container",
+   "height",
+   "stack"
+  ],
+  "inames": [
+   "nTier",
+   "nMaxTier",
+   "rTierHm",
+   "rBaseHm",
+   "rMaxStackHm"
+  ],
+  "onames": [
+   "rTopElevM",
+   "nFreeTier",
+   "xOverHeight",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Algo/FC_DL_ContainerStackHeightCalc.st",
+  "no": 8
+ },
+ {
+  "name": "FC_DL_CraneCycleTimeEstimate",
+  "kind": "FC",
+  "sig": "16c1343022f5e0fa",
+  "api": "11a8aeb32867edce",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 8,
+  "out_n": 5,
+  "tokens": [
+   "crane",
+   "cycle",
+   "estimate"
+  ],
+  "inames": [
+   "rHoistDistM",
+   "rTrolleyDistM",
+   "rGantryDistM",
+   "rVHoist",
+   "rVTrolley",
+   "rVGantry",
+   "rAcc",
+   "rFixedS"
+  ],
+  "onames": [
+   "rHoistS",
+   "rTrolleyS",
+   "rGantryS",
+   "rCycleS",
+   "xValid"
+  ],
+  "file": "DL_Algo/FC_DL_CraneCycleTimeEstimate.st",
+  "no": 9
+ },
+ {
+  "name": "FC_DL_CraneLoadMomentCalc",
+  "kind": "FC",
+  "sig": "ad21250b9b8cb49d",
+  "api": "07e93818dcaaccb2",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 6,
+  "out_n": 6,
+  "tokens": [
+   "crane",
+   "load",
+   "moment"
+  ],
+  "inames": [
+   "rLoadT",
+   "rOutreachM",
+   "rCraneWeightT",
+   "rCgDistM",
+   "rWheelBaseM",
+   "rSfMin"
+  ],
+  "onames": [
+   "rOverturnMomentTm",
+   "rResistMomentTm",
+   "rSafetyFactor",
+   "xSafe",
+   "xCgOverLimit",
+   "xValid"
+  ],
+  "file": "DL_Algo/FC_DL_CraneLoadMomentCalc.st",
+  "no": 10
+ },
+ {
+  "name": "FB_DL_TobaccoCuttingLineSeq",
+  "kind": "FB",
+  "sig": "a6cfc13889c64e2c",
+  "api": "948549426575f857",
+  "ins": [
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "E_DL_TOBCUTPHASE",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": true,
+  "in_n": 8,
+  "out_n": 8,
+  "tokens": [
+   "cutting",
+   "line",
+   "tobacco"
+  ],
+  "inames": [
+   "xStart",
+   "xStop",
+   "xFeedReady",
+   "xCutterReady",
+   "xDryerReady",
+   "rMoistOutPct",
+   "rMoistTargetPct",
+   "rTimeoutS"
+  ],
+  "onames": [
+   "xFeedCmd",
+   "xCutterCmd",
+   "xDryerCmd",
+   "xBlendCmd",
+   "ePhase",
+   "xComplete",
+   "xFault",
+   "nFaultCode"
+  ],
+  "file": "DL_Process/FB_DL_TobaccoCuttingLineSeq.st",
+  "no": 11
+ },
+ {
+  "name": "FC_DL_CutTobaccoWidthCalc",
+  "kind": "FC",
+  "sig": "d76f26ca59ffd2f8",
+  "api": "dc7ad0a77242dc1b",
+  "ins": [
+   "REAL",
+   "INT",
+   "INT",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 4,
+  "tokens": [
+   "cut",
+   "tobacco",
+   "width"
+  ],
+  "inames": [
+   "rLineSpeedMps",
+   "nRpm",
+   "nBlades",
+   "rTargetMm",
+   "rTolMm"
+  ],
+  "onames": [
+   "rWidthMm",
+   "rDevMm",
+   "xInTolerance",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_CutTobaccoWidthCalc.st",
+  "no": 12
+ },
+ {
+  "name": "FC_DL_StemExpansionRateCalc",
+  "kind": "FC",
+  "sig": "799b56ecc331eda6",
+  "api": "6cd7862d7a21154e",
+  "ins": [
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 2,
+  "out_n": 3,
+  "tokens": [
+   "expansion",
+   "stem"
+  ],
+  "inames": [
+   "rBulkDensBefore",
+   "rBulkDensAfter"
+  ],
+  "onames": [
+   "rExpansionPct",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Process/FC_DL_StemExpansionRateCalc.st",
+  "no": 13
+ },
+ {
+  "name": "FC_DL_DryerMoistureRemovalCalc",
+  "kind": "FC",
+  "sig": "5c31309c97707544",
+  "api": "923a9fee78cebd2d",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 4,
+  "tokens": [
+   "dryer",
+   "moisture",
+   "removal"
+  ],
+  "inames": [
+   "rFeedKgH",
+   "rMoistInPct",
+   "rMoistOutPct"
+  ],
+  "onames": [
+   "rWaterRemovedKgH",
+   "rDryMatterKgH",
+   "xReverseMoist",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_DryerMoistureRemovalCalc.st",
+  "no": 14
+ },
+ {
+  "name": "FC_DL_CasingRateCalc",
+  "kind": "FC",
+  "sig": "e0a0232512beb1c2",
+  "api": "b3a64d4d2bb96628",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 5,
+  "tokens": [
+   "casing"
+  ],
+  "inames": [
+   "rLeafKgH",
+   "rCasingKgH",
+   "rTargetPct",
+   "rTolPct"
+  ],
+  "onames": [
+   "rRatePct",
+   "rCasingFlowLh",
+   "rDevPct",
+   "xInTolerance",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_CasingRateCalc.st",
+  "no": 15
+ },
+ {
+  "name": "FC_DL_FlavorDosingCalc",
+  "kind": "FC",
+  "sig": "4498b2669dbf4898",
+  "api": "8c6e8d86ec1536bc",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 4,
+  "tokens": [
+   "dosing",
+   "flavor"
+  ],
+  "inames": [
+   "rCutTobaccoKgH",
+   "rTargetPct",
+   "rDensityKgL",
+   "rActualFlowLh"
+  ],
+  "onames": [
+   "rSetFlowLh",
+   "rActualPct",
+   "rDevPct",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_FlavorDosingCalc.st",
+  "no": 16
+ },
+ {
+  "name": "FC_DL_TobaccoComponentRatioCalc",
+  "kind": "FC",
+  "sig": "8cd575e5d7951f9f",
+  "api": "b5e994dbb0f517b4",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL",
+   "INT",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 5,
+  "tokens": [
+   "component",
+   "tobacco"
+  ],
+  "inames": [
+   "rLeafCutPct",
+   "rStemCutPct",
+   "rExpandedPct"
+  ],
+  "onames": [
+   "rSumPct",
+   "xBalanced",
+   "nDominant",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Process/FC_DL_TobaccoComponentRatioCalc.st",
+  "no": 17
+ },
+ {
+  "name": "FC_DL_LeafConditioningMoistureCalc",
+  "kind": "FC",
+  "sig": "e0a0232512beb1c2",
+  "api": "6e6176b98dde225f",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 5,
+  "tokens": [
+   "conditioning",
+   "leaf",
+   "moisture"
+  ],
+  "inames": [
+   "rFeedKgH",
+   "rMoistInPct",
+   "rMoistOutPct",
+   "rSteamKgH"
+  ],
+  "onames": [
+   "rWaterAddKgH",
+   "rTotalWaterKgH",
+   "rDryMatterKgH",
+   "xReverseMoist",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_LeafConditioningMoistureCalc.st",
+  "no": 18
+ },
+ {
+  "name": "FC_DL_TobaccoFillValueCalc",
+  "kind": "FC",
+  "sig": "cd532821874410a7",
+  "api": "d151daadbfa6569f",
+  "ins": [
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 2,
+  "out_n": 4,
+  "tokens": [
+   "fill",
+   "tobacco"
+  ],
+  "inames": [
+   "rSampleMassG",
+   "rCylinderVolMl"
+  ],
+  "onames": [
+   "rFillValueCm3g",
+   "xInRange",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Process/FC_DL_TobaccoFillValueCalc.st",
+  "no": 19
+ },
+ {
+  "name": "FC_DL_CutTobaccoFinesCalc",
+  "kind": "FC",
+  "sig": "c7dbf4940395143d",
+  "api": "2a27d57188e31860",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 5,
+  "tokens": [
+   "cut",
+   "fines",
+   "tobacco"
+  ],
+  "inames": [
+   "rSampleG",
+   "rFinesG",
+   "rLongG"
+  ],
+  "onames": [
+   "rFinesPct",
+   "rLongPct",
+   "rMidPct",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Process/FC_DL_CutTobaccoFinesCalc.st",
+  "no": 20
+ },
+ {
+  "name": "FB_DL_CrahGroupEconomizerSeq",
+  "kind": "FB",
+  "sig": "f2814073f3220524",
+  "api": "d74e6b8a6b711572",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "INT",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "INT",
+   "INT",
+   "BOOL",
+   "E_DL_ECONMODE",
+   "BOOL",
+   "INT"
+  ],
+  "sm": true,
+  "in_n": 7,
+  "out_n": 6,
+  "tokens": [
+   "crah",
+   "economizer",
+   "group"
+  ],
+  "inames": [
+   "xEnable",
+   "rOutdoorEnthalpyKJkg",
+   "rReturnEnthalpyKJkg",
+   "rOutdoorTempC",
+   "nUnitsAvail",
+   "rDeltaHystKJkg",
+   "rTimeoutS"
+  ],
+  "onames": [
+   "nFreeUnits",
+   "nMechUnits",
+   "xDamperOpen",
+   "eMode",
+   "xFault",
+   "nFaultCode"
+  ],
+  "file": "DL_Device/FB_DL_CrahGroupEconomizerSeq.st",
+  "no": 21
+ },
+ {
+  "name": "FC_DL_CrahCoolingCapacityCalc",
+  "kind": "FC",
+  "sig": "958e283464bb405b",
+  "api": "184211cd03b1be16",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 4,
+  "tokens": [
+   "capacity",
+   "cooling",
+   "crah"
+  ],
+  "inames": [
+   "rAirflowM3h",
+   "rTreturnC",
+   "rTsupplyC",
+   "rRho",
+   "rCp"
+  ],
+  "onames": [
+   "rCoolingKw",
+   "rDeltaTK",
+   "rMassFlowKgs",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_CrahCoolingCapacityCalc.st",
+  "no": 22
+ },
+ {
+  "name": "FC_DL_RackAirflowDemandCalc",
+  "kind": "FC",
+  "sig": "7efaca6465de8300",
+  "api": "b271296fd04658c6",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 2,
+  "tokens": [
+   "airflow",
+   "demand",
+   "rack"
+  ],
+  "inames": [
+   "rRackLoadKw",
+   "rDeltaTC",
+   "rRho",
+   "rCp"
+  ],
+  "onames": [
+   "rAirflowM3h",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_RackAirflowDemandCalc.st",
+  "no": 23
+ },
+ {
+  "name": "FC_DL_ChilledWaterDeltaTCalc",
+  "kind": "FC",
+  "sig": "b5de57904710d986",
+  "api": "26c8d53a96d1b8ee",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 3,
+  "tokens": [
+   "chilled",
+   "delta",
+   "water"
+  ],
+  "inames": [
+   "rLoadKw",
+   "rFlowM3h",
+   "rRho",
+   "rCp",
+   "rTargetDeltaTK"
+  ],
+  "onames": [
+   "rDeltaTK",
+   "rFlowForTargetM3h",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_ChilledWaterDeltaTCalc.st",
+  "no": 24
+ },
+ {
+  "name": "FC_DL_CrahSupplyTempResetCalc",
+  "kind": "FC",
+  "sig": "c5fcc56a598dd56b",
+  "api": "947262fd98c4c935",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 6,
+  "out_n": 4,
+  "tokens": [
+   "crah",
+   "reset",
+   "supply",
+   "temp"
+  ],
+  "inames": [
+   "rWorstRackInletC",
+   "rRackTargetC",
+   "rGain",
+   "rMinC",
+   "rMaxC",
+   "rBaseC"
+  ],
+  "onames": [
+   "rSupplySetpointC",
+   "rRawSetpointC",
+   "xClamped",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_CrahSupplyTempResetCalc.st",
+  "no": 25
+ },
+ {
+  "name": "FC_DL_PueInstantCalc",
+  "kind": "FC",
+  "sig": "65b456690de5d3ac",
+  "api": "00e4069edcee71a8",
+  "ins": [
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 2,
+  "out_n": 4,
+  "tokens": [
+   "instant",
+   "pue"
+  ],
+  "inames": [
+   "rItKw",
+   "rTotalKw"
+  ],
+  "onames": [
+   "rPue",
+   "rItSharePct",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Device/FC_DL_PueInstantCalc.st",
+  "no": 26
+ },
+ {
+  "name": "FC_DL_AisleLeakageMixCalc",
+  "kind": "FC",
+  "sig": "8849edf352418640",
+  "api": "6f4a39ef63f1b8b3",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 5,
+  "tokens": [
+   "aisle",
+   "leakage",
+   "mix"
+  ],
+  "inames": [
+   "rColdC",
+   "rHotC",
+   "rLeakRatio"
+  ],
+  "onames": [
+   "rMixedC",
+   "rColdSupplyDeficitK",
+   "rLeakUsed",
+   "xLeakClamped",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_AisleLeakageMixCalc.st",
+  "no": 27
+ },
+ {
+  "name": "FC_DL_UpsLoadRateCalc",
+  "kind": "FC",
+  "sig": "bd953e11e0c5be89",
+  "api": "d0b92521fc4b8fcf",
+  "ins": [
+   "REAL",
+   "REAL",
+   "INT",
+   "INT"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 6,
+  "tokens": [
+   "load",
+   "ups"
+  ],
+  "inames": [
+   "rLoadKw",
+   "rRatedKw",
+   "nModules",
+   "nRedundant"
+  ],
+  "onames": [
+   "rLoadRatePct",
+   "rMaxPermittedPct",
+   "rMaxPermittedKw",
+   "xOverload",
+   "xRedundancyOk",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_UpsLoadRateCalc.st",
+  "no": 28
+ },
+ {
+  "name": "FC_DL_BatteryBackupTimeCalc",
+  "kind": "FC",
+  "sig": "b5de57904710d986",
+  "api": "637a73aa21a23e29",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 3,
+  "tokens": [
+   "backup",
+   "battery"
+  ],
+  "inames": [
+   "rCapacityAh",
+   "rStringV",
+   "rLoadKw",
+   "rDerate",
+   "rEolFactor"
+  ],
+  "onames": [
+   "rBackupMin",
+   "rEnergyWh",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_BatteryBackupTimeCalc.st",
+  "no": 29
+ },
+ {
+  "name": "FC_DL_FreeCoolingHoursCalc",
+  "kind": "FC",
+  "sig": "9012ae86517fefcc",
+  "api": "140292c596a56a9e",
+  "ins": [
+   "ARRAY[]OFREAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "INT",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 4,
+  "tokens": [
+   "cooling",
+   "free",
+   "hours"
+  ],
+  "inames": [
+   "arOutdoorC",
+   "rReturnC",
+   "rHystK"
+  ],
+  "onames": [
+   "rFreeHours",
+   "nFreeBins",
+   "rMinOutdoorC",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_FreeCoolingHoursCalc.st",
+  "no": 30
+ },
+ {
+  "name": "FB_DL_MoldingLineSandSeq",
+  "kind": "FB",
+  "sig": "d9bf49ef71964c17",
+  "api": "491aa84a8805bfe8",
+  "ins": [
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "E_DL_SANDLINEPHASE",
+   "BOOL",
+   "INT",
+   "INT"
+  ],
+  "sm": true,
+  "in_n": 8,
+  "out_n": 11,
+  "tokens": [
+   "line",
+   "molding",
+   "sand"
+  ],
+  "inames": [
+   "xStart",
+   "xStop",
+   "xSandReady",
+   "xMoldReady",
+   "xPourPermit",
+   "rSandTempC",
+   "rSandTempMaxC",
+   "rTimeoutS"
+  ],
+  "onames": [
+   "xReturnCmd",
+   "xMagnetCmd",
+   "xCoolCmd",
+   "xMullerCmd",
+   "xAerateCmd",
+   "xMoldCmd",
+   "xPourCmd",
+   "ePhase",
+   "xFault",
+   "nFaultCode",
+   "nWarnCode"
+  ],
+  "file": "DL_Process/FB_DL_MoldingLineSandSeq.st",
+  "no": 31
+ },
+ {
+  "name": "FC_DL_GreenSandMoistureTargetCalc",
+  "kind": "FC",
+  "sig": "5c31309c97707544",
+  "api": "02343d6a0c32e3f7",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 4,
+  "tokens": [
+   "green",
+   "moisture",
+   "sand",
+   "target"
+  ],
+  "inames": [
+   "rCompactabilityPct",
+   "rA",
+   "rB"
+  ],
+  "onames": [
+   "rTargetMoisturePct",
+   "rCbUsed",
+   "xClamped",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_GreenSandMoistureTargetCalc.st",
+  "no": 32
+ },
+ {
+  "name": "FC_DL_SandToMetalRatioCalc",
+  "kind": "FC",
+  "sig": "799b56ecc331eda6",
+  "api": "d8983664301fc022",
+  "ins": [
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 2,
+  "out_n": 3,
+  "tokens": [
+   "metal",
+   "sand"
+  ],
+  "inames": [
+   "rSandKgH",
+   "rMetalKgH"
+  ],
+  "onames": [
+   "rRatio",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Process/FC_DL_SandToMetalRatioCalc.st",
+  "no": 33
+ },
+ {
+  "name": "FC_DL_MullerBatchWeightCalc",
+  "kind": "FC",
+  "sig": "629b44714a23ea95",
+  "api": "70208fb9c7352a02",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 8,
+  "tokens": [
+   "batch",
+   "muller",
+   "weight"
+  ],
+  "inames": [
+   "rCapacityKg",
+   "rFillFactor",
+   "rNewSandPct",
+   "rBentonitePct",
+   "rWaterPct"
+  ],
+  "onames": [
+   "rBatchKg",
+   "rNewSandKg",
+   "rBentoniteKg",
+   "rWaterKg",
+   "rReturnSandKg",
+   "rSumPct",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Process/FC_DL_MullerBatchWeightCalc.st",
+  "no": 34
+ },
+ {
+  "name": "FC_DL_BentoniteAdditiveCalc",
+  "kind": "FC",
+  "sig": "f8c4876a38c29c55",
+  "api": "099a4327a382b566",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 6,
+  "tokens": [
+   "additive",
+   "bentonite"
+  ],
+  "inames": [
+   "rMbValueMl",
+   "rMbTarget",
+   "rSandRateKgH",
+   "rEffPct"
+  ],
+  "onames": [
+   "rDeficitMb",
+   "rAddPct",
+   "rBentoniteKgH",
+   "xNeedAdd",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Process/FC_DL_BentoniteAdditiveCalc.st",
+  "no": 35
+ },
+ {
+  "name": "FC_DL_GreenSandCompactabilityCalc",
+  "kind": "FC",
+  "sig": "9416a67e670bc1d6",
+  "api": "9a32c61ba3b82a8f",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 4,
+  "tokens": [
+   "compactability",
+   "green",
+   "sand"
+  ],
+  "inames": [
+   "rMoisturePct",
+   "rA",
+   "rB"
+  ],
+  "onames": [
+   "rCompactabilityPct",
+   "xInRange",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Process/FC_DL_GreenSandCompactabilityCalc.st",
+  "no": 36
+ },
+ {
+  "name": "FC_DL_MoldClampForceCalc",
+  "kind": "FC",
+  "sig": "69c09f6d15936fd6",
+  "api": "8cb527f39bcc91b8",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 3,
+  "tokens": [
+   "clamp",
+   "force",
+   "mold"
+  ],
+  "inames": [
+   "rCavityVolL",
+   "rMetalDensityKgL",
+   "rGravity",
+   "rSf"
+  ],
+  "onames": [
+   "rBuoyancyKn",
+   "rClampKn",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_MoldClampForceCalc.st",
+  "no": 37
+ },
+ {
+  "name": "FC_DL_PouringTimeCalc",
+  "kind": "FC",
+  "sig": "bf75a3125cae6726",
+  "api": "d4d832c9ee9192d1",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 4,
+  "tokens": [
+   "pouring"
+  ],
+  "inames": [
+   "rPourWeightKg",
+   "rCoeff",
+   "rMinS",
+   "rMaxS"
+  ],
+  "onames": [
+   "rPourTimeS",
+   "rRawTimeS",
+   "xClamped",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_PouringTimeCalc.st",
+  "no": 38
+ },
+ {
+  "name": "FC_DL_ShakeoutCoolingTimeCalc",
+  "kind": "FC",
+  "sig": "54f9444c1630bd63",
+  "api": "e8e78d0530cd20a9",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 4,
+  "tokens": [
+   "cooling",
+   "shakeout"
+  ],
+  "inames": [
+   "rVolumeCm3",
+   "rSurfaceCm2",
+   "rModulusCoeffB"
+  ],
+  "onames": [
+   "rCoolingMin",
+   "rModulusCm",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Process/FC_DL_ShakeoutCoolingTimeCalc.st",
+  "no": 39
+ },
+ {
+  "name": "FC_DL_CoreSandBakeCurveCalc",
+  "kind": "FC",
+  "sig": "e82c1421a9cdb069",
+  "api": "1b659c98a783b1f1",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 5,
+  "tokens": [
+   "bake",
+   "core",
+   "curve",
+   "sand"
+  ],
+  "inames": [
+   "rTargetC",
+   "rRampKmin",
+   "rStartC",
+   "rHoldMin"
+  ],
+  "onames": [
+   "rRampMin",
+   "rTotalMin",
+   "rResidualMoistPct",
+   "xValid",
+   "nFaultCode"
+  ],
+  "file": "DL_Process/FC_DL_CoreSandBakeCurveCalc.st",
+  "no": 40
+ }
+]

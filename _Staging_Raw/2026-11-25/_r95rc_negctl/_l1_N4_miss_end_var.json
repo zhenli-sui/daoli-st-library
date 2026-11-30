@@ -1,0 +1,36 @@
+{
+ "round": "R95RC_NEG",
+ "ts": "2026-11-26T00:26:18+08:00",
+ "total": 1,
+ "pass": 0,
+ "major": 0,
+ "block": 1,
+ "results": [
+  {
+   "file": "N4_miss_end_var.st",
+   "name": "N4_miss_end_var",
+   "issues": [
+    {
+     "level": "BLOCK",
+     "code": "SYN_STRAY_END",
+     "line": 30,
+     "detail": "END_FUNCTION_BLOCK 无匹配开块"
+    },
+    {
+     "level": "BLOCK",
+     "code": "SYN_UNCLOSED",
+     "line": 6,
+     "detail": "FUNCTION_BLOCK 未闭合"
+    },
+    {
+     "level": "BLOCK",
+     "code": "SYN_UNCLOSED",
+     "line": 7,
+     "detail": "VAR_INPUT 未闭合"
+    }
+   ],
+   "verdict": "BLOCK",
+   "lines": 31
+  }
+ ]
+}

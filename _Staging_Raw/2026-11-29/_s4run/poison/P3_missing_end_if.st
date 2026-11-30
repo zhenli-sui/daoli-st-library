@@ -1,0 +1,10 @@
+FUNCTION_BLOCK FB_DL_P3
+VAR_INPUT
+ xIn : LREAL; // 输入 in
+END_VAR
+VAR_OUTPUT
+ xOut : LREAL; // 输出 out
+END_VAR
+IF xIn > 0.0 THEN
+ xOut := xIn; // 正 pos
+END_FUNCTION_BLOCK

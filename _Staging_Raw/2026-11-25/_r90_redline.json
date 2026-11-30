@@ -1,0 +1,1436 @@
+[
+ {
+  "name": "FC_DL_RoRecoveryCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 54,
+    "block_outputs": [
+     "_fBrineRawM3h",
+     "_fRecRawPct",
+     "fBrineFlowM3h",
+     "fRecoveryPct"
+    ]
+   },
+   {
+    "line": 63,
+    "block_outputs": [
+     "fBrineFlowM3h",
+     "fRecoveryPct"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_RoFluxCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 59,
+    "block_outputs": [
+     "_fFluxRawLMH",
+     "_fTClampedC",
+     "_fTcf",
+     "fFluxLMH",
+     "fFluxTempCorrLMH"
+    ]
+   },
+   {
+    "line": 68,
+    "block_outputs": [
+     "fFluxLMH",
+     "fFluxTempCorrLMH"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_RoOsmoticPressureCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 54,
+    "block_outputs": [
+     "_fOsmPa",
+     "_fTClampC",
+     "_fTKelvin",
+     "_fTdsClamp",
+     "fOsmoticBar"
+    ]
+   },
+   {
+    "line": 62,
+    "block_outputs": [
+     "fOsmoticBar"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_RoNetDrivingPressureCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 56,
+    "block_outputs": [
+     "_fConcClampBar",
+     "_fDropClampBar",
+     "_fFeedClampBar",
+     "_fMeanFeedBar",
+     "_fNdpRawBar",
+     "_fOsmClampBar",
+     "fNdpBar"
+    ]
+   },
+   {
+    "line": 64,
+    "block_outputs": [
+     "fNdpBar"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_RoConcentrationPolarizationCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 58,
+    "block_outputs": [
+     "_fBetaRaw",
+     "_fFluxMps",
+     "_fPeclet",
+     "_fPecletMax",
+     "fCpFactor"
+    ]
+   },
+   {
+    "line": 66,
+    "block_outputs": [
+     "fCpFactor"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_RoScaleSaturationIndexCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 81,
+    "block_outputs": [
+     "_fAlkClampMgL",
+     "_fCaClampMgL",
+     "_fLsiRaw",
+     "_fPhClamp",
+     "_fPhs",
+     "_fTClampC",
+     "_fTdsClampMgL",
+     "_fTermA",
+     "_fTermB",
+     "_fTermC",
+     "_fTermD",
+     "fLsi"
+    ]
+   },
+   {
+    "line": 91,
+    "block_outputs": [
+     "fLsi"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_RoBrineFlowTargetCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 54,
+    "block_outputs": [
+     "_fBrineFloorM3h",
+     "_fBrineRatio",
+     "_fBrineRawM3h",
+     "fBrineTargetM3h"
+    ]
+   },
+   {
+    "line": 62,
+    "block_outputs": [
+     "fBrineTargetM3h"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_RoStagePressureDropCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 55,
+    "block_outputs": [
+     "_fDropRawBar",
+     "_fFlowClampM3h",
+     "fDropBar"
+    ]
+   },
+   {
+    "line": 64,
+    "block_outputs": [
+     "fDropBar"
+    ]
+   },
+   {
+    "line": 73,
+    "block_outputs": [
+     "fDropBar"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FB_DL_RoPermeateQualityWatch",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 1,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {
+   "_eState": [
+    "E_DL_RpqwState.eRpqwIdle",
+    "E_DL_RpqwState.eRpqwNormal",
+    "E_DL_RpqwState.eRpqwDebounce",
+    "E_DL_RpqwState.eRpqwAlarm",
+    "E_DL_RpqwState.eRpqwFault"
+   ]
+  },
+  "r22_mismatch": []
+ },
+ {
+  "name": "FB_DL_RoMembraneFlushSeq",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 1,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {
+   "_bDoneL": [
+    "E_DL_RoFlushState.eRoFlushIdle",
+    "E_DL_RoFlushState.eRoFlushDrain",
+    "E_DL_RoFlushState.eRoFlushDone",
+    "E_DL_RoFlushState.eRoFlushFault"
+   ],
+   "_eState": [
+    "E_DL_RoFlushState.eRoFlushIdle",
+    "E_DL_RoFlushState.eRoFlushLowPress",
+    "E_DL_RoFlushState.eRoFlushSoak",
+    "E_DL_RoFlushState.eRoFlushDrain",
+    "E_DL_RoFlushState.eRoFlushDone",
+    "E_DL_RoFlushState.eRoFlushFault"
+   ],
+   "_uFault": [
+    "E_DL_RoFlushState.eRoFlushLowPress",
+    "E_DL_RoFlushState.eRoFlushSoak",
+    "E_DL_RoFlushState.eRoFlushDrain",
+    "E_DL_RoFlushState.eRoFlushDone",
+    "E_DL_RoFlushState.eRoFlushFault"
+   ],
+   "_bFault": [
+    "E_DL_RoFlushState.eRoFlushLowPress",
+    "E_DL_RoFlushState.eRoFlushSoak",
+    "E_DL_RoFlushState.eRoFlushDrain",
+    "E_DL_RoFlushState.eRoFlushDone",
+    "E_DL_RoFlushState.eRoFlushFault"
+   ]
+  },
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_AirCompSpecificPowerCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 60,
+    "block_outputs": [
+     "_fSpecClamp",
+     "_fSpecRaw",
+     "fSecPerM3",
+     "fSpecificKW"
+    ]
+   },
+   {
+    "line": 70,
+    "block_outputs": [
+     "fSecPerM3",
+     "fSpecificKW"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_AirCompFreeAirDeliveryCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 68,
+    "block_outputs": [
+     "_fFadRawM3min",
+     "_fFreeVolumeM3",
+     "_fNormRawM3min",
+     "_fPressFactor",
+     "_fTempFactor",
+     "fFadM3min",
+     "fFadNormM3min"
+    ]
+   },
+   {
+    "line": 77,
+    "block_outputs": [
+     "fFadM3min",
+     "fFadNormM3min"
+    ]
+   },
+   {
+    "line": 87,
+    "block_outputs": [
+     "_fFadRawM3min",
+     "_fFreeVolumeM3",
+     "_fNormRawM3min",
+     "_fPressFactor",
+     "_fTempFactor",
+     "fFadM3min",
+     "fFadNormM3min"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_AirDewPointCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 72,
+    "block_outputs": [
+     "_fAdpRawC",
+     "_fL",
+     "_fMoistRaw",
+     "_fPAbsBar",
+     "_fPdpClampC",
+     "_fPvAtmHpa",
+     "_fPvHpa",
+     "fAdpC",
+     "fMoistGm3"
+    ]
+   },
+   {
+    "line": 85,
+    "block_outputs": [
+     "fAdpC",
+     "fMoistGm3"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_AirLeakRateCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 66,
+    "block_outputs": [
+     "_fDropBar",
+     "_fFreeVolumeM3",
+     "_fLeakPctRaw",
+     "_fLeakRawM3min",
+     "fLeakM3min",
+     "fLeakPct"
+    ]
+   },
+   {
+    "line": 75,
+    "block_outputs": [
+     "fLeakM3min",
+     "fLeakPct"
+    ]
+   },
+   {
+    "line": 85,
+    "block_outputs": [
+     "fLeakM3min",
+     "fLeakPct"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_AirReceiverSizingCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 55,
+    "block_outputs": [
+     "_fFreeAirNeedM3",
+     "_fIntervalMin",
+     "_fTankRawM3",
+     "fTankMinM3"
+    ]
+   },
+   {
+    "line": 63,
+    "block_outputs": [
+     "fTankMinM3"
+    ]
+   },
+   {
+    "line": 71,
+    "block_outputs": [
+     "fTankMinM3"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_AirPipePressureDropCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 76,
+    "block_outputs": [
+     "_fAreaM2",
+     "_fDClampMm",
+     "_fDM",
+     "_fDropPa",
+     "_fDropRawBar",
+     "_fFlowM3s",
+     "_fRhoClamp",
+     "_fVelRawMps",
+     "fDropBar",
+     "fVelMps"
+    ]
+   },
+   {
+    "line": 86,
+    "block_outputs": [
+     "fDropBar",
+     "fVelMps"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_AirNozzleConsumptionCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 80,
+    "block_outputs": [
+     "_fAreaM2",
+     "_fCountReal",
+     "_fDClampMm",
+     "_fMDotKgS",
+     "_fPAbsPa",
+     "_fPerRawM3min",
+     "_fTotalRaw",
+     "_fUseRatio",
+     "fPerNozzleM3min",
+     "fTotalM3min",
+     "fVelMps"
+    ]
+   },
+   {
+    "line": 90,
+    "block_outputs": [
+     "fPerNozzleM3min",
+     "fTotalM3min",
+     "fVelMps"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_AirCompLoadUnloadHystCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 77,
+    "block_outputs": [
+     "_fHalfHyst",
+     "_fHystClamp",
+     "_fLoadRawBar",
+     "_fTargetClamp",
+     "_fUnloadRawBar",
+     "fBufferM3",
+     "fHystNeedBar",
+     "fLoadBar",
+     "fUnloadBar"
+    ]
+   },
+   {
+    "line": 89,
+    "block_outputs": [
+     "fBufferM3",
+     "fHystNeedBar",
+     "fLoadBar",
+     "fUnloadBar"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_AirDryerPurgeLossCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 70,
+    "block_outputs": [
+     "_fCostRaw",
+     "_fHoursClamp",
+     "_fLossRaw",
+     "_fPurgeRatio",
+     "_fSpecRaw",
+     "fCostYear",
+     "fLossM3min",
+     "fSpecKW"
+    ]
+   },
+   {
+    "line": 80,
+    "block_outputs": [
+     "fCostYear",
+     "fLossM3min",
+     "fSpecKW"
+    ]
+   },
+   {
+    "line": 91,
+    "block_outputs": [
+     "_fCostRaw",
+     "_fHoursClamp",
+     "_fLossRaw",
+     "_fPurgeRatio",
+     "_fSpecRaw",
+     "fCostYear",
+     "fLossM3min",
+     "fSpecKW"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FB_DL_AirCompressorMasterSeq",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [
+   "fCycleS"
+  ],
+  "r23_state_assigns": 1,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {
+   "_eState": [
+    "E_DL_AcmState.eAcmIdle",
+    "E_DL_AcmState.eAcmLead1",
+    "E_DL_AcmState.eAcmLead2",
+    "E_DL_AcmState.eAcmAssist1",
+    "E_DL_AcmState.eAcmAssist2",
+    "E_DL_AcmState.eAcmFault"
+   ],
+   "_uFault": [
+    "E_DL_AcmState.eAcmAssist1",
+    "E_DL_AcmState.eAcmAssist2",
+    "E_DL_AcmState.eAcmFault"
+   ],
+   "_bFault": [
+    "E_DL_AcmState.eAcmAssist1",
+    "E_DL_AcmState.eAcmAssist2",
+    "E_DL_AcmState.eAcmFault"
+   ]
+  },
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_CoaterWetThicknessCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 56,
+    "block_outputs": [
+     "_fDryGm2",
+     "_fSolidRatio",
+     "_fWetGm2",
+     "_fWetRawUm",
+     "fWetUm"
+    ]
+   },
+   {
+    "line": 64,
+    "block_outputs": [
+     "fWetUm"
+    ]
+   },
+   {
+    "line": 72,
+    "block_outputs": [
+     "fWetUm"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_CoaterArealLoadingCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 64,
+    "block_outputs": [
+     "_fArealRaw",
+     "_fDevRawPct",
+     "_fTolClampPct",
+     "fArealMgCm2",
+     "fDevPct"
+    ]
+   },
+   {
+    "line": 74,
+    "block_outputs": [
+     "fArealMgCm2",
+     "fDevPct"
+    ]
+   },
+   {
+    "line": 84,
+    "block_outputs": [
+     "fArealMgCm2",
+     "fDevPct"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_CalenderGapCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 56,
+    "block_outputs": [
+     "_fDensityRatio",
+     "_fGapRawUm",
+     "_fOutThickRawUm",
+     "fGapUm",
+     "fOutThickUm"
+    ]
+   },
+   {
+    "line": 65,
+    "block_outputs": [
+     "fGapUm",
+     "fOutThickUm"
+    ]
+   },
+   {
+    "line": 74,
+    "block_outputs": [
+     "fGapUm",
+     "fOutThickUm"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_CalenderLineLoadCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 51,
+    "block_outputs": [
+     "_fForceN",
+     "_fLineRawNmm",
+     "fLineLoadNmm",
+     "fTotalN"
+    ]
+   },
+   {
+    "line": 60,
+    "block_outputs": [
+     "fLineLoadNmm",
+     "fTotalN"
+    ]
+   },
+   {
+    "line": 69,
+    "block_outputs": [
+     "fLineLoadNmm",
+     "fTotalN"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_ElectrodePorosityCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 51,
+    "block_outputs": [
+     "_fDensityRatio",
+     "_fPorosityRawPct",
+     "fPorosityPct"
+    ]
+   },
+   {
+    "line": 59,
+    "block_outputs": [
+     "fPorosityPct"
+    ]
+   },
+   {
+    "line": 67,
+    "block_outputs": [
+     "fPorosityPct"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_ElectrodeCompactionRatioCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 53,
+    "block_outputs": [
+     "_fRatioRaw",
+     "fRatio"
+    ]
+   },
+   {
+    "line": 62,
+    "block_outputs": [
+     "fRatio"
+    ]
+   },
+   {
+    "line": 71,
+    "block_outputs": [
+     "fRatio"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_CoaterDryZoneHeatCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 68,
+    "block_outputs": [
+     "_fAirRawKW",
+     "_fEffRatio",
+     "_fEvapRawKW",
+     "_fHeatRawKW",
+     "fAirHeatKW",
+     "fHeatKW",
+     "fTotalKW"
+    ]
+   },
+   {
+    "line": 78,
+    "block_outputs": [
+     "fAirHeatKW",
+     "fHeatKW",
+     "fTotalKW"
+    ]
+   },
+   {
+    "line": 88,
+    "block_outputs": [
+     "fAirHeatKW",
+     "fHeatKW",
+     "fTotalKW"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_CoaterSolventBalanceCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 65,
+    "block_outputs": [
+     "_fPctRaw",
+     "_fResidualClamp",
+     "_fResidualRaw",
+     "_fSolventInKgH",
+     "_fSolventRatio",
+     "fResidualKgH",
+     "fResidualPct"
+    ]
+   },
+   {
+    "line": 75,
+    "block_outputs": [
+     "fResidualKgH",
+     "fResidualPct"
+    ]
+   },
+   {
+    "line": 87,
+    "block_outputs": [
+     "fResidualKgH",
+     "fResidualPct"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_CoaterTensionZoneCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 61,
+    "block_outputs": [
+     "_fArcLenMm",
+     "_fDiaClampMm",
+     "_fPressRawNmm",
+     "_fTensionRawN",
+     "fLinePressNmm",
+     "fTensionN"
+    ]
+   },
+   {
+    "line": 70,
+    "block_outputs": [
+     "fLinePressNmm",
+     "fTensionN"
+    ]
+   },
+   {
+    "line": 79,
+    "block_outputs": [
+     "fLinePressNmm",
+     "fTensionN"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FB_DL_CoaterGapTrimSeq",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 1,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {
+   "_uFault": [
+    "E_DL_CgtState.eCgtIdle",
+    "E_DL_CgtState.eCgtCalcDev",
+    "E_DL_CgtState.eCgtSettle",
+    "E_DL_CgtState.eCgtRollChange",
+    "E_DL_CgtState.eCgtFault"
+   ],
+   "_bFault": [
+    "E_DL_CgtState.eCgtIdle",
+    "E_DL_CgtState.eCgtCalcDev",
+    "E_DL_CgtState.eCgtSettle",
+    "E_DL_CgtState.eCgtRollChange",
+    "E_DL_CgtState.eCgtFault"
+   ],
+   "_eState": [
+    "E_DL_CgtState.eCgtIdle",
+    "E_DL_CgtState.eCgtMeasure",
+    "E_DL_CgtState.eCgtCalcDev",
+    "E_DL_CgtState.eCgtJog",
+    "E_DL_CgtState.eCgtSettle",
+    "E_DL_CgtState.eCgtRollChange",
+    "E_DL_CgtState.eCgtFault"
+   ]
+  },
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_FloatBathTempProfileCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 76,
+    "block_outputs": [
+     "_fPosM",
+     "_fT1Clamp",
+     "_fU",
+     "fGradCpm",
+     "fLocalC"
+    ]
+   },
+   {
+    "line": 86,
+    "block_outputs": [
+     "fGradCpm",
+     "fLocalC"
+    ]
+   },
+   {
+    "line": 96,
+    "block_outputs": [
+     "fGradCpm",
+     "fLocalC"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_GlassRibbonWidthCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 62,
+    "block_outputs": [
+     "_fDevRawPct",
+     "_fSpeedRatio",
+     "_fWidthRawMm",
+     "fDevPct",
+     "fWidthMm"
+    ]
+   },
+   {
+    "line": 71,
+    "block_outputs": [
+     "fDevPct",
+     "fWidthMm"
+    ]
+   },
+   {
+    "line": 80,
+    "block_outputs": [
+     "fDevPct",
+     "fWidthMm"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_GlassThicknessCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 57,
+    "block_outputs": [
+     "_fAreaRawM2",
+     "_fPullM3s",
+     "_fThickRawM",
+     "_fWidthM",
+     "fAreaM2",
+     "fThickMm"
+    ]
+   },
+   {
+    "line": 66,
+    "block_outputs": [
+     "fAreaM2",
+     "fThickMm"
+    ]
+   },
+   {
+    "line": 75,
+    "block_outputs": [
+     "fAreaM2",
+     "fThickMm"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_LehrAnnealingScheduleCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 64,
+    "block_outputs": [
+     "_fDeltaTC",
+     "_fRateClamp",
+     "_fRateRaw",
+     "_fResidenceRaw",
+     "fCoolRateCmin",
+     "fResidenceMin"
+    ]
+   },
+   {
+    "line": 74,
+    "block_outputs": [
+     "fCoolRateCmin",
+     "fResidenceMin"
+    ]
+   },
+   {
+    "line": 84,
+    "block_outputs": [
+     "fCoolRateCmin",
+     "fResidenceMin"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_GlassResidualStressCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 72,
+    "block_outputs": [
+     "_fCteClamp",
+     "_fDeltaTRaw",
+     "_fRateClamp",
+     "_fStressRaw",
+     "_fThickClamp",
+     "_fYoungClamp",
+     "fDeltaTk",
+     "fStressMpa"
+    ]
+   },
+   {
+    "line": 82,
+    "block_outputs": [
+     "fDeltaTk",
+     "fStressMpa"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_TinBathAtmosphereCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 67,
+    "block_outputs": [
+     "_fH2NeedM3h",
+     "_fO2AllowM3h",
+     "_fO2IngressM3h",
+     "_fO2NeedM3h",
+     "_fPctRaw",
+     "fFlowM3h",
+     "fH2Pct"
+    ]
+   },
+   {
+    "line": 76,
+    "block_outputs": [
+     "fFlowM3h",
+     "fH2Pct"
+    ]
+   },
+   {
+    "line": 85,
+    "block_outputs": [
+     "fFlowM3h",
+     "fH2Pct"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_FloatBathDrossCalc",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 71,
+    "block_outputs": [
+     "_fDrossClamp",
+     "_fDrossRaw",
+     "_fO2Ratio",
+     "_fPeriodRaw",
+     "_fTempFactor",
+     "fCleanPeriodH",
+     "fDrossKgH"
+    ]
+   },
+   {
+    "line": 80,
+    "block_outputs": [
+     "fCleanPeriodH",
+     "fDrossKgH"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FC_DL_GlassCutOptimizeCalc",
+  "r18_down": 0,
+  "r18_comment_only": true,
+  "r21_cycle_in": [],
+  "r23_state_assigns": 0,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [
+   {
+    "line": 75,
+    "block_outputs": [
+     "_fQtyMaxReal",
+     "_fRibbonClamp",
+     "fScrapM",
+     "fUtilPct"
+    ]
+   },
+   {
+    "line": 86,
+    "block_outputs": [
+     "fScrapM",
+     "fUtilPct"
+    ]
+   },
+   {
+    "line": 98,
+    "block_outputs": [
+     "_fBestUsedM",
+     "_fQtyMaxReal",
+     "_fRibbonClamp",
+     "_fUsedM",
+     "fScrapM",
+     "fUtilPct"
+    ]
+   }
+  ],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {},
+  "r22_mismatch": []
+ },
+ {
+  "name": "FB_DL_LehrZoneTempSeq",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [
+   "fCycleS"
+  ],
+  "r23_state_assigns": 1,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {
+   "_eState": [
+    "E_DL_LztState.eLztIdle",
+    "E_DL_LztState.eLztRamp",
+    "E_DL_LztState.eLztHold",
+    "E_DL_LztState.eLztDone",
+    "E_DL_LztState.eLztFault"
+   ]
+  },
+  "r22_mismatch": []
+ },
+ {
+  "name": "FB_DL_FloatBathTopRollSeq",
+  "r18_down": 0,
+  "r18_comment_only": false,
+  "r21_cycle_in": [
+   "fCycleS"
+  ],
+  "r23_state_assigns": 1,
+  "r19_has_guard": true,
+  "r19_invalid_branches": [],
+  "r19_only_flag": [],
+  "r20_dupe_outputs": {},
+  "r20_dupe_any": {
+   "_eState": [
+    "E_DL_FbtState.eFbtIdle",
+    "E_DL_FbtState.eFbtPosition",
+    "E_DL_FbtState.eFbtClamp",
+    "E_DL_FbtState.eFbtSyncAngle",
+    "E_DL_FbtState.eFbtTrackWidth",
+    "E_DL_FbtState.eFbtRetract",
+    "E_DL_FbtState.eFbtDone",
+    "E_DL_FbtState.eFbtFault"
+   ],
+   "_uFault": [
+    "E_DL_FbtState.eFbtPosition",
+    "E_DL_FbtState.eFbtClamp",
+    "E_DL_FbtState.eFbtSyncAngle",
+    "E_DL_FbtState.eFbtTrackWidth",
+    "E_DL_FbtState.eFbtRetract",
+    "E_DL_FbtState.eFbtFault"
+   ],
+   "_bFault": [
+    "E_DL_FbtState.eFbtPosition",
+    "E_DL_FbtState.eFbtClamp",
+    "E_DL_FbtState.eFbtSyncAngle",
+    "E_DL_FbtState.eFbtTrackWidth",
+    "E_DL_FbtState.eFbtRetract",
+    "E_DL_FbtState.eFbtFault"
+   ]
+  },
+  "r22_mismatch": []
+ }
+]

@@ -16,7 +16,10 @@ import argparse, base64, hashlib, io, json, os, re, sys, time, urllib.request, u
 
 LIB = r"C:\Library"
 STG = os.path.join(LIB, "_Staging_Raw", datetime.date.today().isoformat())
-QUEUE = os.path.join(STG, "candidate_queue.jsonl")
+# 2026-11-29 修：v1 原先把队列写进 _Staging_Raw/<当天>/candidate_queue.jsonl，
+# 而 S2 读的是 _Staging_Raw/candidate_queue.jsonl —— 每天写的文件不同，主队列永不增长
+# （实测主队列停在 2026-11-25，停更 4 天）。改为单点权威路径 + 追加。
+QUEUE = os.path.join(LIB, "_Staging_Raw", "candidate_queue.jsonl")
 FP = os.path.join(LIB, "_Staging_Raw", "_dedup_fingerprints.json")
 MANIFEST = os.path.join(LIB, "_Staging_Raw", "_harvest_manifest.json")
 UA = {"User-Agent": "daoli-oss-hunter/1.0 (research; contact: local)"}

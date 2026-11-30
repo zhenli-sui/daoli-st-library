@@ -1,0 +1,54 @@
+{
+ "round": "MANUAL",
+ "ts": "2026-11-26T23:38:52+08:00",
+ "total": 1,
+ "pass": 0,
+ "major": 0,
+ "block": 1,
+ "results": [
+  {
+   "file": "N1_missing_END_METHOD.st",
+   "name": "N1_missing_END_METHOD",
+   "issues": [
+    {
+     "level": "BLOCK",
+     "code": "SYN_CROSS_END",
+     "line": 270,
+     "detail": "END_FUNCTION_BLOCK 与最近开块 METHOD(L83) 交叉"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 50,
+     "detail": "类型未识别：R_TRIG"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 51,
+     "detail": "类型未识别：R_TRIG"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 52,
+     "detail": "类型未识别：TON"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 53,
+     "detail": "类型未识别：E_DL_IterRunnerPhase"
+    },
+    {
+     "level": "MINOR",
+     "code": "VER_HEADER",
+     "line": 0,
+     "detail": "文件头缺 VERSION: x.y.z"
+    }
+   ],
+   "verdict": "BLOCK",
+   "lines": 271
+  }
+ ]
+}

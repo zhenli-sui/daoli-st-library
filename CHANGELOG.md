@@ -1,3 +1,16 @@
+## v2.89.0 — R97/R98 收尾补齐（2026-11-30）
+
+### Fixed（产线级事故：僵尸锁 + 积压件）
+- R97 于 11-29 04:42 因 S4 返修复裁子代理返回空致会话中断，.round.lock 残留 42h，11-29/11-30 连续停摆零产出。本轮删僵尸锁、写 R98 锁，收尾补齐。
+- 31 件 S4(L1/L2 44/44 PASS)+S5 审校 PASS 组件入库（registry 2,119→2,161，SFT 2,158→2,200）。
+- 11 件 BLOCK/MAJOR 经 S6 定点修复（4 件实改 + 7 件盘上已修复核成立）+ L2 串行 --no-cache 复裁 11/11 PASS 已入库；三方对账归零（registry 2161 ≡ 磁盘 2161）。
+- 2 件语义重复件（FC_DL_HoistSpeedDiagramCalc / FC_DL_ElevatorDoorProfileCalc 与库内 FC_DL_CalcMoveTime 等价）按 S5 拒收隔离至 _quarantine/R97/。
+- S2 人格文件升级：工具路径 oss_harvest.py→st_harvest_multi.py、队列路径→单点权威、触发阈值 30→150、配额口径→四平台 token 5000/h。
+
+### Added
+- 阶段零 PREFLIGHT_2026-11-30（每日开工自检落盘）。
+- 管理评估：语料库压力体检（结论不暂停）+ 开源挖掘专家能力审计。
+
 ## v2.88.0 — R96（2026-11-29 当日第 1 轮）+ 产线停摆复盘
 
 ### Fixed（产线级事故：任务被暂停致 3 天零产出）

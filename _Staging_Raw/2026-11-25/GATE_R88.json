@@ -1,0 +1,144 @@
+{
+ "round": "R88",
+ "date": "2026-11-25",
+ "jobs": 1,
+ "l1": {
+  "note": "本轮裁决仅 L2；L1 由主控预筛，存在同文件 TYPE 误报，见 GATE_R88.md §4.1"
+ },
+ "l2": {
+  "mode": "rusty-check",
+  "tool": "_tools/rusty/plc.exe",
+  "total": 40,
+  "pass": 40,
+  "fail": 0,
+  "exempt": 0,
+  "total_secs": 11.16,
+  "avg_secs": 0.279,
+  "iface_good": 22,
+  "iface_excluded": [],
+  "failing": [],
+  "errors": []
+ },
+ "l3": {
+  "mode": "not-run",
+  "note": "本轮无新件向量要求"
+ },
+ "negative_controls": [
+  {
+   "file": "c1_e006_interface_syntax.st",
+   "verdict": "FAIL",
+   "rc": 1,
+   "errors": [
+    [
+     3,
+     "E006",
+     "Missing expected Token KeywordEndInterface"
+    ],
+    [
+     3,
+     "E007",
+     "Unexpected token: expected StartKeyword but found PROPERTY"
+    ],
+    [
+     3,
+     "E007",
+     "Unexpected token: expected StartKeyword but found Value"
+    ],
+    [
+     3,
+     "E007",
+     "Unexpected token: expected StartKeyword but found :"
+    ],
+    [
+     3,
+     "E007",
+     "Unexpected token: expected StartKeyword but found REAL"
+    ],
+    [
+     4,
+     "E007",
+     "Unexpected token: expected StartKeyword but found END_PROPERTY"
+    ],
+    [
+     5,
+     "E007",
+     "Unexpected token: expected StartKeyword but found END_INTERFACE"
+    ]
+   ],
+   "first": "E006 Missing expected Token KeywordEndInterface"
+  },
+  {
+   "file": "c2_e007_method_position.st",
+   "verdict": "FAIL",
+   "rc": 1,
+   "errors": [
+    [
+     7,
+     "E007",
+     "Unexpected token: expected expression but found METHOD"
+    ],
+    [
+     7,
+     "E007",
+     "Unexpected token: expected KeywordSemicolon but found 'METHOD M"
+    ],
+    [
+     11,
+     "E006",
+     "Missing expected Token [KeywordSemicolon, KeywordColon]"
+    ],
+    [
+     11,
+     "E007",
+     "Unexpected token: expected KeywordSemicolon but found 'END_FUNCTION_BLOCK'"
+    ]
+   ],
+   "first": "E007 Unexpected token: expected expression but found METHOD"
+  },
+  {
+   "file": "c3_e048_stub_missing.st",
+   "verdict": "FAIL",
+   "rc": 1,
+   "errors": [
+    [
+     6,
+     "E048",
+     "Could not resolve reference to DL_NoStubDeclaredFunc"
+    ]
+   ],
+   "first": "E048 Could not resolve reference to DL_NoStubDeclaredFunc"
+  },
+  {
+   "file": "mut_a_semicolon.st",
+   "verdict": "FAIL",
+   "rc": 1,
+   "errors": [
+    [
+     134,
+     "E007",
+     "Unexpected token: expected KeywordSemicolon but found 'xCmdMove := FALSE'"
+    ]
+   ],
+   "first": "E007 Unexpected token: expected KeywordSemicolon but found 'xCmdMove := FALSE'"
+  },
+  {
+   "file": "mut_b_undeclared.st",
+   "verdict": "FAIL",
+   "rc": 1,
+   "errors": [
+    [
+     127,
+     "E048",
+     "Could not resolve reference to bUndeclaredProbe"
+    ]
+   ],
+   "first": "E048 Could not resolve reference to bUndeclaredProbe"
+  }
+ ],
+ "verdict": "PASS",
+ "blocking": [],
+ "open_items": [
+  "错误码字典勘误(E006=缺token/E052=未知类型/E048=未声明引用)",
+  "dl_gate.py 未索引同文件 TYPE 块 → 4 件假 WARN"
+ ]
+}

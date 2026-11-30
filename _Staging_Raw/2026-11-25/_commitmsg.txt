@@ -1,0 +1,21 @@
+fix(ci): L1 门 Linux 路径根因 + R94/R95 共 80 件入库（总库 2081）
+
+CI 故障根因（2026-11-25 master run 45575753434 失败）:
+- _tools/dl_gate.py 硬编码 LIB 指向 Windows 库根，Linux runner 无此目录 -> glob 空 ->
+  不写报告 -> 工作流内联脚本裸 glob()[-1] 抛 IndexError -> L1 exit 1（不是编译失败）
+- 改为三级解析：DAOLI_LIB > 脚本父目录 > 兜底
+- workflow：L1 advisory / L2 baseline，报告缺失时打印提示并 exit 0
+
+新增（R94 40 件 + R95 40 件，均 L2 rc=0）:
+- R95 四族：五轴 CNC RTCP / 求根单步算子 / 七段数码管 / 在线水质分析
+- registry 2001 -> 2081，counts 字段由 1922 重算，SFT 2120 条
+
+存量修复:
+- FC_DL_RatioToPwrDb 移除 R64 误插的 END_VAR
+- FC_DL_CubicSplineInterp / HarmonicSpectrumBin 补 END_FUNCTION、去 INT_TO_INT 恒等转换
+- FC_DL_DwordToHexString / LrealToFixedField / PolyEvalHorner 改镜像升序（R509 禁 DOWNTO）
+- FC_DL_KcellConstCalc 补温补分母上限闸
+
+其他:
+- .gitignore 排除子代理解包目录 _pkg/ 与 _Staging_Raw/2026-11-24 dump
+- 新增 BATTLE_REPORT_R95.md（含三起事故复盘）

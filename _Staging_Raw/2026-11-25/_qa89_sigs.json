@@ -1,0 +1,1616 @@
+[
+ {
+  "name": "FC_DL_CrusherThroughputCalc",
+  "kind": "FC",
+  "sig": "b5de57904710d986",
+  "api": "2cd563355e0299df",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 3,
+  "tokens": [
+   "crusher",
+   "throughput"
+  ],
+  "inames": [
+   "fFeedTph",
+   "fGapMm",
+   "fFeedSizeMm",
+   "fHardnessIdx",
+   "fBulkDensity"
+  ],
+  "onames": [
+   "fThroughputTph",
+   "fCirculatingLoadPct",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_CrusherThroughputCalc.st"
+ },
+ {
+  "name": "FC_DL_ScreenEfficiencyCalc",
+  "kind": "FC",
+  "sig": "e10a4661ad8ac3f9",
+  "api": "891f0f24002fa997",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 2,
+  "tokens": [
+   "efficiency",
+   "screen"
+  ],
+  "inames": [
+   "fFeedFinesPct",
+   "fOverFinesPct",
+   "fUnderFinesPct"
+  ],
+  "onames": [
+   "fEfficiencyPct",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_ScreenEfficiencyCalc.st"
+ },
+ {
+  "name": "FC_DL_ThickenerSettlingAreaCalc",
+  "kind": "FC",
+  "sig": "e0a0232512beb1c2",
+  "api": "f979a4f88e0d8bfb",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 5,
+  "tokens": [
+   "area",
+   "settling",
+   "thickener"
+  ],
+  "inames": [
+   "fFeedM3h",
+   "fFeedSolidsPct",
+   "fUnderSolidsPct",
+   "fSettlingVel"
+  ],
+  "onames": [
+   "fAreaM2",
+   "fRiseVel",
+   "fOverflowM3h",
+   "xSizingOk",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_ThickenerSettlingAreaCalc.st"
+ },
+ {
+  "name": "FB_DL_CrusherGapAdjustSeq",
+  "kind": "FB",
+  "sig": "d348bb35bff460c1",
+  "api": "30fc593e97882b16",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "TIME"
+  ],
+  "outs": [
+   "E_DL_CGAPHASE",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": true,
+  "in_n": 5,
+  "out_n": 5,
+  "tokens": [
+   "adjust",
+   "crusher",
+   "gap"
+  ],
+  "inames": [
+   "xStart",
+   "fGapTargetMm",
+   "fGapActMm",
+   "xLocked",
+   "tTimeoutS"
+  ],
+  "onames": [
+   "eState",
+   "xDone",
+   "xBusy",
+   "xFault",
+   "nErrCode"
+  ],
+  "file": "DL_Process/FB_DL_CrusherGapAdjustSeq.st"
+ },
+ {
+  "name": "FB_DL_ScreenPanelWearMonitor",
+  "kind": "FB",
+  "sig": "b5ac364b75a5dc6e",
+  "api": "d480f674c36ca18c",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "TIME"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 7,
+  "out_n": 4,
+  "tokens": [
+   "panel",
+   "screen",
+   "wear"
+  ],
+  "inames": [
+   "xRun",
+   "fFeedTph",
+   "fWearCoef",
+   "fPanelThkInitMm",
+   "fPanelThkMinMm",
+   "xReset",
+   "tCycleS"
+  ],
+  "onames": [
+   "fWornMm",
+   "fRemainLifePct",
+   "xReplaceAlarm",
+   "xValid"
+  ],
+  "file": "DL_Process/FB_DL_ScreenPanelWearMonitor.st"
+ },
+ {
+  "name": "FC_DL_BallMillPowerDrawCalc",
+  "kind": "FC",
+  "sig": "b5de57904710d986",
+  "api": "160a0136c5cef356",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 3,
+  "tokens": [
+   "ball",
+   "draw",
+   "mill",
+   "power"
+  ],
+  "inames": [
+   "fMillDiaM",
+   "fMillLenM",
+   "fSpeedPct",
+   "fMediaLoadPct",
+   "fFeedTph"
+  ],
+  "onames": [
+   "fPowerKW",
+   "fSpecificKWhT",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_BallMillPowerDrawCalc.st"
+ },
+ {
+  "name": "FB_DL_ThickenerFlocDoseCtrl",
+  "kind": "FB",
+  "sig": "871e6ebf9c81e8d1",
+  "api": "34297560b6907f11",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 6,
+  "out_n": 3,
+  "tokens": [
+   "dose",
+   "floc",
+   "thickener"
+  ],
+  "inames": [
+   "xEnable",
+   "fFeedM3h",
+   "fDoseGpt",
+   "fUnderDensityPct",
+   "fUnderDensitySpPct",
+   "fDoseMaxLph"
+  ],
+  "onames": [
+   "fDoseLph",
+   "xSaturated",
+   "xValid"
+  ],
+  "file": "DL_Process/FB_DL_ThickenerFlocDoseCtrl.st"
+ },
+ {
+  "name": "FC_DL_UnderflowDensityCalc",
+  "kind": "FC",
+  "sig": "69c09f6d15936fd6",
+  "api": "f45c32631cfe0850",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 3,
+  "tokens": [
+   "density",
+   "underflow"
+  ],
+  "inames": [
+   "fPressKPa",
+   "fHeightM",
+   "fSlurryDensityKgM3",
+   "fSolidDensityKgM3"
+  ],
+  "onames": [
+   "fMassConcPct",
+   "fVolConcPct",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_UnderflowDensityCalc.st"
+ },
+ {
+  "name": "FB_DL_CrusherLubeInterlockSeq",
+  "kind": "FB",
+  "sig": "d9bbabe77f810496",
+  "api": "dd3b788fb440d545",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "TIME"
+  ],
+  "outs": [
+   "E_DL_LISPHASE",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": true,
+  "in_n": 8,
+  "out_n": 4,
+  "tokens": [
+   "crusher",
+   "interlock",
+   "lube"
+  ],
+  "inames": [
+   "xStartCmd",
+   "fOilPressBar",
+   "fOilPressMinBar",
+   "fFlowLpm",
+   "fFlowMinLpm",
+   "fRetTempC",
+   "fRetTempMaxC",
+   "tConfirmS"
+  ],
+  "onames": [
+   "eState",
+   "xMotorPermit",
+   "xFault",
+   "nErrCode"
+  ],
+  "file": "DL_Process/FB_DL_CrusherLubeInterlockSeq.st"
+ },
+ {
+  "name": "FC_DL_ForgeBilletHeatTimeCalc",
+  "kind": "FC",
+  "sig": "b5de57904710d986",
+  "api": "5faf920ac66774f0",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 3,
+  "tokens": [
+   "billet",
+   "forge",
+   "heat"
+  ],
+  "inames": [
+   "fThkMm",
+   "fHeatCoefMinPerCm",
+   "fFurnaceTempC",
+   "fTargetTempC",
+   "fStartTempC"
+  ],
+  "onames": [
+   "fHeatTimeMin",
+   "fSoakTimeMin",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_ForgeBilletHeatTimeCalc.st"
+ },
+ {
+  "name": "FC_DL_AnnealSoakTimeCalc",
+  "kind": "FC",
+  "sig": "e10a4661ad8ac3f9",
+  "api": "6addfcf20e0252b2",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 2,
+  "tokens": [
+   "anneal",
+   "soak"
+  ],
+  "inames": [
+   "fThkMm",
+   "fBatchFactor",
+   "fBaseMinPerMm"
+  ],
+  "onames": [
+   "fSoakMin",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_AnnealSoakTimeCalc.st"
+ },
+ {
+  "name": "FB_DL_FurnaceZoneHeatSeq",
+  "kind": "FB",
+  "sig": "83b7f7b9be40df27",
+  "api": "637c6e40d641c4c6",
+  "ins": [
+   "BOOL",
+   "ARRAY[]OFREAL",
+   "ARRAY[]OFREAL",
+   "REAL",
+   "TIME"
+  ],
+  "outs": [
+   "E_DL_FZSSTATE",
+   "INT",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": true,
+  "in_n": 5,
+  "out_n": 4,
+  "tokens": [
+   "furnace",
+   "heat",
+   "zone"
+  ],
+  "inames": [
+   "xStart",
+   "anZoneTempC",
+   "fZoneSpC",
+   "fDevTolC",
+   "tSettleS"
+  ],
+  "onames": [
+   "eState",
+   "nZoneReady",
+   "xAllReady",
+   "xFault"
+  ],
+  "file": "DL_Process/FB_DL_FurnaceZoneHeatSeq.st"
+ },
+ {
+  "name": "FC_DL_ForgeLoadTonCalc",
+  "kind": "FC",
+  "sig": "4fc95513543119b5",
+  "api": "bb443993780336f4",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 4,
+  "tokens": [
+   "forge",
+   "load",
+   "ton"
+  ],
+  "inames": [
+   "fProjAreaMm2",
+   "fFlowStressMpa",
+   "fShapeFactor"
+  ],
+  "onames": [
+   "fLoadKN",
+   "fLoadTon",
+   "fPressUtilPct",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_ForgeLoadTonCalc.st"
+ },
+ {
+  "name": "FB_DL_AnnealCoolRateCtrl",
+  "kind": "FB",
+  "sig": "d2274e5973cceb83",
+  "api": "61a0fa2b2413b80d",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 3,
+  "tokens": [
+   "anneal",
+   "cool"
+  ],
+  "inames": [
+   "xEnable",
+   "fTempActC",
+   "fTempSpC",
+   "fCoolRateMaxCpm",
+   "fCycleS"
+  ],
+  "onames": [
+   "fRateActCpm",
+   "xRateAlarm",
+   "xValid"
+  ],
+  "file": "DL_Process/FB_DL_AnnealCoolRateCtrl.st"
+ },
+ {
+  "name": "FC_DL_BilletTempUniformCalc",
+  "kind": "FC",
+  "sig": "bf75a3125cae6726",
+  "api": "b6ad0b9fa03fd3f4",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 4,
+  "tokens": [
+   "billet",
+   "temp",
+   "uniform"
+  ],
+  "inames": [
+   "fSurfaceC",
+   "fCenterC",
+   "fTolC",
+   "fThkMm"
+  ],
+  "onames": [
+   "fDeltaC",
+   "fGradCperMm",
+   "xUniformOk",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_BilletTempUniformCalc.st"
+ },
+ {
+  "name": "FB_DL_ForgeDieLubeSeq",
+  "kind": "FB",
+  "sig": "486db28a1da07cfc",
+  "api": "f9bff6ee1f20115b",
+  "ins": [
+   "BOOL",
+   "TIME",
+   "TIME",
+   "TIME",
+   "BOOL"
+  ],
+  "outs": [
+   "E_DL_DLSPHASE",
+   "BOOL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": true,
+  "in_n": 5,
+  "out_n": 4,
+  "tokens": [
+   "die",
+   "forge",
+   "lube"
+  ],
+  "inames": [
+   "xStart",
+   "tBlowS",
+   "tSprayS",
+   "tDryS",
+   "xAirOk"
+  ],
+  "onames": [
+   "eState",
+   "xSprayValve",
+   "xAllowForge",
+   "xFault"
+  ],
+  "file": "DL_Process/FB_DL_ForgeDieLubeSeq.st"
+ },
+ {
+  "name": "FC_DL_QuenchDelayCalc",
+  "kind": "FC",
+  "sig": "bf75a3125cae6726",
+  "api": "35446de7634d99d1",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 4,
+  "tokens": [
+   "delay",
+   "quench"
+  ],
+  "inames": [
+   "fTransferDistM",
+   "fTransferSpeedMps",
+   "fTempDropMaxC",
+   "fCoolRateCps"
+  ],
+  "onames": [
+   "fDelayS",
+   "fTempDropEstC",
+   "xWithinLimit",
+   "xValid"
+  ],
+  "file": "DL_Process/FC_DL_QuenchDelayCalc.st"
+ },
+ {
+  "name": "FB_DL_FurnaceDoorInterlockSeq",
+  "kind": "FB",
+  "sig": "55f1881ddc65985f",
+  "api": "b36b5e94c76f4475",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "REAL"
+  ],
+  "outs": [
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": true,
+  "in_n": 5,
+  "out_n": 4,
+  "tokens": [
+   "door",
+   "furnace",
+   "interlock"
+  ],
+  "inames": [
+   "xOpenCmd",
+   "fTempC",
+   "fTempSafeC",
+   "xAtmosOn",
+   "fPressKPa"
+  ],
+  "onames": [
+   "xDoorPermit",
+   "xAtmosCutCmd",
+   "xFault",
+   "nErrCode"
+  ],
+  "file": "DL_Process/FB_DL_FurnaceDoorInterlockSeq.st"
+ },
+ {
+  "name": "FC_DL_StripTensionRefCalc",
+  "kind": "FC",
+  "sig": "4753cad96bf8e360",
+  "api": "1c5a8964d84a7e89",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 3,
+  "tokens": [
+   "ref",
+   "strip",
+   "tension"
+  ],
+  "inames": [
+   "fWidthMm",
+   "fThkMm",
+   "fUnitTensionMpa",
+   "fTensionMaxKN"
+  ],
+  "onames": [
+   "fTensionKN",
+   "xClamped",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_StripTensionRefCalc.st"
+ },
+ {
+  "name": "FC_DL_SlitterKnifeClearanceCalc",
+  "kind": "FC",
+  "sig": "795f5512592e5fa8",
+  "api": "b4f74e9589c908e2",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 3,
+  "out_n": 3,
+  "tokens": [
+   "clearance",
+   "knife",
+   "slitter"
+  ],
+  "inames": [
+   "fThkMm",
+   "fTensileMpa",
+   "fClearPctBase"
+  ],
+  "onames": [
+   "fClearanceMm",
+   "fOverlapMm",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_SlitterKnifeClearanceCalc.st"
+ },
+ {
+  "name": "FB_DL_CoilCarIndexSeq",
+  "kind": "FB",
+  "sig": "58db3e19bfe15853",
+  "api": "9ccf31acd71097ee",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "TIME"
+  ],
+  "outs": [
+   "E_DL_CCSPHASE",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": true,
+  "in_n": 6,
+  "out_n": 4,
+  "tokens": [
+   "car",
+   "coil"
+  ],
+  "inames": [
+   "xStart",
+   "fPosActMm",
+   "fPosSlowMm",
+   "fPosTargetMm",
+   "fTolMm",
+   "tTimeoutS"
+  ],
+  "onames": [
+   "eState",
+   "xDone",
+   "xFault",
+   "nErrCode"
+  ],
+  "file": "DL_Device/FB_DL_CoilCarIndexSeq.st"
+ },
+ {
+  "name": "FB_DL_CoilTaperTensionSeq",
+  "kind": "FB",
+  "sig": "5b4549818665b409",
+  "api": "cad21bbf5a6198ad",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "E_DL_CTIPHASE",
+   "BOOL"
+  ],
+  "sm": true,
+  "in_n": 6,
+  "out_n": 3,
+  "tokens": [
+   "coil",
+   "taper",
+   "tension"
+  ],
+  "inames": [
+   "xEnable",
+   "fDiaActMm",
+   "fDiaMaxMm",
+   "fTensionInitKN",
+   "fTaperPct",
+   "fCycleS"
+  ],
+  "onames": [
+   "fTensionRefKN",
+   "eState",
+   "xValid"
+  ],
+  "file": "DL_Device/FB_DL_CoilTaperTensionSeq.st"
+ },
+ {
+  "name": "FC_DL_StripLengthAccumCalc",
+  "kind": "FC",
+  "sig": "a536a0b7d946c4d9",
+  "api": "a92205f7714cf5d8",
+  "ins": [
+   "DINT",
+   "DINT",
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 3,
+  "tokens": [
+   "accum",
+   "length",
+   "strip"
+  ],
+  "inames": [
+   "nPulse",
+   "nPulsePerRev",
+   "fRollDiaMm",
+   "fRollWearMm",
+   "xReset"
+  ],
+  "onames": [
+   "fLengthM",
+   "fRollDiaEffMm",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_StripLengthAccumCalc.st"
+ },
+ {
+  "name": "FB_DL_ShearBladeGapSeq",
+  "kind": "FB",
+  "sig": "bc0c71e21f070ca9",
+  "api": "f66760cba37ee3f2",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "TIME"
+  ],
+  "outs": [
+   "E_DL_SBGPHASE",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": true,
+  "in_n": 6,
+  "out_n": 4,
+  "tokens": [
+   "blade",
+   "gap",
+   "shear"
+  ],
+  "inames": [
+   "xStart",
+   "fGapTargetMm",
+   "fGapActMm",
+   "fGapTolMm",
+   "xClamped",
+   "tTimeoutS"
+  ],
+  "onames": [
+   "eState",
+   "xDone",
+   "xFault",
+   "nErrCode"
+  ],
+  "file": "DL_Device/FB_DL_ShearBladeGapSeq.st"
+ },
+ {
+  "name": "FC_DL_CoilWeightEstCalc",
+  "kind": "FC",
+  "sig": "7efaca6465de8300",
+  "api": "6f705636d583c49d",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 2,
+  "tokens": [
+   "coil",
+   "weight"
+  ],
+  "inames": [
+   "fLengthM",
+   "fWidthMm",
+   "fThkMm",
+   "fDensityKgM3"
+  ],
+  "onames": [
+   "fWeightKg",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_CoilWeightEstCalc.st"
+ },
+ {
+  "name": "FB_DL_UncoilerMandrelSeq",
+  "kind": "FB",
+  "sig": "c6c0f8bcd5f537ab",
+  "api": "1791dacf264a31c7",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL",
+   "TIME"
+  ],
+  "outs": [
+   "E_DL_UMSPHASE",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": true,
+  "in_n": 6,
+  "out_n": 4,
+  "tokens": [
+   "mandrel",
+   "uncoiler"
+  ],
+  "inames": [
+   "xStart",
+   "fMandrelDiaMm",
+   "fMandrelDiaSetMm",
+   "xPressRollDown",
+   "xCentered",
+   "tTimeoutS"
+  ],
+  "onames": [
+   "eState",
+   "xReady",
+   "xFault",
+   "nErrCode"
+  ],
+  "file": "DL_Device/FB_DL_UncoilerMandrelSeq.st"
+ },
+ {
+  "name": "FC_DL_StripCrownCalc",
+  "kind": "FC",
+  "sig": "4498b2669dbf4898",
+  "api": "cf0ed06b14711e7b",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 4,
+  "tokens": [
+   "crown",
+   "strip"
+  ],
+  "inames": [
+   "fCenterThkMm",
+   "fEdgeThkMm",
+   "fWidthMm",
+   "fRefCrownPct"
+  ],
+  "onames": [
+   "fCrownUm",
+   "fCrownPct",
+   "fFlatnessIu",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_StripCrownCalc.st"
+ },
+ {
+  "name": "FC_DL_PaintFilmThicknessCalc",
+  "kind": "FC",
+  "sig": "7efaca6465de8300",
+  "api": "f5720efffd98033f",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 2,
+  "tokens": [
+   "film",
+   "paint",
+   "thickness"
+  ],
+  "inames": [
+   "fFlowMlmin",
+   "fSolidPct",
+   "fAreaM2min",
+   "fDensityGml"
+  ],
+  "onames": [
+   "fFilmUm",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_PaintFilmThicknessCalc.st"
+ },
+ {
+  "name": "FC_DL_SprayFlowRateCalc",
+  "kind": "FC",
+  "sig": "bf75a3125cae6726",
+  "api": "8dc5a2d250a18467",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 4,
+  "tokens": [
+   "flow",
+   "spray"
+  ],
+  "inames": [
+   "fNozzleDiaMm",
+   "fPressBar",
+   "fViscCst",
+   "fFlowMaxMlmin"
+  ],
+  "onames": [
+   "fFlowMlmin",
+   "fAtomPressBar",
+   "xClamped",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_SprayFlowRateCalc.st"
+ },
+ {
+  "name": "FB_DL_BoothExhaustDamperSeq",
+  "kind": "FB",
+  "sig": "bebcb83905fd5ccb",
+  "api": "54d58cac7d196319",
+  "ins": [
+   "BOOL",
+   "E_DL_BEDMODE",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "BOOL",
+   "REAL",
+   "E_DL_BEDSPHASE",
+   "BOOL"
+  ],
+  "sm": true,
+  "in_n": 6,
+  "out_n": 4,
+  "tokens": [
+   "booth",
+   "damper",
+   "exhaust"
+  ],
+  "inames": [
+   "xStart",
+   "eMode",
+   "fDamperActPct",
+   "fDamperSpPct",
+   "fRampPctPerS",
+   "fCycleS"
+  ],
+  "onames": [
+   "xDamperCmd",
+   "fDamperOutPct",
+   "eState",
+   "xValid"
+  ],
+  "file": "DL_Device/FB_DL_BoothExhaustDamperSeq.st"
+ },
+ {
+  "name": "FC_DL_PaintConsumptionCalc",
+  "kind": "FC",
+  "sig": "c6033d93c4a80cfd",
+  "api": "5aa3dbeb724d72f3",
+  "ins": [
+   "REAL",
+   "REAL",
+   "INT",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 6,
+  "out_n": 3,
+  "tokens": [
+   "consumption",
+   "paint"
+  ],
+  "inames": [
+   "fFlowMlmin",
+   "fCycleTimeS",
+   "nParts",
+   "fSolidPct",
+   "fFilmUm",
+   "fAreaM2"
+  ],
+  "onames": [
+   "fPaintPerPartMl",
+   "fUtilPct",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_PaintConsumptionCalc.st"
+ },
+ {
+  "name": "FB_DL_OvenCureProfileSeq",
+  "kind": "FB",
+  "sig": "f86480e1fe77b4dc",
+  "api": "9d2a3ed79347c2bc",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "ARRAY[]OFREAL",
+   "REAL",
+   "TIME",
+   "REAL"
+  ],
+  "outs": [
+   "E_DL_OCPPHASE",
+   "INT",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": true,
+  "in_n": 6,
+  "out_n": 4,
+  "tokens": [
+   "cure",
+   "oven",
+   "profile"
+  ],
+  "inames": [
+   "xStart",
+   "fTempActC",
+   "fTempSpC",
+   "fRampCpm",
+   "tSoakS",
+   "fCoolToC"
+  ],
+  "onames": [
+   "eState",
+   "nSegIdx",
+   "xDone",
+   "xFault"
+  ],
+  "file": "DL_Device/FB_DL_OvenCureProfileSeq.st"
+ },
+ {
+  "name": "FC_DL_ElectrostaticVoltageCalc",
+  "kind": "FC",
+  "sig": "6103f5dc91a4f01a",
+  "api": "6e2964f4493b7903",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "BOOL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 5,
+  "out_n": 4,
+  "tokens": [
+   "electrostatic",
+   "voltage"
+  ],
+  "inames": [
+   "fDistMm",
+   "fVoltKv",
+   "fCurrentUa",
+   "fVoltMaxKv",
+   "fDistMinMm"
+  ],
+  "onames": [
+   "fFieldKvPerMm",
+   "xVoltSafe",
+   "xDistSafe",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_ElectrostaticVoltageCalc.st"
+ },
+ {
+  "name": "FB_DL_ColorChangeSeq",
+  "kind": "FB",
+  "sig": "89fa1b17af3e411d",
+  "api": "a44f0d64d119399e",
+  "ins": [
+   "BOOL",
+   "TIME",
+   "TIME",
+   "TIME",
+   "BOOL"
+  ],
+  "outs": [
+   "E_DL_CCS2PHASE",
+   "BOOL",
+   "BOOL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": true,
+  "in_n": 5,
+  "out_n": 5,
+  "tokens": [
+   "change",
+   "color"
+  ],
+  "inames": [
+   "xStart",
+   "tBlowS",
+   "tFlushS",
+   "tDryS",
+   "xPilotOk"
+  ],
+  "onames": [
+   "eState",
+   "xValveSolvent",
+   "xValveAir",
+   "xDone",
+   "xFault"
+  ],
+  "file": "DL_Device/FB_DL_ColorChangeSeq.st"
+ },
+ {
+  "name": "FC_DL_BoothFilterLifeCalc",
+  "kind": "FC",
+  "sig": "bf75a3125cae6726",
+  "api": "2c601c260b561d22",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 4,
+  "tokens": [
+   "booth",
+   "filter",
+   "life"
+  ],
+  "inames": [
+   "fDpPa",
+   "fDpNewPa",
+   "fDpEndPa",
+   "fRunHours"
+  ],
+  "onames": [
+   "fLifeUsedPct",
+   "fRemainHours",
+   "xReplaceAlarm",
+   "xValid"
+  ],
+  "file": "DL_Device/FC_DL_BoothFilterLifeCalc.st"
+ },
+ {
+  "name": "FB_DL_PaintRobotPathSeq",
+  "kind": "FB",
+  "sig": "7ba4f2ff6cec8ee2",
+  "api": "e418a91f41f35e3d",
+  "ins": [
+   "BOOL",
+   "INT",
+   "INT",
+   "REAL",
+   "REAL",
+   "BOOL"
+  ],
+  "outs": [
+   "INT",
+   "REAL",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": true,
+  "in_n": 6,
+  "out_n": 4,
+  "tokens": [
+   "paint",
+   "path",
+   "robot"
+  ],
+  "inames": [
+   "xStart",
+   "nSegTotal",
+   "nSegIdxIn",
+   "fGunDistActMm",
+   "fGunDistSpMm",
+   "xSegDone"
+  ],
+  "onames": [
+   "nSegIdxOut",
+   "fGunDistCompMm",
+   "xPathDone",
+   "xFault"
+  ],
+  "file": "DL_Device/FB_DL_PaintRobotPathSeq.st"
+ },
+ {
+  "name": "FB_DL_RotaryKnifeCutSyncCtrl",
+  "kind": "FB",
+  "sig": "a847d4abffbd0993",
+  "api": "292a46b6a9daa56c",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "BOOL",
+   "UDINT",
+   "BOOL",
+   "BOOL",
+   "INT"
+  ],
+  "sm": true,
+  "in_n": 8,
+  "out_n": 7,
+  "tokens": [
+   "cut",
+   "knife",
+   "rotary",
+   "sync"
+  ],
+  "inames": [
+   "xEnable",
+   "fLineSpeedMpm",
+   "fCutLenMm",
+   "fKnifeDiaMm",
+   "fSyncRatio",
+   "fWindowDeg",
+   "fPhaseTolDeg",
+   "fDegIn"
+  ],
+  "onames": [
+   "fMasterPosDeg",
+   "fSlavePosDeg",
+   "xInWindow",
+   "nCutCount",
+   "xSyncOk",
+   "xFault",
+   "nErrCode"
+  ],
+  "file": "DL_Motion/FB_DL_RotaryKnifeCutSyncCtrl.st"
+ },
+ {
+  "name": "FB_DL_ElectronicLineShaftSeq",
+  "kind": "FB",
+  "sig": "8542fa2a5c561baa",
+  "api": "a9ce0f4ac8013a2d",
+  "ins": [
+   "BOOL",
+   "REAL",
+   "ARRAY[]OFREAL",
+   "ARRAY[]OFBOOL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "ARRAY[]OFREAL",
+   "BOOL",
+   "INT",
+   "BOOL"
+  ],
+  "sm": true,
+  "in_n": 6,
+  "out_n": 4,
+  "tokens": [
+   "electronic",
+   "line",
+   "shaft"
+  ],
+  "inames": [
+   "xEnable",
+   "fMasterVelRpm",
+   "anSlaveOffsetDeg",
+   "anSlaveReady",
+   "fMaxOffsetDeg",
+   "fCycleS"
+  ],
+  "onames": [
+   "anSlaveVelRefRpm",
+   "xAllSynced",
+   "nSlaveOnline",
+   "xFault"
+  ],
+  "file": "DL_Motion/FB_DL_ElectronicLineShaftSeq.st"
+ },
+ {
+  "name": "FB_DL_CamSlavePhaseOffsetSeq",
+  "kind": "FB",
+  "sig": "5019ecf01da9b58d",
+  "api": "f37be9b798b234e1",
+  "ins": [
+   "BOOL",
+   "BOOL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "BOOL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "E_DL_CSPOPHASE",
+   "BOOL",
+   "E_DL_CSPOREJECT",
+   "BOOL"
+  ],
+  "sm": true,
+  "in_n": 8,
+  "out_n": 5,
+  "tokens": [
+   "cam",
+   "offset",
+   "phase",
+   "slave"
+  ],
+  "inames": [
+   "xEnable",
+   "xSwitchCmd",
+   "fPhaseActDeg",
+   "fOffsetTargetDeg",
+   "fOffsetActDeg",
+   "fRampDegPerS",
+   "xInMesh",
+   "fCycleS"
+  ],
+  "onames": [
+   "fOffsetOutDeg",
+   "eState",
+   "xApplyDone",
+   "xRejectReason",
+   "xFault"
+  ],
+  "file": "DL_Motion/FB_DL_CamSlavePhaseOffsetSeq.st"
+ },
+ {
+  "name": "FC_DL_SCurveTimeOptCalc",
+  "kind": "FC",
+  "sig": "9bbb784f8c27b0a0",
+  "api": "f7ccc3a9ded3f0d5",
+  "ins": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL"
+  ],
+  "outs": [
+   "REAL",
+   "REAL",
+   "REAL",
+   "REAL",
+   "INT",
+   "BOOL",
+   "BOOL"
+  ],
+  "sm": false,
+  "in_n": 4,
+  "out_n": 7,
+  "tokens": [
+   "curve",
+   "opt"
+  ],
+  "inames": [
+   "fDistMm",
+   "fVmaxMmS",
+   "fAmaxMmS2",
+   "fJmaxMmS3"
+  ],
+  "onames": [
+   "fTimeS",
+   "fVpeakMmS",
+   "fTjS",
+   "fTaS",
+   "nSegCount",
+   "xValid",
+   "xDistTooShort"
+  ],
+  "file": "DL_Algo/FC_DL_SCurveTimeOptCalc.st"
+ }
+]

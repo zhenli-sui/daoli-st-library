@@ -1,0 +1,112 @@
+[
+ {
+  "file": "c1_e006_interface_syntax.st",
+  "verdict": "FAIL",
+  "rc": 1,
+  "errors": [
+   [
+    3,
+    "E006",
+    "Missing expected Token KeywordEndInterface"
+   ],
+   [
+    3,
+    "E007",
+    "Unexpected token: expected StartKeyword but found PROPERTY"
+   ],
+   [
+    3,
+    "E007",
+    "Unexpected token: expected StartKeyword but found Value"
+   ],
+   [
+    3,
+    "E007",
+    "Unexpected token: expected StartKeyword but found :"
+   ],
+   [
+    3,
+    "E007",
+    "Unexpected token: expected StartKeyword but found REAL"
+   ],
+   [
+    4,
+    "E007",
+    "Unexpected token: expected StartKeyword but found END_PROPERTY"
+   ],
+   [
+    5,
+    "E007",
+    "Unexpected token: expected StartKeyword but found END_INTERFACE"
+   ]
+  ],
+  "first": "E006 Missing expected Token KeywordEndInterface"
+ },
+ {
+  "file": "c2_e007_method_position.st",
+  "verdict": "FAIL",
+  "rc": 1,
+  "errors": [
+   [
+    7,
+    "E007",
+    "Unexpected token: expected expression but found METHOD"
+   ],
+   [
+    7,
+    "E007",
+    "Unexpected token: expected KeywordSemicolon but found 'METHOD M"
+   ],
+   [
+    11,
+    "E006",
+    "Missing expected Token [KeywordSemicolon, KeywordColon]"
+   ],
+   [
+    11,
+    "E007",
+    "Unexpected token: expected KeywordSemicolon but found 'END_FUNCTION_BLOCK'"
+   ]
+  ],
+  "first": "E007 Unexpected token: expected expression but found METHOD"
+ },
+ {
+  "file": "c3_e048_stub_missing.st",
+  "verdict": "FAIL",
+  "rc": 1,
+  "errors": [
+   [
+    6,
+    "E048",
+    "Could not resolve reference to DL_NoStubDeclaredFunc"
+   ]
+  ],
+  "first": "E048 Could not resolve reference to DL_NoStubDeclaredFunc"
+ },
+ {
+  "file": "mut_a_semicolon.st",
+  "verdict": "FAIL",
+  "rc": 1,
+  "errors": [
+   [
+    134,
+    "E007",
+    "Unexpected token: expected KeywordSemicolon but found 'xCmdMove := FALSE'"
+   ]
+  ],
+  "first": "E007 Unexpected token: expected KeywordSemicolon but found 'xCmdMove := FALSE'"
+ },
+ {
+  "file": "mut_b_undeclared.st",
+  "verdict": "FAIL",
+  "rc": 1,
+  "errors": [
+   [
+    127,
+    "E048",
+    "Could not resolve reference to bUndeclaredProbe"
+   ]
+  ],
+  "first": "E048 Could not resolve reference to bUndeclaredProbe"
+ }
+]

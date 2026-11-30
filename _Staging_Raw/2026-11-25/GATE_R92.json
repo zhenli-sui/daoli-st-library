@@ -1,0 +1,637 @@
+{
+ "round": "R92",
+ "date": "2026-11-25",
+ "seat": "编译验证席 (Compile Verifier)",
+ "engine": {
+  "name": "RuSTy plc.exe",
+  "version": "1.0.8",
+  "mode": "--check (semantic, no codegen)"
+ },
+ "concurrency": {
+  "jobs": 1,
+  "serial_enforced": true
+ },
+ "iface_stubs": {
+  "loaded": 22,
+  "excluded": 0
+ },
+ "l2": {
+  "total": 40,
+  "pass": 40,
+  "fail": 0,
+  "exempt": 0,
+  "pass_rate_pct": 100.0,
+  "dep_rounds_all_zero": true,
+  "results": [
+   {
+    "seq": 1,
+    "file": "FC_DL_MecanumWheelInverseCalc.st",
+    "dir": "DL_Motion",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 2,
+    "file": "FC_DL_MecanumWheelForwardCalc.st",
+    "dir": "DL_Motion",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 3,
+    "file": "FC_DL_DiffDriveOdometryCalc.st",
+    "dir": "DL_Motion",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 4,
+    "file": "FC_DL_PurePursuitCurvatureCalc.st",
+    "dir": "DL_Motion",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 5,
+    "file": "FC_DL_StanleySteerAngleCalc.st",
+    "dir": "DL_Motion",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 6,
+    "file": "FC_DL_AckermannSteerPairCalc.st",
+    "dir": "DL_Motion",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 7,
+    "file": "FC_DL_WheelSlipRatioCalc.st",
+    "dir": "DL_Motion",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 8,
+    "file": "FC_DL_AgvSpeedLimitProfileCalc.st",
+    "dir": "DL_Motion",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 9,
+    "file": "FC_DL_AgvChargeDockAlignCalc.st",
+    "dir": "DL_Motion",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 10,
+    "file": "FB_DL_AgvPathTrackSeq.st",
+    "dir": "DL_Motion",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 11,
+    "file": "FC_DL_PotlineBathRatioCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 12,
+    "file": "FC_DL_PotlineAluminaFeedRateCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 13,
+    "file": "FC_DL_PotlineAnodeEffectEnergyCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 14,
+    "file": "FC_DL_PotlineCellVoltageBudgetCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 15,
+    "file": "FC_DL_PotlineCurrentEfficiencyCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 16,
+    "file": "FC_DL_PotlineBathTempDeviationCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 17,
+    "file": "FC_DL_PotlineMetalLevelCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 18,
+    "file": "FC_DL_PotlineBusbarShuntCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 19,
+    "file": "FC_DL_PotlineCrustBreakerEnergyCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 20,
+    "file": "FB_DL_PotlineAnodeChangeSeq.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 21,
+    "file": "FC_DL_MashStepInfusionCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 22,
+    "file": "FC_DL_WortAerationRateCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 23,
+    "file": "FC_DL_WortBoilEvaporationCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 24,
+    "file": "FC_DL_FermentAttenuationCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 25,
+    "file": "FC_DL_YeastPitchRateCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 26,
+    "file": "FC_DL_DiacetylRestWindowCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 27,
+    "file": "FC_DL_KegFillingCounterPressureCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 28,
+    "file": "FC_DL_CipCausticStrengthCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 29,
+    "file": "FC_DL_BeerCoolingLoadCalc.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 30,
+    "file": "FB_DL_BrewFermentTempRampSeq.st",
+    "dir": "DL_Process",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 31,
+    "file": "FC_DL_BushingTempZoneCalc.st",
+    "dir": "DL_Device",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 32,
+    "file": "FC_DL_BushingDwellFlowCalc.st",
+    "dir": "DL_Device",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 33,
+    "file": "FC_DL_FiberDiameterFromDrawRateCalc.st",
+    "dir": "DL_Device",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 34,
+    "file": "FC_DL_WinderTraversePitchCalc.st",
+    "dir": "DL_Device",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 35,
+    "file": "FC_DL_SizeApplicatorPickupCalc.st",
+    "dir": "DL_Device",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 36,
+    "file": "FC_DL_StrandTensionAtWinderCalc.st",
+    "dir": "DL_Device",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 37,
+    "file": "FC_DL_BushingPowerBalanceCalc.st",
+    "dir": "DL_Device",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 38,
+    "file": "FC_DL_FiberCoolingAirflowCalc.st",
+    "dir": "DL_Device",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 39,
+    "file": "FC_DL_CakeMoistureDryCalc.st",
+    "dir": "DL_Device",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   },
+   {
+    "seq": 40,
+    "file": "FB_DL_BushingDrawStartSeq.st",
+    "dir": "DL_Device",
+    "verdict": "PASS",
+    "rc": 0,
+    "error_code": "-",
+    "line": "-",
+    "action": "可入库"
+   }
+  ]
+ },
+ "enum_cross_file": {
+  "files_scanned": 1962,
+  "e_dl_type_names": 1185,
+  "duplicate_names_total": 11,
+  "duplicate_inconsistent": 10,
+  "duplicate_identical": 1,
+  "files_involved": 20,
+  "new_conflicts_this_round": 0,
+  "new4": [
+   {
+    "enum": "E_DL_AgvTrackState",
+    "file": "DL_Motion/FB_DL_AgvPathTrackSeq.st",
+    "members": 6,
+    "member_list": "IDLE,ALIGN,TRACK,AVOID,DOCK,FAULT",
+    "library_defs": 1,
+    "verdict": "全库唯一"
+   },
+   {
+    "enum": "E_DL_AnodeChangePhase",
+    "file": "DL_Process/FB_DL_PotlineAnodeChangeSeq.st",
+    "members": 10,
+    "member_list": "IDLE,APPROACH,UNCLAMP,LIFT,WITHDRAW,NEWANODE,CLAMP,COVER,VERIFY,FAULT",
+    "library_defs": 1,
+    "verdict": "全库唯一"
+   },
+   {
+    "enum": "E_DL_DrawStartPhase",
+    "file": "DL_Device/FB_DL_BushingDrawStartSeq.st",
+    "members": 8,
+    "member_list": "IDLE,HEAT,DRIP,ATTACH,RAMP,STEADY,BREAK,FAULT",
+    "library_defs": 1,
+    "verdict": "全库唯一"
+   },
+   {
+    "enum": "E_DL_FermentRampPhase",
+    "file": "DL_Process/FB_DL_BrewFermentTempRampSeq.st",
+    "members": 7,
+    "member_list": "IDLE,PITCH,MAIN,REST,COOL,HOLD,FAULT",
+    "library_defs": 1,
+    "verdict": "全库唯一"
+   }
+  ],
+  "existing_conflicts": [
+   {
+    "enum": "E_DL_BfgCause",
+    "a_file": "DL_Device/FB_DL_BoilerFlueCondenseGuard.st",
+    "a_members": 3,
+    "b_file": "DL_Device/FB_DL_BurnerFlameGuard.st",
+    "b_members": 7,
+    "kind": "异义"
+   },
+   {
+    "enum": "E_DL_CssState",
+    "a_file": "DL_Process/FB_DL_CentrifugeSpinSeq.st",
+    "a_members": 6,
+    "b_file": "DL_Process/FB_DL_ChillerStagingSeq.st",
+    "b_members": 3,
+    "kind": "异义"
+   },
+   {
+    "enum": "E_DL_CswCause",
+    "a_file": "DL_Algo/FB_DL_ControlOutputSlewWatch.st",
+    "a_members": 3,
+    "b_file": "DL_Device/FB_DL_ConveyorSlipWatch.st",
+    "b_members": 4,
+    "kind": "异义"
+   },
+   {
+    "enum": "E_DL_CswState",
+    "a_file": "DL_Algo/FB_DL_ControlOutputSlewWatch.st",
+    "a_members": 3,
+    "b_file": "DL_Device/FB_DL_ConveyorSlipWatch.st",
+    "b_members": 3,
+    "kind": "异义"
+   },
+   {
+    "enum": "E_DL_DamperState",
+    "a_file": "DL_Device/FB_DL_AhuDamperStuckDiag.st",
+    "a_members": 5,
+    "b_file": "DL_Device/FB_DL_FreshAirStepperDamper.st",
+    "b_members": 5,
+    "kind": "异义"
+   },
+   {
+    "enum": "E_DL_EscState",
+    "a_file": "DL_Algo/FB_DL_ExtremumSeekCtrl.st",
+    "a_members": 3,
+    "b_file": "DL_Device/FB_DL_EscChuckCurrentMonitor.st",
+    "b_members": 5,
+    "kind": "异义"
+   },
+   {
+    "enum": "E_DL_GantryState",
+    "a_file": "DL_Motion/FB_DL_GantrySyncAxis.st",
+    "a_members": 6,
+    "b_file": "DL_Motion/FB_DL_StepperXyzGantry.st",
+    "b_members": 5,
+    "kind": "异义"
+   },
+   {
+    "enum": "E_DL_PurgeState",
+    "a_file": "DL_Process/FB_DL_ChillerDoorPurgeSeq.st",
+    "a_members": 5,
+    "b_file": "DL_Process/FB_DL_InertPurgeSeq.st",
+    "b_members": 8,
+    "kind": "异义"
+   },
+   {
+    "enum": "E_DL_TempUnit",
+    "a_file": "DL_MathData/FC_DL_TempUnitConvert.st",
+    "a_members": 3,
+    "b_file": "DL_Process/FB_DL_ChamberTempUnitBank.st",
+    "b_members": 3,
+    "kind": "同义"
+   },
+   {
+    "enum": "E_DL_TransferState",
+    "a_file": "DL_Algo/FB_DL_BumplessTransfer.st",
+    "a_members": 5,
+    "b_file": "DL_Process/FB_DL_BatchTransferSeq.st",
+    "b_members": 10,
+    "kind": "异义"
+   },
+   {
+    "enum": "E_DL_UnitMode",
+    "a_file": "DL_Process/FB_DL_PackMlStateMachine.st",
+    "a_members": 16,
+    "b_file": "DL_Process/FB_DL_PackMlUnitMode.st",
+    "b_members": 5,
+    "kind": "异义"
+   }
+  ],
+  "round40_references_to_known_conflicts": 0,
+  "new4_member_name_collisions": 0,
+  "new4_members_checked": 25
+ },
+ "negative_control": {
+  "total": 5,
+  "hit": 5,
+  "detail": [
+   {
+    "case": "缺 END_FUNCTION",
+    "file": "p1_no_end_function.st",
+    "code": "E007",
+    "line": "59:1",
+    "msg": "Unexpected token: expected KeywordEndFunction but found ''",
+    "result": "命中"
+   },
+   {
+    "case": "引用未声明变量",
+    "file": "p2_undeclared_var.st",
+    "code": "E048",
+    "line": "45:1",
+    "msg": "Could not resolve reference to fPhantom",
+    "result": "命中"
+   },
+   {
+    "case": "IF 无 END_IF",
+    "file": "p3_if_no_end_if.st",
+    "code": "E006+E007",
+    "line": "58:1",
+    "msg": "Missing expected Token [KeywordEndIf...] / expected KeywordEndIf but found 'END_FUNCTION'",
+    "result": "命中"
+   },
+   {
+    "case": "真实件投毒(已声明变量改名)",
+    "file": "p4_real_typo.st",
+    "code": "E048",
+    "line": "46:14",
+    "msg": "Could not resolve reference to fBaseTempp",
+    "result": "命中"
+   },
+   {
+    "case": "缺 END_VAR",
+    "file": "p5_no_end_var.st",
+    "code": "E007",
+    "line": "15:1 / 14:0",
+    "msg": "Unexpected token: expected KeywordEndVar but found 'VAR_OUTPUT'",
+    "result": "命中"
+   }
+  ]
+ },
+ "co_compile_evidence": {
+  "conflict_pair_co_compile": {
+   "files": 2,
+   "exit": 1,
+   "codes": [
+    "E004 Ambiguous datatype",
+    "E048 x N"
+   ]
+  },
+  "new4_co_compile": {
+   "files": 4,
+   "exit": 0,
+   "codes": []
+  }
+ },
+ "timing": {
+  "total_sec": 13,
+  "per_file_mean_sec": 0.33,
+  "cache": "warm"
+ },
+ "verdict": "PASS",
+ "blocking": [],
+ "caveats": [
+  "本席 L2 引擎为 RuSTy 1.0.8 --check（全语义分析，不产目标码），非 MatIEC iec2c 代码生成；MatIEC CI 仍为独立第二道门。",
+  "单件 L2 不覆盖跨文件同名 TYPE：全库 11 处历史枚举重名仍会使整库合并编译失败，但与本轮 40 件无关。",
+  "自愈工具本轮未使用（无桩缺声明/接口/METHOD 位置问题）。"
+ ]
+}

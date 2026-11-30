@@ -1,0 +1,178 @@
+{
+ "FC_DL_CrusherThroughputCalc": [
+  {
+   "den": "fGapMm",
+   "guarded": true,
+   "ev": "L40: OR (fGapMm <> fGapMm) OR ((fGapMm - fGapMm) <> 0.0)"
+  },
+  {
+   "den": "fPass",
+   "guarded": true,
+   "ev": "L71: IF fPass < DL_PASS_MIN THEN"
+  }
+ ],
+ "FC_DL_ScreenEfficiencyCalc": [
+  {
+   "den": "fDen",
+   "guarded": true,
+   "ev": "L46: IF ABS(fDen) <= DL_EPS THEN"
+  },
+  {
+   "den": "fF",
+   "guarded": false,
+   "ev": ""
+  }
+ ],
+ "FC_DL_ThickenerSettlingAreaCalc": [
+  {
+   "den": "fAreaM2",
+   "guarded": true,
+   "ev": "L75: IF fAreaM2 <= DL_EPS THEN"
+  },
+  {
+   "den": "fPhiU",
+   "guarded": true,
+   "ev": "L61: IF fPhiU <= DL_EPS THEN"
+  },
+  {
+   "den": "fSettlingVel",
+   "guarded": true,
+   "ev": "L39: OR (fSettlingVel <> fSettlingVel) OR ((fSettlingVel - fSettlingVel) <> 0.0) THEN"
+  }
+ ],
+ "FB_DL_ScreenPanelWearMonitor": [
+  {
+   "den": "_fSpanMm",
+   "guarded": false,
+   "ev": ""
+  }
+ ],
+ "FC_DL_BallMillPowerDrawCalc": [
+  {
+   "den": "fFeedTph",
+   "guarded": true,
+   "ev": "L40: OR (fFeedTph <> fFeedTph) OR ((fFeedTph - fFeedTph) <> 0.0) THEN"
+  }
+ ],
+ "FC_DL_UnderflowDensityCalc": [
+  {
+   "den": "fRhoCalc",
+   "guarded": true,
+   "ev": "L57: IF fRhoCalc <= DL_EPS THEN"
+  },
+  {
+   "den": "fSolidDensityKgM3",
+   "guarded": true,
+   "ev": "L39: OR (fSolidDensityKgM3 <> fSolidDensityKgM3) OR ((fSolidDensityKgM3 - fSolidDensity"
+  }
+ ],
+ "FC_DL_ForgeBilletHeatTimeCalc": [
+  {
+   "den": "fDenC",
+   "guarded": false,
+   "ev": ""
+  }
+ ],
+ "FB_DL_AnnealCoolRateCtrl": [
+  {
+   "den": "_fCy",
+   "guarded": false,
+   "ev": ""
+  }
+ ],
+ "FC_DL_BilletTempUniformCalc": [
+  {
+   "den": "fHalfMm",
+   "guarded": true,
+   "ev": "L50: IF fHalfMm <= DL_EPS THEN"
+  }
+ ],
+ "FC_DL_QuenchDelayCalc": [
+  {
+   "den": "fTransferSpeedMps",
+   "guarded": true,
+   "ev": "L29: OR (fTransferSpeedMps <> fTransferSpeedMps) OR ((fTransferSpeedMps - fTransferSpee"
+  }
+ ],
+ "FB_DL_CoilTaperTensionSeq": [
+  {
+   "den": "fDiaMaxMm",
+   "guarded": true,
+   "ev": "L52: OR (fDiaMaxMm <> fDiaMaxMm) OR ((fDiaMaxMm - fDiaMaxMm) <> 0.0)"
+  }
+ ],
+ "FC_DL_StripCrownCalc": [
+  {
+   "den": "fEdgeThkMm",
+   "guarded": true,
+   "ev": "L35: OR (fEdgeThkMm <> fEdgeThkMm) OR ((fEdgeThkMm - fEdgeThkMm) <> 0.0)"
+  },
+  {
+   "den": "fWidthMm",
+   "guarded": true,
+   "ev": "L36: OR (fWidthMm <> fWidthMm) OR ((fWidthMm - fWidthMm) <> 0.0)"
+  }
+ ],
+ "FC_DL_PaintFilmThicknessCalc": [
+  {
+   "den": "fAreaM2min",
+   "guarded": true,
+   "ev": "L35: OR (fAreaM2min <> fAreaM2min) OR ((fAreaM2min - fAreaM2min) <> 0.0)"
+  }
+ ],
+ "FC_DL_PaintConsumptionCalc": [
+  {
+   "den": "fPaintPerPartMl",
+   "guarded": false,
+   "ev": ""
+  },
+  {
+   "den": "fSolidPct",
+   "guarded": true,
+   "ev": "L41: OR (fSolidPct <> fSolidPct) OR ((fSolidPct - fSolidPct) <> 0.0)"
+  }
+ ],
+ "FC_DL_ElectrostaticVoltageCalc": [
+  {
+   "den": "fDistMm",
+   "guarded": true,
+   "ev": "L32: IF (fDistMm <> fDistMm) OR ((fDistMm - fDistMm) <> 0.0)"
+  }
+ ],
+ "FC_DL_BoothFilterLifeCalc": [
+  {
+   "den": "fSpanPa",
+   "guarded": false,
+   "ev": ""
+  },
+  {
+   "den": "fUsedPa",
+   "guarded": true,
+   "ev": "L52: IF fUsedPa < 0.0 THEN"
+  }
+ ],
+ "FB_DL_RotaryKnifeCutSyncCtrl": [
+  {
+   "den": "fCutLenMm",
+   "guarded": true,
+   "ev": "L106: OR (fCutLenMm <> fCutLenMm) OR ((fCutLenMm - fCutLenMm) <> 0.0)"
+  }
+ ],
+ "FC_DL_SCurveTimeOptCalc": [
+  {
+   "den": "fAmaxMmS2",
+   "guarded": true,
+   "ev": "L48: OR (fAmaxMmS2 <> fAmaxMmS2) OR ((fAmaxMmS2 - fAmaxMmS2) <> 0.0)"
+  },
+  {
+   "den": "fJmaxMmS3",
+   "guarded": true,
+   "ev": "L49: OR (fJmaxMmS3 <> fJmaxMmS3) OR ((fJmaxMmS3 - fJmaxMmS3) <> 0.0) THEN"
+  },
+  {
+   "den": "fVpeak",
+   "guarded": true,
+   "ev": "L115: IF fVpeak <= DL_SCV_EPS THEN"
+  }
+ ]
+}

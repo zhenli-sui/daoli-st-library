@@ -1,0 +1,871 @@
+{
+ "round": "R92",
+ "date": "2026-11-25",
+ "auditor": "QA_Dedup_Officer",
+ "escalation": {
+  "triggered": true,
+  "rule": "R721 同族同型缺陷 >=2 件即触发全族复扫 / 席位规则第 6 条（同型 >=3 件报总监扩面）",
+  "clusters": [
+   {
+    "type": "常数量纲/系数错（BLOCK 根因）",
+    "count": 3,
+    "files": [
+     "FC_DL_CipCausticStrengthCalc",
+     "FC_DL_YeastPitchRateCalc",
+     "FC_DL_PotlineBathRatioCalc"
+    ],
+    "detail": "三件同一根因：单个字面常量错位（÷100、体积 L 当 mL、÷2 应为 ÷3）。语法与接口形状检查 100% 拦不住。",
+    "action": "建议对全库『含除法的工程量 FC』做一次系数专项复扫（DL_Process 551 件 / DL_Device 329 件为高风险区），只扫公式行 + 头注释单位，不扫控制逻辑"
+   },
+   {
+    "type": "FB 相机构缺出口（超时/使能）",
+    "count": 2,
+    "files": [
+     "FB_DL_PotlineAnodeChangeSeq",
+     "FB_DL_BushingDrawStartSeq"
+    ],
+    "detail": "AnodeChangeSeq 的 NEWANODE/COVER 两相无 TON（覆盖相执行器无限期给定）；BushingDrawStart 的 DRIP/ATTACH/RAMP/BREAK 四相缺 NOT xEnable（升速相使能失效）。",
+    "action": "建议对全库 FB 做『相 × 出口』矩阵复扫（每相必须同时有 超时出口 与 使能出口）"
+   }
+  ]
+ },
+ "scope": {
+  "total": 40,
+  "by_cat": {
+   "DL_Motion": 10,
+   "DL_Process": 20,
+   "DL_Device": 10
+  },
+  "l2": "all 40 L2-passed"
+ },
+ "summary_table": [
+  {
+   "file": "FC_DL_MecanumWheelInverseCalc",
+   "cat": "DL_Motion",
+   "verdict": "MAJOR",
+   "block": 0,
+   "major": 1,
+   "minor": 1,
+   "key_lines": "L59 fK 分母; L61-62 出口闸不完整; L13/L50 fRadius 死入参"
+  },
+  {
+   "file": "FC_DL_MecanumWheelForwardCalc",
+   "cat": "DL_Motion",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L36-41 六入参非有限闸; L54-55 三出口全量复核"
+  },
+  {
+   "file": "FC_DL_DiffDriveOdometryCalc",
+   "cat": "DL_Motion",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L77-80 归一化未收敛 RETURN 不清输出"
+  },
+  {
+   "file": "FC_DL_PurePursuitCurvatureCalc",
+   "cat": "DL_Motion",
+   "verdict": "MAJOR",
+   "block": 0,
+   "major": 1,
+   "minor": 0,
+   "key_lines": "L67 κ 无上限/无饱和标志"
+  },
+  {
+   "file": "FC_DL_StanleySteerAngleCalc",
+   "cat": "DL_Motion",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L48-50 分母硬下限; L53-61 ±0.6 限幅"
+  },
+  {
+   "file": "FC_DL_AckermannSteerPairCalc",
+   "cat": "DL_Motion",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L55 边界 1e-6 处内轮可达 ~90°"
+  },
+  {
+   "file": "FC_DL_WheelSlipRatioCalc",
+   "cat": "DL_Motion",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L44-48 分母 0.05 兜底; s 无上限"
+  },
+  {
+   "file": "FC_DL_AgvSpeedLimitProfileCalc",
+   "cat": "DL_Motion",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L37-40 域闸; L53 出口非负复核"
+  },
+  {
+   "file": "FC_DL_AgvChargeDockAlignCalc",
+   "cat": "DL_Motion",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L55-73 对齐判据; L75-82 出口复核"
+  },
+  {
+   "file": "FB_DL_AgvPathTrackSeq",
+   "cat": "DL_Motion",
+   "verdict": "MAJOR",
+   "block": 0,
+   "major": 1,
+   "minor": 1,
+   "key_lines": "L119/L161 0.3*fDist 无下界; L138-145 AVOID 缺故障分支"
+  },
+  {
+   "file": "FC_DL_PotlineBathRatioCalc",
+   "cat": "DL_Process",
+   "verdict": "BLOCK",
+   "block": 1,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L50 过剩 AlF3 除数 2 应为 3"
+  },
+  {
+   "file": "FC_DL_PotlineAluminaFeedRateCalc",
+   "cat": "DL_Process",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L45-48 损耗率上界; L50-52 当量式"
+  },
+  {
+   "file": "FC_DL_PotlineAnodeEffectEnergyCalc",
+   "cat": "DL_Process",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L49 效应系数纯透传"
+  },
+  {
+   "file": "FC_DL_PotlineCellVoltageBudgetCalc",
+   "cat": "DL_Process",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L56 预算漏阳极/阴极/母降压"
+  },
+  {
+   "file": "FC_DL_PotlineCurrentEfficiencyCalc",
+   "cat": "DL_Process",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L56 仅查 CE>105 上限"
+  },
+  {
+   "file": "FC_DL_PotlineBathTempDeviationCalc",
+   "cat": "DL_Process",
+   "verdict": "MAJOR",
+   "block": 0,
+   "major": 1,
+   "minor": 0,
+   "key_lines": "L50-51 添加剂灵敏度被 /8 削弱"
+  },
+  {
+   "file": "FC_DL_PotlineMetalLevelCalc",
+   "cat": "DL_Process",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L49 占位替换条件 <=1.0 与注释不符"
+  },
+  {
+   "file": "FC_DL_PotlineBusbarShuntCalc",
+   "cat": "DL_Process",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L52 分流比区间复核不可达"
+  },
+  {
+   "file": "FC_DL_PotlineCrustBreakerEnergyCalc",
+   "cat": "DL_Process",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L49-51 kN·mm/1000=kJ; kJ/h/3600=kW"
+  },
+  {
+   "file": "FB_DL_PotlineAnodeChangeSeq",
+   "cat": "DL_Process",
+   "verdict": "MAJOR",
+   "block": 0,
+   "major": 1,
+   "minor": 1,
+   "key_lines": "L184-216 NEWANODE/COVER 无超时; L229 60s 死码"
+  },
+  {
+   "file": "FC_DL_MashStepInfusionCalc",
+   "cat": "DL_Process",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L47 热损率上界; L52-53 热量/蒸汽"
+  },
+  {
+   "file": "FC_DL_WortAerationRateCalc",
+   "cat": "DL_Process",
+   "verdict": "MAJOR",
+   "block": 0,
+   "major": 1,
+   "minor": 0,
+   "key_lines": "L56/L63 缺省算得 105 mg/L > 自身 20 mg/L 界"
+  },
+  {
+   "file": "FC_DL_WortBoilEvaporationCalc",
+   "cat": "DL_Process",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L38-45 体积单调闸; L47-48 蒸发率"
+  },
+  {
+   "file": "FC_DL_FermentAttenuationCalc",
+   "cat": "DL_Process",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L37-44 序闸; L46-47 0.51 因数"
+  },
+  {
+   "file": "FC_DL_YeastPitchRateCalc",
+   "cat": "DL_Process",
+   "verdict": "BLOCK",
+   "block": 1,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L59 体积 L 当 mL（1000 倍）; L65 1e9 cells/g"
+  },
+  {
+   "file": "FC_DL_DiacetylRestWindowCalc",
+   "cat": "DL_Process",
+   "verdict": "MAJOR",
+   "block": 0,
+   "major": 1,
+   "minor": 0,
+   "key_lines": "L52 EXP 无温度窗→时长塌陷且 bValid TRUE"
+  },
+  {
+   "file": "FC_DL_KegFillingCounterPressureCalc",
+   "cat": "DL_Process",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L53 亨利线性近似; 无酒温窗"
+  },
+  {
+   "file": "FC_DL_CipCausticStrengthCalc",
+   "cat": "DL_Process",
+   "verdict": "BLOCK",
+   "block": 1,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L54/L56 补碱体积 100 倍偏小"
+  },
+  {
+   "file": "FC_DL_BeerCoolingLoadCalc",
+   "cat": "DL_Process",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L53-54 质量流量/冷负荷"
+  },
+  {
+   "file": "FB_DL_BrewFermentTempRampSeq",
+   "cat": "DL_Process",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 2,
+   "key_lines": "L218-223 互锁不锁存; L146-172 三相缺使能闸"
+  },
+  {
+   "file": "FC_DL_BushingTempZoneCalc",
+   "cat": "DL_Device",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L45-46 中心对称偏移; L53 工艺窗"
+  },
+  {
+   "file": "FC_DL_BushingDwellFlowCalc",
+   "cat": "DL_Device",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L44 fDeltaP 未入域闸"
+  },
+  {
+   "file": "FC_DL_FiberDiameterFromDrawRateCalc",
+   "cat": "DL_Device",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L50 补入 3600 h→s（头注释自证）"
+  },
+  {
+   "file": "FC_DL_WinderTraversePitchCalc",
+   "cat": "DL_Device",
+   "verdict": "MAJOR",
+   "block": 0,
+   "major": 1,
+   "minor": 0,
+   "key_lines": "L56 fReversalPerMin 实为卷绕转速（31 倍）"
+  },
+  {
+   "file": "FC_DL_SizeApplicatorPickupCalc",
+   "cat": "DL_Device",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L48-49 干基量/上胶率"
+  },
+  {
+   "file": "FC_DL_StrandTensionAtWinderCalc",
+   "cat": "DL_Device",
+   "verdict": "MINOR",
+   "block": 0,
+   "major": 0,
+   "minor": 1,
+   "key_lines": "L48 m'·a 量纲 kg/s² 非 N"
+  },
+  {
+   "file": "FC_DL_BushingPowerBalanceCalc",
+   "cat": "DL_Device",
+   "verdict": "MAJOR",
+   "block": 0,
+   "major": 1,
+   "minor": 0,
+   "key_lines": "L56 缺省 2.7 kW vs 散热 120.3 kW → eff=-43.6"
+  },
+  {
+   "file": "FC_DL_FiberCoolingAirflowCalc",
+   "cat": "DL_Device",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L44-47 温差下限; L49 风量"
+  },
+  {
+   "file": "FC_DL_CakeMoistureDryCalc",
+   "cat": "DL_Device",
+   "verdict": "PASS",
+   "block": 0,
+   "major": 0,
+   "minor": 0,
+   "key_lines": "L63 湿基反解; L65-68 待除水/时长"
+  },
+  {
+   "file": "FB_DL_BushingDrawStartSeq",
+   "cat": "DL_Device",
+   "verdict": "MAJOR",
+   "block": 0,
+   "major": 1,
+   "minor": 1,
+   "key_lines": "L144-174 四相缺 NOT xEnable; L226 出口闪断"
+  }
+ ],
+ "blocks": [
+  {
+   "file": "FC_DL_CipCausticStrengthCalc",
+   "line": 56,
+   "cat": "DL_Process",
+   "code": "fAddVol := fAlkaliGap / (fConcStock - fConcTarget);",
+   "why": "fAlkaliGap 已在 L54 除 100（得到 L·% 量纲的 10.0），此处在除子处又用百分数 28 而非小数 0.28，整式等效少 100 倍。缺省组态（1.5%→2.0%，2000 L，浓碱 30%）算得 0.357 L，精确物料衡算应为 35.71 L；按 0.357 L 补碱后实测浓度 1.505%，永远到不了 2.0% 目标。CIP 碱液长期欠配 → 清洗强度不足（食品安全侧）。",
+   "fix": "fAlkaliGap := (fConcTarget - fConcNow) * fVolNow / 100.0;\nIF fAlkaliGap > 1.0E-6 THEN\n    fAddVol := fAlkaliGap / ((fConcStock - fConcTarget) / 100.0);   // 除子取小数差\nEND_IF"
+  },
+  {
+   "file": "FC_DL_YeastPitchRateCalc",
+   "line": 59,
+   "cat": "DL_Process",
+   "code": "fCellsNeed := fPitchRate * fPlato * (fWortVol * 100.0);",
+   "why": "fPitchRate*fPlato 的量纲是「百万/mL」，与体积相乘必须用 mL；此处 fWortVol[hL]*100 得到的是 L（20000），不是 mL（2e7），少 1000 倍。缺省组态算得 2.4e6 百万个，反推浓度 0.12 百万/mL，而本件自己声明的目标接种浓度 pitchRate*plato=120 百万/mL —— 内部自相矛盾 1000 倍。输出酵母泥 2.4 kg /200 hL = 0.012 kg/hL，工程实需 0.5~1.5 kg/hL（240 kg），实际投加量仅为需求量的 1%，接种严重不足。",
+   "fix": "fCellsNeed := fPitchRate * fPlato * (fWortVol * 1.0E5);        // hL→mL（1 hL = 1e5 mL）\nfYeastMass := fCellsNeed * 1.0E6 / 1.0E10 / 1000.0;          // 泥浆按 1e10 cells/g 折算 → 240 kg"
+  },
+  {
+   "file": "FC_DL_PotlineBathRatioCalc",
+   "line": 50,
+   "cat": "DL_Process",
+   "code": "fExcessAlF3 := fAlF3Wt - (fNaFWt * 83.97 / 41.99) / 2.0;",
+   "why": "过剩 AlF3 的基准是 CR=3（冰晶石 Na3AlF6，3 mol NaF : 1 mol AlF3），需除以 3；写 2.0 使基准变为 CR=2。锚点校验：纯冰晶石（NaF 60%/AlF3 40%，CR=3.000）本件输出 −19.99%（应为 0）；典型电解质（NaF 45%/AlF3 40%，CR=2.250）本件输出 −4.99%，工程值 +10%。符号与量级双错 → 过剩 AlF3 这一出口无工程意义（下游按它调 AlF3 配料会把电解质越调越酸）。CR 出口本身正确。",
+   "fix": "fExcessAlF3 := fAlF3Wt - (fNaFWt * 83.97 / 41.99) / 3.0;   // 基准 CR=3"
+  }
+ ],
+ "majors": [
+  {
+   "file": "FC_DL_MecanumWheelInverseCalc",
+   "line": "61-62,13,50",
+   "cat": "DL_Motion",
+   "code": "IF (fVelFL <> fVelFL) OR (fVelFR <> fVelFR) OR (fVelRL <> fVelRL) OR (fVelRR <> fVelRR)\n   OR (fOmegaTotal <> fOmegaTotal) OR (ABS(fOmegaTotal) >= 3.0E38) THEN",
+   "why": "① 出口闸对四个轮速只查 NaN，未查幅值；只有 fOmegaTotal 带 ABS>=3.0E38。同族 FC_DL_MecanumWheelForwardCalc（L54-55）对三个出口全部带幅值复核，本件是族内口径分裂。fOmega*fK 在极值入参下可溢出到 REAL 饱和值 3.4e38——IEEE 下 Inf/饱和值不触发 (x<>x)，NaN 判据不拦，3.4e38 会作为轮速指令直穿下游。② fRadius 在头注释声明「域 >= 1e-3」且 L50 域闸真正检查它，但全函数从未使用（轮缘线速度与半径无关）——死入参 + 注释误导，调用方会误以为本件做 ω→v 换算。",
+   "fix": "IF (fVelFL <> fVelFL) OR (ABS(fVelFL) >= 3.0E38) OR (fVelFR <> fVelFR) OR (ABS(fVelFR) >= 3.0E38)\n   OR (fVelRL <> fVelRL) OR (ABS(fVelRL) >= 3.0E38) OR (fVelRR <> fVelRR) OR (ABS(fVelRR) >= 3.0E38)\n   OR (fOmegaTotal <> fOmegaTotal) OR (ABS(fOmegaTotal) >= 3.0E38) THEN"
+  },
+  {
+   "file": "FC_DL_PurePursuitCurvatureCalc",
+   "line": 67,
+   "cat": "DL_Motion",
+   "code": "fCurvature := 2.0 * SIN(fAlpha) / fLd;",
+   "why": "κ 无上限、无饱和标志。fLd 下界仅 1e-3、sin(α) 可达 1，故 κ 最大 2000 1/m（转弯半径 0.5 mm）。同族 FC_DL_StanleySteerAngleCalc 对转角有 ±0.6 rad 限幅 + bSaturated，本件无对应出口，族内口径分裂；下游若直接 steer=atan(κ·L) 会得到接近 90° 的满舵指令而没有任何「已饱和」信号可判。",
+   "fix": "// 新增入参 fCurvMax（按 tan(δmax)/L 组态）\nIF ABS(fCurvature) > fCurvMax THEN\n    fCurvature := fCurvMax * (SEL(fCurvature < 0.0, 1.0, -1.0));\n    bSaturated := TRUE;\nEND_IF"
+  },
+  {
+   "file": "FC_DL_PotlineBathTempDeviationCalc",
+   "line": "50-51",
+   "cat": "DL_Process",
+   "code": "- 3.5 * (fCaF2 / 100.0 * 100.0) / 8.0\n- 2.0 * (fMgF2 / 8.0);",
+   "why": "两个添加剂项都被 /8.0 削弱，而括号内 (fCaF2/100*100) 是恒等变换（无效运算），说明 /8.0 是残留的归一化。实际灵敏度：CaF2 0.438 °C/%、MgF2 0.250 °C/%，而作者自己写的系数是 3.5 °C/% 与 2.0 °C/%，工程值约 3.5 与 4~5 °C/%。后果：CaF2 由 5% 升到 10%，本件初晶温度只降 2.19 °C（应降 17.5 °C），过热判定（阈值 12 °C）会系统性漏报约 15 °C。注：去掉 /8 后 961.0 基准需按实际电解质重新标定，属工艺标定问题，需工艺负责人确认。",
+   "fix": "fLiquidus := 961.0 - 12.5 * (fCR - 2.0) - 3.5 * fCaF2 - 2.0 * fMgF2;   // 去掉 /8.0 与恒等括号"
+  },
+  {
+   "file": "FC_DL_DiacetylRestWindowCalc",
+   "line": 52,
+   "cat": "DL_Process",
+   "code": "fRate := fRateRef * EXP((fTemp - fTempRef) / 10.0 * 0.693147180559945);",
+   "why": "fTemp 全程无工程窗（应在 0~25 °C）。指数无上界：T=200 °C 时 fRate=1.31e4 1/h → 时长 8.4e-5 h（0.3 s）；T=5000 °C 时 EXP 参数 345，实数溢出后 fRate 饱和/Inf，时长塌陷到 ~1e-149≈0，而 L59 出口闸只拦 NaN/负值/超幅，bValid 仍置 TRUE —— 「还原已完成、0 小时」这个假结论会直接把双乙酰超标的酒送灌装。这是 R19 口径的「闸未断实值通路」。",
+   "fix": "IF (fTemp < 0.0) OR (fTemp > 30.0) THEN uErrorId := 16#0002_9236; RETURN; END_IF\n// 另建议对 fRate 加 1e6 上限并在出口补 fHoursNeeded < 1.0E-3 → 判异常"
+  },
+  {
+   "file": "FC_DL_WortAerationRateCalc",
+   "line": "56,63",
+   "cat": "DL_Process",
+   "code": "fO2ppm := fAirFlow * 1.429 * fO2Frac * fAbsorbEff * 1000.0 / fVolLh * 1000.0;",
+   "why": "公式本身量纲正确（kg/h → mg/L 共 1e6），但缺省入参自相矛盾：air 20 Nm³/h、wort 200 hL/h、eff 0.35 算得 105 mg/L，而本件 L63 自己设定的工艺上限是 20 mg/L → 开箱首次调用必然 uErrorId≠0、bValid=FALSE、fO2ppm 保持 0。按 200 hL/h 出 10 mg/L 反推，空气流量应为 1.9 Nm³/h，缺省值偏高 10.5 倍。",
+   "fix": "fAirFlow : REAL := 2.0;    // 无菌空气流量 [Nm³/h]，200 hL/h 下 ≈10.5 mg/L / Sterile air flow [Nm^3/h]"
+  },
+  {
+   "file": "FC_DL_BushingPowerBalanceCalc",
+   "line": 56,
+   "cat": "DL_Device",
+   "code": "fPowerIn := fCurrent * fCurrent * (fResistance / 1000.0) / 1000.0;",
+   "why": "缺省组态 I=300 A、R=30 mΩ → P=2.70 kW；而同拍算出的对流 7.02 kW + 辐射 113.3 kW = 120.3 kW 散热，热效率 = 1 − 120.3/2.70 = −43.6，必然触发 L79 的「效率出物理域」拒收 → 本件在缺省组态下不可用。物理上 1200 °C / 0.5 m² 漏板确实需 ≈120 kW 电功率；300 A 下电阻应 ≈1340 mΩ（现缺省 30 mΩ 差 44.6 倍），两者必有一错。",
+   "fix": "fResistance : REAL := 1340.0;   // 漏板电阻 [mΩ]，与 300 A / 120 kW 平衡（或改电流缺省至 2000 A）"
+  },
+  {
+   "file": "FC_DL_WinderTraversePitchCalc",
+   "line": 56,
+   "cat": "DL_Device",
+   "code": "fReversalPerMin := fSpeedMmS / fRoundTripMm * 60.0;",
+   "why": "该式的结果是「卷绕转速 r/min」（线速 ÷ 近似周长），不是「换向次数」。缺省组态得 1800 /min，而按本件自己输出的排线速度 480 mm/s、往返 500 mm 反推，真实换向次数只有 57.6 /min —— 输出语义与其名字/注释差 31 倍。下游若把 fReversalPerMin 接排线轴换向计数/寿命统计会直接错 31 倍。（内部算式 fTraverseSpeed=pitch*该值/60 反而因此是对的，说明这个量只能按「转速」解释。）",
+   "fix": "fWindingRevPerMin := fSpeedMmS / fRoundTripMm * 60.0;   // 改名：卷绕转速 [r/min]\nfTraverseSpeed := fPitch * fWindingRevPerMin / 60.0;\n// 如需真换向次数：fReversalPerMin := fTraverseSpeed / fRoundTripMm * 60.0;"
+  },
+  {
+   "file": "FB_DL_PotlineAnodeChangeSeq",
+   "line": "184-216",
+   "cat": "DL_Process",
+   "code": "E_DL_AnodeChangePhase.NEWANODE:\n    _xCrane := TRUE;  ... IF _bFault ... ELSIF xNewAnodeReady THEN ...  (无 ELSE/超时)",
+   "why": "十相里只有 6 相设了 TON，NEWANODE 与 COVER 两相没有任何超时出口：xNewAnodeReady / xCoverDone 若永不到来，状态机永久停在相内，xCraneEnable 保持 TRUE；COVER 相更严重——ELSE 分支每拍把 _xCover 置 TRUE，铺保温料执行器被无限期持续给定。头注释码表声称「9323 相超时(30/10/20/30/10/60 s)」共 6 个超时，与实际相符，但遗漏的正是这两相 → 属静默挂死（R 系列第 8 项历史事故同型）。",
+   "fix": "tonNewAnode : TON;   // 新极就位超时 120 s\n tonCover    : TON;   // 覆盖超时 180 s\n段0 补：tonNewAnode(IN := (_ePhase = NEWANODE), PT := T#120S);\n       tonCover(IN := (_ePhase = COVER), PT := T#180S);\n两相各补：ELSIF tonNewAnode.Q THEN _uFault := 16#0002_9323; _bFault := TRUE; _ePhase := FAULT;"
+  },
+  {
+   "file": "FB_DL_BushingDrawStartSeq",
+   "line": "144-174",
+   "cat": "DL_Device",
+   "code": "E_DL_DrawStartPhase.RAMP:\n    IF _bFault THEN ... ELSIF xBreakDetected THEN ... ELSIF _fSpeed >= fSpeedTarget THEN ...",
+   "why": "xEnable 只在 IDLE / HEAT / STEADY 三相被检查；RAMP / DRIP / ATTACH / BREAK 四相缺 NOT xEnable 分支。在 RAMP 相撤销使能后，段 6 继续按 20 m/min² 升速直至 fSpeedTarget，且出口 xWinderEnable 仍为 TRUE（_bReady 与相无关）——「使能撤销」这个安全闸在最需要它的升速相完全失效。头注释「FALSE 时冻结在 IDLE」与实现不符。",
+   "fix": "RAMP/DRIP/ATTACH/BREAK 四相的 ELSIF 链首（_bFault 之后）各补一行：\n    ELSIF NOT xEnable THEN\n        _ePhase := E_DL_DrawStartPhase.IDLE;   // 使能撤销回空闲 / Enable dropped"
+  },
+  {
+   "file": "FB_DL_AgvPathTrackSeq",
+   "line": "119,161",
+   "cat": "DL_Motion",
+   "code": "_fSpTar := 0.3 * fDist;",
+   "why": "fDist 在段 2 只查非有限，没有下界闸。fDist 为负（对桩过冲，测距常见的负值）时 _fSpTar = 0.3*fDist < 0，斜坡会把 _fSpeed 拉到负值（倒车撞桩方向），且 ALIGN/DOCK 只做了上限钳位（IF > 0.2 / > 0.1）没有下限钳位。唯一拦截是 L223 出口闸 `fSpeedCmd < 0.0`，把速度清 0 并用 9311（入参非有限）报错 —— 错误码归因错误，且要求人工复位。",
+   "fix": "段 2 补：IF fDist < 0.0 THEN _uFault := 16#0002_9312; _bFault := TRUE; END_IF\n段 4 两处补下限：IF _fSpTar < 0.0 THEN _fSpTar := 0.0; END_IF"
+  }
+ ],
+ "minors": [
+  {
+   "file": "FC_DL_MecanumWheelInverseCalc",
+   "line": "13,50",
+   "note": "fRadius 被域闸检查却全函数未使用（与 MAJOR 同源，修 MAJOR 时一并处理）",
+   "cat": "DL_Motion"
+  },
+  {
+   "file": "FC_DL_DiffDriveOdometryCalc",
+   "line": "77-80",
+   "note": "归一化守卫 iGuard>=64 的 RETURN 发生在四出口已赋值之后，输出保留计算值（bValid=FALSE 兜住，非危险但与本件段 4「回绝对零」口径不一致）",
+   "cat": "DL_Motion"
+  },
+  {
+   "file": "FC_DL_AckermannSteerPairCalc",
+   "line": "55,60",
+   "note": "几何可达闸取 (R−T/2)>1e-6，边界处 fInner=ATAN(L/1e-6) 逼近 90°，无输出转角上限/饱和标志；建议按 δin≤δmax 加闸",
+   "cat": "DL_Motion"
+  },
+  {
+   "file": "FC_DL_WheelSlipRatioCalc",
+   "line": "48",
+   "note": "s=(vw−vv)/max(|vv|,0.05) 无上限，静止时 vw=3 m/s 可得 s=60（物理域应 −1~1），仅置告警不影响 bValid",
+   "cat": "DL_Motion"
+  },
+  {
+   "file": "FC_DL_PotlineAnodeEffectEnergyCalc",
+   "line": "49",
+   "note": "fEffectCoefficient := fEffectsPerDay 为纯透传：既无独立计算，也无「次/槽日」合理性窗（段 2 只拦负值，1e6 次/日也判有效）",
+   "cat": "DL_Process"
+  },
+  {
+   "file": "FC_DL_PotlineCellVoltageBudgetCalc",
+   "line": "56",
+   "note": "预算只含 EMF+浓差+活化+欧姆=3.45 V，漏阳极/阴极/母线压降约 0.75 V（实测 4.1~4.3 V）；2.0~8.0 V 窗过宽，发现不了这个缺口",
+   "cat": "DL_Process"
+  },
+  {
+   "file": "FC_DL_PotlineCurrentEfficiencyCalc",
+   "line": "56",
+   "note": "只判 CE>105% 上限，无下窗；缺省（1000 kg / 400 kA / 24 h）得 CE=31% 仍 bValid=TRUE，工程 CE 应 88~96%",
+   "cat": "DL_Process"
+  },
+  {
+   "file": "FC_DL_PotlineMetalLevelCalc",
+   "line": "49",
+   "note": "头注释称「密度为 1.0 时替换」，实现是 <=1.0 一律替换；另铝水平无 15~25 cm 工程窗",
+   "cat": "DL_Process"
+  },
+  {
+   "file": "FC_DL_PotlineBusbarShuntCalc",
+   "line": "52",
+   "note": "出口 `fShuntRatio<=0 OR >=1` 在两电阻均>0 时数学上不可达（死防御）；不影响正确性",
+   "cat": "DL_Process"
+  },
+  {
+   "file": "FB_DL_PotlineAnodeChangeSeq",
+   "line": "229",
+   "note": "tonVerifyTo(60 s) 被 L225 的 `_fElapsed > 35.0` 抢先命中，60 s 分支不可达（死码）；头注释码表列的 60 s 实际永不生效",
+   "cat": "DL_Process"
+  },
+  {
+   "file": "FC_DL_YeastPitchRateCalc",
+   "line": "60-64",
+   "note": "fLiveConc 算出后只做「近零」判，未与 fCellsNeed 做可达性校核（注释称「作可达性校核」但未校核）",
+   "cat": "DL_Process"
+  },
+  {
+   "file": "FC_DL_KegFillingCounterPressureCalc",
+   "line": "53",
+   "note": "0.02/°C 温度修正系数无溯源说明（头注释自认「工程近似」），fHenryK 为 bar/体积倍数 的集总系数，换温度基准须重标定；主缺陷是 fBeerTemp 无工程窗——段 2 只查 CO2/亨利/密度/高度，−40 °C 仍得正压并置 bValid=TRUE",
+   "cat": "DL_Process"
+  },
+  {
+   "file": "FB_DL_BrewFermentTempRampSeq",
+   "line": "218-223",
+   "note": "双阀互锁分支因 ELSIF 结构不可达，且命中时只置 xFault 不置 _bFault（不锁存），与头注释「互锁复核失败…并锁存」不符",
+   "cat": "DL_Process"
+  },
+  {
+   "file": "FB_DL_BrewFermentTempRampSeq",
+   "line": "146-172",
+   "note": "REST/COOL/HOLD 三相缺 NOT xEnable 分支（PITCH/MAIN 有），使能撤销在还原/降温/贮酒相无效；因相内均有 TON 出口，危险度低于 BushingDrawStart 同型问题",
+   "cat": "DL_Process"
+  },
+  {
+   "file": "FC_DL_BushingDwellFlowCalc",
+   "line": "44",
+   "note": "域闸列了黏度/孔径/孔长/密度，漏 fDeltaP（头注释声明 >0）；Δp=0 时流量 0 仍置 bValid=TRUE",
+   "cat": "DL_Device"
+  },
+  {
+   "file": "FC_DL_StrandTensionAtWinderCalc",
+   "line": "48",
+   "note": "惯性项 m'·a 的量纲是 kg/m·m/s² = kg/s²，不是 N；正确形式应为 m'·v²（默认 15 m/s 时 4.5 N）。数值占比 0.017%（0.01 vs 60 N），不改变结论但术语错误",
+   "cat": "DL_Device"
+  },
+  {
+   "file": "FB_DL_AgvPathTrackSeq",
+   "line": "138-145",
+   "note": "AVOID 相是五相中唯一没有 `IF _bFault` 分支的相：AVOID 期间出现的故障只置锁存位不进 FAULT 相，需等障碍解除下一拍由 TRACK 相转 FAULT；本拍出口因 `OR _bFault` 仍零速故不危险，属相机构完整性缺口",
+   "cat": "DL_Motion"
+  },
+  {
+   "file": "FB_DL_BushingDrawStartSeq",
+   "line": "226-231",
+   "note": "出口复核失败分支置 xFault:=TRUE 但不置 _bFault → 故障不锁存，下一拍可能自愈（单拍闪断）；BrewFerment 同型",
+   "cat": "DL_Device"
+  }
+ ],
+ "dedup": {
+  "lane1_name": {
+   "registry_size": 1922,
+   "method": "normalize(strip FB_/FC_/I_/ST_/E_ + DL_) then exact + difflib.SequenceMatcher>=0.90",
+   "exact_hits": 0,
+   "near_090_hits": 0,
+   "max_observed": [
+    [
+     "FC_DL_WheelSlipRatioCalc",
+     "FC_DL_RollerSlipRatioCalc",
+     0.757
+    ],
+    [
+     "FC_DL_PotlineCurrentEfficiencyCalc",
+     "FC_DL_ScreenEfficiencyCalc",
+     0.75
+    ],
+    [
+     "FC_DL_StanleySteerAngleCalc",
+     "FC_DL_StatsRangeCalc",
+     0.743
+    ],
+    [
+     "FC_DL_PotlineBathRatioCalc",
+     "FC_DL_TimeRatioCalc",
+     0.727
+    ]
+   ],
+   "note": "最接近的 0.757 仍远低于 0.90 阈值；40 件名全部为族内新词（Potline/Mecanum/Stanley/Bushing 等前缀在册 0 命中）"
+  },
+  "lane2_fingerprint": {
+   "method": "去 boilerplate(bValid/uErrorId/xFault) 后的接口类型序列 sig + 参数名集合哈希 pn",
+   "buckets_with_same_sig": 24,
+   "real_only_buckets_excluded": 24,
+   "pn_identical_hits": 0,
+   "max_param_name_overlap": 0.17,
+   "note": "同 sig 的 24 件全部落在「全 REAL 入参 + 同参数量」桶，参数名集合重合度最高 0.17（<0.70 判重线）→ 按 R90/R91 实证全部排除为假阳性；无任一桶需要人工判重",
+   "excluded_examples": [
+    [
+     "FC_DL_PotlineBathTempDeviationCalc",
+     11
+    ],
+    [
+     "FC_DL_AckermannSteerPairCalc",
+     5
+    ],
+    [
+     "FC_DL_PotlineBathRatioCalc",
+     5
+    ],
+    [
+     "FC_DL_WortBoilEvaporationCalc",
+     5
+    ]
+   ]
+  },
+  "lane3_semantic": {
+   "judged": 40,
+   "same_variant_rejects": 0,
+   "valid_variants": 38,
+   "hold_for_review": 2,
+   "hold": [
+    {
+     "new": "FC_DL_WheelSlipRatioCalc",
+     "vs": "FC_DL_RollerSlipRatioCalc",
+     "similarity": "difflib 0.757 / 词根 Jaccard 0.33",
+     "diff": "分母取车体速度并带 0.05 静止兜底 vs 分母取辊面速度并在零速判无效；输出无量纲比 vs ×100 并限幅 ±100；阈值可组态(0.2) vs 固定 5%；接口 bValid/uErrorId vs BOOL+bEnable/bErr；单位 m/s vs m/min",
+     "verdict": "新增工程价值=静止工况可定义 + 阈值可组态 → 放行，但系族内最接近的同义邻件，提请总监复议"
+    },
+    {
+     "new": "FC_DL_CakeMoistureDryCalc",
+     "vs": "FC_DL_MoistureContentCalc",
+     "similarity": "difflib 0.632 / 词根 Jaccard 0.25",
+     "diff": "fMoistureNow 与在册件公式重合（100·(湿−干)/湿），但新增湿基反解目标水量 + 待除水量 + 干燥时长三个出口",
+     "verdict": "单出口重叠、整体输出语义不同（干燥计划 vs 含水率）→ 放行，重叠处建议在册件改调本件或标注复用"
+    }
+   ],
+   "family_checks": [
+    [
+     "FC_DL_PotlineCellVoltageBudgetCalc",
+     "FC_DL_ElectrolyzerCellVoltageCalc",
+     "同为槽电压分解，但行业不同（铝电解 4.2 V/2~8 V 窗 vs 水电解 1.8~2.0 V 窗）参数集完全不同 → 有效变体"
+    ],
+    [
+     "FC_DL_WinderTraversePitchCalc",
+     "FB_DL_WindingTraverse",
+     "在册 FB 以 nPitchPerRev(LREAL) 为入参，本件正是其上游算件；REAL vs LREAL 属精度变体 → 有效变体"
+    ],
+    [
+     "FC_DL_SizeApplicatorPickupCalc",
+     "FC_DL_PaddingPickupCalc / FC_DL_MercerCausticPickupCalc",
+     "「Pickup」同词但一为流量基干基比（玻纤）、一为称重基轧余率（纺织）→ 有效变体"
+    ],
+    [
+     "FC_DL_StrandTensionAtWinderCalc",
+     "FB_DL_WinderTensionTaperCtrl",
+     "本件算实测单束张力（N→cN），在册件出锥度张力设定 → 测量侧 vs 设定侧，有效变体"
+    ],
+    [
+     "FC_DL_BushingTempZoneCalc",
+     "FB_DL_LehrZoneTempSeq / FB_DL_KilnTempZoneCascade",
+     "本件为静态分区偏移算式，在册件为斜坡/串级温控 → 有效变体"
+    ],
+    [
+     "FB_DL_BrewFermentTempRampSeq",
+     "FB_DL_CvdTempRamp / FB_DL_LehrZoneTempSeq",
+     "同为升温序列机，但工步判据完全不同（PITCH/MAIN/REST/COOL/HOLD + 糖度终点 + 双阀互锁）→ 同族不同阶，有效变体"
+    ],
+    [
+     "FC_DL_PotlineBathTempDeviationCalc",
+     "FB_DL_BathTempHoldCtrl",
+     "计算件 vs bang-bang 控制件，且槽液体系不同 → 有效变体"
+    ],
+    [
+     "FC_DL_WortAerationRateCalc",
+     "FC_DL_WortExtractYieldCalc",
+     "同为麦汁段，本件出溶解氧、在册件出收得率/糖化效率 → 有效变体"
+    ]
+   ]
+  },
+  "reject_list": []
+ },
+ "scan_items": [
+  {
+   "item": 1,
+   "name": "占位符/未完成实现",
+   "hits": 0,
+   "files": [],
+   "evidence": "40 件全文无 TODO/FIXME/略/.../空函数体"
+  },
+  {
+   "item": 2,
+   "name": "除零与近零分母",
+   "hits": 0,
+   "files": [],
+   "evidence": "82 处除法逐条核对，分母均已有闸（fK>1e-6、WheelBase>1e-6、fDen 下限 0.05/1e-6、1−loss<100、fAbsKappa>=1e-4、iStrandCount>=1 等）；唯一「漏闸」为 BushingDwellFlow 的 fDeltaP（非除子，另计 MINOR）"
+  },
+  {
+   "item": 3,
+   "name": "非有限判据形态",
+   "hits": 0,
+   "files": [],
+   "evidence": "40/40 采用 (x<>x) OR (ABS(x)>=3.0E38) 形态并全入参枚举；INT 入参不查（天然有限）合理"
+  },
+  {
+   "item": 4,
+   "name": "R19 三阶专项（闸断实值通路）",
+   "hits": 5,
+   "files": [
+    "FC_DL_DiacetylRestWindowCalc",
+    "FC_DL_MecanumWheelInverseCalc",
+    "FC_DL_AgvPathTrackSeq",
+    "FC_DL_PotlineBathTempDeviationCalc",
+    "FC_DL_DiffDriveOdometryCalc"
+   ],
+   "evidence": "命中 3 类变体：①溢出后仍写实值出口（Diacetyl EXP）；②兜底闸不完整（Mecanum 四轮速无幅值复核）；③无输入域闸使非法实值直穿（BathTempDev/AgvPathTrack 负距离）；④守卫 RETURN 不清已算值（DiffDrive）。终闸比较均用 >= / <= / <> 而非 > <，本批 0 例边界塌陷"
+  },
+  {
+   "item": 5,
+   "name": "状态机完整性",
+   "hits": 1,
+   "files": [
+    "FB_DL_AgvPathTrackSeq"
+   ],
+   "evidence": "4 个 FB 全有 ENUM+CASE+ELSE 兜底+FAULT 执行器硬清零；AgvPathTrackSeq 的 AVOID 相缺 _bFault 分支（故障相不可达，但因出口 OR _bFault 仍零速，降为 MINOR）"
+  },
+  {
+   "item": 6,
+   "name": "TON/边沿无条件周期刷新（R7）",
+   "hits": 0,
+   "files": [],
+   "evidence": "4 个 FB 的 30 个 TON/R_TRIG 实例（5+9+8+8）全部在 CASE 之前无条件调用，无一置于 IF/CASE 内"
+  },
+  {
+   "item": 7,
+   "name": "冷启动/初值态（R90）",
+   "hits": 0,
+   "files": [],
+   "evidence": "锁存量均带安全初值（_ePhase:=IDLE、_fSpeed:=0.0、_bFault:=FALSE）；BrewFermentTempRampSeq 的 _fSp 初值 0.0 在首拍被 tonDev 引用，但 IDLE 相屏蔽了 IN，不构成危险态"
+  },
+  {
+   "item": 8,
+   "name": "单位与量纲一致性",
+   "hits": 5,
+   "files": [
+    "FC_DL_CipCausticStrengthCalc",
+    "FC_DL_YeastPitchRateCalc",
+    "FC_DL_PotlineBathRatioCalc",
+    "FC_DL_WinderTraversePitchCalc",
+    "FC_DL_StrandTensionAtWinderCalc"
+   ],
+   "evidence": "3 件 BLOCK 级量纲/系数错 + 1 件输出语义错 31 倍 + 1 件惯性项 kg/s²≠N；另 FC_DL_FiberDiameterFromDrawRateCalc 主动补入 h→s 的 3600 并在头注释自证（正面样本）"
+  },
+  {
+   "item": 9,
+   "name": "工艺合理性（工程窗）",
+   "hits": 8,
+   "files": [
+    "FC_DL_WortAerationRateCalc",
+    "FC_DL_BushingPowerBalanceCalc",
+    "FC_DL_PotlineBathTempDeviationCalc",
+    "FC_DL_DiacetylRestWindowCalc",
+    "FC_DL_PurePursuitCurvatureCalc",
+    "FC_DL_PotlineCellVoltageBudgetCalc",
+    "FC_DL_PotlineCurrentEfficiencyCalc",
+    "FC_DL_KegFillingCounterPressureCalc"
+   ],
+   "evidence": "2 件缺省组态即越出自身工艺窗（Aeration 105>20、PowerBalance eff=-43.6）；其余为无窗/窗过宽/灵敏度错"
+  },
+  {
+   "item": 10,
+   "name": "变量注释合规（R5 双语 EN>=3）",
+   "hits": 0,
+   "files": [],
+   "evidence": "497 条声明逐条扫描，缺英文或缺 / 分隔符者 0 条"
+  },
+  {
+   "item": 11,
+   "name": "接口一致性",
+   "hits": 0,
+   "files": [],
+   "evidence": "36 FC 全带 bValid+uErrorId 且码段 92xx（9201-9209/9211-9219/9221-9229/9231-9239）；4 FB 全带 xFault+uErrorId 且码段 93xx（9311-9315/9321-9327/9331-9335/9341-9346）；无越段、无缺项"
+  },
+  {
+   "item": 12,
+   "name": "危险侧默认值",
+   "hits": 1,
+   "files": [
+    "FB_DL_BushingDrawStartSeq"
+   ],
+   "evidence": "4 FB 的 FAULT 出口均把执行器硬清零（速度 0/阀 FALSE/天车 FALSE）；BushingDrawStart 的「使能撤销不生效」属安全侧变体，已计入其 MAJOR"
+  }
+ ],
+ "conclusion": {
+  "total": 40,
+  "verdict_counts": {
+   "BLOCK": 3,
+   "MAJOR": 10,
+   "MINOR": 12,
+   "PASS": 15
+  },
+  "block_instances": 3,
+  "major_instances": 10,
+  "minor_instances": 18,
+  "recommend_accept": 37,
+  "recommend_block": 3,
+  "recommend_reject_dup": 0,
+  "hold_for_director": 2,
+  "note": "37 件可入库（其中 10 件 MAJOR 挂下轮修，12 件 MINOR 排低优先）；3 件 BLOCK 必修后重过 L2；语义重复 0 件拒收。"
+ }
+}

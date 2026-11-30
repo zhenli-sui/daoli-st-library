@@ -1,0 +1,48 @@
+{
+ "round": "R97",
+ "ts": "2026-11-29T04:24:09+08:00",
+ "total": 1,
+ "pass": 0,
+ "major": 1,
+ "block": 0,
+ "results": [
+  {
+   "file": "FB_DL_ElevatorDoorCycleSeq.st",
+   "name": "FB_DL_ElevatorDoorCycleSeq",
+   "issues": [
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 39,
+     "detail": "类型未识别：E_DL_R97_DoorCycleSt"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 48,
+     "detail": "类型未识别：TON"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 49,
+     "detail": "类型未识别：TON"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R527_TON_CROSS_PHASE",
+     "line": 70,
+     "detail": "TON(tonMove) 的 IN 跨相 OR（_bArmTmr AND bEnable AND (NOT _bFault)\n         ），须注释声明为累计看门狗或拆两个 TON 各串本相闸"
+    },
+    {
+     "level": "MINOR",
+     "code": "VER_HEADER",
+     "line": 0,
+     "detail": "文件头缺 VERSION: x.y.z"
+    }
+   ],
+   "verdict": "MAJOR",
+   "lines": 172
+  }
+ ]
+}

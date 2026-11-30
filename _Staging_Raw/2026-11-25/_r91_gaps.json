@@ -1,0 +1,4049 @@
+{
+ "simatic-ax/LAxisCtrl|AxisControl": {
+  "gaps": [
+   "存在裸除法，需检查除子闸",
+   "涉及字符串，需检查 255 长度上限",
+   "含平台方言依赖，clean-room 时需剥离"
+  ],
+  "sig": "enable:BOOL, enableAxis:BOOL, resetAxis:BOOL, openBrake:BOOL, jogForward:BOOL, jogBackward:BOOL, moveVelocity:BOOL, stop:BOOL"
+ },
+ "simatic-ax/LAxisCtrl|CamInStub": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Cam:DB_ANY, Execute:BOOL, MasterOffset:LREAL, SlaveOffset:LREAL, MasterScaling:LREAL, SlaveScaling:LREAL, MasterSyncPosition:LREAL, SyncProfileReference:DINT"
+ },
+ "simatic-ax/LAxisCtrl|CamOutStub": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Execute:BOOL, SlavePosition:LREAL, SyncProfileReference:DINT, MasterStopDistance:LREAL, Deceleration:LREAL, Jerk:LREAL, SyncOutDirection:DINT"
+ },
+ "simatic-ax/LAxisCtrl|GearInPosStub": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Execute:BOOL, RatioNumerator:DINT, RatioDenominator:DINT, MasterSyncPosition:LREAL, SlaveSyncPosition:LREAL, SyncProfileReference:DINT, MasterStartDistance:LREAL, Velocity:LREAL"
+ },
+ "simatic-ax/LAxisCtrl|GearInVelocityStub": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Execute:BOOL, ContinuousUpdate:BOOL, RatioNumerator:DINT, RatioDenominator:DINT, Acceleration:LREAL, Deceleration:LREAL, Jerk:LREAL, PositionControlled:BOOL"
+ },
+ "simatic-ax/LAxisCtrl|GearOutStub": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Execute:BOOL, SlavePosition:LREAL, SyncProfileReference:DINT, MasterStopDistance:LREAL, Deceleration:LREAL, Jerk:LREAL, SyncOutDirection:DINT"
+ },
+ "simatic-ax/LAxisCtrl|OffsetAbsoluteStub": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Execute:BOOL, Offset:LREAL, ProfileReference:DINT, OffsetDistance:LREAL, StartPosition:LREAL, Direction:DINT"
+ },
+ "simatic-ax/LAxisCtrl|OffsetRelativeStub": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Execute:BOOL, Offset:LREAL, ProfileReference:DINT, OffsetDistance:LREAL, StartPosition:LREAL, Direction:DINT"
+ },
+ "simatic-ax/LAxisCtrl|PhasingAbsoluteStub": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Execute:BOOL, PhaseShift:LREAL, Velocity:LREAL, Acceleration:LREAL, Deceleration:LREAL, Jerk:LREAL, ProfileReference:DINT, PhasingDistance:LREAL"
+ },
+ "simatic-ax/LAxisCtrl|PhasingRelativeStub": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Execute:BOOL, PhaseShift:LREAL, Velocity:LREAL, Acceleration:LREAL, Deceleration:LREAL, Jerk:LREAL, ProfileReference:DINT, PhasingDistance:LREAL"
+ },
+ "simatic-ax/LAxisCtrl|SynchronizedMotionSimulationStub": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Enable:BOOL"
+ },
+ "simatic-ax/LAxisCtrl|AxisErrorWord": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "axis:DB_ANY"
+ },
+ "simatic-ax/LAxisCtrl|AxisStatusWord": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "axis:DB_ANY"
+ },
+ "simatic-ax/LAxisCtrl|AxisWarningWord": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "axis:DB_ANY"
+ },
+ "simatic-ax/LAxisCtrl|AxisControlStatus": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|HomingExtendedMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|HomingMode": {
+  "gaps": [
+   "CASE 无 ELSE 兜底"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|HomingSensor": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|PowerStartMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|PowerSyncMotionSimulationExtended": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|SyncOutMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeAxisConfig": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeCamIn": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeDiagnostics": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeFastStop": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeFastStopParams": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeGearInAbsolute": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeGearInRelative": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeGearInVelocity": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeGearOutCamOut": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeGeneralSettings": {
+  "gaps": [
+   "CASE 无 ELSE 兜底"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeHaltSuperimposed": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeHoming": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeJog": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeMoveVelocity": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeOffset": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typePhasing": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typePosAbsolute": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typePosRelative": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typePosSuperimposed": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typePower": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeStop": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "simatic-ax/LAxisCtrl|typeTorqueLimiting": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|ST_EcDevice": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|ST_FbDiagnostics": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|ST_System": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|E_ECAT_STATES": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|to": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "iMaximumValidSeverity:INT"
+ },
+ "pcdshub/lcls-twincat-general|VAR_INPUT": {
+  "gaps": [
+   "存在裸除法，需检查除子闸",
+   "涉及字符串，需检查 255 长度上限",
+   "含平台方言依赖，clean-room 时需剥离"
+  ],
+  "sig": "sMsg:T_MaxString, eSevr:TcEventSeverity, eSubsystem:E_Subsystem, nMinTimeViolationAcceptable:INT, nLocalTripThreshold:TIME, nTrickleTripThreshold:TIME, nTripResetPeriod:TIME, bEnableAutoReset:BOOL"
+ },
+ "pcdshub/lcls-twincat-general|IMPLEMENTS": {
+  "gaps": [
+   "含物理地址直接寻址，移植时需抽象"
+  ],
+  "sig": "tStaleTimeout:TIME"
+ },
+ "pcdshub/lcls-twincat-general|I_BridgeDiagnostics": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|I_DeviceDiagnostics": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|E_BridgeLinkStatus": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|E_BridgeStatus": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|E_DataStatus": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|E_DeviceConnectionStatus": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|has": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限",
+   "含物理地址直接寻址，移植时需抽象"
+  ],
+  "sig": "i_xFirstPass:BOOL"
+ },
+ "pcdshub/lcls-twincat-general|VAR": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "i_tRetryTime:TIME, i_sIPAddr:STRING[15]"
+ },
+ "pcdshub/lcls-twincat-general|SYSTEM_TIME_TO_RFC3339": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "tCurrentTime:TIMESTRUCT"
+ },
+ "pcdshub/lcls-twincat-general|E_LogEventType_WC": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|E_Subsystem": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "pcdshub/lcls-twincat-general|EXTENDS": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ArmConfigElbow": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ArmConfigShoulder": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ArmConfigWrist": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotLibraryErrorIdEnum": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotLibraryInfoIdEnum": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotLibraryWarningIdEnum": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SequenceFlag": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SequenceFlagEnum": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LogLevel": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LogLevelEnum": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MessageLevel": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MessageLevelEnum": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|PriorityLevel": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxisUnit": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CircPlane": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ComDirection": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ControlHalfByte": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ErrorReaction": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LoadMeasurementSteps": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|PathChoice": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReferenceElement": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|Severity": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SyncDirection": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SyncReaction": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SyncTime": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TriggerCondition": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|UnitLimitAxis": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AbortingMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AbortingModeEnum": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|BlendingMode": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CircMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CollisionReactionMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ConnectionMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DefinitionMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DetectionMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ErrorTriggerMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ExecutionMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|FrameCalculationMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|FunctionMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|InterpolationMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|JogMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LimitMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LoadMeasurementMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LogonMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MeasuringIoMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MeasuringUnitMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|OperationMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|OrientationMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|OriMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ProcessingMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ProcessingModeEnum": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ResistanceForceMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReturnMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SensorConnectionMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SingularityAvoidanceMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SplineMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|StepMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|StopMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SyncInMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SyncMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ThresholdMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ToolCalculationMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TrajectoryMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TransformMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TriggerModeIo": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TriggerModeLimit": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TriggerModeMeasurement": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TriggerReactionMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TurnMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WorkAreaReactionMode": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ActiveCommandRegisterState": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|BufferStateCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|BufferStateRsp": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CmdMessageState": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|InitializationState": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RaPowerState": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RaSequenceState": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RiState": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramState": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AreaType": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AreaTypeEnum": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupParameterCmdEntries": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CmdType": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ConveyorType": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DataType": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MessageType": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReferenceType": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|UnitType": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IsDefaultDynamicsEqual": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Data1:DefaultDynamics, Data2:DefaultDynamics, IgnoreTimestamp:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IsFrameDataEqual": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Data1:FrameData, Data2:FrameData, IgnoreTimestamp:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IsLoadDataEqual": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Data1:LoadData, Data2:LoadData, IgnoreTimestamp:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IsReferenceDynamicsEqual": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Data1:ReferenceDynamics, Data2:ReferenceDynamics, IgnoreTimestamp:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IsSwLimitsEqual": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Data1:SWLimits, Data2:SWLimits, IgnoreTimestamp:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IsToolDataEqual": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Data1:ToolData, Data2:ToolData, IgnoreTimestamp:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IsWorkAreaEqual": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Data1:RobotWorkAreaData, Data2:RobotWorkAreaData, IgnoreTimestamp:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CheckTimeout": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetTimeout": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "PT:TIME"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DATE_TO_IEC_DATE": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:DATE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IEC_DATE_TO_DATE": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:IEC_DATE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IEC_TIMESTAMP_TO_DT": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:IEC_TIMESTAMP"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IEC_TIMESTAMP_TO_SYSTEMTIME": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:IEC_TIMESTAMP"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IEC_TIME_TO_TIME": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:IEC_TIME"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SYSTEMTIME_TO_IEC_TIMESTAMP": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "SystemTime:SystemTime"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TIME_TO_IEC_TIME": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:TOD"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ArmConfigParameterToBytes": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:ArmConfigParameter"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|BytesToRCSupportedFunctions": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ByteToAxisExternalUnit": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "AxisExternalUnit:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ByteToAxisExternalUsed": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "AxisExternalUsed:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ByteToAxisJointUnit": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "AxisJointUnit:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ByteToAxisJointUsed": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "AxisJointUsed:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ByteToFragmentAction": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "FragmentAction:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ByteToVersion": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CombineBytesToUint": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "HiByte:BYTE, LoByte:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CombineHalfBytes": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "HalfByteHi:BYTE, HalfByteLo:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CombineHalfSints": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "HalfSintHi:SINT, HalfSintLo:SINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DwordToRaStatusWord": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:DWORD"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|FragmentActionToByte": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "FragmentAction:FragmentAction"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|PERCENT_INT_TO_REAL": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:INT, IsOptional:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|PERCENT_UINT_TO_REAL": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:UINT, IsOptional:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|PlcOptionalCyclicToUint": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "OptionalCyclic:AxesGroupParameterPlcOptionalCyclic"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|REAL_TO_PERCENT_INT": {
+  "gaps": [
+   "存在浮点转整，需检查越界钳位"
+  ],
+  "sig": "Value:REAL, IsOptional:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|REAL_TO_PERCENT_UINT": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:REAL, IsOptional:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobOptionalCyclicToUint": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "OptionalCyclic:AxesGroupParameterRobOptionalCyclic"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SIGN_MAGNITUDE_TO_TURN": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:BYTE, Bits:USINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SyncModesToDataEnableSync": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:SynchronizationModes"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TURN_TO_SIGN_MAGNITUDE": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Turns:SINT, Bits:USINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|VersionToByte": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:VersionStruct"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WordToArmConfigElbow": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:WORD"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WordToArmConfigShoulder": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:WORD"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WordToArmConfigWrist": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:WORD"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ABORTING_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:AbortingMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ALARM_MESSAGE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Message:AlarmMessage"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AREA_TYPE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:AreaType"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ARM_CONFIG_ELBOW_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ArmConfigElbow"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ARM_CONFIG_SHOULDER_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ArmConfigShoulder"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ARM_CONFIG_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ArmConfigParameter"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ARM_CONFIG_WRIST_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ArmConfigWrist"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|BLENDING_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:BlendingMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|BYTE_TO_STRING_BIN": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CIRC_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:CircMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CIRC_PLANE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:CircPlane"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CMD_MESSAGE_STATE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:CmdMessageState"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CMD_TYPE_TO_STRING": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:CmdType"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|COLLISION_REACTION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:CollisionReactionMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CONNECTION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ConnectionMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CONVEYOR_TYPE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ConveyorType"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DATA_ENABLE_SYNC_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:DataEnableSync"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DATA_IN_SYNC_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:DataInSync"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DATA_TYPE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:DataType"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DEFINITION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:DefinitionMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DETECTION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:DetectionMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ERROR_REACTION_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ErrorReaction"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ERROR_TRIGGER_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ErrorTriggerMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|EXECUTION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ExecutionMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|EXTERNAL_AXES_FLAGS_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ExternalAxesFlags"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|FRAGMENT_ACTION_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "FragmentAction:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|FRAME_CALCULATION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:FrameCalculationMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IEC_DATE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:IEC_DATE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IEC_TIME_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:IEC_TIME"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|INTERPOLATION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:InterpolationMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|JOG_CONTROL_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:JogControl"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|JOG_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:JogMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LIMIT_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:LimitMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LOAD_MEASUREMENT_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:LoadMeasurementMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LOAD_MEASUREMENT_STEPS_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:LoadMeasurementSteps"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LOGON_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:LogonMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LOG_LEVEL_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:LogLevel"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MEASUREING_UNIT_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:MeasuringUnitMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MEASURING_IO_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:MeasuringIoMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MEASURING_UNIT_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:MeasuringUnitMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MESSAGE_CODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "MessageCode:DWORD"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MESSAGE_LEVEL_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:MessageLevel"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MESSAGE_TYPE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:MessageType, AlignString:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|OPERATION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:OperationMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ORI_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:OriMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|PATH_CHOICE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:PathChoice"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|PROCESSING_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ProcessingMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|REFERENCE_ELEMENT_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ReferenceElement"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|REFERENCE_TYPE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ReferenceType"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RESISTANT_FORCE_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ResistanceForceMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RETURN_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ReturnMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ROBOT_AXES_FLAGS_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:RobotAxesFlags"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SENSOR_CONNECTION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:SensorConnectionMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SEQUENCE_FLAG_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:SequenceFlag"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SEVERITY_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:Severity, AlignString:BOOL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SINGULARITY_AVOIDANCE_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:SingularityAvoidanceMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SPLINE_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:SplineMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|STEP_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:StepMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|STOP_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:StopMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SYNC_IN_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:SyncInMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SYNC_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:SyncMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SYNC_REACTION_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:SyncReaction"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SYNC_TIME_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:SyncTime"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TELEGRAM_CONTROL_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Control:ControlHalfByte"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TELEGRAM_STATE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "State:TelegramState"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|THRESHOLD_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ThresholdMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TOOL_CALCULATION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:ToolCalculationMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TRAJECTORY_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:TrajectoryMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TRANSFORM_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:TransformMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TRIGGER_CONDITION_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:TriggerCondition"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TRIGGER_MODE_IO_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:TriggerModeIo"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TRIGGER_MODE_LIMIT_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:TriggerModeLimit"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TRIGGER_MODE_MEASUREMENT_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:TriggerModeMeasurement"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TRIGGER_REACTION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:TriggerReactionMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TURN_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:TurnMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|UNIT_LIMIT_AXIS_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:UnitLimitAxis"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|VALID_REAL_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:REAL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WORD_TO_STRING_BIN": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:WORD"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WORD_TO_STRING_HEX": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:WORD"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WORK_AREA_REACTION_MODE_TO_STRING": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Value:WorkAreaReactionMode"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|StrPadRight": {
+  "gaps": [
+   "存在 WHILE，需检查守卫计数",
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "Length:INT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|StrReplace": {
+  "gaps": [
+   "存在 WHILE，需检查守卫计数",
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GetHalfeByteHi": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GetHalfeByteLo": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:BYTE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SwapBytes": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Size:UDINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SwapDword": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:DWORD"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SwapIecDate": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:IEC_DATE"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SwapIecTime": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:TOD"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SwapInt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:INT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SwapReal": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:REAL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SwapUdint": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:UDINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SwapUint": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:UINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SwapWord": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:UINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|METHOD": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "RspData:AxesGroupAcyclicAcrEntryRspBuffer"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|EXTENDS": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AbortMeasuringInputOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AbortMeasuringInputParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ActivateNextCommandOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ActivateNextCommandParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AvoidSingularityOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AvoidSingularityParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|BrakeTestOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|BrakeTestParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CallSubprogramOutCmd": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CallSubprogramParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CollisionDetectionOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CollisionDetectionParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ExchangeConfigurationOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ExchangeConfigurationParCmd": {
+  "gaps": [
+   "CASE 无 ELSE 兜底"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|FreeDriveOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|FreeDriveParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MeasuringInputOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MeasuringInputParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|OpenBrakeOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|OpenBrakeParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|PathAccuracyModeOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|PathAccuracyModeParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadCallSubprogramCyclicOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadCallSubprogramCyclicParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadSafeReferencePositionOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadSafeReferencePositionParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SafeReferencingOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SafeReferencingParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ShiftPositionOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ShiftPositionParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SoftSwitchTcpOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SoftSwitchTcpParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|StopSubprogramOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|StopSubprogramParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|UnitMeasurementOutCmd": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|UnitMeasurementParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteCallSubprogramCyclicOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteCallSubprogramCyclicParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveApproachDirectOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveApproachDirectParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveApproachLinearOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveApproachLinearParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveAxesRelativeOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveAxesRelativeParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveCircularAbsoluteOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveCircularAbsoluteParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveCircularCamOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveCircularCamParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveCircularRelativeOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveCircularRelativeParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDepartDirectOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDepartDirectParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDepartLinearOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDepartLinearParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDirectCamOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDirectCamParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDirectOffsetOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDirectOffsetParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDirectRelativeOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDirectRelativeParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveLinearAbsoluteJOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveLinearAbsoluteJParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveLinearCamOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveLinearCamParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveLinearOffsetOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveLinearOffsetParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveLinearRelativeOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveLinearRelativeParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MovePickPlaceDirectOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MovePickPlaceDirectParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MovePickPlaceLinearOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MovePickPlaceLinearParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ChangeSpeedOverrideOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ChangeSpeedOverrideParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GroupContinueOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GroupContinueParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GroupInterruptOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GroupInterruptParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GroupJogOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GroupJogParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GroupStopOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GroupStopParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveAxesAbsoluteOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveAxesAbsoluteParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDirectAbsoluteOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveDirectAbsoluteParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveLinearAbsoluteOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveLinearAbsoluteParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReturnToPrimaryOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReturnToPrimaryParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CalculateCartesianPositionOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CalculateCartesianPositionParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CalculateForwardKinematicOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CalculateForwardKinematicParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CalculateFrameOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CalculateFrameParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CalculateInverseKinematicOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CalculateInverseKinematicParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CalculateToolOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CalculateToolParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LoadMeasurementAutomaticOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LoadMeasurementAutomaticParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LoadMeasurementSequentialOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LoadMeasurementSequentialParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ActivateConveyorTrackingOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ActivateConveyorTrackingParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ConfigureConveyorOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ConfigureConveyorParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RedefineTrackingPosOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RedefineTrackingPosParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SyncToConveyorOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SyncToConveyorParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ForceControlOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ForceControlParCmd": {
+  "gaps": [
+   "CASE 无 ELSE 兜底"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ForceLimitOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ForceLimitParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadActualForceOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadActualForceParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CreateServerLogOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CreateServerLogParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|EnableRobotOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|EnableRobotParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GroupResetOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|GroupResetParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadServerLogOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadServerLogParCmd": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RestartControllerOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RestartControllerParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotTaskParCfg": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotTaskParCfgCom": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotTaskParCfgPlc": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotTaskParCfgRob": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotTaskParCfgRobParameter": {
+  "gaps": [
+   "CASE 无 ELSE 兜底"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetOperationModeOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetOperationModeParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetSequenceOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetSequenceParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SwitchLanguageOutCmd": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SwitchLanguageParCmd": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|UserLoginOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|UserLoginParCmd": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadActualPositionOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadActualPositionParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadActualPositionCyclicOutCmd": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadActualPositionCyclicParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadActualTCPVelocityOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadActualTCPVelocityParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadAnalogInputOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadAnalogInputParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadAnalogOutputOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadAnalogOutputParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadDHParameterOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadDHParameterParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadDigitalInputsOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadDigitalInputsParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadDigitalOutputsOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadDigitalOutputsParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadFrameDataOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadFrameDataParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadIntegersOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadIntegersParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadLoadDataOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadLoadDataParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadMessagesOutCmd": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadMessagesParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadRealsOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadRealsParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadRobotDataOutCmd": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadRobotDataParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadRobotDefaultDynamicsOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadRobotDefaultDynamicsParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadRobotReferenceDynamicsOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadRobotReferenceDynamicsParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadRobotSWLimitsOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadRobotSWLimitsParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadSystemVariableOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadSystemVariableParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadToolDataOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadToolDataParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SearchHardStopOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SearchHardStopParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SearchHardStopJOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SearchHardStopJParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CreateSplineOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CreateSplineParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DeleteSplineOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DeleteSplineParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DynamicSplineOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DynamicSplineParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveSplineOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveSplineParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveSuperImposedOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveSuperImposedParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveSuperImposedDynamicOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MoveSuperImposedDynamicParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReactAtTriggerOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReactAtTriggerParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetTriggerErrorOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetTriggerErrorParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetTriggerLimitOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetTriggerLimitParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetTriggerMotionOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetTriggerMotionParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetTriggerRegisterOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetTriggerRegisterParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetTriggerUserOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SetTriggerUserParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WaitForTriggerOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WaitForTriggerParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WaitTimeOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WaitTimeParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ActivateWorkAreaOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ActivateWorkAreaParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MonitorWorkAreaOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MonitorWorkAreaParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadWorkAreaOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReadWorkAreaParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteWorkAreaOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteWorkAreaParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteAnalogOutputOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteAnalogOutputParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteDigitalOutputsOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteDigitalOutputsParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteFrameDataOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteFrameDataParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteIntegersOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteIntegersParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteLoadDataOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteLoadDataParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteRealsOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteRealsParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteRobotDefaultDynamicsOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteRobotDefaultDynamicsParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteRobotReferenceDynamicsOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteRobotReferenceDynamicsParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteRobotSWLimitsOutCmd": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteRobotSWLimitsParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteSystemVariableOutCmd": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteSystemVariableParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteToolDataOutCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|WriteToolDataParCmd": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotLibraryLogFB": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "InternalLogger:IMessageLogger, ExternalLogger:IMessageLogger, LogLevel:LogLevelEnum"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IMPLEMENTS": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "LogLevel:LogLevel, ExternalLogger:IMessageLogger"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotLibraryRecvDataBaseFB": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "PayloadLen:UDINT, PayloadPtr:DINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotLibrarySendDataBaseFB": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": "PayloadLen:UDINT, PayloadPtr:UDINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|extends": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "PayLoadSize:UDINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupSystemDataFB": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "ToolDataMin:DINT, ToolDataMax:DINT, ToolDataCount:UDINT, LoadDataMin:DINT, LoadDataMax:DINT, LoadDataCount:UDINT, FrameDataMin:DINT, FrameDataMax:DINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroup": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupAcyclic": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupAcyclicAcrEntry": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupAcyclicAcrEntryCmdBuffer": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupAcyclicAcrEntryRspBuffer": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupAcyclicExecutionOrderList": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupCyclic": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupCyclicPlcToRob": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupCyclicRobToPlc": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupCyclicOptionalData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupCyclicOptionalDataPlcToRob": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupCyclicOptionalDataRobToPlc": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupMessageLog": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupParameter": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupParameterOptionalCyclic": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupParameterOptionalCyclicPlcToRob": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupParameterOptionalCyclicRobToPlc": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupParameterPlc": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupParameterPlcOptionalCyclic": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupParameterPlcParameter": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupParameterRob": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupParameterRobOptionalCyclic": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupParameterRobParameter": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupState": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupStateDataChanged": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupStateSynchronizing": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupStateSyncState": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupStateSyncStateNo": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupStateSyncStatePlc": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxesGroupStateSyncStateRob": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxisExternalUnit": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxisExternalUsed": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxisJointUnit": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AxisJointUsed": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotCartesianForce": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotCartesianForceExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotCartesianForceShort": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotCartesianPositionBase": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotCartesianPositionExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CmdHeader": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LogParameter": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotCoordinateSystemParameters": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RspHeader": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CyclicStateData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|Frame": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|FrameData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|Load": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|LoadData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SplineData": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotSubProgramData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|Tool": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ToolData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|UserData": {
+  "gaps": [
+   "存在裸除法，需检查除子闸",
+   "涉及字符串，需检查 255 长度上限",
+   "CASE 无 ELSE 兜底"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotWorkArea": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotWorkAreaData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotWorkAreaDataLimitCartesian": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotWorkAreaDataLimitJoint": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IEC_DATE": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IEC_TIME": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|IEC_TIMESTAMP": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SystemTime": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DefaultDynamics": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ReferenceDynamics": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotDynamics": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotJointCurrent": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotJointCurrentExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotJointCurrentShort": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotJointPosition": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotJointPositionExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotJointPositionShort": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AlarmMessage": {
+  "gaps": [
+   "涉及字符串，需检查 255 长度上限"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ArmConfigParameter": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|AuxOffset": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|CoordinateSystem": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DataEnableSync": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DataInSync": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|DHParameter": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ExecutionModeAllowed": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ExternalAxesFlags": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ForceStatus": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|FragmentAction": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|JogControl": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|MeasuringInputResult": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|ProcessingModeAllowed": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RaStatusWord": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RCSupportedFunctions": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|RobotAxesFlags": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SWLimits": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SynchronizationModes": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SyncUserInteraction": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TrackingStatus": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TurnNumber": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|VersionStruct": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|Telegram": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRob": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCommand": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCommandHeader": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCyclicData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCyclicOptionalData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCyclicOptionalCartesianPosition": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCyclicOptionalCartesianPositionExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCyclicOptionalCurrent": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCyclicOptionalCurrentExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCyclicOptionalForce": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCyclicOptionalForceExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCyclicOptionalJointPosition": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCyclicOptionalJointPositionExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobCyclicOptionalSubProgramData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobFooter": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobFragment": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobFragmentHeader": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobHeader": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobSequence": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramPlcToRobSequenceHeader": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlc": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCommand": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCommandHeader": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCyclicOptionalData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCyclicOptionalCartesianPosition": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCyclicOptionalCartesianPositionExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCyclicOptionalCurrent": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCyclicOptionalCurrentExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCyclicOptionalForce": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCyclicOptionalForceExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCyclicOptionalJointPosition": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCyclicOptionalJointPositionExt": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcCyclicOptionalSubProgramData": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcFooter": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcFragment": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcFragmentHeader": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcHeader": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcSequence": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|TelegramRobToPlcSequenceHeader": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SplineDataSend": {
+  "gaps": [
+   "存在裸除法，需检查除子闸"
+  ],
+  "sig": ""
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SysDepMemCmp": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "DataLen:UDINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SysDepMemCpy": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "DataLen:UDINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SysDepMemSet": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:BYTE, DataLen:UDINT"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SysDepIsValidLReal": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:LREAL"
+ },
+ "ThorstenBrach/SRCI_CLIENT_PLC|SysDepIsValidReal": {
+  "gaps": [
+   "未见明显防御缺口，需人工判定增量价值"
+  ],
+  "sig": "Value:REAL"
+ }
+}

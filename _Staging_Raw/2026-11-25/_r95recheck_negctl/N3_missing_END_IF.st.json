@@ -1,0 +1,30 @@
+{
+ "round": "MANUAL",
+ "ts": "2026-11-26T23:38:53+08:00",
+ "total": 1,
+ "pass": 0,
+ "major": 0,
+ "block": 1,
+ "results": [
+  {
+   "file": "N3_missing_END_IF.st",
+   "name": "N3_missing_END_IF",
+   "issues": [
+    {
+     "level": "BLOCK",
+     "code": "SYN_CROSS_END",
+     "line": 74,
+     "detail": "END_FUNCTION 与最近开块 IF(L38) 交叉"
+    },
+    {
+     "level": "MINOR",
+     "code": "VER_HEADER",
+     "line": 0,
+     "detail": "文件头缺 VERSION: x.y.z"
+    }
+   ],
+   "verdict": "BLOCK",
+   "lines": 75
+  }
+ ]
+}

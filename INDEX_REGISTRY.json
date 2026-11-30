@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
- "version": "2.88.0",
- "total_components": 2119,
- "last_updated": "2026-11-26T23:44:40+08:00",
+ "version": "v2.89.0",
+ "total_components": 2161,
+ "last_updated": "2026-11-30T22:32:11+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -49539,14 +49539,1106 @@
    "registered_at": "2026-11-29T01:05:13+08:00",
    "round": "R96",
    "description": "SSI 读取时序顺控（触发→时钟等待→校验→重试→超时），错误计数 + 位置出口安全值回写 `[P][D][F]`"
+  },
+  {
+   "name": "FC_DL_GearMeshFreqCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_GearMeshFreqCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "gear-mesh-freq-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 99,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "gear-mesh-freq-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_CrestFactorCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_CrestFactorCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "crest-factor-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 89,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "crest-factor-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_KeyphasorSpeedCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_KeyphasorSpeedCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "keyphasor-speed-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 92,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "keyphasor-speed-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_BearingFaultFreqCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_BearingFaultFreqCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "bearing-fault-freq-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 131,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "bearing-fault-freq-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_ShaftMisalignRatioCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ShaftMisalignRatioCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "shaft-misalign-ratio-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 113,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "shaft-misalign-ratio-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_OrderAmplitudeNormCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_OrderAmplitudeNormCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "order-amplitude-norm-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 114,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "order-amplitude-norm-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_SidebandIndexCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_SidebandIndexCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "sideband-index-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 102,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "sideband-index-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_ShaftOrbitRatioCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ShaftOrbitRatioCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "shaft-orbit-ratio-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 103,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "shaft-orbit-ratio-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_DoorObstructForceCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_DoorObstructForceCalc.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "door-obstruct-force-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 108,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "door-obstruct-force-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_DoorClosingEnergyCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_DoorClosingEnergyCalc.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "door-closing-energy-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 94,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "door-closing-energy-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_DoorDwellTimeCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_DoorDwellTimeCalc.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "door-dwell-time-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 121,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "door-dwell-time-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_ElevatorLevelOffsetCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_ElevatorLevelOffsetCalc.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "elevator-level-offset-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 103,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "elevator-level-offset-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_CarDecelDistanceCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_CarDecelDistanceCalc.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "car-decel-distance-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 112,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "car-decel-distance-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_CarLevelingZoneCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_CarLevelingZoneCalc.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "car-leveling-zone-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 115,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "car-leveling-zone-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_MinRefluxRatioCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_MinRefluxRatioCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "min-reflux-ratio-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 116,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "min-reflux-ratio-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_RelativeVolatilityCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_RelativeVolatilityCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "relative-volatility-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 92,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "relative-volatility-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_TrayPressureDropCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_TrayPressureDropCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "tray-pressure-drop-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 140,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "tray-pressure-drop-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_TrayMurphreeEffCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_TrayMurphreeEffCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "tray-murphree-eff-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 125,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "tray-murphree-eff-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_FloodingVelocityCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_FloodingVelocityCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "flooding-velocity-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 114,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "flooding-velocity-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_RefluxDutyCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_RefluxDutyCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "reflux-duty-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 105,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "reflux-duty-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_FeedThermalCondCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_FeedThermalCondCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "feed-thermal-condition-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 104,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "feed-thermal-condition-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_GillilandStageCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_GillilandStageCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "gilliland-stage-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 115,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "gilliland-stage-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_RestartCauseClassify",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_RestartCauseClassify.st",
+   "function_tags": [
+    "base",
+    "clean-room",
+    "r97",
+    "factory",
+    "restart-cause-classify",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 114,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Base"
+   },
+   "round": "R98",
+   "description": "restart-cause-classify；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_PermitChainEval",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_PermitChainEval.st",
+   "function_tags": [
+    "base",
+    "clean-room",
+    "r97",
+    "factory",
+    "permit-chain-eval",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 111,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Base"
+   },
+   "round": "R98",
+   "description": "permit-chain-eval；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_PermitWaitTimeoutCalc",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_PermitWaitTimeoutCalc.st",
+   "function_tags": [
+    "base",
+    "clean-room",
+    "r97",
+    "factory",
+    "permit-wait-timeout-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 123,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Base"
+   },
+   "round": "R98",
+   "description": "permit-wait-timeout-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_RunHourPermitCalc",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_RunHourPermitCalc.st",
+   "function_tags": [
+    "base",
+    "clean-room",
+    "r97",
+    "factory",
+    "run-hour-permit-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 117,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Base"
+   },
+   "round": "R98",
+   "description": "run-hour-permit-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_ShutdownOrderChk",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_ShutdownOrderChk.st",
+   "function_tags": [
+    "base",
+    "clean-room",
+    "r97",
+    "factory",
+    "shutdown-order-chk",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 125,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Base"
+   },
+   "round": "R98",
+   "description": "shutdown-order-chk；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FB_DL_ColdStartDetect",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_ColdStartDetect.st",
+   "function_tags": [
+    "base",
+    "clean-room",
+    "r97",
+    "factory",
+    "cold-start-detect",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 120,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Base"
+   },
+   "round": "R98",
+   "description": "cold-start-detect；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_HoistTripTimeCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_HoistTripTimeCalc.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "hoist-trip-time-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 104,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "hoist-trip-time-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_HoistOverwindMarginCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_HoistOverwindMarginCalc.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "hoist-overwind-margin-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 111,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "hoist-overwind-margin-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_HoistSkipPayloadCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_HoistSkipPayloadCalc.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "hoist-skip-payload-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 117,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:18:50+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "hoist-skip-payload-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FB_DL_EnvelopeDemodWatch",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_EnvelopeDemodWatch.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "envelope-demod-watch",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 131,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:32:11+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "envelope-demod-watch；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FB_DL_RestartAttemptLimiter",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_RestartAttemptLimiter.st",
+   "function_tags": [
+    "base",
+    "clean-room",
+    "r97",
+    "factory",
+    "restart-attempt-limiter",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 138,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:32:11+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Base"
+   },
+   "round": "R98",
+   "description": "restart-attempt-limiter；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FB_DL_GearboxVibSignatureScan",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_GearboxVibSignatureScan.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "gearbox-vib-signature-scan",
+    "C4"
+   ],
+   "complexity": "C4",
+   "lines": 203,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:32:11+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "gearbox-vib-signature-scan；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FB_DL_DistillColumnStartupSeq",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_DistillColumnStartupSeq.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "distill-column-startup-seq",
+    "C4"
+   ],
+   "complexity": "C4",
+   "lines": 172,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:32:11+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "distill-column-startup-seq；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FB_DL_ElevatorDoorCycleSeq",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_ElevatorDoorCycleSeq.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "elevator-door-cycle-seq",
+    "C4"
+   ],
+   "complexity": "C4",
+   "lines": 182,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:32:11+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "elevator-door-cycle-seq；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FB_DL_StartupSequenceGuard",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_StartupSequenceGuard.st",
+   "function_tags": [
+    "base",
+    "clean-room",
+    "r97",
+    "factory",
+    "startup-sequence-guard",
+    "C3"
+   ],
+   "complexity": "C3",
+   "lines": 169,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:32:11+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Base"
+   },
+   "round": "R98",
+   "description": "startup-sequence-guard；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FB_DL_DoorReopenLatch",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_DoorReopenLatch.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "door-reopen-latch",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 157,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:32:11+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "door-reopen-latch；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_CarZoneSpeedLimitCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_CarZoneSpeedLimitCalc.st",
+   "function_tags": [
+    "motion",
+    "clean-room",
+    "r97",
+    "factory",
+    "car-zone-speed-limit-calc",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 123,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:32:11+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Motion"
+   },
+   "round": "R98",
+   "description": "car-zone-speed-limit-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FB_DL_RetentiveParamChk",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_RetentiveParamChk.st",
+   "function_tags": [
+    "base",
+    "clean-room",
+    "r97",
+    "factory",
+    "retentive-param-integrity-chk",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 140,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:32:11+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Base"
+   },
+   "round": "R98",
+   "description": "retentive-param-integrity-chk；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FB_DL_PermitRevokeGuard",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_PermitRevokeGuard.st",
+   "function_tags": [
+    "base",
+    "clean-room",
+    "r97",
+    "factory",
+    "permit-revoke-guard",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 142,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:32:11+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Base"
+   },
+   "round": "R98",
+   "description": "permit-revoke-guard；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_FenskeStageCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_FenskeStageCalc.st",
+   "function_tags": [
+    "algo",
+    "clean-room",
+    "r97",
+    "factory",
+    "fenske-stage-calc",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 119,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-11-30T22:32:11+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R97-DL_Algo"
+   },
+   "round": "R98",
+   "description": "fenske-stage-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
   }
  ],
  "counts": {
-  "DL_Base": 252,
+  "DL_Base": 262,
   "DL_MathData": 454,
-  "DL_Algo": 217,
+  "DL_Algo": 237,
   "DL_Device": 372,
-  "DL_Motion": 214,
+  "DL_Motion": 226,
   "DL_Process": 610
  },
  "provenance": {
@@ -49556,5 +50648,5 @@
   "code_reuse_count": 0,
   "coverage": "100% (all components carry origin object)"
  },
- "library_version": "2.88.0"
+ "library_version": "2.89.0"
 }

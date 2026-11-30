@@ -1,0 +1,30 @@
+{
+ "round": "R92-R1",
+ "scope": "re-adjudication of 7 files changed by main control after review BLOCK/MAJOR",
+ "adjudicator": "compile-verifier (independent)",
+ "time": "2026-11-25T13:41+08:00",
+ "l1": {"tool": "dl_gate.py --file (default mode)", "total": 7, "pass": 7, "fail": 0, "issues": [],
+        "note": "--strict-decl adds 7/7 F_DECL_MAYBE (POU name and local TYPE E_DL_* not in VAR symbol table) = known mode artifact, not a defect"},
+ "l2": {"tool": "l2_check.py (RuSTy --check)", "jobs": 1, "total": 7, "pass": 7, "fail": 0,
+        "note": "MatIEC iec2c still pending CI as second independent gate"},
+ "l3": {"mode": "manual numeric recomputation (no vector_runner json for these)", "total": 5, "pass": 3, "warn": 2,
+        "detail": ["FC_DL_CipCausticStrengthCalc: addVol 1.923077 L, recomputed conc 2.000000 % -> PASS",
+                   "FC_DL_PotlineBathRatioCalc: CR 2.9996, excess AlF3 +0.0048 % -> PASS",
+                   "FC_DL_WortAerationRateCalc: 6.3019 mg/L bValid=TRUE -> PASS (below 8-10 window, comment says ~9)",
+                   "FC_DL_YeastPitchRateCalc: 2400 kg for 200 hL = 10x industry 180-240 kg -> residual coefficient doubt",
+                   "FB_DL_PotlineAnodeChangeSeq: timeout mechanism OK, but code id collision 9324/9326"]},
+ "files": [
+  {"file": "DL_Process/FC_DL_CipCausticStrengthCalc.st", "defect_confirmed": true, "fix_ok": "yes", "verdict": "PASS", "minor": ["header L4-5 still documents /100 formula"]},
+  {"file": "DL_Process/FC_DL_YeastPitchRateCalc.st", "defect_confirmed": true, "fix_ok": "partial", "verdict": "BLOCK-cleared / NEEDS-FIX", "major": ["default fPitchRate 10.0 -> 2400 kg (10x too high)"], "minor": ["header L7 contradicts implementation"]},
+  {"file": "DL_Process/FC_DL_PotlineBathRatioCalc.st", "defect_confirmed": true, "fix_ok": "yes", "verdict": "PASS", "minor": ["header L5 still documents /2"]},
+  {"file": "DL_Device/FB_DL_BushingDrawStartSeq.st", "defect_confirmed": true, "fix_ok": "yes", "verdict": "PASS"},
+  {"file": "DL_Motion/FB_DL_AgvPathTrackSeq.st", "defect_confirmed": true, "fix_ok": "yes", "verdict": "PASS", "minor": ["AVOID phase lacks _bFault->FAULT branch (outlet still safe)"]},
+  {"file": "DL_Process/FC_DL_WortAerationRateCalc.st", "defect_confirmed": true, "fix_ok": "partial", "verdict": "PASS", "minor": ["default gives 6.30 mg/L, comment claims ~9; 1.71 would give 9.0"]},
+  {"file": "DL_Process/FB_DL_PotlineAnodeChangeSeq.st", "defect_confirmed": true, "fix_ok": "partial", "verdict": "NEEDS-FIX", "major": ["9324 reused: NEWANODE timeout vs VERIFY not-conducting", "9326 reused: COVER timeout vs illegal-phase ELSE", "7 phases lack NOT xEnable exit (same family as FB_DL_BushingDrawStartSeq MAJOR)"]}
+ ],
+ "iface": {"verify": "PASS 21/0", "rebuild_needed": false, "new_enums": 0},
+ "verdict": "BLOCK-partial",
+ "blocking": [],
+ "needs_fix": ["FC_DL_YeastPitchRateCalc.st", "FB_DL_PotlineAnodeChangeSeq.st"],
+ "counts": {"ready_to_register": 5, "needs_fix": 2}
+}

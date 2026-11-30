@@ -1,0 +1,116 @@
+{
+ "round": "R93",
+ "gate": "REGATE-2nd-call",
+ "timestamp_note": "R93 第二次召唤：返修复裁 + 全量回归",
+ "scope": {
+  "targets_json": "C:\\Library\\_Staging_Raw\\2026-11-25\\r93_targets.json",
+  "targets_total": 40,
+  "excluded_quarantine": ["FC_DL_ShakeoutCoolingTimeCalc (-> _quarantine/R93/, 不参与回归)"],
+  "in_scope": 39,
+  "modified": 2,
+  "untouched_regression": 37,
+  "note_arithmetic": "主控口径'剩余38件'= 40-2；扣除隔离件后实为 37 件，已按 37 执行"
+ },
+ "l1": {
+  "tool": "C:\\Library\\_tools\\dl_gate.py --file <path>",
+  "files": 2, "pass": 2, "major": 0, "block": 0,
+  "coverage_gap": "默认模式未执行 F_DECL 声明完整性检查；--strict-decl 下原文件即报 2 条自身符号假阳性",
+  "rule10_code_segment": "新增 9106 全库唯一（仅 GCA 3 处：头注释 L4/L10 + 声明 L72）；CGE 复用 9601-9605 无新增",
+  "rule11_version_header": "N/A：本批 lib 惯例无 VERSION 头（同批 3 件抽样亦为 0），两件与全批一致，不判缺陷"
+ },
+ "l2": {
+  "tool": "C:\\Library\\_tools\\l2_check.py (RuSTy plc.exe --check)",
+  "compiler": "C:\\Library\\_tools\\rusty\\plc.exe",
+  "jobs": 1, "mode": "serial (RuSTy 并发不安全)",
+  "total": 39, "pass": 39, "fail": 0,
+  "artifact": "C:\\Library\\_Staging_Raw\\2026-11-25\\_l2_r93.json",
+  "driver": "C:\\Library\\_Staging_Raw\\2026-11-25\\_r93_regate.py",
+  "negative_control": {
+   "extra_END_IF": "rc=1 FAIL E007 Unexpected token",
+   "undeclared_ident": "rc=1 FAIL E048 Could not resolve reference to nUndeclaredFoo",
+   "identical_copy": "rc=0 PASS",
+   "conclusion": "编译器判据有效，39 PASS 非空转"
+  },
+  "voided_run": "首次批跑因 shell 引号吞字符导致 39 个文件名带尾引号 → 39 FAIL 全为驱动错误，已作废重跑"
+ },
+ "l3": {
+  "mode": "pending / not-applicable",
+  "reason": "RuSTy 无可用链接器（plc.exe: 'No usable linker found. Tried in order: cc, clang, ld.lld, ld'），本机无 gcc/clang → 无法产出可执行体，行为仿真不可行",
+  "substitute": "静态路径机械枚举（_r93_paths.py：IF/CASE 配平 + 全部赋值点带嵌套深度与所属段）"
+ },
+ "structural": {
+  "FB_DL_GantryCraneAnchoringSeq": {"IF": "14/14", "CASE": "2/2", "residual_stack": "empty"},
+  "FB_DL_CrahGroupEconomizerSeq": {"IF": "17/17", "CASE": "2/2", "residual_stack": "empty"}
+ },
+ "fix_verification": {
+  "M1": {
+   "verdict": "实质成立 / 字面不成立 / 引入新缺陷 N1",
+   "evidence": "tonWarn.Q 分支 L134-135 已无 ePhase 赋值，仅置 9106；但 L132-133 仍指向 DECEL（风速判据，必须保留）",
+   "new_defect": "N1"
+  },
+  "M2": {
+   "verdict": "成立",
+   "evidence": "L202 仅 IF fbEnableFall.Q；F_TRIG 声明 L52、无条件刷新 L101；全件唯一 nCodeLatch:=0 在 L203（嵌套深度 2 = CASE+IF）",
+   "side_effect": "N2 (MINOR)"
+  },
+  "M3": {
+   "verdict": "成立",
+   "evidence": "L237-240 为 xClampCmd/xAnchorCmd 最后一次赋值（段5b 位于段5 之后）；段6 L242-254 只动 xPermitTravel/xPermitFullSpeed，不回写命令"
+  },
+  "M4": {
+   "verdict": "不成立（被段8 覆盖）",
+   "evidence": "段7 使能门 L220-224 置 0，但段8 L256-260 在其后无条件 nMechUnits := nUnitsAvail；xEnable=FALSE 且 eMode=FAULT 时输出非 0",
+   "xActive_coverage": "成立：L224(FALSE)/L226(TRUE) 为全件仅有两处赋值，两分支各一次，无悬空"
+  }
+ },
+ "defects": [
+  {"id": "N1", "file": "DL_Motion/FB_DL_GantryCraneAnchoringSeq.st", "lines": "L94-95, L132-138",
+   "level": "MAJOR", "safety_side": true,
+   "title": "M1 删分支后遗留 ELSIF 遮蔽：WIND_WARN 成为吸收态，无法回 IDLE",
+   "detail": "tonWarn 的 IN 恒为 (ePhase=WIND_WARN)，进入相后 Q 一旦置位即永真；L134 ELSIF tonWarn.Q 排在 L136 滞环回 IDLE 之前，Q 真后 L136 永不可达。唯一出口剩 L133（风速>20→DECEL），随后 3 s 走 CLAMPING 夹轨。表现为：14 m/s 常风持续 rTimeoutS(20 s) 后，即使风速降到 0 也永久锁在降速相（xPermitFullSpeed 恒 FALSE）",
+   "repro_cmd": "python _Staging_Raw/2026-11-25/_r93_paths.py  # 看 nCodeLatch/ePhase 枚举 + tonWarn 实例行",
+   "minimal_fix": "把 L136-137 滞环回 IDLE 的 ELSIF 移到 L134 tonWarn.Q 之前（9106 仍可达，且不恢复任何升级路径）",
+   "introduced_by": "本轮 M1 修复"},
+  {"id": "N3", "file": "DL_Device/FB_DL_CrahGroupEconomizerSeq.st", "lines": "L220-224 vs L256-261",
+   "level": "MAJOR", "safety_side": false,
+   "title": "M4 使能门被段8 覆盖：未使能 + 故障相仍下发全部机组",
+   "detail": "段7 L222 nMechUnits:=0（未使能分支）被段8 L260 nMechUnits:=nUnitsAvail 无条件覆写。触发路径：xEnable=FALSE 且任一入参非法（如 rOutdoorTempC=NaN、nUnitsAvail=0）→ 段4 L110-145 置 FAULT → 段8。此时 xActive=FALSE 但 nMechUnits=nUnitsAvail≠0，与'未使能不得下发任何机组台数'相悖",
+   "repro_cmd": "python _Staging_Raw/2026-11-25/_r93_paths.py  # nMechUnits 赋值枚举：L222(d=1,IF) 之后出现 L260(d=1,IF,段8)",
+   "minimal_fix": "段8 内 nMechUnits 赋值加门：IF xEnable THEN nMechUnits:=nUnitsAvail ELSE nMechUnits:=0 END_IF；或把段8 故障出口整体并入段7 的 ELSE 分支之前",
+   "introduced_by": "本轮 M4 修复（门位置不当，被后段覆写）"},
+  {"id": "N4", "file": "DL_Device/FB_DL_CrahGroupEconomizerSeq.st", "lines": "L141-145, L250, L260",
+   "level": "MAJOR", "safety_side": false,
+   "title": "nMechUnits 未钳位：nUnitsAvail ≤ 0 时下发负台数",
+   "detail": "L141 判 nUnitsAvail<=0 → 9601 FAULT；随后 L250/L260 无条件 nMechUnits:=nUnitsAvail，nUnitsAvail=-3 时输出 -3 台。执行类输出未做下限钳位",
+   "minimal_fix": "故障安全侧赋 MAX(0, nUnitsAvail)，或故障相统一 nMechUnits:=0",
+   "introduced_by": "前置存在（本轮未引入，但落在 M4 改动区）"},
+  {"id": "N2", "file": "DL_Motion/FB_DL_GantryCraneAnchoringSeq.st", "lines": "L202-205",
+   "level": "MINOR", "safety_side": true,
+   "title": "M2 副作用：xEnable=FALSE 期间才锁定的故障无法复位",
+   "detail": "下降沿在 xEnable 下拉那拍即被消耗；若相位机在 xEnable=FALSE 期间（机不被使能闸住）走到 FAULT，此时已无新下降沿，需重新抬使能再落下。输出全 FALSE（安全侧），但故障码永久驻留",
+   "minimal_fix": "头注释 L10 显式写明'复位需重新抬升 xEnable'，或在 NOT xEnable 时允许一次性清除"},
+  {"id": "N5", "file": "DL_Device/FB_DL_CrahGroupEconomizerSeq.st", "lines": "L10, L69, L120-124",
+   "level": "MINOR", "safety_side": true,
+   "title": "9604 语义扩张未同步注释，且'过渡超时'无对应路径",
+   "detail": "DL_CGE_C_TRANS 常量注释仍为'过渡超时'，但全件无任何超时路径置 9604（tonPartial.Q 只驱动相转移 L176）；实际 9604 用于'参数非法/过渡配置非法'。头注释 L10 未覆盖'参数 NaN 或非正 → 9604'",
+   "minimal_fix": "常量注释改'过渡配置/参数非法'，头注释 L10 补参数非法分支"},
+  {"id": "N6", "file": "DL_Motion/FB_DL_GantryCraneAnchoringSeq.st vs DL_Process/FB_DL_DyeBathReplenishCtrl.st", "lines": "GCA L67 / DyeBath L29",
+   "level": "MINOR", "safety_side": true,
+   "title": "码位 9101 跨件语义冲突（前置，非本轮）",
+   "detail": "GCA 9101=夹轨超时；FB_DL_DyeBathReplenishCtrl L29 9101=非有限或量纲越界。若 HMI 用全局码表将误报",
+   "minimal_fix": "按件名做码位命名空间，或建立全局码表唯一性锚点"}
+ ],
+ "tooling_findings": [
+  {"id": "T1", "tool": "_tools/dl_gate.py", "level": "MAJOR(仪器)",
+   "detail": "默认模式不执行 F_DECL；负对照（nTmoMs:=nUndeclaredFoo）默认模式 PASS，--strict-decl 才 FAIL。且 strict 模式对'本件自身 TYPE 名'(L4) 与 'FB 自身名'(L17) 产生假阳性，即使原始合规文件也报 MAJOR",
+   "impact": "L1 规则9（声明完整性）在默认门禁下形同虚设；本批实际由 L2 的 E048 兜住",
+   "action": "需修判据：F_DECL 排除本文件 TYPE/FB 自身名后默认启用"}
+ ],
+ "verdict": "BLOCK",
+ "blocking": [
+  "DL_Motion/FB_DL_GantryCraneAnchoringSeq.st (N1)",
+  "DL_Device/FB_DL_CrahGroupEconomizerSeq.st (N3, N4)"
+ ],
+ "releasable": 37,
+ "summary_line": "REGATE: 2 修改件 L2 PASS=2 FAIL=0（但修复有效性 M4 不成立、M1 引入新缺陷）；回归 37/37 PASS"
+}

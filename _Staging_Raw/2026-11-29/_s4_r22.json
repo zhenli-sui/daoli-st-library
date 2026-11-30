@@ -1,0 +1,584 @@
+[
+ {
+  "file": "FB_DL_EnvelopeDemodWatch",
+  "outs": [
+   "fEnvUm",
+   "xAlarm",
+   "uCause",
+   "xValid"
+  ],
+  "if_blocks_writing_outs": 5,
+  "blocks_with_gaps": [
+   {
+    "if_line": 73,
+    "end": 77,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 114,
+    "end": 118,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   }
+  ],
+  "fault_set_no_cause": [],
+  "const_zero_ref": [],
+  "dead_write_only": [],
+  "ucause_assign_count": 6
+ },
+ {
+  "file": "FB_DL_RestartAttemptLimiter",
+  "outs": [
+   "xAllow",
+   "nUsed",
+   "fRemainSec",
+   "uCause",
+   "xValid"
+  ],
+  "if_blocks_writing_outs": 4,
+  "blocks_with_gaps": [
+   {
+    "if_line": 117,
+    "end": 121,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   }
+  ],
+  "fault_set_no_cause": [],
+  "const_zero_ref": [],
+  "dead_write_only": [
+   [
+    "_bLocked",
+    35,
+    4,
+    0
+   ]
+  ],
+  "ucause_assign_count": 5
+ },
+ {
+  "file": "FB_DL_GearboxVibSignatureScan",
+  "outs": [
+   "fDomGmfHz",
+   "nDomStage",
+   "fDomAmpUm",
+   "uCause",
+   "xValid"
+  ],
+  "if_blocks_writing_outs": 4,
+  "blocks_with_gaps": [
+   {
+    "if_line": 159,
+    "end": 163,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   }
+  ],
+  "fault_set_no_cause": [
+   148,
+   150
+  ],
+  "const_zero_ref": [],
+  "dead_write_only": [],
+  "ucause_assign_count": 5
+ },
+ {
+  "file": "FB_DL_DistillColumnStartupSeq",
+  "outs": [
+   "xTotalReflux",
+   "xDrawProduct",
+   "fHeatPct",
+   "uCause",
+   "xValid"
+  ],
+  "if_blocks_writing_outs": 4,
+  "blocks_with_gaps": [
+   {
+    "if_line": 153,
+    "end": 157,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   }
+  ],
+  "fault_set_no_cause": [],
+  "const_zero_ref": [],
+  "dead_write_only": [],
+  "ucause_assign_count": 6
+ },
+ {
+  "file": "FB_DL_ElevatorDoorCycleSeq",
+  "outs": [
+   "xOpenOut",
+   "xCloseOut",
+   "fTorqueOut",
+   "uCause",
+   "xValid"
+  ],
+  "if_blocks_writing_outs": 6,
+  "blocks_with_gaps": [
+   {
+    "if_line": 113,
+    "end": 119,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 130,
+    "end": 139,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 160,
+    "end": 164,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   }
+  ],
+  "fault_set_no_cause": [],
+  "const_zero_ref": [],
+  "dead_write_only": [],
+  "ucause_assign_count": 7
+ },
+ {
+  "file": "FB_DL_StartupSequenceGuard",
+  "outs": [
+   "xPrelubeOut",
+   "xRunPermit",
+   "fOilKpa",
+   "uCause",
+   "xValid"
+  ],
+  "if_blocks_writing_outs": 6,
+  "blocks_with_gaps": [
+   {
+    "if_line": 109,
+    "end": 115,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 127,
+    "end": 133,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 150,
+    "end": 154,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   }
+  ],
+  "fault_set_no_cause": [],
+  "const_zero_ref": [],
+  "dead_write_only": [],
+  "ucause_assign_count": 8
+ },
+ {
+  "file": "FB_DL_DoorReopenLatch",
+  "outs": [
+   "xReopenReq",
+   "nRetryCnt",
+   "uCause",
+   "xValid"
+  ],
+  "if_blocks_writing_outs": 6,
+  "blocks_with_gaps": [
+   {
+    "if_line": 132,
+    "end": 136,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   }
+  ],
+  "fault_set_no_cause": [],
+  "const_zero_ref": [],
+  "dead_write_only": [],
+  "ucause_assign_count": 7
+ },
+ {
+  "file": "FC_DL_CarZoneSpeedLimitCalc",
+  "outs": [
+   "fLimMps",
+   "fMarginPct",
+   "xSlowdown",
+   "xValid",
+   "uCause"
+  ],
+  "if_blocks_writing_outs": 7,
+  "blocks_with_gaps": [
+   {
+    "if_line": 38,
+    "end": 45,
+    "has_else": false,
+    "outs_written": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ],
+    "gaps": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 48,
+    "end": 55,
+    "has_else": false,
+    "outs_written": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ],
+    "gaps": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 58,
+    "end": 65,
+    "has_else": false,
+    "outs_written": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ],
+    "gaps": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 68,
+    "end": 75,
+    "has_else": false,
+    "outs_written": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ],
+    "gaps": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 78,
+    "end": 85,
+    "has_else": false,
+    "outs_written": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ],
+    "gaps": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 102,
+    "end": 109,
+    "has_else": false,
+    "outs_written": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ],
+    "gaps": [
+     "fLimMps",
+     "fMarginPct",
+     "xSlowdown",
+     "xValid",
+     "uCause"
+    ]
+   }
+  ],
+  "fault_set_no_cause": [],
+  "const_zero_ref": [],
+  "dead_write_only": [],
+  "ucause_assign_count": 7
+ },
+ {
+  "file": "FB_DL_RetentiveParamChk",
+  "outs": [
+   "xAllOk",
+   "xRangeBad",
+   "fChecksum",
+   "uCause",
+   "xValid"
+  ],
+  "if_blocks_writing_outs": 4,
+  "blocks_with_gaps": [
+   {
+    "if_line": 121,
+    "end": 125,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   }
+  ],
+  "fault_set_no_cause": [],
+  "const_zero_ref": [],
+  "dead_write_only": [],
+  "ucause_assign_count": 5
+ },
+ {
+  "file": "FB_DL_PermitRevokeGuard",
+  "outs": [
+   "xGranted",
+   "xRevoked",
+   "fHeldSec",
+   "uCause",
+   "xValid"
+  ],
+  "if_blocks_writing_outs": 4,
+  "blocks_with_gaps": [
+   {
+    "if_line": 123,
+    "end": 127,
+    "has_else": false,
+    "outs_written": [
+     "uCause"
+    ],
+    "gaps": [
+     "uCause"
+    ]
+   }
+  ],
+  "fault_set_no_cause": [],
+  "const_zero_ref": [],
+  "dead_write_only": [],
+  "ucause_assign_count": 5
+ },
+ {
+  "file": "FC_DL_FenskeStageCalc",
+  "outs": [
+   "fNmin",
+   "fAlphaGeo",
+   "fNminCeil",
+   "xValid",
+   "uCause"
+  ],
+  "if_blocks_writing_outs": 7,
+  "blocks_with_gaps": [
+   {
+    "if_line": 40,
+    "end": 47,
+    "has_else": false,
+    "outs_written": [
+     "fNmin",
+     "fAlphaGeo",
+     "fNminCeil",
+     "xValid",
+     "uCause"
+    ],
+    "gaps": [
+     "fNmin",
+     "fAlphaGeo",
+     "fNminCeil",
+     "xValid",
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 50,
+    "end": 57,
+    "has_else": false,
+    "outs_written": [
+     "fNmin",
+     "fAlphaGeo",
+     "fNminCeil",
+     "xValid",
+     "uCause"
+    ],
+    "gaps": [
+     "fNmin",
+     "fAlphaGeo",
+     "fNminCeil",
+     "xValid",
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 60,
+    "end": 67,
+    "has_else": false,
+    "outs_written": [
+     "fNmin",
+     "fAlphaGeo",
+     "fNminCeil",
+     "xValid",
+     "uCause"
+    ],
+    "gaps": [
+     "fNmin",
+     "fAlphaGeo",
+     "fNminCeil",
+     "xValid",
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 70,
+    "end": 77,
+    "has_else": false,
+    "outs_written": [
+     "fNmin",
+     "fAlphaGeo",
+     "fNminCeil",
+     "xValid",
+     "uCause"
+    ],
+    "gaps": [
+     "fNmin",
+     "fAlphaGeo",
+     "fNminCeil",
+     "xValid",
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 83,
+    "end": 86,
+    "has_else": false,
+    "outs_written": [
+     "fNmin",
+     "uCause"
+    ],
+    "gaps": [
+     "fNmin",
+     "uCause"
+    ]
+   },
+   {
+    "if_line": 87,
+    "end": 89,
+    "has_else": false,
+    "outs_written": [
+     "fNmin"
+    ],
+    "gaps": [
+     "fNmin"
+    ]
+   },
+   {
+    "if_line": 98,
+    "end": 105,
+    "has_else": false,
+    "outs_written": [
+     "fNmin",
+     "fAlphaGeo",
+     "fNminCeil",
+     "xValid",
+     "uCause"
+    ],
+    "gaps": [
+     "fNmin",
+     "fAlphaGeo",
+     "fNminCeil",
+     "xValid",
+     "uCause"
+    ]
+   }
+  ],
+  "fault_set_no_cause": [],
+  "const_zero_ref": [],
+  "dead_write_only": [],
+  "ucause_assign_count": 7
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "round": "R97",
+ "ts": "2026-11-29T04:24:22+08:00",
+ "total": 1,
+ "pass": 1,
+ "major": 0,
+ "block": 0,
+ "results": [
+  {
+   "file": "FB_DL_PermitRevokeGuard.st",
+   "name": "FB_DL_PermitRevokeGuard",
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "DECL_NO_CJK",
+     "line": 30,
+     "detail": "声明行缺中文注释"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 33,
+     "detail": "类型未识别：E_DL_R97_PermitRevSt"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 40,
+     "detail": "类型未识别：TON"
+    },
+    {
+     "level": "MINOR",
+     "code": "VER_HEADER",
+     "line": 0,
+     "detail": "文件头缺 VERSION: x.y.z"
+    }
+   ],
+   "verdict": "PASS",
+   "lines": 139
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+[
+ {
+  "file": "c1_no_end_method.st",
+  "desc": "缺 END_METHOD",
+  "expect": "E006",
+  "verdict": "FAIL",
+  "rc": 1,
+  "codes": [
+   "E006",
+   "E007"
+  ],
+  "errors": [
+   [
+    16,
+    "E006",
+    "Missing expected Token [KeywordEndMethod]"
+   ],
+   [
+    16,
+    "E007",
+    "Unexpected token: expected KeywordEndMethod but found 'END_FUNCTION_BLOCK'"
+   ]
+  ],
+  "expected_hit": true
+ },
+ {
+  "file": "c2_method_after_body.st",
+  "desc": "METHOD 位置错（置于代码体后）",
+  "expect": "any",
+  "verdict": "FAIL",
+  "rc": 1,
+  "codes": [
+   "E007",
+   "E007",
+   "E007",
+   "E007",
+   "E007",
+   "E007",
+   "E007",
+   "E006",
+   "E007"
+  ],
+  "errors": [
+   [
+    12,
+    "E007",
+    "Unexpected token: expected expression but found METHOD"
+   ],
+   [
+    12,
+    "E007",
+    "Unexpected token: expected KeywordSemicolon but found 'METHOD PUBLIC DoIt'"
+   ],
+   [
+    13,
+    "E007",
+    "Unexpected token: expected KeywordSemicolon but found 'VAR_INPUT"
+   ],
+   [
+    15,
+    "E007",
+    "Unexpected token: expected expression but found END_VAR"
+   ],
+   [
+    15,
+    "E007",
+    "Unexpected token: expected KeywordSemicolon but found 'END_VAR"
+   ],
+   [
+    17,
+    "E007",
+    "Unexpected token: expected expression but found END_METHOD"
+   ],
+   [
+    17,
+    "E007",
+    "Unexpected token: expected KeywordSemicolon but found 'END_METHOD'"
+   ],
+   [
+    18,
+    "E006",
+    "Missing expected Token [KeywordSemicolon, KeywordColon]"
+   ],
+   [
+    18,
+    "E007",
+    "Unexpected token: expected KeywordSemicolon but found 'END_FUNCTION_BLOCK'"
+   ]
+  ],
+  "expected_hit": true
+ },
+ {
+  "file": "c3_unknown_type.st",
+  "desc": "未知类型 E_DL_NoSuchType",
+  "expect": "E052",
+  "verdict": "FAIL",
+  "rc": 1,
+  "codes": [
+   "E052"
+  ],
+  "errors": [
+   [
+    7,
+    "E052",
+    "Unknown type: E_DL_NoSuchType"
+   ]
+  ],
+  "expected_hit": true
+ },
+ {
+  "file": "c4_undeclared.st",
+  "desc": "使用未声明标识符",
+  "expect": "E048",
+  "verdict": "FAIL",
+  "rc": 1,
+  "codes": [
+   "E048"
+  ],
+  "errors": [
+   [
+    10,
+    "E048",
+    "Could not resolve reference to fUndeclaredGain"
+   ]
+  ],
+  "expected_hit": true
+ },
+ {
+  "file": "c5_no_end_if.st",
+  "desc": "缺 END_IF（开闭不配平）",
+  "expect": "any",
+  "verdict": "FAIL",
+  "rc": 1,
+  "codes": [
+   "E006",
+   "E007"
+  ],
+  "errors": [
+   [
+    12,
+    "E006",
+    "Missing expected Token [KeywordEndIf, KeywordElseIf, KeywordElse]"
+   ],
+   [
+    12,
+    "E007",
+    "Unexpected token: expected KeywordEndIf but found 'END_FUNCTION_BLOCK'"
+   ]
+  ],
+  "expected_hit": true
+ },
+ {
+  "file": "NO_STUB::FB_DL_RoMembraneFlushSeq.st",
+  "desc": "缺桩声明（去掉 iec_std_stub.st）",
+  "rc": 1,
+  "codes": [
+   "E048",
+   "E052",
+   "E094"
+  ],
+  "errors": [
+   [
+    78,
+    "E052",
+    "Unknown type: TON"
+   ],
+   [
+    79,
+    "E052",
+    "Unknown type: TON"
+   ],
+   [
+    80,
+    "E052",
+    "Unknown type: TON"
+   ],
+   [
+    81,
+    "E052",
+    "Unknown type: TON"
+   ],
+   [
+    82,
+    "E052",
+    "Unknown type: TON"
+   ],
+   [
+    83,
+    "E052",
+    "Unknown type: TON"
+   ]
+  ],
+  "expected_hit": true
+ }
+]

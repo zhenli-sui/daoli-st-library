@@ -1,0 +1,107 @@
+{
+ "baseline": {
+  "file": "FB_DL_RampSoakProfile.st",
+  "rc": 0,
+  "fc_file": "FC_DL_DyeShadeDeltaCalc.st",
+  "fc_rc": 0
+ },
+ "total": 9,
+ "hit": 9,
+ "cases": [
+  {
+   "file": "c1_no_end_method.st",
+   "desc": "缺 END_METHOD",
+   "rc": 1,
+   "codes": [
+    "E006",
+    "E007"
+   ],
+   "hit": true,
+   "first": "E006 Missing expected Token [KeywordEndMethod]"
+  },
+  {
+   "file": "c2_method_after_body.st",
+   "desc": "METHOD 置于代码体后",
+   "rc": 1,
+   "codes": [
+    "E006",
+    "E007"
+   ],
+   "hit": true,
+   "first": "E007 Unexpected token: expected expression but found METHOD"
+  },
+  {
+   "file": "c3_unknown_type.st",
+   "desc": "未知类型",
+   "rc": 1,
+   "codes": [
+    "E052",
+    "E064",
+    "E073"
+   ],
+   "hit": true,
+   "first": "E052 Unknown type: FOO_BAR_T"
+  },
+  {
+   "file": "c4_undeclared_var.st",
+   "desc": "未声明变量",
+   "rc": 1,
+   "codes": [
+    "E048"
+   ],
+   "hit": true,
+   "first": "E048 Could not resolve reference to _zzNotDeclared"
+  },
+  {
+   "file": "c5_type_mismatch.st",
+   "desc": "类型不匹配赋值",
+   "rc": 1,
+   "codes": [
+    "E037"
+   ],
+   "hit": true,
+   "first": "E037 Invalid assignment: cannot assign 'BOOL' to 'REAL'"
+  },
+  {
+   "file": "c6_missing_semicolon.st",
+   "desc": "缺分号",
+   "rc": 1,
+   "codes": [
+    "E007"
+   ],
+   "hit": true,
+   "first": "E007 Unexpected token: expected KeywordSemicolon but found 'aTarget      : ARRAY[1..1"
+  },
+  {
+   "file": "c7_nested_method.st",
+   "desc": "METHOD 内嵌套 METHOD",
+   "rc": 1,
+   "codes": [
+    "E006",
+    "E007"
+   ],
+   "hit": true,
+   "first": "E007 Unexpected token: expected expression but found METHOD"
+  },
+  {
+   "file": "c8_unknown_call.st",
+   "desc": "未知函数调用",
+   "rc": 1,
+   "codes": [
+    "E048"
+   ],
+   "hit": true,
+   "first": "E048 Could not resolve reference to _zzFoo"
+  },
+  {
+   "file": "c9_fc_no_end_function.st",
+   "desc": "FC 缺 END_FUNCTION",
+   "rc": 1,
+   "codes": [
+    "E007"
+   ],
+   "hit": true,
+   "first": "E007 Unexpected token: expected KeywordEndFunction but found ''"
+  }
+ ]
+}

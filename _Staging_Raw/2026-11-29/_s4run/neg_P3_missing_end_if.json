@@ -1,0 +1,30 @@
+{
+ "round": "NEG",
+ "ts": "2026-11-29T04:23:17+08:00",
+ "total": 1,
+ "pass": 0,
+ "major": 0,
+ "block": 1,
+ "results": [
+  {
+   "file": "P3_missing_end_if.st",
+   "name": "P3_missing_end_if",
+   "issues": [
+    {
+     "level": "BLOCK",
+     "code": "SYN_CROSS_END",
+     "line": 10,
+     "detail": "END_FUNCTION_BLOCK 与最近开块 IF(L8) 交叉"
+    },
+    {
+     "level": "MINOR",
+     "code": "VER_HEADER",
+     "line": 0,
+     "detail": "文件头缺 VERSION: x.y.z"
+    }
+   ],
+   "verdict": "BLOCK",
+   "lines": 11
+  }
+ ]
+}

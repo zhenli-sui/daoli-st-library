@@ -1,0 +1,874 @@
+[
+ {
+  "file": "FC_DL_GearMeshFreqCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   13
+  ],
+  "n_decl": 6,
+  "ucause_dup": {},
+  "n_out": 6,
+  "outnames": [
+   "fGmfHz",
+   "fShaftHz",
+   "fSideLoHz",
+   "fSideHiHz",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fShaftRpm",
+   "fTeeth"
+  ]
+ },
+ {
+  "file": "FC_DL_SidebandIndexCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   13
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fSideRatio",
+   "fIndexCnt",
+   "fSpacingHz",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fCarrierHz",
+   "fModHz",
+   "fSpanHz"
+  ]
+ },
+ {
+  "file": "FC_DL_CrestFactorCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   11
+  ],
+  "n_decl": 6,
+  "ucause_dup": {},
+  "n_out": 4,
+  "outnames": [
+   "fCrest",
+   "fCrestDb",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fPeakAbs",
+   "fRms"
+  ]
+ },
+ {
+  "file": "FC_DL_KeyphasorSpeedCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   12
+  ],
+  "n_decl": 6,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fSpeedRpm",
+   "fRevHz",
+   "fRevUs",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fPulseUs",
+   "fPulsesRev"
+  ]
+ },
+ {
+  "file": "FC_DL_ShaftOrbitRatioCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   13
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fOrbitRatio",
+   "fOrbitDiaUm",
+   "fCorr1xUm",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fAmp1xUm",
+   "fAmp2xUm",
+   "fRunoutUm"
+  ]
+ },
+ {
+  "file": "FC_DL_BearingFaultFreqCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   16
+  ],
+  "n_decl": 8,
+  "ucause_dup": {},
+  "n_out": 6,
+  "outnames": [
+   "fBpfoHz",
+   "fBpfiHz",
+   "fFtfHz",
+   "fBsfHz",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fShaftHz",
+   "fNb",
+   "fBallMm",
+   "fPitchMm",
+   "fAngleDeg"
+  ]
+ },
+ {
+  "file": "FC_DL_ShaftMisalignRatioCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 8,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fMisRatio2",
+   "fMisRatio3",
+   "fAxialRatio",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fAmp1xUm",
+   "fAmp2xUm",
+   "fAmp3xUm",
+   "fAxialUm"
+  ]
+ },
+ {
+  "file": "FC_DL_OrderAmplitudeNormCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 8,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fNormUm",
+   "fOrderHz",
+   "fSpeedRatio",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fAmpOrderUm",
+   "fOrderNo",
+   "fRefRpm",
+   "fActRpm"
+  ]
+ },
+ {
+  "file": "FC_DL_ElevatorDoorProfileCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 6,
+  "outnames": [
+   "fVpeakMmps",
+   "fTaccSec",
+   "fTflatSec",
+   "fTotalSec",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fTravelMm",
+   "fVmaxMmps",
+   "fAccMmps2"
+  ]
+ },
+ {
+  "file": "FC_DL_DoorObstructForceCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   13
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fForceN",
+   "fForceKgf",
+   "fMarginN",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fTorqueNm",
+   "fRadiusMm",
+   "fEffPct"
+  ]
+ },
+ {
+  "file": "FC_DL_DoorClosingEnergyCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   12
+  ],
+  "n_decl": 6,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fEnergyJ",
+   "fMarginJ",
+   "fSpeedLimMps",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fMassKg",
+   "fSpeedMps"
+  ]
+ },
+ {
+  "file": "FC_DL_ElevatorLevelOffsetCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   13
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fOffsetMm",
+   "fOffsetUm",
+   "fCountsRev",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fCounts",
+   "fPitchMm",
+   "fPulsesRev"
+  ]
+ },
+ {
+  "file": "FC_DL_CarLevelingZoneCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 6,
+  "outnames": [
+   "fAbsMm",
+   "xInZone",
+   "xRelevel",
+   "xOutZone",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fOffsetMm",
+   "fDeadbandMm",
+   "fRelevelMm"
+  ]
+ },
+ {
+  "file": "FC_DL_CarDecelDistanceCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 6,
+  "outnames": [
+   "fBrkM",
+   "fTotalM",
+   "fTotalMm",
+   "fStopSec",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fSpeedMps",
+   "fDecelMps2",
+   "fReactSec"
+  ]
+ },
+ {
+  "file": "FC_DL_DoorDwellTimeCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 8,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fDwellSec",
+   "fDwellMs",
+   "xClamped",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fBaseSec",
+   "fPerPaxSec",
+   "fPaxCnt",
+   "fMaxSec"
+  ]
+ },
+ {
+  "file": "FC_DL_CarZoneSpeedLimitCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   15
+  ],
+  "n_decl": 8,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fLimMps",
+   "fMarginPct",
+   "xSlowdown",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fPosMm",
+   "fZoneAMm",
+   "fZoneBMm",
+   "fLimAMps",
+   "fLimBMps"
+  ]
+ },
+ {
+  "file": "FC_DL_MinRefluxRatioCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 6,
+  "outnames": [
+   "fRmin",
+   "fRoper",
+   "fTermA",
+   "fTermB",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fXdist",
+   "fXfeed",
+   "fAlpha"
+  ]
+ },
+ {
+  "file": "FC_DL_FenskeStageCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 8,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fNmin",
+   "fAlphaGeo",
+   "fNminCeil",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fXdist",
+   "fXbot",
+   "fAlphaTop",
+   "fAlphaBot"
+  ]
+ },
+ {
+  "file": "FC_DL_GillilandStageCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   13
+  ],
+  "n_decl": 8,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fN",
+   "fX",
+   "fY",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fR",
+   "fRmin",
+   "fNmin"
+  ]
+ },
+ {
+  "file": "FC_DL_RelativeVolatilityCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   12
+  ],
+  "n_decl": 6,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fAlpha",
+   "fAlphaLn",
+   "fSepFactor",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fYvap",
+   "fXliq"
+  ]
+ },
+ {
+  "file": "FC_DL_TrayMurphreeEffCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 9,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fEff",
+   "fEffPct",
+   "fYstar",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fYn",
+   "fYnp1",
+   "fXn",
+   "fAlpha"
+  ]
+ },
+ {
+  "file": "FC_DL_FloodingVelocityCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   13
+  ],
+  "n_decl": 8,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fUflood",
+   "fUdesign",
+   "fRhoRatio",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fK",
+   "fRhoL",
+   "fRhoV"
+  ]
+ },
+ {
+  "file": "FC_DL_TrayPressureDropCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   16
+  ],
+  "n_decl": 9,
+  "ucause_dup": {},
+  "n_out": 6,
+  "outnames": [
+   "fDpDryPa",
+   "fDpLiqPa",
+   "fDpTotPa",
+   "fDpTotKpa",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fK",
+   "fRhoV",
+   "fUholeMps",
+   "fHliqMm",
+   "fRhoL"
+  ]
+ },
+ {
+  "file": "FC_DL_RefluxDutyCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   13
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fVapKmolH",
+   "fDutyKw",
+   "fDutyMw",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fRefluxRatio",
+   "fDistKmolH",
+   "fLatentKjKmol"
+  ]
+ },
+ {
+  "file": "FC_DL_FeedThermalCondCalc",
+  "cat": "DL_Algo",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   13
+  ],
+  "n_decl": 6,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fQ",
+   "fVapFrac",
+   "nClass",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fHfeed",
+   "fHvap",
+   "fHliq"
+  ]
+ },
+ {
+  "file": "FC_DL_RestartCauseClassify",
+  "cat": "DL_Base",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   15
+  ],
+  "n_decl": 5,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "nCauseCode",
+   "fConfidence",
+   "nHitCnt",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "bWatchdog",
+   "bPowerLoss",
+   "bCommLoss",
+   "bOperStop",
+   "fDownSec"
+  ]
+ },
+ {
+  "file": "FC_DL_PermitChainEval",
+  "cat": "DL_Base",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   16
+  ],
+  "n_decl": 6,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fScorePct",
+   "xAllOk",
+   "fRemainSec",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "bP1",
+   "bP2",
+   "bP3",
+   "bP4",
+   "fWaitSec",
+   "fLimitSec"
+  ]
+ },
+ {
+  "file": "FC_DL_PermitWaitTimeoutCalc",
+  "cat": "DL_Base",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 8,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fTimeoutSec",
+   "fRawSec",
+   "xClamped",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fBaseSec",
+   "fItemCnt",
+   "fMarginPct",
+   "fCapSec"
+  ]
+ },
+ {
+  "file": "FC_DL_ShutdownOrderChk",
+  "cat": "DL_Base",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 8,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "nViolCnt",
+   "xOrderOk",
+   "fSpanSec",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fT1Sec",
+   "fT2Sec",
+   "fT3Sec",
+   "fT4Sec"
+  ]
+ },
+ {
+  "file": "FC_DL_RunHourPermitCalc",
+  "cat": "DL_Base",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   13
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fRemainH",
+   "fUsedPct",
+   "fDeratePct",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fRunHours",
+   "fLimitHours",
+   "fOverHours"
+  ]
+ },
+ {
+  "file": "FC_DL_HoistSpeedDiagramCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 6,
+  "outnames": [
+   "fVpeakMps",
+   "fTaccSec",
+   "fTflatSec",
+   "fTtotSec",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fDistM",
+   "fVmaxMps",
+   "fAccMps2"
+  ]
+ },
+ {
+  "file": "FC_DL_HoistTripTimeCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   13
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fTimeSec",
+   "fTimeMin",
+   "fCycleSec",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fDistM",
+   "fVavgMps",
+   "fDelaySec"
+  ]
+ },
+ {
+  "file": "FC_DL_HoistOverwindMarginCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 7,
+  "ucause_dup": {},
+  "n_out": 6,
+  "outnames": [
+   "fMarginM",
+   "fMarginMm",
+   "xSlowReq",
+   "xOverLimit",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fHookPosM",
+   "fOverTopM",
+   "fSlowdownM"
+  ]
+ },
+ {
+  "file": "FC_DL_HoistSkipPayloadCalc",
+  "cat": "DL_Motion",
+  "ucause_sections": [
+   "VAR_OUTPUT"
+  ],
+  "ucause_lines": [
+   14
+  ],
+  "n_decl": 8,
+  "ucause_dup": {},
+  "n_out": 5,
+  "outnames": [
+   "fRopeKg",
+   "fNetKg",
+   "fUtilPct",
+   "xValid",
+   "uCause"
+  ],
+  "innames": [
+   "fRatedKg",
+   "fRopeLenM",
+   "fRopeKgM",
+   "fHookKg"
+  ]
+ }
+]

@@ -1,0 +1,66 @@
+{
+ "round": "R93",
+ "date": "2026-11-25",
+ "compiler": "RuSTy 1.0.8 (2026-11-06, d1f14ee), --check 模式",
+ "jobs": 1,
+ "l2": {
+  "mode": "real-compile",
+  "total": 40,
+  "pass": 40,
+  "fail": 0,
+  "exempt": 0,
+  "wall_sec": 40.96,
+  "avg_sec": 1.02,
+  "serial_evidence": "每件独立起 l2_check.py 进程，内部 jobs=1；接口预筛 22 可用 / 0 排除 / 缓存命中；全程无 E004 假阳性"
+ },
+ "negative_control": {
+  "purpose": "证明闸门有效，排除“全部 PASS 是假通过”",
+  "cases": [
+   {"id": "N01", "desc": "缺 END_FUNCTION_BLOCK", "expect": "报错", "actual": "E007 Unexpected token: expected KeywordEndFunctionBlock but found ''", "hit": true},
+   {"id": "N02", "desc": "引用未声明符号 rThisSymbolWasNeverDeclared", "expect": "E048/E052", "actual": "E048 Could not resolve reference to rThisSymbolWasNeverDeclared", "hit": true},
+   {"id": "N03", "desc": "IF 缺 END_IF", "expect": "报错", "actual": "E006 Missing expected Token [KeywordEndIf, KeywordElseIf, KeywordElse]", "hit": true},
+   {"id": "N04", "desc": "缺 END_VAR", "expect": "报错", "actual": "E007 Unexpected token: expected KeywordEndVar but found 'VAR_OUTPUT'", "hit": true},
+   {"id": "P01", "desc": "真件原样副本（正向对照）", "expect": "PASS", "actual": "PASS", "hit": true},
+   {"id": "P02", "desc": "真件+单 token 拼写错误 rVmaxMps->rVmaxMpsTYPO", "expect": "报错", "actual": "E048 Could not resolve reference to rVmaxMpsTYPO", "hit": true}
+  ],
+  "note": "实测：缺 END_FUNCTION_BLOCK 与缺 END_VAR 均为 E007；缺 END_IF 为 E006（与历史记录“缺 END_METHOD 报 E006”方向相反，以本轮实测为准，不照抄历史）"
+ },
+ "enum_audit": {
+  "rule": "FB51-6 全库 TYPE 唯一属主断言",
+  "new_enum_count": 4,
+  "new_member_total": 30,
+  "new_member_distinct": 24,
+  "type_name_dup_count": 0,
+  "member_dup_count": 7,
+  "type_name_dups": [],
+  "member_dups": [
+   {"enum": "E_DL_GcAnchorPhase", "member": "IDLE"}, {"enum": "E_DL_GcAnchorPhase", "member": "FAULT"},
+   {"enum": "E_DL_TobCutPhase", "member": "IDLE"}, {"enum": "E_DL_TobCutPhase", "member": "FAULT"},
+   {"enum": "E_DL_EconMode", "member": "FAULT"},
+   {"enum": "E_DL_SandLinePhase", "member": "IDLE"}, {"enum": "E_DL_SandLinePhase", "member": "FAULT"}
+  ],
+  "member_dup_severity": "MINOR（实测无害：RuSTy 按类型作用域，构造双枚举同名 IDLE/FAULT 同文件 + E_TEST_Alpha#IDLE 限定访问 → PASS）",
+  "library_st_files": 2039,
+  "library_files_with_type": 1047,
+  "library_enum_definitions": 1139,
+  "library_distinct_enum_names": 1130,
+  "preexisting_dup_type_names": 9,
+  "preexisting_dup_detail": [
+   "E_DL_BfgCause: FB_DL_BoilerFlueCondenseGuard / FB_DL_BurnerFlameGuard",
+   "E_DL_CssState: FB_DL_CentrifugeSpinSeq / FB_DL_ChillerStagingSeq",
+   "E_DL_CswCause: FB_DL_ControlOutputSlewWatch / FB_DL_ConveyorSlipWatch",
+   "E_DL_CswState: FB_DL_ControlOutputSlewWatch / FB_DL_ConveyorSlipWatch",
+   "E_DL_DamperState: FB_DL_AhuDamperStuckDiag / FB_DL_FreshAirStepperDamper",
+   "E_DL_EscState: FB_DL_ExtremumSeekCtrl / FB_DL_EscChuckCurrentMonitor",
+   "E_DL_PurgeState: FB_DL_ChillerDoorPurgeSeq / FB_DL_InertPurgeSeq",
+   "E_DL_RotaryIndexerCycleSeq_State: FB_DL_RotaryIndexerCycleSeq / _tmp_r81 探针残留",
+   "E_DL_TempUnit: FC_DL_TempUnitConvert / FB_DL_ChamberTempUnitBank"
+  ]
+ },
+ "verdict": "PASS",
+ "blocking": [],
+ "debt": [
+  {"level": "MINOR", "item": "R93 四个复杂件枚举成员用裸名 IDLE/FAULT/COOLING，与库内主流 eXxx 前缀惯例不一致（非阻断）"},
+  {"level": "MAJOR", "item": "库内既存 9 组重名 ENUM 类型（含 1 组 _tmp_r81 探针残留），违反 FB51-6，属既存债非本轮引入"}
+ ]
+}

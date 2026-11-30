@@ -1,0 +1,42 @@
+{
+ "round": "MANUAL",
+ "ts": "2026-11-25T05:34:27+08:00",
+ "total": 1,
+ "pass": 1,
+ "major": 0,
+ "block": 0,
+ "results": [
+  {
+   "file": "FB_DL_BoothExhaustDamperSeq.st",
+   "name": "FB_DL_BoothExhaustDamperSeq",
+   "issues": [
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 34,
+     "detail": "类型未识别：E_DL_BedMode"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 43,
+     "detail": "类型未识别：E_DL_BedsPhase"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 47,
+     "detail": "类型未识别：E_DL_BedsPhase"
+    },
+    {
+     "level": "WARN",
+     "code": "R526_CONST_ZERO_REF",
+     "line": 58,
+     "detail": "常量 DL_BDS_EPS 声明后零引用"
+    }
+   ],
+   "verdict": "PASS",
+   "lines": 151
+  }
+ ]
+}

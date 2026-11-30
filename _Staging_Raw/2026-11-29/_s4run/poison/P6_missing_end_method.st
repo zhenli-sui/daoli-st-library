@@ -1,0 +1,10 @@
+FUNCTION_BLOCK FB_DL_P6
+VAR_INPUT
+ xIn : LREAL; // 输入 in
+END_VAR
+VAR_OUTPUT
+ xOut : LREAL; // 输出 out
+END_VAR
+METHOD PUBLIC mDo : BOOL
+ xOut := xIn; // 赋值 assign
+END_FUNCTION_BLOCK

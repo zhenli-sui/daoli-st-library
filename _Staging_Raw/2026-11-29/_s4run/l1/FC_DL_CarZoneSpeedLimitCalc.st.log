@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Library\_tools\dl_gate.py", line 537, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Library\_tools\dl_gate.py", line 512, in main
+    r = gate_file(p, reg, a.strict_decl)
+  File "C:\Library\_tools\dl_gate.py", line 164, in gate_file
+    return gate_source(io.open(path, encoding="utf-8", errors="replace").read(),
+                       ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: 'C:\\Library\\DL_Motion\\FC_DL_CarZoneSpeedLimitCalc.st\r'

@@ -1,0 +1,30 @@
+{
+ "round": "MANUAL",
+ "ts": "2026-11-25T23:51:28+08:00",
+ "total": 1,
+ "pass": 0,
+ "major": 0,
+ "block": 1,
+ "results": [
+  {
+   "file": "N1_miss_end_fb.st",
+   "name": "N1_miss_end_fb",
+   "issues": [
+    {
+     "level": "BLOCK",
+     "code": "SYN_UNCLOSED",
+     "line": 4,
+     "detail": "FUNCTION_BLOCK 未闭合"
+    },
+    {
+     "level": "MINOR",
+     "code": "VER_HEADER",
+     "line": 0,
+     "detail": "文件头缺 VERSION: x.y.z"
+    }
+   ],
+   "verdict": "BLOCK",
+   "lines": 20
+  }
+ ]
+}

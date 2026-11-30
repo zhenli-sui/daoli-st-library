@@ -1,0 +1,3290 @@
+[
+ {
+  "name": "ST_ArrayIterator",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\ST_ArrayIterator.TcDUT",
+  "category": "DL_Motion",
+  "loc": 8,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "ea4da0824c7f146c",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Struct for iterating over an array, encapsulating the starting and ending indices.",
+  "body_head": ""
+ },
+ {
+  "name": "alias",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\T_ArrayIterator.TcDUT",
+  "category": "DL_MathData",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "5f7cfbf26aad4634",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Type alias for an array iterator.",
+  "body_head": ""
+ },
+ {
+  "name": "T_QueryInterface",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\T_QueryInterface.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "f18341b0e4e994a9",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "TYPE T_QueryInterface : __SYSTEM.IQueryInterface; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "T_TaskNameString",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\T_TaskNameString.TcDUT",
+  "category": "DL_MathData",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "ee06ae9f4775d76c",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE T_TaskNameString : STRING(63); END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "T_TypeClass",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\T_TypeClass.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "6e8adcebd1a0a494",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "TYPE T_TypeClass : __SYSTEM.TYPE_CLASS; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "T_TypeID",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\T_TypeID.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "7aedd7f44f499a25",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE T_TypeID : __UXINT; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "T_VarInfo",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\T_VarInfo.TcDUT",
+  "category": "DL_Base",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "a21e338c7b7103dd",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Alias for __SYSTEM.VAR_INFO.",
+  "body_head": ""
+ },
+ {
+  "name": "that",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\U_Pointer.TcDUT",
+  "category": "DL_MathData",
+  "loc": 42,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "62a517524779c495",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// U_Pointer is a union type that can represent various pointer types.",
+  "body_head": ""
+ },
+ {
+  "name": "F32",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\Primitives\\F32.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "37c32393fa882979",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE F32 : REAL; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "F64",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\Primitives\\F64.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "92b71226c7fad221",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE F64 : LREAL; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "I16",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\Primitives\\I16.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "5cb6c2a8876131ae",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE I16 : INT; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "I32",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\Primitives\\I32.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "1a5e5f3b3c8070c6",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE I32 : DINT; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "I64",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\Primitives\\I64.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "7a5acc808d791f78",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE I64 : LINT; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "I8",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\Primitives\\I8.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "bcf9008a7591a034",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE I8 : SINT; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "U16",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\Primitives\\U16.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "9b020cf2ed176490",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE U16 : UINT; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "U32",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\Primitives\\U32.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "5d0498a27d94d83b",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE U32 : UDINT; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "U64",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\Primitives\\U64.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "27eb10ce4ea1c1e0",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE U64 : ULINT; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "U8",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\DUTs\\Primitives\\U8.TcDUT",
+  "category": "DL_MathData",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "5a1659bb8c55cd63",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE U8 : BYTE; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "FB_PlcTaskCycleChangeDetector",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\FB_PlcTaskCycleChangeDetector.TcPOU",
+  "category": "DL_Algo",
+  "loc": 11,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "c5328bbd59298b65",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Detects if the current PLC task cycle has changed.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_PlcTaskInformation",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\FB_PlcTaskInformation.TcPOU",
+  "category": "DL_MathData",
+  "loc": 9,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "245d2da7891c5553",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Retrieves PLC Task information.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_RandomNumberGenerator",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\FB_RandomNumberGenerator.TcPOU",
+  "category": "DL_MathData",
+  "loc": 13,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "c6b1383bfa6cc1fe",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Generates pseudo-random numbers.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_TcComIecApplicationInfo",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\FB_TcComIecApplicationInfo.TcPOU",
+  "category": "DL_Base",
+  "loc": 10,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "fa7e34c442714584",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Manages the ITcIecApplicationInfo TcCOM Interface.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_ValueChangeDetector",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\FB_ValueChangeDetector.TcPOU",
+  "category": "DL_MathData",
+  "loc": 10,
+  "inputs": [
+   "Value:ANY"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "fe7bf07c5d0062f8",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Detects if the watched variable value has changed.",
+  "body_head": ""
+ },
+ {
+  "name": "F_AllAreFalse",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_AllAreFalse.TcPOU",
+  "category": "DL_Motion",
+  "loc": 14,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arValues:ARRAY[*] OF BOOL"
+  ],
+  "fp": "e66f7a90eb7a3d19",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界"
+  ],
+  "decl_head": "// Checks if all elements in a boolean array are false.",
+  "body_head": "FOR i := LOWER_BOUND(arValues, 1) TO UPPER_BOUND(arValues, 1) DO"
+ },
+ {
+  "name": "F_AllAreTrue",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_AllAreTrue.TcPOU",
+  "category": "DL_Motion",
+  "loc": 14,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arValues:ARRAY[*] OF BOOL"
+  ],
+  "fp": "24ea6f2e66ffe1e3",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界"
+  ],
+  "decl_head": "// Checks if all elements in a boolean array are true.",
+  "body_head": "FOR i := LOWER_BOUND(arValues, 1) TO UPPER_BOUND(arValues, 1) DO"
+ },
+ {
+  "name": "F_AllocateMemory",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_AllocateMemory.TcPOU",
+  "category": "DL_MathData",
+  "loc": 6,
+  "inputs": [
+   "Size:T_Size"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "0a5afa7286953a3f",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Allocates a block of dynamic memory of the specified size.",
+  "body_head": "F_AllocateMemory := __NEW(BYTE, Size);"
+ },
+ {
+  "name": "F_AnyAreFalse",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_AnyAreFalse.TcPOU",
+  "category": "DL_Motion",
+  "loc": 12,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arValues:ARRAY[*] OF BOOL"
+  ],
+  "fp": "f5574d568e9ca47f",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界"
+  ],
+  "decl_head": "// Checks if any element in a boolean array is false.",
+  "body_head": "FOR i := LOWER_BOUND(arValues, 1) TO UPPER_BOUND(arValues, 1) DO"
+ },
+ {
+  "name": "F_AnyAreTrue",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_AnyAreTrue.TcPOU",
+  "category": "DL_Motion",
+  "loc": 12,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arValues:ARRAY[*] OF BOOL"
+  ],
+  "fp": "0593e978f098080b",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界"
+  ],
+  "decl_head": "// Checks if any element in a boolean array is true.",
+  "body_head": "FOR i := LOWER_BOUND(arValues, 1) TO UPPER_BOUND(arValues, 1) DO"
+ },
+ {
+  "name": "F_AreSameTypeFromInterfaces",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_AreSameTypeFromInterfaces.TcPOU",
+  "category": "DL_Base",
+  "loc": 16,
+  "inputs": [
+   "ipA:__SYSTEM.IQueryInterface",
+   "ipB:__SYSTEM.IQueryInterface"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "2c346d13fb41796b",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Checks if both interfaces come from the same concrete FB type.",
+  "body_head": "pA := F_GetAddressFromInterface(ipA);"
+ },
+ {
+  "name": "F_DeallocateMemory",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_DeallocateMemory.TcPOU",
+  "category": "DL_MathData",
+  "loc": 15,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "pAddress:POINTER TO BYTE"
+  ],
+  "fp": "c55f88a78e5b70f1",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Safely releases a memory pointer. ",
+  "body_head": "IF NOT __ISVALIDREF(pAddress) THEN RETURN; END_IF"
+ },
+ {
+  "name": "F_ExtractPointerFromInterface",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_ExtractPointerFromInterface.TcPOU",
+  "category": "DL_MathData",
+  "loc": 16,
+  "inputs": [
+   "pInterface:POINTER TO BYTE"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "6c34ec6fa798c9a3",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Extracts the underlying object pointer from an interface pointer.",
+  "body_head": "RETURN( NOT(F_IsReadablePointer(pInterface) AND F_IsPointerToInterface(pInterface)) );"
+ },
+ {
+  "name": "F_ExtractVariableNameFromPath",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_ExtractVariableNameFromPath.TcPOU",
+  "category": "DL_MathData",
+  "loc": 24,
+  "inputs": [
+   "Path:Tc2_System.T_MaxString"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "03915b0a2a62788f",
+  "gaps": [
+   "裸除法 variable/symbol 未见除子闸",
+   "CASE 无 ELSE 兜底",
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Extracts the variable name from a given variable/symbol path.",
+  "body_head": "pCursor := ADR(Path);"
+ },
+ {
+  "name": "F_GetAddressFromInterface",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetAddressFromInterface.TcPOU",
+  "category": "DL_MathData",
+  "loc": 9,
+  "inputs": [
+   "ipInterface:__SYSTEM.IQueryInterface"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "7258f4be13366b50",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Retrieves the memory address of an object given its interface.",
+  "body_head": "F_GetAddressFromInterface := SEL(ipInterface <> 0, 0, pInterface^ - SIZEOF(ipInterface));"
+ },
+ {
+  "name": "F_GetAddressMemoryArea",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetAddressMemoryArea.TcPOU",
+  "category": "DL_MathData",
+  "loc": 12,
+  "inputs": [
+   "pAddress:POINTER TO BYTE"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "fda234199ec46585",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Determines the memory area type of a given pointer.",
+  "body_head": "CASE Tc2_System.F_CheckMemoryArea(pAddress, 1) OF"
+ },
+ {
+  "name": "F_GetCpuCycleCounter",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetCpuCycleCounter.TcPOU",
+  "category": "DL_MathData",
+  "loc": 9,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "cbd91f44dbc754dd",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Gets the CPU's cycle count.",
+  "body_head": "fbGetCpuCounter();"
+ },
+ {
+  "name": "F_GetCurrentPlcTaskInformation",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetCurrentPlcTaskInformation.TcPOU",
+  "category": "DL_MathData",
+  "loc": 9,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "e11fb337a80f922a",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Retrieves the information about the current PLC task.",
+  "body_head": "fbGetCurrentTaskIndex();"
+ },
+ {
+  "name": "F_GetCurrentTaskCycleTime",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetCurrentTaskCycleTime.TcPOU",
+  "category": "DL_MathData",
+  "loc": 14,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "db30807258f213ae",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "(*",
+  "body_head": "fbGetCurrentTaskIndex();"
+ },
+ {
+  "name": "F_GetCurrentTaskIndex",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetCurrentTaskIndex.TcPOU",
+  "category": "DL_MathData",
+  "loc": 12,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "a003a80b25ea320e",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "(*",
+  "body_head": "fbGetCurrentTaskIndex();"
+ },
+ {
+  "name": "F_GetInf",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetInf.TcPOU",
+  "category": "DL_MathData",
+  "loc": 7,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "041e676cec963c2e",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Retrieves the positive infinity value for LREAL data type.",
+  "body_head": "F_GetInf := fInf;"
+ },
+ {
+  "name": "F_GetMemorySegment",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetMemorySegment.TcPOU",
+  "category": "DL_Motion",
+  "loc": 9,
+  "inputs": [
+   "pAddress:POINTER TO BYTE",
+   "Size:T_Size",
+   "Index:T_Position"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "532b56e46ac8e3b4",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "//\tRetrieves the memory address of a segment of memory.",
+  "body_head": "F_GetMemorySegment := SEL(pAddress <> 0, 0, pAddress + (Size * F_PositionToSize(Index)));"
+ },
+ {
+  "name": "F_GetNaN",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetNaN.TcPOU",
+  "category": "DL_MathData",
+  "loc": 7,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "97d9e04f732ffad1",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Retrieves the \"Not-a-Number\" (NaN) value for LREAL data type.",
+  "body_head": "F_GetNaN := fNaN;"
+ },
+ {
+  "name": "F_GetNumberOfPlcTasks",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetNumberOfPlcTasks.TcPOU",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "d0abbf4f4bfdfff1",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Retrieves the number of PLC tasks available in the system.",
+  "body_head": "F_GetNumberOfPlcTasks := SIZEOF(TwinCAT_SystemInfoVarList._TaskInfo) / SIZEOF(PlcTaskSystemInfo);"
+ },
+ {
+  "name": "F_GetTypeID",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetTypeID.TcPOU",
+  "category": "DL_Base",
+  "loc": 13,
+  "inputs": [
+   "Variable:ANY"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "2102f0dd96e8740e",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Retrieves the type identifier for any variable.",
+  "body_head": "F_GetTypeID := F_GetTypeIDFromGeneric(Variable);"
+ },
+ {
+  "name": "F_GetTypeIDFromGeneric",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetTypeIDFromGeneric.TcPOU",
+  "category": "DL_Base",
+  "loc": 31,
+  "inputs": [
+   "Variable:T_Generic"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "d05b6cc757bb807e",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Retrieves the type identifier for a generic variable.",
+  "body_head": "IF Variable.pValue = 0 THEN "
+ },
+ {
+  "name": "F_GetTypeName",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetTypeName.TcPOU",
+  "category": "DL_MathData",
+  "loc": 21,
+  "inputs": [
+   "Variable:ANY"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "207ce38e17679184",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Retrieves the datatype of a given variable as a string.",
+  "body_head": "CASE Tc2_System.F_CheckMemoryArea(Variable.pValue, 1) OF"
+ },
+ {
+  "name": "F_GetTypeNameByAddress",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetTypeNameByAddress.TcPOU",
+  "category": "DL_MathData",
+  "loc": 22,
+  "inputs": [
+   "pAddress:POINTER TO BYTE",
+   "Size:T_Size"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "b4f565158d8738f7",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Retrieves the datatype of a variable as a string using its pointer and size.",
+  "body_head": "CASE Tc2_System.F_CheckMemoryArea(pAddress, 1) OF"
+ },
+ {
+  "name": "F_GetTypeNameByPath",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetTypeNameByPath.TcPOU",
+  "category": "DL_MathData",
+  "loc": 17,
+  "inputs": [
+   "Path:Tc2_System.T_MaxString"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "86ae1ad51ba3f777",
+  "gaps": [
+   "裸除法 Variable/Symbol 未见除子闸",
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Retrieves the datatype of a variable as a string given its path.",
+  "body_head": "IF NOT F_TcComIecApplicationInfo().GetInterface(ipInterface) THEN RETURN; END_IF"
+ },
+ {
+  "name": "F_GetVariablePath",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetVariablePath.TcPOU",
+  "category": "DL_MathData",
+  "loc": 21,
+  "inputs": [
+   "Variable:ANY"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "7ac0be5dde3deb66",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Retrieves path of the specified variable.",
+  "body_head": "CASE Tc2_System.F_CheckMemoryArea(Variable.pValue, 1) OF"
+ },
+ {
+  "name": "F_GetVariablePathByAddress",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_GetVariablePathByAddress.TcPOU",
+  "category": "DL_MathData",
+  "loc": 22,
+  "inputs": [
+   "pAddress:POINTER TO BYTE",
+   "Size:T_Size"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "877187989dcf7d59",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Retrieves path of a variable using its memory address and size.",
+  "body_head": "CASE Tc2_System.F_CheckMemoryArea(pAddress, 1) OF"
+ },
+ {
+  "name": "F_Hash",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_Hash.TcPOU",
+  "category": "DL_Motion",
+  "loc": 64,
+  "inputs": [
+   "pAddress:POINTER TO BYTE",
+   "Size:T_Size",
+   "Seed:DWORD"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "92a49273928fb181",
+  "gaps": [
+   "裸除法 en.wikipedia.org/wiki 未见除子闸"
+  ],
+  "decl_head": "// Computes a hash value for a given block of memory using the MurmurHash3 algorithm.",
+  "body_head": "IF pAddress = 0 OR Size = 0 THEN RETURN; END_IF"
+ },
+ {
+  "name": "block",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_IsPointerToFunctionBlock.TcPOU",
+  "category": "DL_MathData",
+  "loc": 29,
+  "inputs": [
+   "pValue:POINTER TO BYTE"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "40f90c6857c76bc8",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Tries to guess if the given pointer refers to a function block instance. ",
+  "body_head": "pCheck := pValue;"
+ },
+ {
+  "name": "F_IsPointerToInterface",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_IsPointerToInterface.TcPOU",
+  "category": "DL_MathData",
+  "loc": 37,
+  "inputs": [
+   "pValue:POINTER TO BYTE"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "1f778b8bd2d9bbe5",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Tries to guess if the given pointer refers to an interface instance.",
+  "body_head": "pCheck := pValue;"
+ },
+ {
+  "name": "F_IsReadablePointer",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_IsReadablePointer.TcPOU",
+  "category": "DL_MathData",
+  "loc": 16,
+  "inputs": [
+   "pValue:POINTER TO BYTE"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "ea415cbec69633ef",
+  "gaps": [
+   "裸除法 static/dynamic 未见除子闸",
+   "CASE 无 ELSE 兜底"
+  ],
+  "decl_head": "// Checks if a pointer is in a readable memory area (static/dynamic).",
+  "body_head": "RETURN(pValue = 0);"
+ },
+ {
+  "name": "F_Lerp",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_Lerp.TcPOU",
+  "category": "DL_Base",
+  "loc": 9,
+  "inputs": [
+   "fStartValue:LREAL",
+   "fEndValue:LREAL",
+   "fPercentage:LREAL"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "d83e6af291bf3dd1",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Linearly interpolates between two values based on a given percentage.",
+  "body_head": "F_Lerp := fStartValue + (fEndValue - fStartValue) * fPercentage;"
+ },
+ {
+  "name": "F_ResetOnTrue",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_ResetOnTrue.TcPOU",
+  "category": "DL_Base",
+  "loc": 7,
+  "inputs": [
+   "bValue:REFERENCE TO BOOL"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "845271b31f0c19c2",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Sets the boolean value to false if it is true and returns true if it was true before being set.",
+  "body_head": "F_ResetOnTrue \t:= bValue;"
+ },
+ {
+  "name": "F_RoundToDecimalPlaces",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_RoundToDecimalPlaces.TcPOU",
+  "category": "DL_Base",
+  "loc": 16,
+  "inputs": [
+   "fValue:LREAL",
+   "nDecimalPlaces:USINT"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "c961b971e0dc60f8",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Rounds a given floating-point number to a specified number of decimal places.",
+  "body_head": "fMultiplier := EXPT(10, nDecimalPlaces);"
+ },
+ {
+  "name": "F_RunAllRunnables",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_RunAllRunnables.TcPOU",
+  "category": "DL_Motion",
+  "loc": 19,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arRunnables:ARRAY[*] OF I_Runnable"
+  ],
+  "fp": "be90f16a4d200ee3",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界"
+  ],
+  "decl_head": "(*",
+  "body_head": "FOR i := LOWER_BOUND(arRunnables, 1) TO UPPER_BOUND(arRunnables, 1) DO"
+ },
+ {
+  "name": "F_SearchMemory",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_SearchMemory.TcPOU",
+  "category": "DL_Motion",
+  "loc": 26,
+  "inputs": [
+   "pAddress:POINTER TO BYTE",
+   "Size:T_Size",
+   "pValue:POINTER TO BYTE",
+   "ValueSize:T_Size"
+  ],
+  "outputs": [
+   "Index:T_Position"
+  ],
+  "inouts": [],
+  "fp": "c737db12defc6e21",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Searches for a specific sequence of bytes in a given memory area.",
+  "body_head": "IF pAddress = 0 OR pValue = 0 OR ValueSize = 0 THEN RETURN; END_IF"
+ },
+ {
+  "name": "F_SetDecimalPlaces",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_SetDecimalPlaces.TcPOU",
+  "category": "DL_Base",
+  "loc": 13,
+  "inputs": [
+   "fValue:LREAL",
+   "nDecimalPlaces:USINT"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "ecbf55270565a13a",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Sets the specified number of decimal places for a given real value.",
+  "body_head": "F_SetDecimalPlaces := EXPT(10, nDecimalPlaces);"
+ },
+ {
+  "name": "F_SetOnFalse",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_SetOnFalse.TcPOU",
+  "category": "DL_Base",
+  "loc": 8,
+  "inputs": [
+   "bValue:REFERENCE TO BOOL"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "59ff65a6a9de226c",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Sets the boolean value to true if it is false and returns true if it was false before being set.",
+  "body_head": "F_SetOnFalse \t:= NOT bValue;"
+ },
+ {
+  "name": "F_SwapMemory",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_SwapMemory.TcPOU",
+  "category": "DL_Motion",
+  "loc": 28,
+  "inputs": [
+   "pAddress1:POINTER TO BYTE",
+   "pAddress2:POINTER TO BYTE",
+   "Size:T_Size"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "f983fc8e07090540",
+  "gaps": [
+   "裸除法 Size/SIZEOF 未见除子闸"
+  ],
+  "decl_head": "// Swaps the contents of two memory locations.",
+  "body_head": "IF pAddress1 = pAddress2 OR pAddress1 = 0 OR pAddress2 = 0 THEN RETURN; END_IF"
+ },
+ {
+  "name": "block",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_TcComIecApplicationInfo.TcPOU",
+  "category": "DL_MathData",
+  "loc": 9,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "2780a6a9476d7f89",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Provides a reference to a single instance of the FB_TcComIecApplicationInfo function block.",
+  "body_head": "F_TcComIecApplicationInfo REF= fbTcComIecAppInfo;"
+ },
+ {
+  "name": "is",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_TruncateNumber.TcPOU",
+  "category": "DL_Algo",
+  "loc": 24,
+  "inputs": [
+   "fValue:LREAL"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "e71d51985430e355",
+  "gaps": [
+   "浮点转整未见越界钳位"
+  ],
+  "decl_head": "// Safely retrieves the integer part of a LREAL by truncating the fractional",
+  "body_head": "F_TruncateNumber :="
+ },
+ {
+  "name": "F_TryDerefPointer",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\F_TryDerefPointer.TcPOU",
+  "category": "DL_Motion",
+  "loc": 22,
+  "inputs": [
+   "pValue:POINTER TO BYTE",
+   "Levels:T_Size"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "c1916e9edc6f1b84",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Attempts to dereference a pointer up to a given number of levels.",
+  "body_head": "// Return the same pointer of 0 levels."
+ },
+ {
+  "name": "PLAYGROUND",
+  "kind": "PRG",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\PLAYGROUND.TcPOU",
+  "category": "DL_MathData",
+  "loc": 46,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "62f4611fb1bc6e68",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "{attribute 'no_explicit_call' := 'direct call for this program is not allowed'} ",
+  "body_head": "sTypeName := F_GetTypeName(pFound);"
+ },
+ {
+  "name": "P_GetSystemInformation",
+  "kind": "PRG",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\P_GetSystemInformation.TcPOU",
+  "category": "DL_Base",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "6951ac9269eaf300",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Retrieves information about the target.",
+  "body_head": ""
+ },
+ {
+  "name": "F_GetBoolArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetBoolArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF BOOL"
+  ],
+  "fp": "c3b7833c7b6d6bb2",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetBoolArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetBoolArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetBoolArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF BOOL"
+  ],
+  "fp": "5c030fc88ae04024",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetBoolArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetByteArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetByteArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF BYTE"
+  ],
+  "fp": "f68f1db1a8ab4b2f",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetByteArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetByteArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetByteArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF BYTE"
+  ],
+  "fp": "4d94340af693f6e6",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetByteArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetDateAndTimeArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetDateAndTimeArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF DATE_AND_TIME"
+  ],
+  "fp": "81ea5edd8382516f",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetDateAndTimeArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetDateAndTimeArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetDateAndTimeArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF DATE_AND_TIME"
+  ],
+  "fp": "bf3811eacc1f1b52",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetDateAndTimeArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetDateArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetDateArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF DATE"
+  ],
+  "fp": "02b2b602c5954500",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetDateArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetDateArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetDateArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF DATE"
+  ],
+  "fp": "b603545f81db4c36",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetDateArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetDIntArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetDIntArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF DINT"
+  ],
+  "fp": "8e12ae41a152454e",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetDIntArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetDIntArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetDIntArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF DINT"
+  ],
+  "fp": "f4dc5d61e5e654d8",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetDIntArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetDWordArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetDWordArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF DWORD"
+  ],
+  "fp": "6a608aeb5ce7ba8c",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetDWordArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetDWordArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetDWordArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF DWORD"
+  ],
+  "fp": "fa7d22c15fbb1f51",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetDWordArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetIntArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetIntArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF INT"
+  ],
+  "fp": "c55b196e3cac15bc",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetIntArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetIntArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetIntArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF INT"
+  ],
+  "fp": "62c43aa6e14c7d5a",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetIntArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetInterfaceArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetInterfaceArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF __SYSTEM.IQueryInterface"
+  ],
+  "fp": "01eb9231ffceefbb",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离",
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetInterfaceArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetInterfaceArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetInterfaceArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF __SYSTEM.IQueryInterface"
+  ],
+  "fp": "d6ed246de26b161d",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离",
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetInterfaceArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetLIntArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetLIntArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF LINT"
+  ],
+  "fp": "e68bae453bc370a6",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetLIntArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetLIntArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetLIntArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF LINT"
+  ],
+  "fp": "7d9648904155488d",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetLIntArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetLRealArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetLRealArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF LREAL"
+  ],
+  "fp": "37d41688fe9f77f9",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetLRealArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetLRealArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetLRealArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF LREAL"
+  ],
+  "fp": "d01a1d0bae78a3be",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetLRealArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetLTimeArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetLTimeArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF LTIME"
+  ],
+  "fp": "3c36b4bc9112b1d8",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetLTimeArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetLTimeArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetLTimeArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF LTIME"
+  ],
+  "fp": "8b7612f2cd7f348c",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetLTimeArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetLWordArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetLWordArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF LWORD"
+  ],
+  "fp": "8ffec885cc2fb985",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetLWordArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetLWordArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetLWordArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF LWORD"
+  ],
+  "fp": "c678f4070adf0934",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetLWordArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetMaxStringArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetMaxStringArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF Tc2_System.T_MaxString"
+  ],
+  "fp": "9370d10a5bfaee87",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离",
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetMaxStringArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetMaxStringArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetMaxStringArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF Tc2_System.T_MaxString"
+  ],
+  "fp": "fb229b99d91d1fe3",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离",
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetMaxStringArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetMaxWStringArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetMaxWStringArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF T_MaxWString"
+  ],
+  "fp": "38516b242db0c49a",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetMaxWStringArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetMaxWStringArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetMaxWStringArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF T_MaxWString"
+  ],
+  "fp": "2597b384d2ecf44c",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetMaxWStringArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetPointerArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetPointerArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF POINTER TO BYTE"
+  ],
+  "fp": "d77ed3fd8956b0c4",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetPointerArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetPointerArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetPointerArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF POINTER TO BYTE"
+  ],
+  "fp": "78ad540983c8022c",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetPointerArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetRealArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetRealArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF REAL"
+  ],
+  "fp": "3d88320f0a047f02",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetRealArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetRealArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetRealArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF REAL"
+  ],
+  "fp": "73fd4af1663d0829",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetRealArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetRunnableArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetRunnableArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 7,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arRunnables:ARRAY[*] OF REAL"
+  ],
+  "fp": "cd872f7e1284ce16",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "(* Gets the lower bound index of :itf:`I_Runnable` array.*)",
+  "body_head": "F_GetRunnableArrayLowerBound := LOWER_BOUND(arRunnables, 1);"
+ },
+ {
+  "name": "F_GetRunnableArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetRunnableArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 7,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arRunnables:ARRAY[*] OF REAL"
+  ],
+  "fp": "85482138f3c43aa6",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "(* Gets the upper bound index of :itf:`I_Runnable` array.*)",
+  "body_head": "F_GetRunnableArrayUpperBound := LOWER_BOUND(arRunnables, 1);"
+ },
+ {
+  "name": "F_GetSIntArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetSIntArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF SINT"
+  ],
+  "fp": "8d8a6ae2daebddf7",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetSIntArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetSIntArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetSIntArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF SINT"
+  ],
+  "fp": "95171ccfe5eaea58",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetSIntArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetStringArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetStringArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF STRING"
+  ],
+  "fp": "7515157cff7121d2",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetStringArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetStringArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetStringArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF STRING"
+  ],
+  "fp": "10dc69fb227f7a60",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetStringArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetTimeArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetTimeArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF TIME"
+  ],
+  "fp": "9c39ee7bab98e13e",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetTimeArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetTimeArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetTimeArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF TIME"
+  ],
+  "fp": "de5d9c6eda35a678",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetTimeArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetTimeOfDayArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetTimeOfDayArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF TIME_OF_DAY"
+  ],
+  "fp": "97a432b6428e2036",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetTimeOfDayArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetTimeOfDayArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetTimeOfDayArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF TIME_OF_DAY"
+  ],
+  "fp": "1166ad9f4d8c3843",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetTimeOfDayArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetUDIntArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetUDIntArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF UDINT"
+  ],
+  "fp": "f6c8276fa9f50f80",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetUDIntArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetUDIntArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetUDIntArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF UDINT"
+  ],
+  "fp": "8c43d376296cc766",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetUDIntArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetUIntArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetUIntArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF UINT"
+  ],
+  "fp": "eba28f4c67a8b871",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetUIntArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetUIntArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetUIntArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF UINT"
+  ],
+  "fp": "46d18e3dc2bf6a68",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetUIntArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetULIntArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetULIntArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF ULINT"
+  ],
+  "fp": "8d22996d7812efa1",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetULIntArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetULIntArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetULIntArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF ULINT"
+  ],
+  "fp": "792fb8ce933fe69c",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetULIntArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetUSIntArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetUSIntArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF USINT"
+  ],
+  "fp": "cd735323f78a4e0b",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetUSIntArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetUSIntArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetUSIntArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF USINT"
+  ],
+  "fp": "8f9dc6362864502e",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetUSIntArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetUXIntArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetUXIntArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF __UXINT"
+  ],
+  "fp": "aad16b3458b08715",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetUXIntArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetUXIntArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetUXIntArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF __UXINT"
+  ],
+  "fp": "c571d8dfdc5a6f3c",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetUXIntArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetWordArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetWordArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF WORD"
+  ],
+  "fp": "5ac8272d01d31881",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetWordArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetWordArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetWordArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF WORD"
+  ],
+  "fp": "9a6093e5eabeb805",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetWordArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetWStringArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetWStringArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF WSTRING"
+  ],
+  "fp": "21c2c82843cc86cf",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetWStringArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetWStringArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetWStringArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF WSTRING"
+  ],
+  "fp": "12c19430926aecbb",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetWStringArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetXIntArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetXIntArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF __XINT"
+  ],
+  "fp": "af57612c57dbdba3",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetXIntArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetXIntArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetXIntArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF __XINT"
+  ],
+  "fp": "4a1dbbf7ad232f89",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetXIntArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetXWordArrayLowerBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetXWordArrayLowerBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF __XWORD"
+  ],
+  "fp": "7f5ef2df38a17d8f",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the lower bound index of the array of specified type.",
+  "body_head": "F_GetXWordArrayLowerBound := LOWER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_GetXWordArrayUpperBound",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Bounds\\F_GetXWordArrayUpperBound.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [
+   "arArray:ARRAY[*] OF __XWORD"
+  ],
+  "fp": "1218882bbc389a01",
+  "gaps": [
+   "以 ARRAY[*] 泛型入参，需校验调用侧上下界",
+   "仅取界不校验界，空数组/单元素边界未防御"
+  ],
+  "decl_head": "// Gets the upper bound index of the array of specified type.",
+  "body_head": "F_GetXWordArrayUpperBound := UPPER_BOUND(arArray, 1);"
+ },
+ {
+  "name": "F_DintToSize",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Conversions\\F_DintToSize.TcPOU",
+  "category": "DL_Algo",
+  "loc": 10,
+  "inputs": [
+   "nValue:DINT"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "2c235021422a86d2",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Converts a DINT value to a size value, ensuring it falls within the defined limits.",
+  "body_head": "F_DintToSize := TO_UDINT("
+ },
+ {
+  "name": "F_IntToSize",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Conversions\\F_IntToSize.TcPOU",
+  "category": "DL_Algo",
+  "loc": 10,
+  "inputs": [
+   "nValue:INT"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "c5e173a1b09b6a8c",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Converts a INT value to a size value, ensuring it falls within the defined limits.",
+  "body_head": "F_IntToSize := TO_UDINT("
+ },
+ {
+  "name": "F_PositionToSize",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Conversions\\F_PositionToSize.TcPOU",
+  "category": "DL_Motion",
+  "loc": 10,
+  "inputs": [
+   "Position:T_Position"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "c420880c197330ba",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Converts a position value to a size value, ensuring it falls within the defined limits.",
+  "body_head": "F_PositionToSize := TO_UDINT("
+ },
+ {
+  "name": "F_SizeToDint",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Conversions\\F_SizeToDint.TcPOU",
+  "category": "DL_MathData",
+  "loc": 6,
+  "inputs": [
+   "Size:T_Size"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "556fab3668d6dec9",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Converts a T_Size value to a DINT value.",
+  "body_head": "F_SizeToDint := TO_DINT(LIMIT(0, Size, TO_UDINT(GVL_TypeValueLimits.DINT_MAX)));"
+ },
+ {
+  "name": "F_SizeToInt",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Conversions\\F_SizeToInt.TcPOU",
+  "category": "DL_MathData",
+  "loc": 6,
+  "inputs": [
+   "Size:T_Size"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "8bcc6770c106649a",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Converts a T_Size value to a INT value.",
+  "body_head": "F_SizeToInt := TO_INT(LIMIT(0, Size, TO_UDINT(GVL_TypeValueLimits.INT_MAX)));"
+ },
+ {
+  "name": "F_SizeToPosition",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Conversions\\F_SizeToPosition.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [
+   "Size:T_Size"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "280c6d6f78160a52",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Converts a size value to a position value.",
+  "body_head": "F_SizeToPosition := Size;"
+ },
+ {
+  "name": "F_ULintToPosition",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\POUs\\Conversions\\F_ULintToPosition.TcPOU",
+  "category": "DL_Motion",
+  "loc": 6,
+  "inputs": [
+   "nValue:ULINT"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "51b7a0fdca504630",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Converts a ULINT value to a position value, ensuring it falls within the defined limits.",
+  "body_head": "F_ULintToPosition := TO_LINT(LIMIT(0, nValue, TO_ULINT(GVL_TypeValueLimits.LINT_MAX)));"
+ },
+ {
+  "name": "has",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommon\\Project Information\\F_GetCompany.TcPOU",
+  "category": "DL_MathData",
+  "loc": 10,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "ead1e905cb2f68af",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// This function has been automatically generated from the project information.",
+  "body_head": "F_GetCompany := \"FisoThemes\";"
+ },
+ {
+  "name": "MAIN",
+  "kind": "PRG",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "file": "FisoThemes-Common-Library-for-TwinCAT-HEAD\\src\\FsCommonTest\\POUs\\MAIN.TcPOU",
+  "category": "DL_MathData",
+  "loc": 6,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "d6b565efd3208429",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "PROGRAM MAIN",
+  "body_head": "sTypeName := F_GetVariablePath(sTypeName);"
+ },
+ {
+  "name": "T_Error",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\DUTs\\T_Error.TcDUT",
+  "category": "DL_Base",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "c834600bb0ce550e",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Alias for the error object.",
+  "body_head": ""
+ },
+ {
+  "name": "T_ErrorCode",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\DUTs\\T_ErrorCode.TcDUT",
+  "category": "DL_Base",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "21ecc032da080794",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Alias for error code.",
+  "body_head": ""
+ },
+ {
+  "name": "T_ErrorMessage",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\DUTs\\T_ErrorMessage.TcDUT",
+  "category": "DL_MathData",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "14f8bd62c45553b0",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Alias for error messages as strings with a predefined maximum length.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_AdsReturnCodesDescriptor",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\POUs\\Error Descriptors\\FB_AdsReturnCodesDescriptor.TcPOU",
+  "category": "DL_Base",
+  "loc": 10,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "f98465c002761c65",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Descriptor for ADS errors codes.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_CodesysCmpErrorDescriptor",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\POUs\\Error Descriptors\\FB_CodesysCmpErrorDescriptor.TcPOU",
+  "category": "DL_Base",
+  "loc": 10,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "0ec99357e7025638",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Descriptor for Codesys CmpErrors.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_GeneralCodesDescriptor",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\POUs\\Error Descriptors\\FB_GeneralCodesDescriptor.TcPOU",
+  "category": "DL_Base",
+  "loc": 10,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "62c95ef1f7b2a384",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Descriptor for ADS errors codes.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_Error",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\POUs\\Errors\\FB_Error.TcPOU",
+  "category": "DL_MathData",
+  "loc": 10,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "3ac00b7158957999",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Base error object. Used to evaluate if an operation as errored out.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_MutableError",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\POUs\\Errors\\FB_MutableError.TcPOU",
+  "category": "DL_Base",
+  "loc": 8,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "4f927cbe200c65e4",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Mutable error object. Used to set error object parameters.",
+  "body_head": ""
+ },
+ {
+  "name": "F_CreateError",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\POUs\\Errors\\F_CreateError.TcPOU",
+  "category": "DL_MathData",
+  "loc": 29,
+  "inputs": [
+   "ipDescriptor:I_ErrorDescriptor",
+   "Code:T_ErrorCode"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "51db598831e5d277",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Create errors with specified parameters and sets the timestamp to the local time.",
+  "body_head": "// Get high res. local timestamp."
+ },
+ {
+  "name": "F_CreateErrorFromStartRange",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\POUs\\Errors\\F_CreateErrorFromStartRange.TcPOU",
+  "category": "DL_MathData",
+  "loc": 32,
+  "inputs": [
+   "ipDescriptor:I_ErrorDescriptor",
+   "StartRange:T_ErrorCode",
+   "Code:T_ErrorCode"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "f877d184c8177e74",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Create errors with specified parameters and sets the timestamp to the local time from a starting range.",
+  "body_head": "// Get high res. local timestamp."
+ },
+ {
+  "name": "F_PreserveError",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\POUs\\Errors\\F_PreserveError.TcPOU",
+  "category": "DL_MathData",
+  "loc": 25,
+  "inputs": [
+   "Error:REFERENCE TO T_Error"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "ad32b556ad040d93",
+  "gaps": [
+   "裸除法 check/preserve. 未见除子闸"
+  ],
+  "decl_head": "// Preserves the first error in a chain of operations by routing all subsequent",
+  "body_head": "// If an error already exists (Code <> 0), return a dummy error to suppress the new one"
+ },
+ {
+  "name": "FB_AdsErrorLogger",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\POUs\\Loggers\\FB_AdsErrorLogger.TcPOU",
+  "category": "DL_MathData",
+  "loc": 9,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "0065510357c84ba3",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Logs error to ADS logger.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_DiskErrorLogger",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\POUs\\Loggers\\FB_DiskErrorLogger.TcPOU",
+  "category": "DL_Algo",
+  "loc": 14,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "1a19bb6b33ccde15",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Simple logger for logging errors to specified file path on disk.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_ErrorTimestamp",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "file": "FisoThemes-Error-Library-for-TwinCAT-HEAD\\src\\FsError\\POUs\\Timestamp\\FB_ErrorTimestamp.TcPOU",
+  "category": "DL_MathData",
+  "loc": 7,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "126d10334dbc8399",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "{attribute 'enable_dynamic_creation'}",
+  "body_head": ""
+ },
+ {
+  "name": "FsT_Char",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\DataUnitTypes\\Alias\\FsT_Char.TcDUT",
+  "category": "DL_MathData",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "5301f10005ec8aac",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Single character string.",
+  "body_head": ""
+ },
+ {
+  "name": "FsT_LStr",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\DataUnitTypes\\Alias\\FsT_LStr.TcDUT",
+  "category": "DL_MathData",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "bbd5e43a8abf8f7c",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Long string.",
+  "body_head": ""
+ },
+ {
+  "name": "FsT_Ptr",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\DataUnitTypes\\Alias\\FsT_Ptr.TcDUT",
+  "category": "DL_MathData",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "c241bff8e4fa7b24",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE FsT_Ptr : POINTER TO BYTE; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "FsT_Size",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\DataUnitTypes\\Alias\\FsT_Size.TcDUT",
+  "category": "DL_Base",
+  "loc": 3,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "da26b031a8aa6c0b",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "TYPE FsT_Size : UXINT; END_TYPE",
+  "body_head": ""
+ },
+ {
+  "name": "FsT_SStr",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\DataUnitTypes\\Alias\\FsT_SStr.TcDUT",
+  "category": "DL_MathData",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "a7d9607b09924189",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Short string.",
+  "body_head": ""
+ },
+ {
+  "name": "FsT_Str",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\DataUnitTypes\\Alias\\FsT_Str.TcDUT",
+  "category": "DL_MathData",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "5fa364949c2ca669",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Standard FS string.",
+  "body_head": ""
+ },
+ {
+  "name": "FsFB_Object",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\FunctionBlocks\\FsFB_Object.TcPOU",
+  "category": "DL_Base",
+  "loc": 7,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "44b3aec8d6119a04",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Base class of all classes in the FisoThemes Standard Library.",
+  "body_head": ""
+ },
+ {
+  "name": "FsFB_ValueType",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\FunctionBlocks\\FsFB_ValueType.TcPOU",
+  "category": "DL_Base",
+  "loc": 10,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "49a3eb58eaebd3a5",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Base class for assignable objects.",
+  "body_head": ""
+ },
+ {
+  "name": "FsF_Cast",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\Functions\\FsF_Cast.TcPOU",
+  "category": "DL_Base",
+  "loc": 18,
+  "inputs": [
+   "ipFrom:FsI_Object",
+   "ipTo:FsI_Object"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "1f0a839ad406e6af",
+  "gaps": [
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Casts an object of that implements FsI_Object to another type of object.",
+  "body_head": "IF ipFrom = 0 OR_ELSE ipTo = 0 THEN "
+ },
+ {
+  "name": "FsF_GetAddress",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\Functions\\FsF_GetAddress.TcPOU",
+  "category": "DL_Base",
+  "loc": 11,
+  "inputs": [
+   "ipInterface:FsI_Unknown"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "811dff7a07dcf14d",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Gets the address of an object from it's interface.",
+  "body_head": "IF ipInterface = 0 THEN RETURN; END_IF"
+ },
+ {
+  "name": "FsF_GetSize",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\Functions\\FsF_GetSize.TcPOU",
+  "category": "DL_MathData",
+  "loc": 19,
+  "inputs": [
+   "ipInterface:FsI_Unknown"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "4d5ea6dfad981dd2",
+  "gaps": [
+   "CASE 无 ELSE 兜底",
+   "含 TwinCAT 平台方言依赖，clean-room 时需剥离"
+  ],
+  "decl_head": "// Gets the size of an object in static memory via its interface.",
+  "body_head": "pAddress := FsF_GetAddress(ipInterface);"
+ },
+ {
+  "name": "FsF_GetTypeName",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\Functions\\FsF_GetTypeName.TcPOU",
+  "category": "DL_MathData",
+  "loc": 12,
+  "inputs": [
+   "Variable:ANY"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "4edb1d64cf5e12d0",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Returns the datatype of a variable as a string using its pointer and size.",
+  "body_head": "_FsGVL.fbTcComIecApplicationInfo"
+ },
+ {
+  "name": "FsF_GetVariablePath",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\Core\\Functions\\FsF_GetVariablePath.TcPOU",
+  "category": "DL_MathData",
+  "loc": 12,
+  "inputs": [
+   "Variable:ANY"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "08c7ee20373b91c8",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Returns the name of a variable as a string using its pointer and size.",
+  "body_head": "_FsGVL.fbTcComIecApplicationInfo"
+ },
+ {
+  "name": "FsF_Error",
+  "kind": "FC",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\ErrorHandling\\Functions\\FsF_Error.TcPOU",
+  "category": "DL_MathData",
+  "loc": 19,
+  "inputs": [
+   "Code:FsT_ErrCode",
+   "Message:FsT_ErrMsg"
+  ],
+  "outputs": [],
+  "inouts": [],
+  "fp": "d0bff674095f6cd2",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Takes two input parameters, Code and Message, and returns an FsFB_Error object.",
+  "body_head": "CASE Code OF"
+ },
+ {
+  "name": "_MAIN",
+  "kind": "PRG",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "file": "FisoThemes-Standard-Library-for-TwinCAT-HEAD\\Source\\FisoThemes Standard Library\\FisoThemes Standard Library\\Fs_Standard\\_Internal\\_MAIN.TcPOU",
+  "category": "DL_Base",
+  "loc": 5,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "8b759bfdaf84815a",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "PROGRAM INTERNAL _MAIN",
+  "body_head": ""
+ },
+ {
+  "name": "T_Hour",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "file": "FisoThemes-Time-Library-for-TwinCAT-HEAD\\src\\FsTime\\DUTs\\T_Hour.TcDUT",
+  "category": "DL_Base",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "d46d4a0c8f5b52f7",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Represents the hours of the current day, based on a 24-hour format, ranging from 0 to 23.",
+  "body_head": ""
+ },
+ {
+  "name": "T_Microsecond",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "file": "FisoThemes-Time-Library-for-TwinCAT-HEAD\\src\\FsTime\\DUTs\\T_Microsecond.TcDUT",
+  "category": "DL_Base",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "be09333af215af8a",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Represents the microseconds of the current millisecond, ranging from 0 to 999.",
+  "body_head": ""
+ },
+ {
+  "name": "T_Millisecond",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "file": "FisoThemes-Time-Library-for-TwinCAT-HEAD\\src\\FsTime\\DUTs\\T_Millisecond.TcDUT",
+  "category": "DL_Base",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "68492e8d2fcec999",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Represents the milliseconds of the current second, ranging from 0 to 999.",
+  "body_head": ""
+ },
+ {
+  "name": "T_Minute",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "file": "FisoThemes-Time-Library-for-TwinCAT-HEAD\\src\\FsTime\\DUTs\\T_Minute.TcDUT",
+  "category": "DL_Base",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "81efad09ef20488c",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Represents the minutes of the current hour, ranging from 0 to 59.",
+  "body_head": ""
+ },
+ {
+  "name": "T_Nanosecond",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "file": "FisoThemes-Time-Library-for-TwinCAT-HEAD\\src\\FsTime\\DUTs\\T_Nanosecond.TcDUT",
+  "category": "DL_Base",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "62b865712c7a1ef5",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Represents the nanoseconds of the current microsecond, ranging from 0 to 999.",
+  "body_head": ""
+ },
+ {
+  "name": "T_Second",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "file": "FisoThemes-Time-Library-for-TwinCAT-HEAD\\src\\FsTime\\DUTs\\T_Second.TcDUT",
+  "category": "DL_Base",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "cff83fe731091b68",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Represents the seconds of the current minute, ranging from 0 to 59.",
+  "body_head": ""
+ },
+ {
+  "name": "T_Year",
+  "kind": "TYPE",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "file": "FisoThemes-Time-Library-for-TwinCAT-HEAD\\src\\FsTime\\DUTs\\T_Year.TcDUT",
+  "category": "DL_Base",
+  "loc": 4,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "7d268ea7a953796d",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// Represents the year as a four-digit value (e.g., 2024).",
+  "body_head": ""
+ },
+ {
+  "name": "FB_IntervalTimer",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "file": "FisoThemes-Time-Library-for-TwinCAT-HEAD\\src\\FsTime\\POUs\\FB_IntervalTimer.TcPOU",
+  "category": "DL_Process",
+  "loc": 24,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "4fad3592fad8bc50",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// A timer that triggers at regular intervals. It tracks elapsed time in",
+  "body_head": ""
+ },
+ {
+  "name": "FB_Stopwatch",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "file": "FisoThemes-Time-Library-for-TwinCAT-HEAD\\src\\FsTime\\POUs\\FB_Stopwatch.TcPOU",
+  "category": "DL_MathData",
+  "loc": 16,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "837ab064218d3d53",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// A simple stopwatch that tracks elapsed time between a start and stop event.",
+  "body_head": ""
+ },
+ {
+  "name": "FB_Timer",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "file": "FisoThemes-Time-Library-for-TwinCAT-HEAD\\src\\FsTime\\POUs\\FB_Timer.TcPOU",
+  "category": "DL_Process",
+  "loc": 21,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "c6de755ac12a13e0",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// A timing source that is used to track a specified duration. It provides methods",
+  "body_head": ""
+ },
+ {
+  "name": "FB_TimeSpan",
+  "kind": "FB",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "file": "FisoThemes-Time-Library-for-TwinCAT-HEAD\\src\\FsTime\\POUs\\FB_TimeSpan.TcPOU",
+  "category": "DL_MathData",
+  "loc": 20,
+  "inputs": [],
+  "outputs": [],
+  "inouts": [],
+  "fp": "2b468d76c8aff371",
+  "gaps": [
+   "纯函数无状态，未见防御缺口；增量价值点为参数域语义"
+  ],
+  "decl_head": "// A function block that represents a time span, providing properties and methods",
+  "body_head": ""
+ }
+]

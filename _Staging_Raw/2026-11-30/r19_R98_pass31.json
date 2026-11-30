@@ -1,0 +1,36 @@
+{
+ "total": 1,
+ "pass": 1,
+ "major": 0,
+ "block": 0,
+ "results": [
+  {
+   "file": "FC_DL_HoistSkipPayloadCalc.st",
+   "path": "C:/Library\\DL_Motion\\FC_DL_HoistSkipPayloadCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 103,
+     "detail": "除以 fRatedKg 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fRatedKg 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 20,
+     "detail": "fRopeKg 缺中英双语注释"
+    }
+   ]
+  }
+ ]
+}

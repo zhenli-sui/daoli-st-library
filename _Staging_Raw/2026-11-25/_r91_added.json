@@ -1,0 +1,627 @@
+{
+ "added": [
+  {
+   "name": "AxisErrorWord",
+   "suggest_category": "DL_Motion",
+   "kind": "FB",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/simatic-ax/LAxisCtrl/blob/8021419eb4da5c39c8e00c3ded7a4a48b6470e76/src/blocks/utils/AxisErrorWord.st",
+   "commit": "8021419eb4da5c39c8e00c3ded7a4a48b6470e76",
+   "extraction_point": "AxisErrorWord @ src/blocks/utils/AxisErrorWord.st | kind=FB | loc=125 | 入参 axis:DB_ANY",
+   "signature": "axis:DB_ANY",
+   "loc": 125,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "5cb42094d44ced5c",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "simatic-ax/LAxisCtrl",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "AxisStatusWord",
+   "suggest_category": "DL_Motion",
+   "kind": "FB",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/simatic-ax/LAxisCtrl/blob/8021419eb4da5c39c8e00c3ded7a4a48b6470e76/src/blocks/utils/AxisStatusWord.st",
+   "commit": "8021419eb4da5c39c8e00c3ded7a4a48b6470e76",
+   "extraction_point": "AxisStatusWord @ src/blocks/utils/AxisStatusWord.st | kind=FB | loc=211 | 入参 axis:DB_ANY",
+   "signature": "axis:DB_ANY",
+   "loc": 211,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "5b240dd6613f026d",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "simatic-ax/LAxisCtrl",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "AxisWarningWord",
+   "suggest_category": "DL_Motion",
+   "kind": "FB",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/simatic-ax/LAxisCtrl/blob/8021419eb4da5c39c8e00c3ded7a4a48b6470e76/src/blocks/utils/AxisWarningWord.st",
+   "commit": "8021419eb4da5c39c8e00c3ded7a4a48b6470e76",
+   "extraction_point": "AxisWarningWord @ src/blocks/utils/AxisWarningWord.st | kind=FB | loc=123 | 入参 axis:DB_ANY",
+   "signature": "axis:DB_ANY",
+   "loc": 123,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "08bac86df2670a83",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "simatic-ax/LAxisCtrl",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "AxisControlStatus",
+   "suggest_category": "DL_Motion",
+   "kind": "TYPE",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/simatic-ax/LAxisCtrl/blob/8021419eb4da5c39c8e00c3ded7a4a48b6470e76/src/enums/AxisStatus.st",
+   "commit": "8021419eb4da5c39c8e00c3ded7a4a48b6470e76",
+   "extraction_point": "AxisControlStatus @ src/enums/AxisStatus.st | kind=TYPE | loc=119 | 入参 无 VAR_INPUT（TYPE 定义）",
+   "signature": "无 VAR_INPUT（TYPE 定义）",
+   "loc": 119,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底",
+    "类型件无运行时防护：需在消费方补越界钳位与非法位组合兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "ba2b6bad689a5644",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "simatic-ax/LAxisCtrl",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "HomingMode",
+   "suggest_category": "DL_Motion",
+   "kind": "TYPE",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/simatic-ax/LAxisCtrl/blob/8021419eb4da5c39c8e00c3ded7a4a48b6470e76/src/enums/HomingMode.st",
+   "commit": "8021419eb4da5c39c8e00c3ded7a4a48b6470e76",
+   "extraction_point": "HomingMode @ src/enums/HomingMode.st | kind=TYPE | loc=33 | 入参 无 VAR_INPUT（TYPE 定义）",
+   "signature": "无 VAR_INPUT（TYPE 定义）",
+   "loc": 33,
+   "dialect": [],
+   "defense_gaps": [
+    "CASE 无 ELSE 兜底",
+    "类型件无运行时防护：需在消费方补越界钳位与非法位组合兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "7275752811956d09",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "simatic-ax/LAxisCtrl",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "CamInStub",
+   "suggest_category": "DL_Motion",
+   "kind": "FB",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/simatic-ax/LAxisCtrl/blob/8021419eb4da5c39c8e00c3ded7a4a48b6470e76/src/blocks/stubs/CamInStub.st",
+   "commit": "8021419eb4da5c39c8e00c3ded7a4a48b6470e76",
+   "extraction_point": "CamInStub @ src/blocks/stubs/CamInStub.st | kind=FB | loc=52 | 入参 Cam:DB_ANY, Execute:BOOL, MasterOffset:LREAL, SlaveOffset:LREAL, MasterScaling:LREAL, SlaveScaling:LREAL, MasterSyncPosition:LREAL, SyncProfileReference:DINT",
+   "signature": "Cam:DB_ANY, Execute:BOOL, MasterOffset:LREAL, SlaveOffset:LREAL, MasterScaling:LREAL, SlaveScaling:LREAL, MasterSyncPosition:LREAL, SyncProfileReference:DINT",
+   "loc": 52,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底",
+    "仿真桩件：与真实伺服/驱动无耦合，缺周期超时与错误传播路径"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "2386abba342c2557",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "simatic-ax/LAxisCtrl",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "GearInPosStub",
+   "suggest_category": "DL_Motion",
+   "kind": "FB",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/simatic-ax/LAxisCtrl/blob/8021419eb4da5c39c8e00c3ded7a4a48b6470e76/src/blocks/stubs/GearInPosStub.st",
+   "commit": "8021419eb4da5c39c8e00c3ded7a4a48b6470e76",
+   "extraction_point": "GearInPosStub @ src/blocks/stubs/GearInPosStub.st | kind=FB | loc=47 | 入参 Execute:BOOL, RatioNumerator:DINT, RatioDenominator:DINT, MasterSyncPosition:LREAL, SlaveSyncPosition:LREAL, SyncProfileReference:DINT, MasterStartDistance:LREAL, Velocity:LREAL",
+   "signature": "Execute:BOOL, RatioNumerator:DINT, RatioDenominator:DINT, MasterSyncPosition:LREAL, SlaveSyncPosition:LREAL, SyncProfileReference:DINT, MasterStartDistance:LREAL, Velocity:LREAL",
+   "loc": 47,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底",
+    "仿真桩件：与真实伺服/驱动无耦合，缺周期超时与错误传播路径"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "181714998d9e0ee2",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "simatic-ax/LAxisCtrl",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "SynchronizedMotionSimulationStub",
+   "suggest_category": "DL_Motion",
+   "kind": "FB",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/simatic-ax/LAxisCtrl/blob/8021419eb4da5c39c8e00c3ded7a4a48b6470e76/src/blocks/stubs/SynchronizedMotionSimulationStub.st",
+   "commit": "8021419eb4da5c39c8e00c3ded7a4a48b6470e76",
+   "extraction_point": "SynchronizedMotionSimulationStub @ src/blocks/stubs/SynchronizedMotionSimulationStub.st | kind=FB | loc=31 | 入参 Enable:BOOL",
+   "signature": "Enable:BOOL",
+   "loc": 31,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底",
+    "仿真桩件：与真实伺服/驱动无耦合，缺周期超时与错误传播路径"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "237cde6776e86eb9",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "simatic-ax/LAxisCtrl",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "OffsetAbsoluteStub",
+   "suggest_category": "DL_Motion",
+   "kind": "FB",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/simatic-ax/LAxisCtrl/blob/8021419eb4da5c39c8e00c3ded7a4a48b6470e76/src/blocks/stubs/OffsetAbsoluteStub.st",
+   "commit": "8021419eb4da5c39c8e00c3ded7a4a48b6470e76",
+   "extraction_point": "OffsetAbsoluteStub @ src/blocks/stubs/OffsetAbsoluteStub.st | kind=FB | loc=42 | 入参 Execute:BOOL, Offset:LREAL, ProfileReference:DINT, OffsetDistance:LREAL, StartPosition:LREAL, Direction:DINT",
+   "signature": "Execute:BOOL, Offset:LREAL, ProfileReference:DINT, OffsetDistance:LREAL, StartPosition:LREAL, Direction:DINT",
+   "loc": 42,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底",
+    "仿真桩件：与真实伺服/驱动无耦合，缺周期超时与错误传播路径"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "ddd64d1d734acec1",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "simatic-ax/LAxisCtrl",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "ST_EcDevice",
+   "suggest_category": "DL_Device",
+   "kind": "TYPE",
+   "tier": "green",
+   "license": "BSD-3-Clause",
+   "license_class": "green",
+   "source_url": "https://github.com/pcdshub/lcls-twincat-general/blob/071073654b7b9118ea7882df0070901093ffb7d0/LCLSGeneral/LCLSGeneral/Data types/Misc/ST_EcDevice.TcDUT",
+   "commit": "071073654b7b9118ea7882df0070901093ffb7d0",
+   "extraction_point": "ST_EcDevice @ LCLSGeneral/LCLSGeneral/Data types/Misc/ST_EcDevice.TcDUT | kind=TYPE | loc=17 | 入参 无 VAR_INPUT（TYPE 定义）",
+   "signature": "无 VAR_INPUT（TYPE 定义）",
+   "loc": 17,
+   "dialect": [],
+   "defense_gaps": [
+    "涉及字符串，需检查 255 长度上限",
+    "类型件无运行时防护：需在消费方补越界钳位与非法位组合兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "82df21be73b079d5",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "pcdshub/lcls-twincat-general",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "ST_FbDiagnostics",
+   "suggest_category": "DL_Device",
+   "kind": "TYPE",
+   "tier": "green",
+   "license": "BSD-3-Clause",
+   "license_class": "green",
+   "source_url": "https://github.com/pcdshub/lcls-twincat-general/blob/071073654b7b9118ea7882df0070901093ffb7d0/LCLSGeneral/LCLSGeneral/Data types/Misc/ST_fbDiagnostics.TcDUT",
+   "commit": "071073654b7b9118ea7882df0070901093ffb7d0",
+   "extraction_point": "ST_FbDiagnostics @ LCLSGeneral/LCLSGeneral/Data types/Misc/ST_fbDiagnostics.TcDUT | kind=TYPE | loc=20 | 入参 无 VAR_INPUT（TYPE 定义）",
+   "signature": "无 VAR_INPUT（TYPE 定义）",
+   "loc": 20,
+   "dialect": [],
+   "defense_gaps": [
+    "存在裸除法，需检查除子闸",
+    "类型件无运行时防护：需在消费方补越界钳位与非法位组合兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "4eb83fc93c6b7b74",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "pcdshub/lcls-twincat-general",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "I_DeviceDiagnostics",
+   "suggest_category": "DL_Device",
+   "kind": "INTE",
+   "tier": "green",
+   "license": "BSD-3-Clause",
+   "license_class": "green",
+   "source_url": "https://github.com/pcdshub/lcls-twincat-general/blob/071073654b7b9118ea7882df0070901093ffb7d0/LCLSGeneral/LCLSGeneral/POUs/Diagnostics/I_DeviceDiagnostics.TcPOU",
+   "commit": "071073654b7b9118ea7882df0070901093ffb7d0",
+   "extraction_point": "I_DeviceDiagnostics @ LCLSGeneral/LCLSGeneral/POUs/Diagnostics/I_DeviceDiagnostics.TcPOU | kind=INTE | loc=21 | 入参 无 VAR_INPUT（TYPE 定义）",
+   "signature": "无 VAR_INPUT（TYPE 定义）",
+   "loc": 21,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "7ded98bcf0b3f43b",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "pcdshub/lcls-twincat-general",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "E_DeviceConnectionStatus",
+   "suggest_category": "DL_Device",
+   "kind": "TYPE",
+   "tier": "green",
+   "license": "BSD-3-Clause",
+   "license_class": "green",
+   "source_url": "https://github.com/pcdshub/lcls-twincat-general/blob/071073654b7b9118ea7882df0070901093ffb7d0/LCLSGeneral/LCLSGeneral/POUs/Diagnostics/DUT/E_DeviceConnectionStatus.TcDUT",
+   "commit": "071073654b7b9118ea7882df0070901093ffb7d0",
+   "extraction_point": "E_DeviceConnectionStatus @ LCLSGeneral/LCLSGeneral/POUs/Diagnostics/DUT/E_DeviceConnectionStatus.TcDUT | kind=TYPE | loc=9 | 入参 无 VAR_INPUT（TYPE 定义）",
+   "signature": "无 VAR_INPUT（TYPE 定义）",
+   "loc": 9,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底",
+    "类型件无运行时防护：需在消费方补越界钳位与非法位组合兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "cd5938891bd77333",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "pcdshub/lcls-twincat-general",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "E_BridgeLinkStatus",
+   "suggest_category": "DL_Device",
+   "kind": "TYPE",
+   "tier": "green",
+   "license": "BSD-3-Clause",
+   "license_class": "green",
+   "source_url": "https://github.com/pcdshub/lcls-twincat-general/blob/071073654b7b9118ea7882df0070901093ffb7d0/LCLSGeneral/LCLSGeneral/POUs/Diagnostics/DUT/E_BridgeLinkStatus.TcDUT",
+   "commit": "071073654b7b9118ea7882df0070901093ffb7d0",
+   "extraction_point": "E_BridgeLinkStatus @ LCLSGeneral/LCLSGeneral/POUs/Diagnostics/DUT/E_BridgeLinkStatus.TcDUT | kind=TYPE | loc=9 | 入参 无 VAR_INPUT（TYPE 定义）",
+   "signature": "无 VAR_INPUT（TYPE 定义）",
+   "loc": 9,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底",
+    "类型件无运行时防护：需在消费方补越界钳位与非法位组合兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "065bc659f492ad83",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "pcdshub/lcls-twincat-general",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "SYSTEM_TIME_TO_RFC3339",
+   "suggest_category": "DL_Base",
+   "kind": "FC",
+   "tier": "green",
+   "license": "BSD-3-Clause",
+   "license_class": "green",
+   "source_url": "https://github.com/pcdshub/lcls-twincat-general/blob/071073654b7b9118ea7882df0070901093ffb7d0/LCLSGeneral/LCLSGeneral/POUs/Logger/SYSTEM_TIME_TO_RFC3339.TcPOU",
+   "commit": "071073654b7b9118ea7882df0070901093ffb7d0",
+   "extraction_point": "SYSTEM_TIME_TO_RFC3339 @ LCLSGeneral/LCLSGeneral/POUs/Logger/SYSTEM_TIME_TO_RFC3339.TcPOU | kind=FC | loc=19 | 入参 tCurrentTime:TIMESTRUCT",
+   "signature": "tCurrentTime:TIMESTRUCT",
+   "loc": 19,
+   "dialect": [],
+   "defense_gaps": [
+    "涉及字符串，需检查 255 长度上限"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "b658c9fbbe06c292",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "pcdshub/lcls-twincat-general",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "ArmConfigElbow",
+   "suggest_category": "DL_Motion",
+   "kind": "TYPE",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC/blob/906d87a5fbbd554a665549e6bb18b37698138682/RobotLibrary/Library/Enumerations/ArmConfig/ArmConfigElbow.st",
+   "commit": "906d87a5fbbd554a665549e6bb18b37698138682",
+   "extraction_point": "ArmConfigElbow @ RobotLibrary/Library/Enumerations/ArmConfig/ArmConfigElbow.st | kind=TYPE | loc=40 | 入参 无 VAR_INPUT（TYPE 定义）",
+   "signature": "无 VAR_INPUT（TYPE 定义）",
+   "loc": 40,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底",
+    "类型件无运行时防护：需在消费方补越界钳位与非法位组合兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "63c6530987a3b917",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "ThorstenBrach/SRCI_CLIENT_PLC",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "RobotLibraryErrorIdEnum",
+   "suggest_category": "DL_Motion",
+   "kind": "TYPE",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC/blob/906d87a5fbbd554a665549e6bb18b37698138682/RobotLibrary/Library/Enumerations/Events/RobotLibraryErrorIdEnum.st",
+   "commit": "906d87a5fbbd554a665549e6bb18b37698138682",
+   "extraction_point": "RobotLibraryErrorIdEnum @ RobotLibrary/Library/Enumerations/Events/RobotLibraryErrorIdEnum.st | kind=TYPE | loc=1191 | 入参 无 VAR_INPUT（TYPE 定义）",
+   "signature": "无 VAR_INPUT（TYPE 定义）",
+   "loc": 1191,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底",
+    "类型件无运行时防护：需在消费方补越界钳位与非法位组合兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "f04e167b89e1b449",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "ThorstenBrach/SRCI_CLIENT_PLC",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "AxisUnit",
+   "suggest_category": "DL_Motion",
+   "kind": "TYPE",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC/blob/906d87a5fbbd554a665549e6bb18b37698138682/RobotLibrary/Library/Enumerations/Miscellaneous/AxisUnit.st",
+   "commit": "906d87a5fbbd554a665549e6bb18b37698138682",
+   "extraction_point": "AxisUnit @ RobotLibrary/Library/Enumerations/Miscellaneous/AxisUnit.st | kind=TYPE | loc=35 | 入参 无 VAR_INPUT（TYPE 定义）",
+   "signature": "无 VAR_INPUT（TYPE 定义）",
+   "loc": 35,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底",
+    "类型件无运行时防护：需在消费方补越界钳位与非法位组合兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "09a49ea5c067ffea",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "ThorstenBrach/SRCI_CLIENT_PLC",
+    "round": "R91"
+   }
+  },
+  {
+   "name": "ErrorReaction",
+   "suggest_category": "DL_Motion",
+   "kind": "TYPE",
+   "tier": "green",
+   "license": "MIT",
+   "license_class": "green",
+   "source_url": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC/blob/906d87a5fbbd554a665549e6bb18b37698138682/RobotLibrary/Library/Enumerations/Miscellaneous/ErrorReaction.st",
+   "commit": "906d87a5fbbd554a665549e6bb18b37698138682",
+   "extraction_point": "ErrorReaction @ RobotLibrary/Library/Enumerations/Miscellaneous/ErrorReaction.st | kind=TYPE | loc=39 | 入参 无 VAR_INPUT（TYPE 定义）",
+   "signature": "无 VAR_INPUT（TYPE 定义）",
+   "loc": 39,
+   "dialect": [],
+   "defense_gaps": [
+    "纯类型定义，无行为逻辑；使用方需补范围校验与默认值兜底",
+    "类型件无运行时防护：需在消费方补越界钳位与非法位组合兜底"
+   ],
+   "dedup": {
+    "name": "pass",
+    "fingerprint": "new",
+    "semantic": "new"
+   },
+   "priority": 1,
+   "fp": "57441232d62f1240",
+   "harvested_at": "2026-11-25T10:48:06+08:00",
+   "code_excerpt": null,
+   "provenance": {
+    "mode": "semantic-only",
+    "license_verified_by": "LICENSE 正文核验",
+    "repo": "ThorstenBrach/SRCI_CLIENT_PLC",
+    "round": "R91"
+   }
+  }
+ ],
+ "skipped": []
+}

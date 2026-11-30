@@ -1,0 +1,72 @@
+{
+ "round": "MANUAL",
+ "ts": "2026-11-25T18:48:45+08:00",
+ "total": 1,
+ "pass": 0,
+ "major": 1,
+ "block": 0,
+ "results": [
+  {
+   "file": "FB_DL_CathodeKilnZoneSeq.st",
+   "name": "FB_DL_CathodeKilnZoneSeq",
+   "issues": [
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 67,
+     "detail": "类型未识别：E_DL_KilnPhase"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 78,
+     "detail": "类型未识别：TON"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 79,
+     "detail": "类型未识别：TON"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 80,
+     "detail": "类型未识别：TON"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 81,
+     "detail": "类型未识别：TON"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 82,
+     "detail": "类型未识别：R_TRIG"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 83,
+     "detail": "类型未识别：F_TRIG"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R527_TON_CROSS_PHASE",
+     "line": 176,
+     "detail": "TON(tonHeat) 的 IN 跨相 OR（(ePhase = E_DL_KilnPhase.PREHEAT) OR (ePhase = E），须注释声明为累计看门狗或拆两个 TON 各串本相闸"
+    },
+    {
+     "level": "MINOR",
+     "code": "VER_HEADER",
+     "line": 0,
+     "detail": "文件头缺 VERSION: x.y.z"
+    }
+   ],
+   "verdict": "MAJOR",
+   "lines": 348
+  }
+ ]
+}

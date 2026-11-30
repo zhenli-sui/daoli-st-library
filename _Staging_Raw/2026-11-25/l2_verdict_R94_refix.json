@@ -1,0 +1,85 @@
+{
+ "round": "R94-refix",
+ "verifier": "compile-verification seat (L2 gate)",
+ "timestamp": "2026-11-25 18:5x local",
+ "serial": true,
+ "jobs": 1,
+ "tool": {
+  "compiler": "RuSTy plc.exe 1.0.8",
+  "driver": "l2_check.py v1.2 --check --error-format clang",
+  "interface_stubs": 22,
+  "cache_policy": "复裁件用 --no-cache（清 .iface_cache.json + touch mtime 18:49:50→18:50:21），回归件用已重建缓存（仅接口预筛缓存，单件编译结果不缓存）"
+ },
+ "refix": {
+  "file": "DL_Motion/FC_DL_WebSagCalc.st",
+  "md5": "64ae886b762311e1dbf7932882746149",
+  "mtime_touched": "18:49:50 -> 18:50:21",
+  "size": 7059,
+  "first_verdict": "FAIL E004 rSagMm Duplicate symbol (VAR_OUTPUT L24 / VAR L34)",
+  "fix_applied_by": "主控：删除 VAR 段重复行 rSagMm，保留 VAR_OUTPUT 正式输出；VAR 段 L34 现为 rRatio（唯一中间变量声明）",
+  "recheck_cmd": "python C:/Library/_tools/l2_check.py --no-cache --jobs 1 --out _refix_r94.json C:/Library/DL_Motion/FC_DL_WebSagCalc.st",
+  "rc": 0,
+  "verdict": "PASS",
+  "evidence": "PASS=1 FAIL=0 TOTAL=1；出口引用 L49/L74/L75/L89 全部命中 VAR_OUTPUT 单一符号，无歧义",
+  "gate_liveness": {
+   "method": "把 rSagMm 重新注入 VAR 段（_dupctl/dup_websag.st）再编译",
+   "rc": 1,
+   "error": "E004 rSagMm: Duplicate symbol.",
+   "conclusion": "L2 门对此缺陷类别确实有捕获力，首裁 FAIL 与本轮 PASS 都是真信号，非缓存/口径漂移"
+  }
+ },
+ "regression6": {
+  "cmd": "python C:/Library/_tools/l2_check.py --jobs 1 --out _reg6_r94.json <6 files>",
+  "total": 6,
+  "pass": 6,
+  "fail": 0,
+  "results": [
+   {"file": "DL_Process/FB_DL_ReMixerSettlerSeq.st", "rc": 0, "verdict": "PASS"},
+   {"file": "DL_Process/FB_DL_CathodeKilnZoneSeq.st", "rc": 0, "verdict": "PASS"},
+   {"file": "DL_Motion/FB_DL_WebGuideEpcSeq.st", "rc": 0, "verdict": "PASS"},
+   {"file": "DL_Base/FB_DL_HeatTraceCtrlSeq.st", "rc": 0, "verdict": "PASS"},
+   {"file": "DL_Base/FC_DL_InsulationThicknessCalc.st", "rc": 0, "verdict": "PASS"},
+   {"file": "DL_Process/FC_DL_ReProductPurityCalc.st", "rc": 0, "verdict": "PASS"}
+  ],
+  "mtime_audit": "全批 40 件 mtime 仅 FC_DL_WebSagCalc=18:50（本轮 touch），其余 39 件仍为 18:43 及更早 → 主控改动确实只落在 1 件，无他件波及"
+ },
+ "dup_decl_scan": {
+  "tool": "_Staging_Raw/2026-11-25/_dupdecl_R94.py",
+  "method": "剥离 (* *) 与 // 注释后按 VAR*/END_VAR 分段，段内 ^name: 计为声明；同名跨段=DUP_CROSS_SECTION，同名同段=DUP_SAME_SECTION",
+  "scope": "R94 全批 40 件",
+  "files_scanned": 40,
+  "decls_total": 970,
+  "clean": 40,
+  "with_dup": 0,
+  "second_case_found": false,
+  "self_test": {
+   "fixtures": 3,
+   "neg1_inject_cross_section": "dup_websag.st -> 命中 rSagMm DUP_CROSS_SECTION [VAR_OUTPUT:24, VAR:34]（与首裁 E004 完全同型）",
+   "neg2_same_section": "dup_samesec.st -> 命中 rSagM DUP_SAME_SECTION [VAR:33, VAR:34]",
+   "pos_clean": "ok_websag.st -> 0 issue（21 声明）",
+   "conclusion": "扫描器在 0 命中前先自证有检出能力，0 命中不是漏检"
+  },
+  "websagcalc_local": {"decls": 21, "dups": 0}
+ },
+ "cathode_kiln_zone_seq": {
+  "file": "DL_Process/FB_DL_CathodeKilnZoneSeq.st",
+  "l1": {"verdict": "MAJOR", "anchor": "R527_TON_CROSS_PHASE", "line": 176,
+         "detail": "tonHeat(IN := (ePhase=PREHEAT) OR (ePhase=RAMP)) 跨相 OR；注释仅写「升温总时长 / the total heating time」，缺「累计看门狗 / cumulative watchdog」声明字样",
+         "cmd": "python _tools/dl_gate.py --file DL_Process/FB_DL_CathodeKilnZoneSeq.st --round R94"},
+  "l2": {"rc": 0, "verdict": "PASS"},
+  "classification": "L1 注释口径债，非 L2 阻断：TON 实例无条件周期刷新（段2 显式说明 CASE 内不调用），跨相 OR 属设计意图的累计看门狗；对编译零影响（RuSTy rc=0）",
+  "disposition": "L2 PASS，L1 注释债转 R95（补注释声明即可闭环，不返修代码、不阻断入库）"
+ },
+ "final": {
+  "batch_total": 40,
+  "l2_pass": 40,
+  "l2_fail": 0,
+  "exempt": 0,
+  "blocking": [],
+  "regression_pass": "6/6",
+  "second_dup_case": "无",
+  "warehouse_ready": 40,
+  "verdict": "PASS",
+  "note": "首裁 39 PASS / 1 FAIL → 复裁 40 PASS / 0 FAIL；R94 全批 40 件可入库。唯一挂账：FB_DL_CathodeKilnZoneSeq L1 MAJOR（R527 注释）转 R95，不阻断。"
+ }
+}

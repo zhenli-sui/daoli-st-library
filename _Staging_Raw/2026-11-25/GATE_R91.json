@@ -1,0 +1,986 @@
+{
+ "round": "R91",
+ "date": "2026-11-25",
+ "gatekeeper": "编译验证席（一票否决；本轮为独立正式裁决，未引用主控预筛结论）",
+ "l1": {
+  "mode": "static-subset",
+  "checked": 40,
+  "version_header_present": 40,
+  "version_values": {
+   "1.0.0": 40
+  },
+  "r1_gvl_external": 0,
+  "r1_hits": [],
+  "r2_direct_address": 0,
+  "r2_hits": [],
+  "r5_decl_lines": 1077,
+  "r5_bilingual": 1063,
+  "r5_miss": 14,
+  "r5_hit_rate_pct_tool": 98.7,
+  "r5_hit_rate_pct_adjudicated": 98.79,
+  "r5_miss_list": [
+   "FB_DL_GrateCoolerStrokeWatch:80",
+   "FB_DL_GrateCoolerStartupSeq:106",
+   "FB_DL_GrateCoolerStartupSeq:107",
+   "FB_DL_LyoShelfTempRampCtrl:75",
+   "FB_DL_LyoPressureRiseTestSeq:95",
+   "FB_DL_LyoVacuumPullSeq:105",
+   "FB_DL_TireCureMoldTempWatch:84",
+   "FB_DL_TireCureBlowdownWatch:83",
+   "FB_DL_TireCurePressSeq:134",
+   "FB_DL_TireCurePressSeq:135",
+   "FC_DL_OverflowDyeFlowCalc:58",
+   "FB_DL_MercerCausticConcWatch:77",
+   "FB_DL_JiggerBatchRecipeSeq:133",
+   "FB_DL_JiggerBatchRecipeSeq:134"
+  ],
+  "r5_manual_adjudication": "FC_DL_OverflowDyeFlowCalc:58（DL_PI，注释「圆周率 [-] / Pi [-]」）为工具误报（英文半边仅 2 字母 Pi），人工判定 PASS；余 13 处均为 _eState/_eStatePrev 声明行仅有中文，真实缺英文半边",
+  "r6_fsm_files": 10,
+  "r6_no_else": 0,
+  "r6_no_else_list": [],
+  "r6_files": [
+   "FB_DL_GrateCoolerStrokeWatch",
+   "FB_DL_GrateCoolerStartupSeq",
+   "FB_DL_LyoShelfTempRampCtrl",
+   "FB_DL_LyoPressureRiseTestSeq",
+   "FB_DL_LyoVacuumPullSeq",
+   "FB_DL_TireCureMoldTempWatch",
+   "FB_DL_TireCureBlowdownWatch",
+   "FB_DL_TireCurePressSeq",
+   "FB_DL_MercerCausticConcWatch",
+   "FB_DL_JiggerBatchRecipeSeq"
+  ],
+  "r7_instances": 87,
+  "r7_files": 10,
+  "r7_indented_bad": 0,
+  "r7_bad_list": [],
+  "r10_ctor_cast": 0,
+  "r10_hits": [],
+  "r11_missing_semicolon": 0,
+  "r11_hits": [],
+  "r14_property": 0,
+  "r14_hits": [],
+  "placeholder": 0,
+  "placeholder_hits": [],
+  "note": "L1 为静态子集（本轮未跑 dl_gate.py 全量语法关，改由 L2 真编译覆盖语法/语义）"
+ },
+ "l2": {
+  "engine": "RuSTy 1.0.8 (plc.exe --check)",
+  "jobs": 1,
+  "targets_total": 40,
+  "total": 40,
+  "pass": 40,
+  "fail": 0,
+  "elapsed_s": 12.94,
+  "s_per_file": 0.32,
+  "iface_excluded": 0,
+  "cmd": "python _Staging_Raw/2026-11-25/_r91_l2run.py  (= l2_check.check_one 串行 jobs=1，逐件独立子进程)",
+  "note": "严格串行 jobs=1；40/40 逐件独立执行，无并行痕迹。首轮曾因我自建路径文件 CRLF 尾符污染（路径带 \\r）得到 1/40 假 FAIL，该轮结论已作废并重跑，本数字来自无 \\r 的驱动脚本。"
+ },
+ "negctl": {
+  "baseline": {
+   "file": "FB_DL_RampSoakProfile.st",
+   "rc": 0,
+   "fc_file": "FC_DL_DyeShadeDeltaCalc.st",
+   "fc_rc": 0
+  },
+  "total": 9,
+  "hit": 9,
+  "cases": [
+   {
+    "file": "c1_no_end_method.st",
+    "desc": "缺 END_METHOD",
+    "rc": 1,
+    "codes": [
+     "E006",
+     "E007"
+    ],
+    "hit": true,
+    "first": "E006 Missing expected Token [KeywordEndMethod]"
+   },
+   {
+    "file": "c2_method_after_body.st",
+    "desc": "METHOD 置于代码体后",
+    "rc": 1,
+    "codes": [
+     "E006",
+     "E007"
+    ],
+    "hit": true,
+    "first": "E007 Unexpected token: expected expression but found METHOD"
+   },
+   {
+    "file": "c3_unknown_type.st",
+    "desc": "未知类型",
+    "rc": 1,
+    "codes": [
+     "E052",
+     "E064",
+     "E073"
+    ],
+    "hit": true,
+    "first": "E052 Unknown type: FOO_BAR_T"
+   },
+   {
+    "file": "c4_undeclared_var.st",
+    "desc": "未声明变量",
+    "rc": 1,
+    "codes": [
+     "E048"
+    ],
+    "hit": true,
+    "first": "E048 Could not resolve reference to _zzNotDeclared"
+   },
+   {
+    "file": "c5_type_mismatch.st",
+    "desc": "类型不匹配赋值",
+    "rc": 1,
+    "codes": [
+     "E037"
+    ],
+    "hit": true,
+    "first": "E037 Invalid assignment: cannot assign 'BOOL' to 'REAL'"
+   },
+   {
+    "file": "c6_missing_semicolon.st",
+    "desc": "缺分号",
+    "rc": 1,
+    "codes": [
+     "E007"
+    ],
+    "hit": true,
+    "first": "E007 Unexpected token: expected KeywordSemicolon but found 'aTarget      : ARRAY[1..1"
+   },
+   {
+    "file": "c7_nested_method.st",
+    "desc": "METHOD 内嵌套 METHOD",
+    "rc": 1,
+    "codes": [
+     "E006",
+     "E007"
+    ],
+    "hit": true,
+    "first": "E007 Unexpected token: expected expression but found METHOD"
+   },
+   {
+    "file": "c8_unknown_call.st",
+    "desc": "未知函数调用",
+    "rc": 1,
+    "codes": [
+     "E048"
+    ],
+    "hit": true,
+    "first": "E048 Could not resolve reference to _zzFoo"
+   },
+   {
+    "file": "c9_fc_no_end_function.st",
+    "desc": "FC 缺 END_FUNCTION",
+    "rc": 1,
+    "codes": [
+     "E007"
+    ],
+    "hit": true,
+    "first": "E007 Unexpected token: expected KeywordEndFunction but found ''"
+   }
+  ]
+ },
+ "r17_symtab": {
+  "scanned_st": 1953,
+  "type_names": 1191,
+  "new_enum_count": 10,
+  "new_enum_conflicts": [],
+  "new_enum_conflict_count": 0,
+  "new_enum_detail": {
+   "E_DL_GcsStartupState": {
+    "defined_in": [
+     "FB_DL_GrateCoolerStartupSeq.st"
+    ],
+    "lib_hits": [
+     "FB_DL_GrateCoolerStartupSeq.st"
+    ],
+    "conflict": false
+   },
+   "E_DL_GcsStrokeWatchState": {
+    "defined_in": [
+     "FB_DL_GrateCoolerStrokeWatch.st"
+    ],
+    "lib_hits": [
+     "FB_DL_GrateCoolerStrokeWatch.st"
+    ],
+    "conflict": false
+   },
+   "E_DL_JbsBatchState": {
+    "defined_in": [
+     "FB_DL_JiggerBatchRecipeSeq.st"
+    ],
+    "lib_hits": [
+     "FB_DL_JiggerBatchRecipeSeq.st"
+    ],
+    "conflict": false
+   },
+   "E_DL_JbsCausticConcState": {
+    "defined_in": [
+     "FB_DL_MercerCausticConcWatch.st"
+    ],
+    "lib_hits": [
+     "FB_DL_MercerCausticConcWatch.st"
+    ],
+    "conflict": false
+   },
+   "E_DL_LyoPrTestState": {
+    "defined_in": [
+     "FB_DL_LyoPressureRiseTestSeq.st"
+    ],
+    "lib_hits": [
+     "FB_DL_LyoPressureRiseTestSeq.st"
+    ],
+    "conflict": false
+   },
+   "E_DL_LyoShelfRampState": {
+    "defined_in": [
+     "FB_DL_LyoShelfTempRampCtrl.st"
+    ],
+    "lib_hits": [
+     "FB_DL_LyoShelfTempRampCtrl.st"
+    ],
+    "conflict": false
+   },
+   "E_DL_LyoVacuumPullState": {
+    "defined_in": [
+     "FB_DL_LyoVacuumPullSeq.st"
+    ],
+    "lib_hits": [
+     "FB_DL_LyoVacuumPullSeq.st"
+    ],
+    "conflict": false
+   },
+   "E_DL_TcsBlowdownState": {
+    "defined_in": [
+     "FB_DL_TireCureBlowdownWatch.st"
+    ],
+    "lib_hits": [
+     "FB_DL_TireCureBlowdownWatch.st"
+    ],
+    "conflict": false
+   },
+   "E_DL_TcsMoldTempState": {
+    "defined_in": [
+     "FB_DL_TireCureMoldTempWatch.st"
+    ],
+    "lib_hits": [
+     "FB_DL_TireCureMoldTempWatch.st"
+    ],
+    "conflict": false
+   },
+   "E_DL_TcsPressState": {
+    "defined_in": [
+     "FB_DL_TireCurePressSeq.st"
+    ],
+    "lib_hits": [
+     "FB_DL_TireCurePressSeq.st"
+    ],
+    "conflict": false
+   }
+  },
+  "existing_dupe_groups": 11,
+  "old_debt_11_open": {
+   "E_DL_BfgCause": [
+    "FB_DL_BoilerFlueCondenseGuard.st",
+    "FB_DL_BurnerFlameGuard.st"
+   ],
+   "E_DL_CssState": [
+    "FB_DL_CentrifugeSpinSeq.st",
+    "FB_DL_ChillerStagingSeq.st"
+   ],
+   "E_DL_CswCause": [
+    "FB_DL_ControlOutputSlewWatch.st",
+    "FB_DL_ConveyorSlipWatch.st"
+   ],
+   "E_DL_CswState": [
+    "FB_DL_ControlOutputSlewWatch.st",
+    "FB_DL_ConveyorSlipWatch.st"
+   ],
+   "E_DL_DamperState": [
+    "FB_DL_AhuDamperStuckDiag.st",
+    "FB_DL_FreshAirStepperDamper.st"
+   ],
+   "E_DL_EscState": [
+    "FB_DL_ExtremumSeekCtrl.st",
+    "FB_DL_EscChuckCurrentMonitor.st"
+   ],
+   "E_DL_GantryState": [
+    "FB_DL_GantrySyncAxis.st",
+    "FB_DL_StepperXyzGantry.st"
+   ],
+   "E_DL_PurgeState": [
+    "FB_DL_ChillerDoorPurgeSeq.st",
+    "FB_DL_InertPurgeSeq.st"
+   ],
+   "E_DL_TempUnit": [
+    "FC_DL_TempUnitConvert.st",
+    "FB_DL_ChamberTempUnitBank.st"
+   ],
+   "E_DL_TransferState": [
+    "FB_DL_BumplessTransfer.st",
+    "FB_DL_BatchTransferSeq.st"
+   ],
+   "E_DL_UnitMode": [
+    "FB_DL_PackMlStateMachine.st",
+    "FB_DL_PackMlUnitMode.st"
+   ]
+  },
+  "old_debt_11_count_open": 11,
+  "note": "旧账 11 处 ENUM 重名**本轮未清**（属存量，不计入拒收）；本轮新增 10 个 ENUM 全部零冲突。"
+ },
+ "l3": {
+  "mode": "not-run",
+  "note": "_TESTS/<Name>.json 向量门本轮未执行（40 件均无用例），需入库前补"
+ },
+ "rows": [
+  {
+   "idx": 1,
+   "file": "FC_DL_GrateCoolerHeatRecoveryCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；132 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 132,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "水泥窑篦冷机与预热器"
+  },
+  {
+   "idx": 2,
+   "file": "FC_DL_GrateCoolerBedResistanceCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；124 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 124,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "水泥窑篦冷机与预热器"
+  },
+  {
+   "idx": 3,
+   "file": "FC_DL_GrateCoolerAirBalanceCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；123 行 / 6 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 123,
+   "nout": 6,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "水泥窑篦冷机与预热器"
+  },
+  {
+   "idx": 4,
+   "file": "FC_DL_GrateCoolerClinkerTempCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；111 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 111,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "水泥窑篦冷机与预热器"
+  },
+  {
+   "idx": 5,
+   "file": "FC_DL_PreheaterStageEfficiencyCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；105 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 105,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "水泥窑篦冷机与预热器"
+  },
+  {
+   "idx": 6,
+   "file": "FC_DL_PreheaterCyclonePressureCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；107 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 107,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "水泥窑篦冷机与预热器"
+  },
+  {
+   "idx": 7,
+   "file": "FC_DL_KilnBypassRatioCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；103 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 103,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "水泥窑篦冷机与预热器"
+  },
+  {
+   "idx": 8,
+   "file": "FC_DL_ClinkerCoolingRateCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；101 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 101,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "水泥窑篦冷机与预热器"
+  },
+  {
+   "idx": 9,
+   "file": "FB_DL_GrateCoolerStrokeWatch.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；251 行 / 6 输出",
+   "notes": "R5 MINOR：L80 声明行注释缺英文半边",
+   "suggest": "入库（附 MINOR：补英文半边注释）",
+   "rc": 0,
+   "lines": 251,
+   "nout": 6,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "水泥窑篦冷机与预热器"
+  },
+  {
+   "idx": 10,
+   "file": "FB_DL_GrateCoolerStartupSeq.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；348 行 / 9 输出",
+   "notes": "R5 MINOR：L106,107 声明行注释缺英文半边",
+   "suggest": "入库（附 MINOR：补英文半边注释）",
+   "rc": 0,
+   "lines": 348,
+   "nout": 9,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "水泥窑篦冷机与预热器"
+  },
+  {
+   "idx": 11,
+   "file": "FC_DL_LyoIceVaporPressureCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；98 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 98,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "制药冻干真空冷冻干燥"
+  },
+  {
+   "idx": 12,
+   "file": "FC_DL_LyoSublimationRateCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；115 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 115,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "制药冻干真空冷冻干燥"
+  },
+  {
+   "idx": 13,
+   "file": "FC_DL_LyoShelfHeatDutyCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；102 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 102,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "制药冻干真空冷冻干燥"
+  },
+  {
+   "idx": 14,
+   "file": "FC_DL_LyoPrimaryDryingTimeCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；102 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 102,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "制药冻干真空冷冻干燥"
+  },
+  {
+   "idx": 15,
+   "file": "FC_DL_LyoChamberLeakRateCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；96 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 96,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "制药冻干真空冷冻干燥"
+  },
+  {
+   "idx": 16,
+   "file": "FC_DL_LyoCollapseTempMarginCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；97 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 97,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "制药冻干真空冷冻干燥"
+  },
+  {
+   "idx": 17,
+   "file": "FC_DL_LyoResidualMoistureCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；99 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 99,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "制药冻干真空冷冻干燥"
+  },
+  {
+   "idx": 18,
+   "file": "FB_DL_LyoShelfTempRampCtrl.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；259 行 / 7 输出",
+   "notes": "R5 MINOR：L75 声明行注释缺英文半边",
+   "suggest": "入库（附 MINOR：补英文半边注释）",
+   "rc": 0,
+   "lines": 259,
+   "nout": 7,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "制药冻干真空冷冻干燥"
+  },
+  {
+   "idx": 19,
+   "file": "FB_DL_LyoPressureRiseTestSeq.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；296 行 / 8 输出",
+   "notes": "R5 MINOR：L95 声明行注释缺英文半边",
+   "suggest": "入库（附 MINOR：补英文半边注释）",
+   "rc": 0,
+   "lines": 296,
+   "nout": 8,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "制药冻干真空冷冻干燥"
+  },
+  {
+   "idx": 20,
+   "file": "FB_DL_LyoVacuumPullSeq.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；318 行 / 8 输出",
+   "notes": "R5 MINOR：L105 声明行注释缺英文半边",
+   "suggest": "入库（附 MINOR：补英文半边注释）",
+   "rc": 0,
+   "lines": 318,
+   "nout": 8,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "制药冻干真空冷冻干燥"
+  },
+  {
+   "idx": 21,
+   "file": "FC_DL_TireCureEquivalentTimeCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；118 行 / 3 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 118,
+   "nout": 3,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "轮胎硫化"
+  },
+  {
+   "idx": 22,
+   "file": "FC_DL_TireCureBladderSteamCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；113 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 113,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "轮胎硫化"
+  },
+  {
+   "idx": 23,
+   "file": "FC_DL_TireCurePressForceCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；104 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 104,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "轮胎硫化"
+  },
+  {
+   "idx": 24,
+   "file": "FC_DL_TireCureTempGradientCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；118 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 118,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "轮胎硫化"
+  },
+  {
+   "idx": 25,
+   "file": "FC_DL_TireCureDegreeCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；95 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 95,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "轮胎硫化"
+  },
+  {
+   "idx": 26,
+   "file": "FC_DL_TireCureMoldCycleTimeCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；111 行 / 3 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 111,
+   "nout": 3,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "轮胎硫化"
+  },
+  {
+   "idx": 27,
+   "file": "FC_DL_TireCureSteamQualityCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；108 行 / 3 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 108,
+   "nout": 3,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "轮胎硫化"
+  },
+  {
+   "idx": 28,
+   "file": "FB_DL_TireCureMoldTempWatch.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；269 行 / 8 输出",
+   "notes": "R5 MINOR：L84 声明行注释缺英文半边",
+   "suggest": "入库（附 MINOR：补英文半边注释）",
+   "rc": 0,
+   "lines": 269,
+   "nout": 8,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "轮胎硫化"
+  },
+  {
+   "idx": 29,
+   "file": "FB_DL_TireCureBlowdownWatch.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；256 行 / 8 输出",
+   "notes": "R5 MINOR：L83 声明行注释缺英文半边",
+   "suggest": "入库（附 MINOR：补英文半边注释）",
+   "rc": 0,
+   "lines": 256,
+   "nout": 8,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "轮胎硫化"
+  },
+  {
+   "idx": 30,
+   "file": "FB_DL_TireCurePressSeq.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；374 行 / 12 输出",
+   "notes": "R5 MINOR：L134,135 声明行注释缺英文半边",
+   "suggest": "入库（附 MINOR：补英文半边注释）",
+   "rc": 0,
+   "lines": 374,
+   "nout": 12,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "轮胎硫化"
+  },
+  {
+   "idx": 31,
+   "file": "FC_DL_JiggerLiquorRatioCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；106 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 106,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "间歇式溢流染色与丝光整理"
+  },
+  {
+   "idx": 32,
+   "file": "FC_DL_JiggerRampRateCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；96 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 96,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "间歇式溢流染色与丝光整理"
+  },
+  {
+   "idx": 33,
+   "file": "FC_DL_OverflowDyeFlowCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；122 行 / 5 输出",
+   "notes": "R5 MINOR：L58 声明行注释缺英文半边",
+   "suggest": "入库（附 MINOR：补英文半边注释）",
+   "rc": 0,
+   "lines": 122,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "间歇式溢流染色与丝光整理"
+  },
+  {
+   "idx": 34,
+   "file": "FC_DL_MercerCausticPickupCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；107 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 107,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "间歇式溢流染色与丝光整理"
+  },
+  {
+   "idx": 35,
+   "file": "FC_DL_MercerShrinkageCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；108 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 108,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "间歇式溢流染色与丝光整理"
+  },
+  {
+   "idx": 36,
+   "file": "FC_DL_BleachChemicalDoseCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；103 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 103,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "间歇式溢流染色与丝光整理"
+  },
+  {
+   "idx": 37,
+   "file": "FC_DL_DyeExhaustionCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；95 行 / 5 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 95,
+   "nout": 5,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "间歇式溢流染色与丝光整理"
+  },
+  {
+   "idx": 38,
+   "file": "FC_DL_DyeShadeDeltaCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；121 行 / 4 输出",
+   "notes": "红线全清（R1/R2/R6/R7/R10/R11/R14 + 占位符）",
+   "suggest": "入库",
+   "rc": 0,
+   "lines": 121,
+   "nout": 4,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "间歇式溢流染色与丝光整理"
+  },
+  {
+   "idx": 39,
+   "file": "FB_DL_MercerCausticConcWatch.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；224 行 / 7 输出",
+   "notes": "R5 MINOR：L77 声明行注释缺英文半边",
+   "suggest": "入库（附 MINOR：补英文半边注释）",
+   "rc": 0,
+   "lines": 224,
+   "nout": 7,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "间歇式溢流染色与丝光整理"
+  },
+  {
+   "idx": 40,
+   "file": "FB_DL_JiggerBatchRecipeSeq.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；403 行 / 11 输出",
+   "notes": "R5 MINOR：L133,134 声明行注释缺英文半边",
+   "suggest": "入库（附 MINOR：补英文半边注释）",
+   "rc": 0,
+   "lines": 403,
+   "nout": 11,
+   "version": "1.0.0",
+   "dep_rounds": 0,
+   "family": "间歇式溢流染色与丝光整理"
+  }
+ ],
+ "pass_rate_pct": 100.0,
+ "verdict": "PASS",
+ "blocking": [],
+ "minor_count": 13,
+ "minor_list": [
+  "FB_DL_GrateCoolerStrokeWatch:80",
+  "FB_DL_GrateCoolerStartupSeq:106",
+  "FB_DL_GrateCoolerStartupSeq:107",
+  "FB_DL_LyoShelfTempRampCtrl:75",
+  "FB_DL_LyoPressureRiseTestSeq:95",
+  "FB_DL_LyoVacuumPullSeq:105",
+  "FB_DL_TireCureMoldTempWatch:84",
+  "FB_DL_TireCureBlowdownWatch:83",
+  "FB_DL_TireCurePressSeq:134",
+  "FB_DL_TireCurePressSeq:135",
+  "FB_DL_MercerCausticConcWatch:77",
+  "FB_DL_JiggerBatchRecipeSeq:133",
+  "FB_DL_JiggerBatchRecipeSeq:134"
+ ],
+ "exempt": [
+  "FC_DL_OverflowDyeFlowCalc:58（R5 工具误报，人工豁免）"
+ ],
+ "regate": {
+  "call": 2,
+  "mode": "re-adjudication",
+  "files": [
+   {"file": "FB_DL_LyoShelfTempRampCtrl.st", "verdict": "PASS", "rc": 0, "defect_confirmed": true, "fix_ok": true, "evidence": "PREFIX 副本 L2 rc=0（L2 盲视）；NaN/+Inf/1e30 → 修复前 NaN/+Inf/1e+30，修复后 30.0/30.0/30.0/0.0"},
+   {"file": "FB_DL_JiggerBatchRecipeSeq.st", "verdict": "PASS", "rc": 0, "defect_confirmed": true, "fix_ok": true, "evidence": "PREFIX 副本 L2 rc=0（L2 盲视）；NaN/+Inf/1e30 → 修复前 NaN/+Inf/1e+30，修复后 0.0/0.0/0.0"}
+  ],
+  "root_cause_review": "主因成立：故障侧出口直接引用原始实测入参（与 LIMIT 实现无关，两种口径下出口均为 NaN）。审校席所称 ABS(NaN)>限值 恒假 绕过钳制 属潜在形态而非本缺陷实际成因（修复前 Lyo 段8 后无 ABS 钳制，Jig 仅有 LIMIT），表述过强，已修正",
+  "minor": [
+   "M1 边界塌陷（双件）：NOT (x > -300 AND x < 300) 对恰 ±300.0 亦返回 TRUE，而配置域闸为闭区间 ABS(x) <= 300，故 fTargetC/fTempC = 300.0 合法放行时出口由 300 塌为 0.0；建议改 NOT (x >= -300 AND x <= 300)（NaN 仍全假 → 仍 TRUE，NaN-safe），下轮编码席执行",
+   "M2 文档漂移（Jig:39-40）：头部仍写 故障侧 fTempSpC := fTempC，与代码 := _fSpC 不符，须同步注释",
+   "M3 语义重定义（Lyo，需主控确认）：故障相 _fSpC 不随实测更新，故有限值故障场景出口由 实测温度 变为 最后内部设定值（模型 实测25/SP30：前 25 → 后 30）；方向位已清零、值域受限，属可辩护的保持最后良好设定值，但为超出缺陷本身的非零行为变更且头部未声明；:21 段号口径（段7 vs 段9）为既存不准，可一并更正"
+  ],
+  "scope": {
+   "declared_changes": 2,
+   "line_accounting": {"FB_DL_LyoShelfTempRampCtrl.st": {"gate_lines": 259, "now_lines": 266, "delta": 7, "new_segment_lines": 11, "unaccounted": -4},
+                       "FB_DL_JiggerBatchRecipeSeq.st": {"gate_lines": 403, "now_lines": 409, "delta": 6, "new_segment_lines": 7, "unaccounted": -1}},
+   "finding": "行数收支不平（净 -4 / -1）：结构计数（CASE 1/1、IF 18/18 与 22/22）与接口零改动表明无结构性增删，最可能为注释重排，但无法仅凭行数证明；要求主控披露或提供门禁时 sha256 基线。不改判 PASS"
+  },
+  "tool_issue": "dl_gate.py:284 declared 集未纳入 TYPE...END_TYPE 与 FUNCTION_BLOCK 名，local_pat(:285) 又匹配 E_/FB_ 前缀 → --strict-decl 下两件各 2 条 F_DECL_MAYBE 误报；默认口径 PASS / BLOCK 0；真编译器 L2 rc=0 已证声明完整。挂 _tools 维护账",
+  "vector_gap": "本 2 件仍无 _TESTS/<Name>.json；NaN / ±300 / Inf 结论来自语义模型（_regate_tmp/regate_model.py），不能替代 IEC 运行期向量，入库前须补",
+  "note": "原缺陷成立且可达（修复前副本 L2 亦 PASS → 属能编译的运行期缺陷，只有静态推理+向量能拦）；修复方向正确有效，Jig 在 fTempC 有限时行为与改前完全等价（故障相本有 _fSpC := fTempC）；准予入库，BLOCK 0，挂 M1/M2/M3 + 行数收支待披露"
+ }
+}

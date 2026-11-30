@@ -1,0 +1,1025 @@
+{
+ "round": "R97",
+ "total": 44,
+ "pass": 44,
+ "fail": 0,
+ "exempt": 0,
+ "unverified": 0,
+ "pass_rate": "100.0% (44/44)",
+ "layers": {
+  "l1": "44/44",
+  "l2": "44/44",
+  "l3": "n/a (本轮未派 L3 向量门；本件为状态机/TON 逻辑件，无除法与量纲系数，L3 以人工数值回代替代)"
+ },
+ "cmd": {
+  "l1": "python C:\\Library\\_tools\\dl_gate.py --file <each_of_44> --round R97  (逐件 44 次; 该版 CLI 无位置参数批量模式)",
+  "l2": "python C:\\Library\\_tools\\l2_check.py <file> --no-cache  (严格 jobs=1, 串行 44 次, 无桩替代)"
+ },
+ "s4_extra_scan": "未声明符号加扫(S4 加扫, 非 dl_gate 原生): dl_gate 原生 F_DECL 仅硬判 _x/rtX 前缀, cNone/xFinAll 类命名默认漏判 → 用同 tokenizer 做全命名口径交叉核对, 44/44 无真实未声明符号",
+ "neg_control": {
+  "samples": 6,
+  "l1_hit": 5,
+  "l2_hit": 6,
+  "detail": "缺 END_FB/未声明符号/缺 END_IF/缺 END_VAR/单 token 污染/缺 END_METHOD: L1 命中 5(P5 单 token 污染漏判, 属 L1 tokenizer 非真解析器的已知边界), L2 命中 6/6",
+  "rejudge_round": {
+   "samples": 5,
+   "l1_hit": 4,
+   "l2_hit": 1,
+   "total_hit": "5/5",
+   "detail": "本轮以本件为母本投毒：P1 缺 END_METHOD→L1 SYN_CROSS_END；P2 未声明符号→L1 F_DECL_MISSING；P3 缺 END_IF→L1 SYN_CROSS_END；P4 缺 END_VAR→L1 SYN_STRAY_END+SYN_UNCLOSED；P5 单 token 污染 IF bOpenSw bOpenSw THEN→L1 结构性判不出，L2 E007 Unexpected token 命中。L1 4/5 + L2 补位 1/5 = 5/5，闸未失效。"
+  }
+ },
+ "timing": {
+  "l1_wall_s": 27,
+  "l2_wall_s": 189,
+  "l2_sum_ms": 181672
+ },
+ "files": [
+  {
+   "name": "FB_DL_ColdStartDetect.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_UNKNOWN_TYPE,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3660,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Base\\FB_DL_ColdStartDetect.st",
+   "l1_issues": [
+    [
+     "DECL_UNKNOWN_TYPE",
+     32
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FB_DL_DistillColumnStartupSeq.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_UNKNOWN_TYPE,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3663,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FB_DL_DistillColumnStartupSeq.st",
+   "l1_issues": [
+    [
+     "DECL_UNKNOWN_TYPE",
+     40
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     48
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     49
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     50
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FB_DL_DoorReopenLatch.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_UNKNOWN_TYPE,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3648,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FB_DL_DoorReopenLatch.st",
+   "l1_issues": [
+    [
+     "DECL_UNKNOWN_TYPE",
+     34
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     41
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     42
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     43
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FB_DL_ElevatorDoorCycleSeq.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L1 MAJOR R527_TON_CROSS_PHASE @L70：tonMove 的 IN := ... AND ((_eState = eR97DcsOpening) OR (_eState = eR97DcsClosing))，两个相常量 OR 进同一 TON.IN。遇 DoorReopenLatch 反转（Closing→Opening 同周期直切）时 IN 不落 FALSE ⇒ 定时器跨相累计，卡阻超时检测被推迟，安全侧不放过。L2 真编译 rc=0（语法/语义均通过），缺陷在控制语义。",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 4200,
+   "l3": "PASS(人工数值回代)",
+   "path": "C:\\Library\\DL_Motion\\FB_DL_ElevatorDoorCycleSeq.st",
+   "l1_issues": [
+    [
+     "DECL_UNKNOWN_TYPE",
+     39
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     48
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     49
+    ],
+    [
+     "VER_HEADER",
+     0
+    ],
+    [
+     "R527_TON_CROSS_PHASE",
+     70
+    ]
+   ],
+   "rejudge": {
+    "by": "S4",
+    "round": "R97-REJUDGE",
+    "ts": "2026-11-29T04:31:20+08:00",
+    "from": "FAIL/R527_TON_CROSS_PHASE",
+    "to": "PASS",
+    "fix_from": "S6 修法①：跨相共用 tonMove 拆为 tonMoveOpen/tonMoveClose",
+    "l2_cmd": "python C:/Library/_tools/l2_check.py <file> --no-cache  (jobs=1 串行, 无桩替代)",
+    "l2_rc": 0,
+    "l1_issues_after": [
+     [
+      "DECL_UNKNOWN_TYPE",
+      39
+     ],
+     [
+      "DECL_UNKNOWN_TYPE",
+      48
+     ],
+     [
+      "DECL_UNKNOWN_TYPE",
+      49
+     ],
+     [
+      "DECL_UNKNOWN_TYPE",
+      50
+     ],
+     [
+      "VER_HEADER",
+      0
+     ]
+    ],
+    "note": "R527 已消解：L73/L74 两个 TON 各以本相常量（eR97DcsOpening / eR97DcsClosing）单相闸门作 IN，无 OR 跨相合成；Q 读点 L112 只属 Opening 分支、L131 只属 Closing 分支，跨相读取已清零。L2 rc=0 真编译通过（--no-cache 重建接口预筛，无缓存命中 PASS）。残留仅 WARN 级 DECL_UNKNOWN_TYPE×4（E_DL_* 枚举与 TON 为标准类型，属 L1 类型表缺口）与 MINOR VER_HEADER（无 VERSION 头），不阻断。"
+   },
+   "s4_special": {
+    "R7_timer_toplevel": {
+     "ok": true,
+     "evidence": "L72/L73/L74 三实例均位于主体顶层（段2，IF/CASE 之外），段3 之前无条件逐周期调用"
+    },
+    "R20_cross_phase_clear": {
+     "ok": true,
+     "evidence": "两相常量互斥（枚举 10 vs 30）；反转 Closing→Opening(L130) 后下一拍 tonMoveClose.IN 落 FALSE 则 Q=FALSE/ET=0（IEC TON 语义，因无条件调用必然执行）；Opening→Opened(L111) 同理。两实例各自独立，无跨相累加"
+    },
+    "Q_read_single_owner": {
+     "ok": true,
+     "evidence": "tonMoveOpen.Q 唯一读点 L112（eR97DcsOpening 分支内）；tonMoveClose.Q 唯一读点 L131（eR97DcsClosing 分支内）；tonDwell.Q 唯一读点 L119（Opened）。无跨相读取"
+    },
+    "no_dead_instance": {
+     "ok": true,
+     "evidence": "tonMove 旧实例已从 VAR 段移除（L48-50 仅 tonDwell/tonMoveOpen/tonMoveClose）；三实例均有调用点(L72-74)与消费点(L112/L119/L131)，零残留、零未使用"
+    },
+    "R22_exit_sequence": {
+     "ok": true,
+     "evidence": "5 个 VAR_OUTPUT 于段1(L63-67)全量安全预置；段3 故障支路(L81-85)赋值 4 项 + uCause；段7 终裁(L162-173) IF 支路置安全侧、ELSE 支路映射内部量，两分支全覆盖；使能门 (NOT bEnable) 位于最末段且其后无语句，不存在后段覆盖前段使能门。uCause 在 ELSE 已置 cNone，而 cNonFin 写入必伴随 _bFault=TRUE 走故障支路，无成因被抹除路径"
+    }
+   },
+   "obs_minor": [
+    "OBS-1 (MINOR/挂账)：文件头无 VERSION: x.y.z（VER_HEADER），入库前应由 S6 补头并与 registry version 对齐。",
+    "OBS-2 (MINOR/挂账)：超时故障(L113/L132)与 CASE 兜底(L145)只置 _bFault，未给 uCause 落码，出口 xValid=FALSE 但 uCause 仍为 cNone；建议补 cTimeout 类成因码。诊断不完整，不影响安全侧。",
+    "OBS-3 (MINOR)：常量 cDom(L34) 声明后全文件零引用（R526 因小写驼峰未触发）；建议删除或用于组态越域判定。",
+    "OBS-4 (INFO)：bReset 清 _bArmTmr 后，两 TON 需下一拍（段2 先于段4 执行）方落 IN=FALSE 自零，复位到定时器归零存在 1 扫描周期滞后；安全侧可接受。"
+   ],
+   "action": "入库（S0 可执行）；MINOR 三项挂账交 S6，不阻断。"
+  },
+  {
+   "name": "FB_DL_EnvelopeDemodWatch.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_UNKNOWN_TYPE,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 4726,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FB_DL_EnvelopeDemodWatch.st",
+   "l1_issues": [
+    [
+     "DECL_UNKNOWN_TYPE",
+     33
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     41
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FB_DL_GearboxVibSignatureScan.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,DECL_UNKNOWN_TYPE,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 4257,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FB_DL_GearboxVibSignatureScan.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     36
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     44
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FB_DL_PermitRevokeGuard.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,DECL_UNKNOWN_TYPE,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3666,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Base\\FB_DL_PermitRevokeGuard.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     30
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     33
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     40
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FB_DL_RestartAttemptLimiter.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,DECL_UNKNOWN_TYPE,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3657,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Base\\FB_DL_RestartAttemptLimiter.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     29
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     32
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     40
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     41
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FB_DL_RetentiveParamChk.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_UNKNOWN_TYPE,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3653,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Base\\FB_DL_RetentiveParamChk.st",
+   "l1_issues": [
+    [
+     "DECL_UNKNOWN_TYPE",
+     37
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FB_DL_StartupSequenceGuard.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,DECL_UNKNOWN_TYPE,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 4053,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Base\\FB_DL_StartupSequenceGuard.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     33
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     38
+    ],
+    [
+     "DECL_UNKNOWN_TYPE",
+     46
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_BearingFaultFreqCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 4800,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_BearingFaultFreqCalc.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     30
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_CarDecelDistanceCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3697,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_CarDecelDistanceCalc.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     28
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_CarLevelingZoneCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3674,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_CarLevelingZoneCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_CarZoneSpeedLimitCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3683,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_CarZoneSpeedLimitCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_CrestFactorCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 6837,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_CrestFactorCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_DoorClosingEnergyCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 4995,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_DoorClosingEnergyCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_DoorDwellTimeCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3678,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_DoorDwellTimeCalc.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     27
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_DoorObstructForceCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 4881,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_DoorObstructForceCalc.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     26
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_ElevatorDoorProfileCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 5035,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_ElevatorDoorProfileCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_ElevatorLevelOffsetCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3626,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_ElevatorLevelOffsetCalc.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     26
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_FeedThermalCondCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3668,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_FeedThermalCondCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_FenskeStageCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3668,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_FenskeStageCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_FloodingVelocityCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3620,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_FloodingVelocityCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_GearMeshFreqCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 5440,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_GearMeshFreqCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_GillilandStageCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3625,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_GillilandStageCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_HoistOverwindMarginCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3643,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_HoistOverwindMarginCalc.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     27
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_HoistSkipPayloadCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3609,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_HoistSkipPayloadCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_HoistSpeedDiagramCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3618,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_HoistSpeedDiagramCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_HoistTripTimeCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3615,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_HoistTripTimeCalc.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     26
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_KeyphasorSpeedCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 6298,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_KeyphasorSpeedCalc.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     25
+    ],
+    [
+     "DECL_NO_CJK",
+     26
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_MinRefluxRatioCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3634,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_MinRefluxRatioCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_OrderAmplitudeNormCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 4787,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_OrderAmplitudeNormCalc.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     27
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_PermitChainEval.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3606,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Base\\FC_DL_PermitChainEval.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_PermitWaitTimeoutCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3665,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Base\\FC_DL_PermitWaitTimeoutCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_RefluxDutyCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3678,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_RefluxDutyCalc.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     27
+    ],
+    [
+     "DECL_NO_CJK",
+     28
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_RelativeVolatilityCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3622,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_RelativeVolatilityCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_RestartCauseClassify.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3648,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Base\\FC_DL_RestartCauseClassify.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_RunHourPermitCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3650,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Base\\FC_DL_RunHourPermitCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_ShaftMisalignRatioCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 4191,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_ShaftMisalignRatioCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_ShaftOrbitRatioCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 5556,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_ShaftOrbitRatioCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_ShutdownOrderChk.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3614,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Base\\FC_DL_ShutdownOrderChk.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_SidebandIndexCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 6283,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_SidebandIndexCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_TrayMurphreeEffCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3664,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_TrayMurphreeEffCalc.st",
+   "l1_issues": [
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "FC_DL_TrayPressureDropCalc.st",
+   "verdict": "PASS",
+   "codes": [],
+   "note": "L2 rc=0；L1 无 BLOCK/MAJOR；仅 MINOR/WARN：DECL_NO_CJK,VER_HEADER",
+   "l1": "PASS",
+   "l2": "PASS",
+   "l2_ms": 3739,
+   "l3": "n/a",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_TrayPressureDropCalc.st",
+   "l1_issues": [
+    [
+     "DECL_NO_CJK",
+     30
+    ],
+    [
+     "DECL_NO_CJK",
+     31
+    ],
+    [
+     "VER_HEADER",
+     0
+    ]
+   ]
+  }
+ ],
+ "rejudge": {
+  "by": "S4",
+  "ts": "2026-11-29T04:31:20+08:00",
+  "item": "FB_DL_ElevatorDoorCycleSeq.st",
+  "from": "FAIL",
+  "to": "PASS",
+  "files_touched": 1
+ }
+}

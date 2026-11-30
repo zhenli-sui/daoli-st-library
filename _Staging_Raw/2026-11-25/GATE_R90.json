@@ -1,0 +1,832 @@
+{
+ "round": "R90",
+ "date": "2026-11-25",
+ "gatekeeper": "编译验证席",
+ "l1": {
+  "mode": "static-subset",
+  "checked": 40,
+  "version_header_present": 40,
+  "output_declared_but_never_assigned": 0,
+  "note": "本轮未跑 dl_gate.py 全量 L1，只做版本头/输出赋值形状抽查，余项由 L2 覆盖"
+ },
+ "l2": {
+  "engine": "RuSTy 1.0.8 (plc.exe --check)",
+  "jobs": 1,
+  "total": 40,
+  "pass": 40,
+  "fail": 0,
+  "elapsed_s": 14.9,
+  "s_per_file": 0.37,
+  "iface_excluded": 0,
+  "note": "严格串行 jobs=1，禁用并行（并行 E004 假阳性已证伪）"
+ },
+ "negctl": {
+  "total": 8,
+  "hit": 8,
+  "cases": [
+   {
+    "file": "c1_no_end_method.st",
+    "desc": "缺 END_METHOD",
+    "codes": [
+     "E006",
+     "E007"
+    ],
+    "hit": true
+   },
+   {
+    "file": "c2_method_after_body.st",
+    "desc": "METHOD 位置错（置于代码体后）",
+    "codes": [
+     "E007",
+     "E007",
+     "E007",
+     "E007",
+     "E007",
+     "E007",
+     "E007",
+     "E006",
+     "E007"
+    ],
+    "hit": true
+   },
+   {
+    "file": "c3_unknown_type.st",
+    "desc": "未知类型 E_DL_NoSuchType",
+    "codes": [
+     "E052"
+    ],
+    "hit": true
+   },
+   {
+    "file": "c4_undeclared.st",
+    "desc": "使用未声明标识符",
+    "codes": [
+     "E048"
+    ],
+    "hit": true
+   },
+   {
+    "file": "c5_no_end_if.st",
+    "desc": "缺 END_IF（开闭不配平）",
+    "codes": [
+     "E006",
+     "E007"
+    ],
+    "hit": true
+   },
+   {
+    "file": "NO_STUB::FB_DL_RoMembraneFlushSeq.st",
+    "desc": "缺桩声明（去掉 iec_std_stub.st）",
+    "codes": [
+     "E048",
+     "E052",
+     "E094"
+    ],
+    "hit": true
+   },
+   {
+    "file": "c7_M1_drop_END_IF.st",
+    "desc": "真实件变异 M1_drop_END_IF",
+    "codes": [
+     "E006",
+     "E007"
+    ],
+    "hit": true
+   },
+   {
+    "file": "c7_M2b_undeclared.st",
+    "desc": "真实件变异 M2b（注入未声明 fGhostVar）",
+    "codes": [
+     "E048"
+    ],
+    "hit": true
+   }
+  ]
+ },
+ "r17_symtab": {
+  "scanned_st": 1913,
+  "type_names": 1224,
+  "new_enum_conflicts": [],
+  "intra_r90_dupes": {},
+  "r90_vs_existing": {},
+  "new_enum_detail": {
+   "E_DL_RoFlushState": {
+    "total_defs": 1,
+    "defined_in_r90": [
+     "DL_Process\\FB_DL_RoMembraneFlushSeq.st"
+    ],
+    "existing_elsewhere": [],
+    "conflict": false
+   },
+   "E_DL_AcmState": {
+    "total_defs": 1,
+    "defined_in_r90": [
+     "DL_Process\\FB_DL_AirCompressorMasterSeq.st"
+    ],
+    "existing_elsewhere": [],
+    "conflict": false
+   },
+   "E_DL_CgtState": {
+    "total_defs": 1,
+    "defined_in_r90": [
+     "DL_Process\\FB_DL_CoaterGapTrimSeq.st"
+    ],
+    "existing_elsewhere": [],
+    "conflict": false
+   },
+   "E_DL_FbtState": {
+    "total_defs": 1,
+    "defined_in_r90": [
+     "DL_Process\\FB_DL_FloatBathTopRollSeq.st"
+    ],
+    "existing_elsewhere": [],
+    "conflict": false
+   },
+   "E_DL_RpqwState": {
+    "total_defs": 1,
+    "defined_in_r90": [
+     "DL_Process\\FB_DL_RoPermeateQualityWatch.st"
+    ],
+    "existing_elsewhere": [],
+    "conflict": false
+   },
+   "E_DL_LztState": {
+    "total_defs": 1,
+    "defined_in_r90": [
+     "DL_Process\\FB_DL_LehrZoneTempSeq.st"
+    ],
+    "existing_elsewhere": [],
+    "conflict": false
+   }
+  }
+ },
+ "r18_r23": {
+  "r18_downto_real": 0,
+  "r19_only_flag_files": [],
+  "r19_guard_missing": [],
+  "r20_dupe_output_files": [],
+  "r21_cycle_input_files": [
+   "FB_DL_AirCompressorMasterSeq",
+   "FB_DL_FloatBathTopRollSeq",
+   "FB_DL_LehrZoneTempSeq"
+  ],
+  "r22_conflict_files": [],
+  "r23_multipoint_state_files": []
+ },
+ "l3": {
+  "mode": "not-run",
+  "note": "_TESTS/<Name>.json 向量门本轮未执行，需在入库前补"
+ },
+ "rows": [
+  {
+   "idx": 1,
+   "file": "FC_DL_RoRecoveryCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；88行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 88,
+   "nout": 3
+  },
+  {
+   "idx": 2,
+   "file": "FC_DL_RoFluxCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；93行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 93,
+   "nout": 3
+  },
+  {
+   "idx": 3,
+   "file": "FC_DL_RoOsmoticPressureCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；85行/2输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 85,
+   "nout": 2
+  },
+  {
+   "idx": 4,
+   "file": "FC_DL_RoNetDrivingPressureCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；91行/2输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 91,
+   "nout": 2
+  },
+  {
+   "idx": 5,
+   "file": "FC_DL_RoConcentrationPolarizationCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；89行/2输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 89,
+   "nout": 2
+  },
+  {
+   "idx": 6,
+   "file": "FC_DL_RoScaleSaturationIndexCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；134行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 134,
+   "nout": 3
+  },
+  {
+   "idx": 7,
+   "file": "FC_DL_RoBrineFlowTargetCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；85行/2输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 85,
+   "nout": 2
+  },
+  {
+   "idx": 8,
+   "file": "FC_DL_RoStagePressureDropCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；93行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 93,
+   "nout": 3
+  },
+  {
+   "idx": 9,
+   "file": "FB_DL_RoPermeateQualityWatch.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；182行/6输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 182,
+   "nout": 6
+  },
+  {
+   "idx": 10,
+   "file": "FB_DL_RoMembraneFlushSeq.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；254行/7输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 254,
+   "nout": 7
+  },
+  {
+   "idx": 11,
+   "file": "FC_DL_AirCompSpecificPowerCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；97行/4输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 97,
+   "nout": 4
+  },
+  {
+   "idx": 12,
+   "file": "FC_DL_AirCompFreeAirDeliveryCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；112行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 112,
+   "nout": 3
+  },
+  {
+   "idx": 13,
+   "file": "FC_DL_AirDewPointCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；119行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 119,
+   "nout": 3
+  },
+  {
+   "idx": 14,
+   "file": "FC_DL_AirLeakRateCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；109行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 109,
+   "nout": 3
+  },
+  {
+   "idx": 15,
+   "file": "FC_DL_AirReceiverSizingCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；92行/2输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 92,
+   "nout": 2
+  },
+  {
+   "idx": 16,
+   "file": "FC_DL_AirPipePressureDropCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；114行/4输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 114,
+   "nout": 4
+  },
+  {
+   "idx": 17,
+   "file": "FC_DL_AirNozzleConsumptionCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；122行/4输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 122,
+   "nout": 4
+  },
+  {
+   "idx": 18,
+   "file": "FC_DL_AirCompLoadUnloadHystCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；123行/6输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 123,
+   "nout": 6
+  },
+  {
+   "idx": 19,
+   "file": "FC_DL_AirDryerPurgeLossCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；119行/4输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 119,
+   "nout": 4
+  },
+  {
+   "idx": 20,
+   "file": "FB_DL_AirCompressorMasterSeq.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；288行/10输出全赋值",
+   "notes": "R21 观察：fCycleS 为 VAR_INPUT，已过 ABS>DL_EPS 零闸",
+   "suggest": "入库，R21 挂账观察",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 288,
+   "nout": 10
+  },
+  {
+   "idx": 21,
+   "file": "FC_DL_CoaterWetThicknessCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；93行/2输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 93,
+   "nout": 2
+  },
+  {
+   "idx": 22,
+   "file": "FC_DL_CoaterArealLoadingCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；107行/4输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 107,
+   "nout": 4
+  },
+  {
+   "idx": 23,
+   "file": "FC_DL_CalenderGapCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；96行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 96,
+   "nout": 3
+  },
+  {
+   "idx": 24,
+   "file": "FC_DL_CalenderLineLoadCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；87行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 87,
+   "nout": 3
+  },
+  {
+   "idx": 25,
+   "file": "FC_DL_ElectrodePorosityCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；87行/2输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 87,
+   "nout": 2
+  },
+  {
+   "idx": 26,
+   "file": "FC_DL_ElectrodeCompactionRatioCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；93行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 93,
+   "nout": 3
+  },
+  {
+   "idx": 27,
+   "file": "FC_DL_CoaterDryZoneHeatCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；114行/4输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 114,
+   "nout": 4
+  },
+  {
+   "idx": 28,
+   "file": "FC_DL_CoaterSolventBalanceCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；112行/4输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 112,
+   "nout": 4
+  },
+  {
+   "idx": 29,
+   "file": "FC_DL_CoaterTensionZoneCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；103行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 103,
+   "nout": 3
+  },
+  {
+   "idx": 30,
+   "file": "FB_DL_CoaterGapTrimSeq.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；278行/7输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 278,
+   "nout": 7
+  },
+  {
+   "idx": 31,
+   "file": "FC_DL_FloatBathTempProfileCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；139行/4输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 139,
+   "nout": 4
+  },
+  {
+   "idx": 32,
+   "file": "FC_DL_GlassRibbonWidthCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；105行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 105,
+   "nout": 3
+  },
+  {
+   "idx": 33,
+   "file": "FC_DL_GlassThicknessCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；99行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 99,
+   "nout": 3
+  },
+  {
+   "idx": 34,
+   "file": "FC_DL_LehrAnnealingScheduleCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；110行/4输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 110,
+   "nout": 4
+  },
+  {
+   "idx": 35,
+   "file": "FC_DL_GlassResidualStressCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；112行/4输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 112,
+   "nout": 4
+  },
+  {
+   "idx": 36,
+   "file": "FC_DL_TinBathAtmosphereCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；110行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 110,
+   "nout": 3
+  },
+  {
+   "idx": 37,
+   "file": "FC_DL_FloatBathDrossCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；113行/3输出全赋值",
+   "notes": "红线全清",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 113,
+   "nout": 3
+  },
+  {
+   "idx": 38,
+   "file": "FC_DL_GlassCutOptimizeCalc.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；143行/5输出全赋值",
+   "notes": "R18 仅注释提及 DOWNTO，代码 0 处",
+   "suggest": "入库",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 143,
+   "nout": 5
+  },
+  {
+   "idx": 39,
+   "file": "FB_DL_LehrZoneTempSeq.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；212行/5输出全赋值",
+   "notes": "R21 观察：fCycleS 为 VAR_INPUT，已过 ABS>DL_EPS 零闸",
+   "suggest": "入库，R21 挂账观察",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 212,
+   "nout": 5
+  },
+  {
+   "idx": 40,
+   "file": "FB_DL_FloatBathTopRollSeq.st",
+   "verdict": "PASS",
+   "code": "-",
+   "reason": "L2 rc=0（RuSTy --check）；306行/9输出全赋值",
+   "notes": "R21 观察：fCycleS 为 VAR_INPUT，已过 ABS>DL_EPS 零闸",
+   "suggest": "入库，R21 挂账观察",
+   "rc": 0,
+   "dep_rounds": 0,
+   "version": "1.0.0",
+   "lines": 306,
+   "nout": 9
+  }
+ ],
+ "readjudication": {
+  "id": "R90-b",
+  "by": "编译验证席（第二召唤：返修复裁）",
+  "why": "审校席报 3 条 BLOCK，主控改码后需独立复裁（R663：L2 不证修复有效）",
+  "l2_rerun": {
+   "cmd": "python _tools/l2_check.py --jobs 1 <file>",
+   "engine": "RuSTy 1.0.8 (plc.exe --check)",
+   "jobs": 1,
+   "results": [
+    {"file": "FC_DL_LehrAnnealingScheduleCalc.st", "rc": 0, "verdict": "PASS"},
+    {"file": "FB_DL_CoaterGapTrimSeq.st", "rc": 0, "verdict": "PASS"},
+    {"file": "FB_DL_AirCompressorMasterSeq.st", "rc": 0, "verdict": "PASS"}
+   ]
+  },
+  "l1_rerun": {
+   "cmd": "python _tools/dl_gate.py --file <file>",
+   "results": [
+    {"file": "FC_DL_LehrAnnealingScheduleCalc.st", "pass": 1, "major": 0, "block": 0},
+    {"file": "FB_DL_CoaterGapTrimSeq.st", "pass": 1, "major": 0, "block": 0},
+    {"file": "FB_DL_AirCompressorMasterSeq.st", "pass": 0, "major": 1, "block": 0,
+     "issue": "L146 R527_TON_CROSS_PHASE tonAssist(IN := Assist1 OR Assist2)：既有缺陷，非本轮修复引入；HEAD 边界条件 5 已声明为共享监视窗，且 Assist1/Assist2 之间无直接迁移（必经 Lead 相使 IN 落 FALSE→定时器复位），行为可控；建议下轮拆双 TON"}
+   ]
+  },
+  "fix_effectiveness": [
+   {
+    "file": "FC_DL_LehrAnnealingScheduleCalc.st",
+    "defect": "先钳 ±15 再判 <=15 → 上限恒真",
+    "evidence": [
+     "L96 _fRateClamp := LIMIT(-DL_BIG, _fRateRaw, DL_BIG);  // 仅防溢出的宽钳（不夹工艺量程）",
+     "L97 fCoolRateCmin := _fRateClamp;",
+     "L106 xInSchedule := xValid AND (_fRateRaw >= 0.0) AND (_fRateRaw <= DL_RATE_MAX);"
+    ],
+    "result": "有效",
+    "reason": "判据改用未钳 _fRateRaw；50 °C/min（如 ΔT=50、停留 1 min）已落 >15 → xInSchedule=FALSE；NaN 仍由 L57-67 四路闸阻断，Inf 被 L106 判据与 xValid 双重拦为 FALSE",
+    "new_defects": [
+     "MINOR 注释/代码口径反向：L23-24「钳 −DL_RATE_MAX ~ +DL_RATE_MAX 两倍区间…判定用钳制后的值」与 L94「饱和钳制后判曲线」均与现码相反，须同步改写",
+     "MINOR 变量名 _fRateClamp 已非工艺钳而仅防溢出，建议更名 _fRateWideClamp"
+    ]
+   },
+   {
+    "file": "FB_DL_CoaterGapTrimSeq.st",
+    "defect": "非激活相 _fGapCmdLat := fGapUm，NaN 直达间隙指令出口",
+    "evidence": [
+     "L256-262 三分支：IF _eState=eCgtJog → LIMIT(DL_EPS, fGapUm+_fJogClampUm, DL_BIG) / ELSIF (NOT _bActive) AND _bMeasOk AND (NOT _bCfgBad) → LIMIT(DL_EPS, fGapUm, DL_BIG) / ELSIF NOT _bActive → ;（保持）",
+     "L93 _fGapCmdLat : REAL;   // 无初值 → IEC 缺省 0.0",
+     "L267 fGapCmdUm := _fGapCmdLat;"
+    ],
+    "result": "原缺陷已堵，但引入新通路",
+    "reason": "NaN 不再直达出口（L258 有 _bMeasOk 前置），原 BLOCK 消除；但锁存无初值：首拍 _eState=Idle 且 fGapUm=NaN → _bCfgBad=TRUE 但 L167 要求 _eState<>Idle 才锁故障、L178 Idle 且 NOT xStart 优先 → 不置故障、nErrId=0，L260 走空分支 → 出口 fGapCmdUm 持续 0.0 µm。按本件 L22 自述「间隙为 0 = 辊面接触，属设备危险状态」，等于用「看起来合法的 0.0」替换 NaN，且无任何诊断码提示",
+    "new_defects": [
+     "MAJOR/BLOCK 冷启动或测量长期无效时 fGapCmdUm 静默 0.0（=辊面接触），无故障位无事件码，违反本件自身边界条件 4",
+     "MINOR L258 条件 _bMeasOk AND (NOT _bCfgBad) 冗余（_bCfgBad 已含 NOT _bMeasOk）",
+     "MINOR L256-262 的「保持」分支语义未写进文件头边界条件，属未声明行为"
+    ]
+   },
+   {
+    "file": "FB_DL_AirCompressorMasterSeq.st",
+    "defect": "fLoadBar/fUnloadBar 由 LIMIT(0, NaN, 40) 解算值直接出口",
+    "evidence": [
+     "L276-285 IF _bCfgBad → 0.0/0.0；ELSIF _bFault → _fLoadPtBar/_fUnloadPtBar；ELSE → 同值",
+     "L120-131 _bCfgBad 覆盖四路非有限 + 目标/回差/周期越界"
+    ],
+    "result": "有效",
+    "reason": "IF/ELSIF/ELSE 三支互斥且每支都给两个出口赋值（无漏赋分支），R20 满足；组态非法（含任一 NaN）必走 0.0 支，且 L150 同拍已锁 _bFault + eState=Fault + nErrId=0404，xRun1/xRun2=FALSE，0.0 属「停机态标记值」不外泄 NaN",
+    "new_defects": [
+     "MINOR L279-281 与 L282-284 两支赋值完全相同（_bFault 且组态有效时 _fLoadPtBar 即当期解算值），实为冗余支；注释「回放上拍解算值」与代码（当期重算）不符",
+     "MINOR 0.0 bar 与合法加载点 0 bar 不可区分，建议改哨兵值或在头注释声明「故障态输出 0.0 仅供观测，禁止作设定值」",
+     "MAJOR（既有，非本轮引入）L1 R527：tonAssist IN 跨相 OR"
+    ]
+   }
+  ],
+  "r20_r19_recheck": {
+   "FC_DL_LehrAnnealingScheduleCalc": "单点赋值；早退分支 RETURN，无重复写盘",
+   "FB_DL_CoaterGapTrimSeq": "_fGapCmdLat 三支互斥，fGapCmdUm 单点映射 L267；NaN 入参在 L117-125 全部闸断",
+   "FB_DL_AirCompressorMasterSeq": "两出口单点映射于互斥三分支；无半角分号、CASE 全态覆盖 + ELSE、开闭配平（L1 语法关过）"
+  },
+  "l3": {"mode": "not-run", "covered": "0/3", "note": "_TESTS/ 下三件均无向量用例；CoaterGap 的 0.0 冷启动路径必须有向量锁定"},
+  "per_file_verdict": {
+   "FC_DL_LehrAnnealingScheduleCalc.st": "PASS（附 2 项 MINOR 本轮修注释）",
+   "FB_DL_CoaterGapTrimSeq.st": "BLOCK（原缺陷已堵，但引入静默 0.0 间隙指令）",
+   "FB_DL_AirCompressorMasterSeq.st": "PASS（附 R527 既有 MAJOR 挂账 + 2 项 MINOR）"
+  },
+  "minimal_fix_for_block": [
+   "方案A（推荐）：_fGapCmdLat : REAL := DL_GAP_SAFE_UM; 并新增常量 DL_GAP_SAFE_UM : REAL := 200.0（安全开距，需注明工艺依据），使保持分支在无有效实测时输出已知安全的开距而非 0.0",
+   "方案B：新增输出 xGapCmdValid : BOOL，保持分支置 FALSE，并在头注释声明「FALSE 时 fGapCmdUm 不可用」",
+   "配套：补 _TESTS/FB_DL_CoaterGapTrimSeq.json 用例 —— case#1 fGapUm=NaN 且 xStart=FALSE → 断言 fGapCmdUm <> 0.0 且（若采用方案B）xGapCmdValid=FALSE"
+  ]
+ },
+ "verdict": "BLOCK",
+ "blocking": ["FB_DL_CoaterGapTrimSeq.st: 冷启动/测量无效时 fGapCmdUm 静默输出 0.0 µm（辊面接触），无故障位无事件码"]
+}

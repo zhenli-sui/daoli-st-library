@@ -1,0 +1,1252 @@
+{
+ "total": 44,
+ "pass": 44,
+ "major": 0,
+ "block": 0,
+ "results": [
+  {
+   "file": "FC_DL_GearMeshFreqCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_GearMeshFreqCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 76,
+     "detail": "除以 cRpmPerHz 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fShaftRpm 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "fGmfHz 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_SidebandIndexCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_SidebandIndexCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 4,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 82,
+     "detail": "除以 fCarrierHz 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 83,
+     "detail": "除以 fModHz 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fCarrierHz 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fSideRatio 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_CrestFactorCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_CrestFactorCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fPeakAbs 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "fCrest 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_KeyphasorSpeedCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_KeyphasorSpeedCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 72,
+     "detail": "除以 fRevUs 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fPulseUs 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "fSpeedRpm 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_ShaftOrbitRatioCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_ShaftOrbitRatioCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 83,
+     "detail": "除以 fCorr1xUm 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fAmp1xUm 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fOrbitRatio 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_BearingFaultFreqCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_BearingFaultFreqCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 4,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 105,
+     "detail": "除以 fPitchMm 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 106,
+     "detail": "除以 cDegRad 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fShaftHz 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 21,
+     "detail": "fBpfoHz 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_ShaftMisalignRatioCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_ShaftMisalignRatioCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 5,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 92,
+     "detail": "除以 fAmp1xUm 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 93,
+     "detail": "除以 fAmp1xUm 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 94,
+     "detail": "除以 fAmp1xUm 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fAmp1xUm 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 20,
+     "detail": "fMisRatio2 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_OrderAmplitudeNormCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_OrderAmplitudeNormCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 4,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 93,
+     "detail": "除以 fRefRpm 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 95,
+     "detail": "除以 cRpmPerHz 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fAmpOrderUm 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 20,
+     "detail": "fNormUm 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_EnvelopeDemodWatch.st",
+   "path": "C:\\Library\\DL_Algo\\FB_DL_EnvelopeDemodWatch.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 11,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fEnvUm 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GearboxVibSignatureScan.st",
+   "path": "C:\\Library\\DL_Algo\\FB_DL_GearboxVibSignatureScan.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 4,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 103,
+     "detail": "除以 cRpmPerHz 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 11,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 27,
+     "detail": "fDomGmfHz 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 57,
+     "detail": "bForce 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_ElevatorDoorProfileCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_ElevatorDoorProfileCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 5,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 90,
+     "detail": "除以 fAccMmps2 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 93,
+     "detail": "除以 fAccMmps2 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 98,
+     "detail": "除以 fVmaxMmps 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fTravelMm 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fVpeakMmps 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_DoorObstructForceCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_DoorObstructForceCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 87,
+     "detail": "除以 fRadiusM 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fTorqueNm 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fForceN 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_DoorClosingEnergyCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_DoorClosingEnergyCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 75,
+     "detail": "除以 fMassKg 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fMassKg 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "fEnergyJ 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_ElevatorLevelOffsetCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_ElevatorLevelOffsetCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 82,
+     "detail": "除以 fPulsesRev 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fCounts 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fOffsetMm 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_CarLevelingZoneCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_CarLevelingZoneCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fOffsetMm 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fAbsMm 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_CarDecelDistanceCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_CarDecelDistanceCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 89,
+     "detail": "除以 fDecelMps2 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fSpeedMps 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fBrkM 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_DoorDwellTimeCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_DoorDwellTimeCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fBaseSec 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 20,
+     "detail": "fDwellSec 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_DoorReopenLatch.st",
+   "path": "C:\\Library\\DL_Motion\\FB_DL_DoorReopenLatch.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 12,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 21,
+     "detail": "xReopenReq 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_CarZoneSpeedLimitCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_CarZoneSpeedLimitCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 104,
+     "detail": "除以 fLimAMps 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fPosMm 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 21,
+     "detail": "fLimMps 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_ElevatorDoorCycleSeq.st",
+   "path": "C:\\Library\\DL_Motion\\FB_DL_ElevatorDoorCycleSeq.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 13,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 24,
+     "detail": "xOpenOut 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 49,
+     "detail": "bForce 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_MinRefluxRatioCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_MinRefluxRatioCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 90,
+     "detail": "除以 fXfeed 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fXdist 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fRmin 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_FenskeStageCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_FenskeStageCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 4,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 86,
+     "detail": "除以 fXbot 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 86,
+     "detail": "除以 LN 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fXdist 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 20,
+     "detail": "fNmin 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GillilandStageCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_GillilandStageCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 91,
+     "detail": "除以 SQRT 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fR 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fN 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_RelativeVolatilityCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_RelativeVolatilityCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fYvap 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "fAlpha 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_TrayMurphreeEffCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_TrayMurphreeEffCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fYn 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 20,
+     "detail": "fEff 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_FloodingVelocityCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_FloodingVelocityCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 93,
+     "detail": "除以 fRhoV 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fK 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fUflood 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_TrayPressureDropCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_TrayPressureDropCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 120,
+     "detail": "除以 cPaPerKpa 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fK 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 21,
+     "detail": "fDpDryPa 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_RefluxDutyCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_RefluxDutyCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 4,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 85,
+     "detail": "除以 cSecPerHour 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 86,
+     "detail": "除以 cKwPerMw 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fRefluxRatio 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fVapKmolH 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_FeedThermalCondCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_FeedThermalCondCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 75,
+     "detail": "除以 fDen 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fHfeed 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fQ 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_DistillColumnStartupSeq.st",
+   "path": "C:\\Library\\DL_Algo\\FB_DL_DistillColumnStartupSeq.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 13,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 23,
+     "detail": "xTotalReflux 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 49,
+     "detail": "bForce 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_RestartCauseClassify.st",
+   "path": "C:\\Library\\DL_Base\\FC_DL_RestartCauseClassify.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 95,
+     "detail": "除以 cFull 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "bWatchdog 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 21,
+     "detail": "nCauseCode 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_PermitChainEval.st",
+   "path": "C:\\Library\\DL_Base\\FC_DL_PermitChainEval.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 90,
+     "detail": "除以 cItems 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "bP1 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 22,
+     "detail": "fScorePct 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_RetentiveParamChk.st",
+   "path": "C:\\Library\\DL_Base\\FB_DL_RetentiveParamChk.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 12,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 21,
+     "detail": "xAllOk 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_RestartAttemptLimiter.st",
+   "path": "C:\\Library\\DL_Base\\FB_DL_RestartAttemptLimiter.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 4,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 103,
+     "detail": "除以 cMsPerSec 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 105,
+     "detail": "除以 cMsPerSec 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 11,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "xAllow 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_PermitWaitTimeoutCalc.st",
+   "path": "C:\\Library\\DL_Base\\FC_DL_PermitWaitTimeoutCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 94,
+     "detail": "除以 cHundred 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fBaseSec 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 20,
+     "detail": "fTimeoutSec 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_ColdStartDetect.st",
+   "path": "C:\\Library\\DL_Base\\FB_DL_ColdStartDetect.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 11,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "xColdStart 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_ShutdownOrderChk.st",
+   "path": "C:\\Library\\DL_Base\\FC_DL_ShutdownOrderChk.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fT1Sec 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 20,
+     "detail": "nViolCnt 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_RunHourPermitCalc.st",
+   "path": "C:\\Library\\DL_Base\\FC_DL_RunHourPermitCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 85,
+     "detail": "除以 fLimitHours 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fRunHours 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fRemainH 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_PermitRevokeGuard.st",
+   "path": "C:\\Library\\DL_Base\\FB_DL_PermitRevokeGuard.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 12,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "xGranted 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_StartupSequenceGuard.st",
+   "path": "C:\\Library\\DL_Base\\FB_DL_StartupSequenceGuard.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 12,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 22,
+     "detail": "xPrelubeOut 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 47,
+     "detail": "bForce 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_HoistSpeedDiagramCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_HoistSpeedDiagramCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 5,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 90,
+     "detail": "除以 fAccMps2 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 93,
+     "detail": "除以 fAccMps2 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 98,
+     "detail": "除以 fVmaxMps 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fDistM 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fVpeakMps 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_HoistTripTimeCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_HoistTripTimeCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 4,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 83,
+     "detail": "除以 fVavgMps 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 84,
+     "detail": "除以 cSecPerMin 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fDistM 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fTimeSec 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_HoistOverwindMarginCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_HoistOverwindMarginCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fHookPosM 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fMarginM 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_HoistSkipPayloadCalc.st",
+   "path": "C:\\Library\\DL_Motion\\FC_DL_HoistSkipPayloadCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 3,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 98,
+     "detail": "除以 fRatedKg 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 14,
+     "detail": "fRatedKg 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 20,
+     "detail": "fRopeKg 缺中英双语注释"
+    }
+   ]
+  }
+ ]
+}

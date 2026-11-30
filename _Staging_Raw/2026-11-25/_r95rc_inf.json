@@ -1,0 +1,1482 @@
+{
+ "files": [
+  {
+   "file": "DL_Motion\\FC_DL_ArcCenterOffsetCalc.st",
+   "name": "FC_DL_ArcCenterOffsetCalc",
+   "params": [
+    {
+     "name": "fX1",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fY1",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fX2",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fY2",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fRadiusMm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 5,
+   "inf_covered": 5,
+   "missing_inf": [],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fDx",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fDy",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "full"
+  },
+  {
+   "file": "DL_Motion\\FC_DL_HelicalTurnAdvanceCalc.st",
+   "name": "FC_DL_HelicalTurnAdvanceCalc",
+   "params": [
+    {
+     "name": "fPitchMmRev",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fRadiusMm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fFeedProgMmMin",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fSpindleRpm",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 4,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fPitchMmRev",
+    "fRadiusMm",
+    "fFeedProgMmMin",
+    "fSpindleRpm"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fZPerRev",
+     "type": "REAL",
+     "assigned": true
+    },
+    {
+     "name": "fHelixFeedMmMin",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Motion\\FC_DL_RtcpPivotOffsetCalc.st",
+   "name": "FC_DL_RtcpPivotOffsetCalc",
+   "params": [
+    {
+     "name": "fPivotLenMm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fTiltADeg",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fTiltBDeg",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 3,
+   "inf_covered": 1,
+   "missing_inf": [
+    "fTiltADeg",
+    "fTiltBDeg"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fDxMm",
+     "type": "REAL",
+     "assigned": true
+    },
+    {
+     "name": "fDyMm",
+     "type": "REAL",
+     "assigned": true
+    },
+    {
+     "name": "fDzMm",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "partial"
+  },
+  {
+   "file": "DL_Motion\\FC_DL_ToolLengthCompDeltaCalc.st",
+   "name": "FC_DL_ToolLengthCompDeltaCalc",
+   "params": [
+    {
+     "name": "fLenNewMm",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fLenOldMm",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 2,
+   "inf_covered": 1,
+   "missing_inf": [
+    "fLenOldMm"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fDeltaMm",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "partial"
+  },
+  {
+   "file": "DL_Motion\\FC_DL_RotFeedInvTimeCalc.st",
+   "name": "FC_DL_RotFeedInvTimeCalc",
+   "params": [
+    {
+     "name": "fInvTimeVal",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fDegPerRev",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fFeedMaxDegMin",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 3,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fInvTimeVal",
+    "fDegPerRev",
+    "fFeedMaxDegMin"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fFeedDegMin",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fFeedPerRev",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Motion\\FC_DL_SagFeedLimitCalc.st",
+   "name": "FC_DL_SagFeedLimitCalc",
+   "params": [
+    {
+     "name": "fSagTolMm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fRadiusMm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fAccMaxMmS2",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 3,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fSagTolMm",
+    "fRadiusMm",
+    "fAccMaxMmS2"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fFeedMaxMmMin",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Motion\\FC_DL_SwivelHeadTiltLimitCalc.st",
+   "name": "FC_DL_SwivelHeadTiltLimitCalc",
+   "params": [
+    {
+     "name": "fTiltCmdDeg",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fTiltPrevDeg",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fRateMaxDegS",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fDtSec",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 4,
+   "inf_covered": 2,
+   "missing_inf": [
+    "fRateMaxDegS",
+    "fDtSec"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fTiltOutDeg",
+     "type": "REAL",
+     "assigned": true
+    },
+    {
+     "name": "fRateOutDegS",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "partial"
+  },
+  {
+   "file": "DL_Motion\\FC_DL_CornerRoundingRadiusCalc.st",
+   "name": "FC_DL_CornerRoundingRadiusCalc",
+   "params": [
+    {
+     "name": "fCornerAngleDeg",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fSegLenAMm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fSegLenBMm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fFeedMaxMmMin",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fJerkMaxMmS3",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 5,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fCornerAngleDeg",
+    "fSegLenAMm",
+    "fSegLenBMm",
+    "fFeedMaxMmMin",
+    "fJerkMaxMmS3"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fRadiusMm",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fCornerFeedMmMin",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fJerkRatio",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Motion\\FC_DL_RtcpTrackingErrCalc.st",
+   "name": "FC_DL_RtcpTrackingErrCalc",
+   "params": [
+    {
+     "name": "fProgXmm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fProgYmm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fProgZmm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fActXmm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fActYmm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fActZmm",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 6,
+   "inf_covered": 1,
+   "missing_inf": [
+    "fProgYmm",
+    "fProgZmm",
+    "fActXmm",
+    "fActYmm",
+    "fActZmm"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fErrMagMm",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "partial"
+  },
+  {
+   "file": "DL_Motion\\FB_DL_RtcpFiveAxisSeq.st",
+   "name": "FB_DL_RtcpFiveAxisSeq",
+   "params": [
+    {
+     "name": "fPivotLenMm",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fTiltADeg",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fTiltBDeg",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 3,
+   "inf_covered": 3,
+   "missing_inf": [],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fCompZmm",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "full"
+  },
+  {
+   "file": "DL_Algo\\FC_DL_BisectIterStep.st",
+   "name": "FC_DL_BisectIterStep",
+   "params": [
+    {
+     "name": "fA",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fB",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fFa",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fFb",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 4,
+   "inf_covered": 4,
+   "missing_inf": [],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fAnew",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fBnew",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "full"
+  },
+  {
+   "file": "DL_Algo\\FC_DL_RegulaFalsiIterStep.st",
+   "name": "FC_DL_RegulaFalsiIterStep",
+   "params": [
+    {
+     "name": "fA",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fB",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fFa",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fFb",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fDenEps",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 5,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fA",
+    "fB",
+    "fFa",
+    "fFb",
+    "fDenEps"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fXnew",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fWidthNew",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Algo\\FC_DL_SecantIterStep.st",
+   "name": "FC_DL_SecantIterStep",
+   "params": [
+    {
+     "name": "fX0",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fX1",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fF0",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fF1",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 4,
+   "inf_covered": 4,
+   "missing_inf": [],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fXnew",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fDelta",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "full"
+  },
+  {
+   "file": "DL_Algo\\FC_DL_IllinoisIterStep.st",
+   "name": "FC_DL_IllinoisIterStep",
+   "params": [
+    {
+     "name": "fA",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fB",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fFa",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fFb",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fXPrev",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 5,
+   "inf_covered": 5,
+   "missing_inf": [],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fFaOut",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fFbOut",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "full"
+  },
+  {
+   "file": "DL_Algo\\FC_DL_GoldenSectionIterStep.st",
+   "name": "FC_DL_GoldenSectionIterStep",
+   "params": [
+    {
+     "name": "fA",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fB",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fTol",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 3,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fA",
+    "fB",
+    "fTol"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fX1",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fX2",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fWidthNew",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Algo\\FC_DL_TernaryNarrowIterStep.st",
+   "name": "FC_DL_TernaryNarrowIterStep",
+   "params": [
+    {
+     "name": "fA",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fB",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fF1",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fF2",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 4,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fA",
+    "fB",
+    "fF1",
+    "fF2"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fAnew",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fBnew",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fRatio",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Algo\\FC_DL_ParabolaVertexIterStep.st",
+   "name": "FC_DL_ParabolaVertexIterStep",
+   "params": [
+    {
+     "name": "fX1",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fX2",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fX3",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fF1",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fF2",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fF3",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 6,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fX1",
+    "fX2",
+    "fX3",
+    "fF1",
+    "fF2",
+    "fF3"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fXv",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fCurv",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Algo\\FC_DL_BrentBracketIterStep.st",
+   "name": "FC_DL_BrentBracketIterStep",
+   "params": [
+    {
+     "name": "fA",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fB",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fFa",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fFb",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fXLast",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fFxLast",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fTol",
+     "type": "LREAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 7,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fA",
+    "fB",
+    "fFa",
+    "fFb",
+    "fXLast",
+    "fFxLast",
+    "fTol"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fAnew",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fBnew",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Algo\\FC_DL_IterTermJudge.st",
+   "name": "FC_DL_IterTermJudge",
+   "params": [
+    {
+     "name": "fWidth",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fStep",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 2,
+   "inf_covered": 2,
+   "missing_inf": [],
+   "missing_nan": [],
+   "outputs": [],
+   "out_unassigned": [],
+   "level": "full"
+  },
+  {
+   "file": "DL_Algo\\FB_DL_IterSolverRunner.st",
+   "name": "FB_DL_IterSolverRunner",
+   "params": [
+    {
+     "name": "fXLo",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fXHi",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fTol",
+     "type": "LREAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 3,
+   "inf_covered": 3,
+   "missing_inf": [],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fXOut",
+     "type": "LREAL",
+     "assigned": true
+    },
+    {
+     "name": "fResid",
+     "type": "LREAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "full"
+  },
+  {
+   "file": "DL_Device\\FC_DL_PhSlopeEffCalc.st",
+   "name": "FC_DL_PhSlopeEffCalc",
+   "params": [
+    {
+     "name": "fMv1",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fPh1",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fMv2",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fPh2",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 4,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fMv1",
+    "fPh1",
+    "fMv2",
+    "fPh2"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fSlopePct",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Device\\FC_DL_PhAsymmPotentialCalc.st",
+   "name": "FC_DL_PhAsymmPotentialCalc",
+   "params": [
+    {
+     "name": "fMvMeas",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fPhMeas",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fTempC",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 3,
+   "inf_covered": 1,
+   "missing_inf": [
+    "fMvMeas",
+    "fPhMeas"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fAsymmV",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "partial"
+  },
+  {
+   "file": "DL_Device\\FC_DL_OrpRefOffsetCalc.st",
+   "name": "FC_DL_OrpRefOffsetCalc",
+   "params": [
+    {
+     "name": "fMeasMv",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fRefNominalMv",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fRefMeasMv",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fSampleTempC",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 4,
+   "inf_covered": 4,
+   "missing_inf": [],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fOffsetMv",
+     "type": "REAL",
+     "assigned": true
+    },
+    {
+     "name": "fRefCorrMv",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "full"
+  },
+  {
+   "file": "DL_Device\\FC_DL_TurbidityNtuCalc.st",
+   "name": "FC_DL_TurbidityNtuCalc",
+   "params": [
+    {
+     "name": "fScatterV",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fTransmitV",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fDarkV",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fKScale",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fZeroNtu",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fNtuMax",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 6,
+   "inf_covered": 6,
+   "missing_inf": [],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fNtu",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "full"
+  },
+  {
+   "file": "DL_Device\\FC_DL_ChlorineDpdAbsorbCalc.st",
+   "name": "FC_DL_ChlorineDpdAbsorbCalc",
+   "params": [
+    {
+     "name": "fAbsMeas",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fAbsZero",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fAbsSpan",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 3,
+   "inf_covered": 3,
+   "missing_inf": [],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fChlorineMgL",
+     "type": "REAL",
+     "assigned": true
+    },
+    {
+     "name": "fSlopeMgLAu",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "full"
+  },
+  {
+   "file": "DL_Device\\FC_DL_DoSalinityPermCalc.st",
+   "name": "FC_DL_DoSalinityPermCalc",
+   "params": [
+    {
+     "name": "fDoRaw",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fTempC",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fSalinityPpt",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fPermK",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fDoMax",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fTempCoefPct",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 6,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fDoRaw",
+    "fTempC",
+    "fSalinityPpt",
+    "fPermK",
+    "fDoMax",
+    "fTempCoefPct"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fDoCorrMgL",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Device\\FC_DL_KcellConstCalc.st",
+   "name": "FC_DL_KcellConstCalc",
+   "params": [
+    {
+     "name": "fStdUsCm",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fRMeasOhm",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fTempC",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fTempCoefPct",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    }
+   ],
+   "n_params": 4,
+   "inf_covered": 4,
+   "missing_inf": [],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fKcell",
+     "type": "REAL",
+     "assigned": true
+    },
+    {
+     "name": "fKcellTcorr",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "full"
+  },
+  {
+   "file": "DL_Device\\FC_DL_SodiumPnaCalc.st",
+   "name": "FC_DL_SodiumPnaCalc",
+   "params": [
+    {
+     "name": "fMvMeas",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fTempC",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 2,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fMvMeas",
+    "fTempC"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fPna",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Device\\FC_DL_AnalyzerRecalDaysCalc.st",
+   "name": "FC_DL_AnalyzerRecalDaysCalc",
+   "params": [
+    {
+     "name": "fDriftRate",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fDriftLimit",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    },
+    {
+     "name": "fDriftNow",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 3,
+   "inf_covered": 0,
+   "missing_inf": [
+    "fDriftRate",
+    "fDriftLimit",
+    "fDriftNow"
+   ],
+   "missing_nan": [],
+   "outputs": [],
+   "out_unassigned": [],
+   "level": "none"
+  },
+  {
+   "file": "DL_Device\\FB_DL_AnalyzerTwopointCalSeq.st",
+   "name": "FB_DL_AnalyzerTwopointCalSeq",
+   "params": [
+    {
+     "name": "fMeasMv",
+     "type": "REAL",
+     "nan": true,
+     "inf": true
+    },
+    {
+     "name": "fTempC",
+     "type": "REAL",
+     "nan": true,
+     "inf": false
+    }
+   ],
+   "n_params": 2,
+   "inf_covered": 1,
+   "missing_inf": [
+    "fTempC"
+   ],
+   "missing_nan": [],
+   "outputs": [
+    {
+     "name": "fSlopeMvPerPh",
+     "type": "REAL",
+     "assigned": true
+    }
+   ],
+   "out_unassigned": [],
+   "level": "partial"
+  }
+ ],
+ "no_float": [
+  "FC_DL_SevenSegBcdDecode.st",
+  "FC_DL_SevenSegHexCodeCalc.st",
+  "FC_DL_SevenSegMinusFlagCalc.st",
+  "FC_DL_SevenSegBlankMaskCalc.st",
+  "FC_DL_SevenSegBrightnessPwmCalc.st",
+  "FC_DL_SevenSegBlinkPhaseCalc.st",
+  "FC_DL_SevenSegMultiplexPhaseCalc.st",
+  "FC_DL_SevenSegGhostGuardCalc.st",
+  "FC_DL_SevenSegGlyphFontCalc.st",
+  "FB_DL_SevenSegMultiplexSeq.st"
+ ],
+ "full": 11,
+ "partial": 6,
+ "none": 13
+}

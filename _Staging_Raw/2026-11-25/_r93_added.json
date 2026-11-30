@@ -1,0 +1,1318 @@
+[
+ {
+  "name": "FB_Timer",
+  "suggest_category": "DL_Process",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Time-Library-for-TwinCAT/blob/a50a9fab9181796dd1012815f9fd6f33d59aabe1/FisoThemes-Time-Library-for-TwinCAT-HEAD/src/FsTime/POUs/FB_Timer.TcPOU",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "commit": "a50a9fab9181796dd1012815f9fd6f33d59aabe1",
+  "extraction_point": "时长计时器 暂停/恢复/清除 四态机（_bIsRunning×_bHasPaused 相序）",
+  "signature": "(无输入参数)",
+  "loc": 21,
+  "dialect": [
+   "TwinCAT",
+   "LTIME"
+  ],
+  "defense_gaps": [
+   "Clear() 在未运行时直接 RETURN，停机态清零失效（静默不动作）",
+   "ElapsedTime getter 内联改写 _tElapsedTime，读操作有副作用",
+   "TimeRemaining 用 MAX(_tDuration,elapsed)-elapsed 夹零，但未防御系统时钟回跳导致的 LTIME 回绕"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "c6de755ac12a13e0"
+  },
+  "priority": 1,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Time-Library-for-TwinCAT/blob/a50a9fab9181796dd1012815f9fd6f33d59aabe1/FisoThemes-Time-Library-for-TwinCAT-HEAD/src/FsTime/POUs/FB_Timer.TcPOU",
+   "commit_sha": "a50a9fab9181796dd1012815f9fd6f33d59aabe1",
+   "license": "MIT",
+   "extraction_point": "时长计时器 暂停/恢复/清除 四态机（_bIsRunning×_bHasPaused 相序）",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；LTIME() 为 TwinCAT 系内建，clean-room 时换成厂商无关时钟注入",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "FB_IntervalTimer",
+  "suggest_category": "DL_Process",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Time-Library-for-TwinCAT/blob/a50a9fab9181796dd1012815f9fd6f33d59aabe1/FisoThemes-Time-Library-for-TwinCAT-HEAD/src/FsTime/POUs/FB_IntervalTimer.TcPOU",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "commit": "a50a9fab9181796dd1012815f9fd6f33d59aabe1",
+  "extraction_point": "周期定时器：回调驱动的 IntervalCount 递增与漂移处理语义",
+  "signature": "(无输入参数)",
+  "loc": 24,
+  "dialect": [
+   "TwinCAT",
+   "LTIME"
+  ],
+  "defense_gaps": [
+   "触发后 _tTick:=LTIME() 为重置基准，任务超时会累积丢拍（无补触发 catch-up）",
+   "回调 _ipCallback.OnTimeElapsed 在计时逻辑内同步调用，回调耗时污染下一周期",
+   "IntervalCount 为 T_Size 无上限，长周期运行溢出未防御"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "4fad3592fad8bc50"
+  },
+  "priority": 1,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Time-Library-for-TwinCAT/blob/a50a9fab9181796dd1012815f9fd6f33d59aabe1/FisoThemes-Time-Library-for-TwinCAT-HEAD/src/FsTime/POUs/FB_IntervalTimer.TcPOU",
+   "commit_sha": "a50a9fab9181796dd1012815f9fd6f33d59aabe1",
+   "license": "MIT",
+   "extraction_point": "周期定时器：回调驱动的 IntervalCount 递增与漂移处理语义",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；接口注入式时钟优于内建 LTIME()",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "FB_Stopwatch",
+  "suggest_category": "DL_MathData",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Time-Library-for-TwinCAT/blob/a50a9fab9181796dd1012815f9fd6f33d59aabe1/FisoThemes-Time-Library-for-TwinCAT-HEAD/src/FsTime/POUs/FB_Stopwatch.TcPOU",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "commit": "a50a9fab9181796dd1012815f9fd6f33d59aabe1",
+  "extraction_point": "秒表：Start/Stop/Clear 三态 + 累计时长累加语义",
+  "signature": "(无输入参数)",
+  "loc": 16,
+  "dialect": [
+   "TwinCAT",
+   "LTIME"
+  ],
+  "defense_gaps": [
+   "Stop()/ElapsedTime 存在链式双赋值 `:= :=`（真实缺陷，来源可查证）",
+   "ElapsedTime getter 会写 _tElapsedTime（getter 有副作用，非幂等）",
+   "Clear() 只在运行时重置 _tStartTime，停机态清零后 _tStartTime 保持陈旧值"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "837ab064218d3d53"
+  },
+  "priority": 1,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Time-Library-for-TwinCAT/blob/a50a9fab9181796dd1012815f9fd6f33d59aabe1/FisoThemes-Time-Library-for-TwinCAT-HEAD/src/FsTime/POUs/FB_Stopwatch.TcPOU",
+   "commit_sha": "a50a9fab9181796dd1012815f9fd6f33d59aabe1",
+   "license": "MIT",
+   "extraction_point": "秒表：Start/Stop/Clear 三态 + 累计时长累加语义",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；双赋值缺陷正是本件增量价值（作为反例测试向量）",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "FB_TimeSpan",
+  "suggest_category": "DL_MathData",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Time-Library-for-TwinCAT/blob/a50a9fab9181796dd1012815f9fd6f33d59aabe1/FisoThemes-Time-Library-for-TwinCAT-HEAD/src/FsTime/POUs/FB_TimeSpan.TcPOU",
+  "repo": "fisothemes/FisoThemes-Time-Library-for-TwinCAT",
+  "commit": "a50a9fab9181796dd1012815f9fd6f33d59aabe1",
+  "extraction_point": "时间跨度分解：天/时/分/秒/毫秒/微秒/纳秒 取模分级链",
+  "signature": "(无输入参数)",
+  "loc": 20,
+  "dialect": [
+   "TwinCAT",
+   "LTIME"
+  ],
+  "defense_gaps": [
+   "Second 用 TIME#1M（32 位 TIME 字面量）与 LTIME 混算，存在 32 位截断风险",
+   "各分量统一 TO_ULINT 再模除，未校验 _tTick 为负（LTIME 为有符号）",
+   "Microsecond 注释称 0..999 实为 0..999，Nanosecond 同，但未做范围断言"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "2b468d76c8aff371"
+  },
+  "priority": 1,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Time-Library-for-TwinCAT/blob/a50a9fab9181796dd1012815f9fd6f33d59aabe1/FisoThemes-Time-Library-for-TwinCAT-HEAD/src/FsTime/POUs/FB_TimeSpan.TcPOU",
+   "commit_sha": "a50a9fab9181796dd1012815f9fd6f33d59aabe1",
+   "license": "MIT",
+   "extraction_point": "时间跨度分解：天/时/分/秒/毫秒/微秒/纳秒 取模分级链",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；分级取模语义是 MathData 高价值补口",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_PreserveError",
+  "suggest_category": "DL_MathData",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Errors/F_PreserveError.TcPOU",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "commit": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+  "extraction_point": "首错优先：Error.Code<>0 时把后续错误写入 dummy 抑制，保根因",
+  "signature": "IN Error:REFERENCE TO T_Error",
+  "loc": 25,
+  "dialect": [
+   "TwinCAT",
+   "SysTimeRtc"
+  ],
+  "defense_gaps": [
+   "REFERENCE TO 返回别名，调用侧若长期持有会指向 dummy 而丢失后续诊断",
+   "仅判 Code<>0 不判 Message，隐式错误（Code=0 有消息）不触发抑制"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "ad32b556ad040d93"
+  },
+  "priority": 1,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Errors/F_PreserveError.TcPOU",
+   "commit_sha": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+   "license": "MIT",
+   "extraction_point": "首错优先：Error.Code<>0 时把后续错误写入 dummy 抑制，保根因",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；首错优先是 DL_Base 错误链缺失语义",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_RoundToDecimalPlaces",
+  "suggest_category": "DL_Base",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_RoundToDecimalPlaces.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "按小数位四舍五入：EXPT(10,n) 倍率 + 截断 + 0.5 进位",
+  "signature": "IN fValue:LREAL; IN nDecimalPlaces:USINT",
+  "loc": 16,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "★真实缺陷：LIMIT 上界误写为 LREAL_MIN（应为 LREAL_MAX），函数整体恒被夹到下限",
+   "同库 F_SetDecimalPlaces 用正确上界，可交叉证明此处为复制粘贴错误",
+   "nDecimalPlaces 为 USINT 未限 0..15，EXPT(10,n) 大值溢出 LREAL"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "c961b971e0dc60f8"
+  },
+  "priority": 1,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_RoundToDecimalPlaces.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "按小数位四舍五入：EXPT(10,n) 倍率 + 截断 + 0.5 进位",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "★反例价值最高：可作「夹紧上下界写错」的测试向量；改写时须修 LREAL_MAX",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_SetDecimalPlaces",
+  "suggest_category": "DL_Base",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_SetDecimalPlaces.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "按小数位截断（非进位）：倍率乘-截断-除 三步",
+  "signature": "IN fValue:LREAL; IN nDecimalPlaces:USINT",
+  "loc": 13,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "截断非四舍五入，与 F_RoundToDecimalPlaces 语义不同名近，易误用",
+   "nDecimalPlaces 无上限校验，EXPT 溢出未防"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "ecbf55270565a13a"
+  },
+  "priority": 1,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_SetDecimalPlaces.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "按小数位截断（非进位）：倍率乘-截断-除 三步",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；与 Round 件成对提供，避免语义混淆",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_CreateError",
+  "suggest_category": "DL_MathData",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Errors/F_CreateError.TcPOU",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "commit": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+  "extraction_point": "错误对象构造：描述符+代码+本地高精度时间戳 三元装配",
+  "signature": "IN ipDescriptor:I_ErrorDescriptor; IN Code:T_ErrorCode",
+  "loc": 29,
+  "dialect": [
+   "TwinCAT",
+   "SysTimeRtc"
+  ],
+  "defense_gaps": [
+   "强依赖 SysTimeRtc.SysTimeRtcConvertUtcToLocal（TwinCAT 方言），不可移植",
+   "UTC→本地转换失败仅取 nResult 未判错，时间戳可能为 0"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "51db598831e5d277"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Errors/F_CreateError.TcPOU",
+   "commit_sha": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+   "license": "MIT",
+   "extraction_point": "错误对象构造：描述符+代码+本地高精度时间戳 三元装配",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "黄区式借鉴：只取「描述符+码+时间戳」三元语义，实现 clean-room",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_CreateErrorFromStartRange",
+  "suggest_category": "DL_MathData",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Errors/F_CreateErrorFromStartRange.TcPOU",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "commit": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+  "extraction_point": "错误码段位分配：给定起始段 + 偏移生成不冲突错误码",
+  "signature": "IN ipDescriptor:I_ErrorDescriptor; IN StartRange:T_ErrorCode; IN Code:T_ErrorCode",
+  "loc": 32,
+  "dialect": [
+   "TwinCAT",
+   "SysTimeRtc"
+  ],
+  "defense_gaps": [
+   "同 F_CreateError 的 SysTimeRtc 方言依赖",
+   "段位边界未校验（起始+偏移可越出描述符声明区间）"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "f877d184c8177e74"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Errors/F_CreateErrorFromStartRange.TcPOU",
+   "commit_sha": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+   "license": "MIT",
+   "extraction_point": "错误码段位分配：给定起始段 + 偏移生成不冲突错误码",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可借鉴「码段预留防撞」语义，是我库错误码规划缺口",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "FB_Error",
+  "suggest_category": "DL_MathData",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Errors/FB_Error.TcPOU",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "commit": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+  "extraction_point": "错误对象基类：Code/Message/Timestamp 只读视图",
+  "signature": "(无输入参数)",
+  "loc": 10,
+  "dialect": [
+   "TwinCAT",
+   "SysTimeRtc"
+  ],
+  "defense_gaps": [
+   "纯装配壳零控制逻辑，增量价值仅在字段编排",
+   "依赖 I_ErrorDescriptor 反射接口族"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "3ac00b7158957999"
+  },
+  "priority": 3,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Errors/FB_Error.TcPOU",
+   "commit_sha": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+   "license": "MIT",
+   "extraction_point": "错误对象基类：Code/Message/Timestamp 只读视图",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "只借接口分层，实现自研",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "FB_MutableError",
+  "suggest_category": "DL_Base",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Errors/FB_MutableError.TcPOU",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "commit": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+  "extraction_point": "可变错误对象：EXTENDS FB_Error 开放 setter 子类",
+  "signature": "(无输入参数)",
+  "loc": 8,
+  "dialect": [
+   "TwinCAT",
+   "SysTimeRtc"
+  ],
+  "defense_gaps": [
+   "零 I/O 装配壳",
+   "依赖动态创建 attribute，非标准 IEC"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "4f927cbe200c65e4"
+  },
+  "priority": 3,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Errors/FB_MutableError.TcPOU",
+   "commit_sha": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+   "license": "MIT",
+   "extraction_point": "可变错误对象：EXTENDS FB_Error 开放 setter 子类",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "仅记录「只读基类+可变子类」分层范式",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "FB_ErrorTimestamp",
+  "suggest_category": "DL_MathData",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Timestamp/FB_ErrorTimestamp.TcPOU",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "commit": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+  "extraction_point": "错误时间戳封装：ULINT 毫秒时间基",
+  "signature": "(无输入参数)",
+  "loc": 7,
+  "dialect": [
+   "TwinCAT",
+   "SysTimeRtc"
+  ],
+  "defense_gaps": [
+   "零 I/O 装配壳，仅存 _nTimestamp",
+   "时间基定义（UTC/本地/单调）未在声明中约束"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "126d10334dbc8399"
+  },
+  "priority": 3,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Timestamp/FB_ErrorTimestamp.TcPOU",
+   "commit_sha": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+   "license": "MIT",
+   "extraction_point": "错误时间戳封装：ULINT 毫秒时间基",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "语义窄，仅记录 ULINT 时间基选型",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_Lerp",
+  "suggest_category": "DL_Base",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_Lerp.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "线性插值 start+(end-start)*pct",
+  "signature": "IN fStartValue:LREAL; IN fEndValue:LREAL; IN fPercentage:LREAL",
+  "loc": 9,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "文档称 pct 取 0..1，实现未夹紧 → 外插静默生效（超程风险）",
+   "未防御 start/end 为 NaN/Inf，污染下游"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "d83e6af291bf3dd1"
+  },
+  "priority": 1,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_Lerp.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "线性插值 start+(end-start)*pct",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；必须补 pct 夹紧与 NaN 闸",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_GetNaN",
+  "suggest_category": "DL_MathData",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_GetNaN.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "NaN 哨兵值生成：VAR_STAT 缓存 TO_LREAL('#NaN')",
+  "signature": "(无输入参数)",
+  "loc": 7,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "TO_LREAL('#NaN') 字符串转 NaN 为厂商相关，跨平台结果不一",
+   "无 _isnan 配套判据"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "97d9e04f732ffad1"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_GetNaN.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "NaN 哨兵值生成：VAR_STAT 缓存 TO_LREAL('#NaN')",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写为常量哨兵 + 配套判据",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_GetInf",
+  "suggest_category": "DL_MathData",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_GetInf.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "正无穷哨兵值生成：VAR_STAT 缓存 TO_LREAL('#Inf')",
+  "signature": "(无输入参数)",
+  "loc": 7,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "TO_LREAL('#Inf') 厂商相关",
+   "仅正无穷，无负无穷配套"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "041e676cec963c2e"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_GetInf.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "正无穷哨兵值生成：VAR_STAT 缓存 TO_LREAL('#Inf')",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写为常量哨兵",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_DintToSize",
+  "suggest_category": "DL_Algo",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/Conversions/F_DintToSize.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "有符号→尺寸类型钳位转换：LIMIT(0, v, DINT_MAX) 后 TO_UDINT",
+  "signature": "IN nValue:DINT",
+  "loc": 10,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "上界用 DINT_MAX 而非 T_Size 上界，语义错位（应夹 T_SIZE_MAX）",
+   "负数静默夹 0，调用侧无法区分「真 0」与「负值被夹」"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "2c235021422a86d2"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/Conversions/F_DintToSize.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "有符号→尺寸类型钳位转换：LIMIT(0, v, DINT_MAX) 后 TO_UDINT",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；钳位+错误码回传是本库缺口",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_PositionToSize",
+  "suggest_category": "DL_Motion",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/Conversions/F_PositionToSize.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "位置→尺寸钳位：LIMIT(T_SIZE_MIN, pos, T_SIZE_MAX)",
+  "signature": "IN Position:T_Position",
+  "loc": 10,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "钳位无错误回传，越界静默",
+   "边界常量依赖 GVL_TypeValueLimits 全局装配"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "c420880c197330ba"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/Conversions/F_PositionToSize.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "位置→尺寸钳位：LIMIT(T_SIZE_MIN, pos, T_SIZE_MAX)",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；与 DintToSize 成族，注意上界口径不一致",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_AllAreTrue",
+  "suggest_category": "DL_Motion",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_AllAreTrue.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "全真判据：FOR + 早退 RETURN（依赖函数返回值默认 FALSE）",
+  "signature": "INOUT arValues:ARRAY[*] OF BOOL",
+  "loc": 14,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "早退裸 RETURN 依赖返回值默认初始化，IEC 未强制，跨厂商风险",
+   "空数组返回 TRUE（空真 vacuous truth），调用侧易误判"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "24ea6f2e66ffe1e3"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_AllAreTrue.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "全真判据：FOR + 早退 RETURN（依赖函数返回值默认 FALSE）",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；空真语义是高价值测试向量",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_AllAreFalse",
+  "suggest_category": "DL_Motion",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_AllAreFalse.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "全假判据：FOR + 早退 RETURN",
+  "signature": "INOUT arValues:ARRAY[*] OF BOOL",
+  "loc": 14,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "同 AllAreTrue 的裸 RETURN 依赖",
+   "空数组返回 TRUE（空真）"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "e66f7a90eb7a3d19"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_AllAreFalse.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "全假判据：FOR + 早退 RETURN",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；与 AllAreTrue 成对",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_AnyAreTrue",
+  "suggest_category": "DL_Motion",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_AnyAreTrue.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "存在真判据：任一为真即返回",
+  "signature": "INOUT arValues:ARRAY[*] OF BOOL",
+  "loc": 12,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "裸 RETURN 依赖默认返回值",
+   "ARRAY[*] 泛型入参未校验上下界合法性"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "0593e978f098080b"
+  },
+  "priority": 3,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_AnyAreTrue.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "存在真判据：任一为真即返回",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；低复杂度",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_AnyAreFalse",
+  "suggest_category": "DL_Motion",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_AnyAreFalse.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "存在假判据：任一为假即返回",
+  "signature": "INOUT arValues:ARRAY[*] OF BOOL",
+  "loc": 12,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "裸 RETURN 依赖默认返回值",
+   "与 F_AllAreTrue 逻辑对偶，易混淆命名"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "f5574d568e9ca47f"
+  },
+  "priority": 3,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_AnyAreFalse.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "存在假判据：任一为假即返回",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可直接改写；建议改名消歧",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_SearchMemory",
+  "suggest_category": "DL_Motion",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_SearchMemory.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "内存字节序列搜索：双层 FOR + 内层 EXIT 跳出不匹配",
+  "signature": "IN pAddress:POINTER TO BYTE; IN Size:T_Size; IN pValue:POINTER TO BYTE; IN ValueSize:T_Size",
+  "loc": 26,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "内层 EXIT 只跳出内层循环，需外层标志位才正确（实现依赖后续判断）",
+   "iEnd:=Size-ValueSize 可为负，负终值 FOR 行为厂商相关",
+   "入参 pAddress/pValue/ValueSize 为 0 时裸 RETURN，返回值默认 0 与「未找到」不可区分"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "c737db12defc6e21"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_SearchMemory.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "内存字节序列搜索：双层 FOR + 内层 EXIT 跳出不匹配",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可借鉴双层扫描+边界收缩语义；移植需换安全数组访问",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_SwapMemory",
+  "suggest_category": "DL_Motion",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_SwapMemory.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "内存块交换：按 XWORD 宽块 + 尾部残字节两段处理",
+  "signature": "IN pAddress1:POINTER TO BYTE; IN pAddress2:POINTER TO BYTE; IN Size:T_Size",
+  "loc": 28,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "Size<SIZEOF(__XWORD) 时 End 为负，FOR 负终值厂商相关",
+   "__XWORD 为 TwinCAT 方言类型，非标准 IEC",
+   "pAddress1=pAddress2 时裸 RETURN，同类别名未拦"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "f983fc8e07090540"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_SwapMemory.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "内存块交换：按 XWORD 宽块 + 尾部残字节两段处理",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可借鉴「宽块+尾残」分段拷贝范式",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_Hash",
+  "suggest_category": "DL_Motion",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_Hash.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "MurmurHash3 内存块哈希：分块轮转 + 尾部混合",
+  "signature": "IN pAddress:POINTER TO BYTE; IN Size:T_Size; IN Seed:DWORD",
+  "loc": 64,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "分块读取未校验块长对齐，尾块越界风险",
+   "种子/长度入参为 0 时未定义行为"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "92a49273928fb181"
+  },
+  "priority": 1,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_Hash.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "MurmurHash3 内存块哈希：分块轮转 + 尾部混合",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可借鉴 MurmurHash3 分块混合语义；实现 clean-room",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_GetCurrentTaskCycleTime",
+  "suggest_category": "DL_MathData",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_GetCurrentTaskCycleTime.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "当前任务周期时间读取：任务索引→_TaskInfo 表查",
+  "signature": "(无输入参数)",
+  "loc": 14,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "强依赖 TwinCAT_SystemInfoVarList 全局变量（重度方言）",
+   "非任务上下文返回 0，无错误标识"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "db30807258f213ae"
+  },
+  "priority": 3,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_GetCurrentTaskCycleTime.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "当前任务周期时间读取：任务索引→_TaskInfo 表查",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "仅借「任务周期可查询」语义，实现自研",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "FB_PlcTaskCycleChangeDetector",
+  "suggest_category": "DL_Algo",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/FB_PlcTaskCycleChangeDetector.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "任务周期变更检测：监测任务索引对应周期是否被改",
+  "signature": "(无输入参数)",
+  "loc": 11,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "依赖 initialize 构造参数指定任务索引，非标准 IEC 实例化",
+   "变更瞬间无事件标志，仅状态位"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "c5328bbd59298b65"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/FB_PlcTaskCycleChangeDetector.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "任务周期变更检测：监测任务索引对应周期是否被改",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可借鉴「周期抖动检测」语义",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "FB_RandomNumberGenerator",
+  "suggest_category": "DL_MathData",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/FB_RandomNumberGenerator.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "伪随机数发生器：可播种 + 多分布方法",
+  "signature": "(无输入参数)",
+  "loc": 13,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "种子为构造参数非标准 IEC 模式",
+   "ADS-RPC 可调用方法暴露写入口，无鉴权"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "c6b1383bfa6cc1fe"
+  },
+  "priority": 2,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/FB_RandomNumberGenerator.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "伪随机数发生器：可播种 + 多分布方法",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "可借鉴可播种 PRNG 语义",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "FB_DiskErrorLogger",
+  "suggest_category": "DL_Algo",
+  "kind": "FB",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Loggers/FB_DiskErrorLogger.TcPOU",
+  "repo": "fisothemes/FisoThemes-Error-Library-for-TwinCAT",
+  "commit": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+  "extraction_point": "错误落盘日志器：文件路径 + 错误对象序列化",
+  "signature": "(无输入参数)",
+  "loc": 14,
+  "dialect": [
+   "TwinCAT",
+   "SysTimeRtc"
+  ],
+  "defense_gaps": [
+   "强依赖 FsCommon 文件 API（方言）",
+   "无落盘失败回退，磁盘满静默丢弃"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "1a19bb6b33ccde15"
+  },
+  "priority": 3,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Error-Library-for-TwinCAT/blob/be4e5311d7aa7ab37133c80e4964e8f2d324bcb1/FisoThemes-Error-Library-for-TwinCAT-HEAD/src/FsError/POUs/Loggers/FB_DiskErrorLogger.TcPOU",
+   "commit_sha": "be4e5311d7aa7ab37133c80e4964e8f2d324bcb1",
+   "license": "MIT",
+   "extraction_point": "错误落盘日志器：文件路径 + 错误对象序列化",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "仅借「错误持久化」语义，实现自研",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "F_GetCurrentTaskIndex",
+  "suggest_category": "DL_MathData",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_GetCurrentTaskIndex.TcPOU",
+  "repo": "fisothemes/FisoThemes-Common-Library-for-TwinCAT",
+  "commit": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+  "extraction_point": "当前任务索引读取（其他任务查询类件的支撑基元）",
+  "signature": "(无输入参数)",
+  "loc": 12,
+  "dialect": [
+   "TwinCAT",
+   "__SYSTEM",
+   "GVL_TypeValueLimits"
+  ],
+  "defense_gaps": [
+   "重度 TwinCAT 方言",
+   "非任务上下文行为未定义"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "a003a80b25ea320e"
+  },
+  "priority": 3,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Common-Library-for-TwinCAT/blob/e90d62de245d5223f89e0beaac9ff6569c2231b8/FisoThemes-Common-Library-for-TwinCAT-HEAD/src/FsCommon/POUs/F_GetCurrentTaskIndex.TcPOU",
+   "commit_sha": "e90d62de245d5223f89e0beaac9ff6569c2231b8",
+   "license": "MIT",
+   "extraction_point": "当前任务索引读取（其他任务查询类件的支撑基元）",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "支撑件，低优先级",
+  "round": "R93",
+  "status": "candidate"
+ },
+ {
+  "name": "FsF_GetSize",
+  "suggest_category": "DL_MathData",
+  "kind": "FC",
+  "tier": "green",
+  "license": "MIT",
+  "license_class": "green",
+  "license_evidence": "LICENSE 正文首行 'MIT License' / Copyright (c) 2023-2024 Goodwill Mzumala（API spdx=MIT，正文核验一致）",
+  "source_url": "https://github.com/fisothemes/FisoThemes-Standard-Library-for-TwinCAT/blob/052423217e2522c0eedbfc929f926d0683152b5a/FisoThemes-Standard-Library-for-TwinCAT-HEAD/Source/FisoThemes Standard Library/FisoThemes Standard Library/Fs_Standard/Core/Functions/FsF_GetSize.TcPOU",
+  "repo": "fisothemes/FisoThemes-Standard-Library-for-TwinCAT",
+  "commit": "052423217e2522c0eedbfc929f926d0683152b5a",
+  "extraction_point": "接口对象静态内存尺寸探测：CASE 内存区 + 逐字节扫描",
+  "signature": "IN ipInterface:FsI_Unknown",
+  "loc": 19,
+  "dialect": [
+   "TwinCAT",
+   "Tc2_System"
+  ],
+  "defense_gaps": [
+   "CASE 分支需覆盖全部 FsT_MemArea 枚举，缺省分支未防御",
+   "注释自承性能密集、禁止循环调用（禁止性约束不可强制）",
+   "依赖 Tc2_System.F_CheckMemoryArea 反射（方言）"
+  ],
+  "dedup": {
+   "name": "pass",
+   "fingerprint": "pass",
+   "semantic": "new",
+   "fingerprint_sha1": "4d5ea6dfad981dd2"
+  },
+  "priority": 3,
+  "code_excerpt": null,
+  "mode": "rewrite",
+  "provenance": {
+   "source_url": "https://github.com/fisothemes/FisoThemes-Standard-Library-for-TwinCAT/blob/052423217e2522c0eedbfc929f926d0683152b5a/FisoThemes-Standard-Library-for-TwinCAT-HEAD/Source/FisoThemes Standard Library/FisoThemes Standard Library/Fs_Standard/Core/Functions/FsF_GetSize.TcPOU",
+   "commit_sha": "052423217e2522c0eedbfc929f926d0683152b5a",
+   "license": "MIT",
+   "extraction_point": "接口对象静态内存尺寸探测：CASE 内存区 + 逐字节扫描",
+   "mode": "rewrite",
+   "round": "R93"
+  },
+  "note": "仅借「内存区分类」语义",
+  "round": "R93",
+  "status": "candidate"
+ }
+]
