@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
- "version": "v2.93.0",
- "total_components": 2329,
- "last_updated": "2026-12-01T08:43:47+08:00",
+ "version": "v2.94.0",
+ "total_components": 2373,
+ "last_updated": "2026-12-01T10:39:51+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -54751,15 +54751,1071 @@
    },
    "round": "R103",
    "description": "母液排放与杂质富集联锁：硫酸根/钙镁富集度累计、定时定量排放、跨拍锁存（R20/R21）"
+  },
+  {
+   "name": "FB_DL_SulfuricContactTowerSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SulfuricContactTowerSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-硫酸/硝酸生产-接触法吸收与尾气脱硝",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 279,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Process"
+   },
+   "round": "R104",
+   "description": "接触法转化器分段温控与转化段切换状态机；入参afBedTemp/fSo2Inlet/fO2Ratio，出参bBedReady/fBedTrimOut/eState"
+  },
+  {
+   "name": "FC_DL_SulfuricConversionRateCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SulfuricConversionRateCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-硫酸/硝酸生产-接触法吸收与尾气脱硝",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 154,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Process"
+   },
+   "round": "R104",
+   "description": "SO2分段平衡转化率与平衡限幅(含温度补偿)；入参afBedTemp/fSo2In/fO2In，出参fConvRate/fEquilLimit"
+  },
+  {
+   "name": "FB_DL_SulfuricAbsorptionAcidLoopSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SulfuricAbsorptionAcidLoopSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-硫酸/硝酸生产-接触法吸收与尾气脱硝",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 237,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Process"
+   },
+   "round": "R104",
+   "description": "吸收塔循环酸浓度调节与串酸切换时序；入参fAcidStrength/fAcidTemp/fAcidFlow，出参fMakeupValveOut/eState"
+  },
+  {
+   "name": "FC_DL_SulfuricAcidDilutionCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SulfuricAcidDilutionCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-硫酸/硝酸生产-接触法吸收与尾气脱硝",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 136,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Process"
+   },
+   "round": "R104",
+   "description": "浓硫酸稀释加水量与混合温升平衡；入参fAcidMass/fC1/fC2/fT0，出参fWaterAdd/fTmixEst"
+  },
+  {
+   "name": "FC_DL_SulfuricAcidDensityConcCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SulfuricAcidDensityConcCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-硫酸/硝酸生产-接触法吸收与尾气脱硝",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 143,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Process"
+   },
+   "round": "R104",
+   "description": "硫酸浓度-密度-冰点三元换算(20C基准)；入参fDensity/fTemp/eMode，出参fConcPct/fFreezeC"
+  },
+  {
+   "name": "FB_DL_NitricAbsorberTraySeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_NitricAbsorberTraySeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-硫酸/硝酸生产-接触法吸收与尾气脱硝",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 238,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Process"
+   },
+   "round": "R104",
+   "description": "硝酸吸收塔塔板冷却水与液位分段时序；入参afTrayLevel/fCwTemp/fAbsPress，出参fCwValveOut/bTrayOk"
+  },
+  {
+   "name": "FC_DL_NitricAbsorptionYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_NitricAbsorptionYieldCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-硫酸/硝酸生产-接触法吸收与尾气脱硝",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 142,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Process"
+   },
+   "round": "R104",
+   "description": "硝酸吸收率与NOx出口平衡核算；入参fNoxIn/fNoxOut/fFlueFlow/fAbsPress，出参fAbsYield/fNo2Share"
+  },
+  {
+   "name": "FB_DL_NitricTailGasScrSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_NitricTailGasScrSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-硫酸/硝酸生产-接触法吸收与尾气脱硝",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 265,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Process"
+   },
+   "round": "R104",
+   "description": "尾气SCR脱硝喷氨-吹扫-温窗联锁状态机；入参fNoxOut/fFlueTemp/fNh3Press，出参fNh3ValveOut/bScrPermit/eState"
+  },
+  {
+   "name": "FC_DL_NitricAmmoniaSlipCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_NitricAmmoniaSlipCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-硫酸/硝酸生产-接触法吸收与尾气脱硝",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 139,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Process"
+   },
+   "round": "R104",
+   "description": "氨逃逸与喷氨摩尔比NSR计算；入参fNoxIn/fNh3Dosed/fFlueFlow，出参fNsr/fSlipPpm"
+  },
+  {
+   "name": "FB_DL_NitricAcidBleachSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_NitricAcidBleachSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-硫酸/硝酸生产-接触法吸收与尾气脱硝",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 230,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Process"
+   },
+   "round": "R104",
+   "description": "硝酸漂白塔脱NO2空气量与终点判定时序；入参fNo2Resid/fAirFlow/fBleachTemp，出参fAirValveOut/bBleachDone"
+  },
+  {
+   "name": "FB_DL_LngMrCompositionTrimSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_LngMrCompositionTrimSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-LNG 液化与再气化-冷箱BOG卸料",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 275,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "混合冷剂配比(N2/CH4/C2/C3/iC4)多阀调节状态机；入参afMolPct/afMolPctSp/fSuctionPress，出参afTrimOut/bStable"
+  },
+  {
+   "name": "FC_DL_LngMrEnthalpyCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LngMrEnthalpyCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-LNG 液化与再气化-冷箱BOG卸料",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 179,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "混合冷剂泡露点与单位制冷量估算；入参afMolPct/fPress/fTemp，出参fRefCapacity/fDewC/fBubbleC"
+  },
+  {
+   "name": "FB_DL_LngBogRecondenserSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_LngBogRecondenserSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-LNG 液化与再气化-冷箱BOG卸料",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 251,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "BOG再冷凝器液位-压力-负荷协调状态机；入参fBogFlow/fCondLevel/fCondPress，出参fLiquidValveOut/bTripLatch/eState"
+  },
+  {
+   "name": "FC_DL_LngBogRateCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LngBogRateCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-LNG 液化与再气化-冷箱BOG卸料",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 146,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "BOG产生量(漏热+卸料闪蒸+置换)估算；入参fTankVol/fFillPct/fAmbTemp/fFlashRatio，出参fBogNm3h"
+  },
+  {
+   "name": "FB_DL_LngLoadingArmSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_LngLoadingArmSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-LNG 液化与再气化-冷箱BOG卸料",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 222,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "槽车卸料臂对接-预冷-卸料-吹扫-脱离时序；入参bQcOk/bEsdOk/fArmAngle，出参fArmCmd/bPerfLatch/eState"
+  },
+  {
+   "name": "FC_DL_LngVaporReturnBalanceCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LngVaporReturnBalanceCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-LNG 液化与再气化-冷箱BOG卸料",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 129,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "卸料回气量与槽车压力平衡核算；入参fLiquidFlow/fVaporFlow/fTruckPress，出参fReturnNeed/fPressDev"
+  },
+  {
+   "name": "FB_DL_LngSubmergedPumpSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_LngSubmergedPumpSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-LNG 液化与再气化-冷箱BOG卸料",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 220,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "潜液泵防汽蚀启停与最小淹没深度判定；入参fPumpLevel/fNpshAvail/fMotorCurrent，出参bPumpRun/fSpeedOut/bCavLatch"
+  },
+  {
+   "name": "FC_DL_LngStratificationIndexCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LngStratificationIndexCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-LNG 液化与再气化-冷箱BOG卸料",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 153,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "储罐分层与翻滚判据(密度差x层高)；入参afDensity/afLayerH/fHeatIn，出参fStratIndex/bRolloverRisk"
+  },
+  {
+   "name": "FB_DL_LngRegasVaporizerSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_LngRegasVaporizerSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-LNG 液化与再气化-冷箱BOG卸料",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 225,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "再气化器出口温控与海水/空温列切换；入参fOutletTemp/fSeawaterTemp/fGasFlow，出参fHeatValveOut/bSwitchReq"
+  },
+  {
+   "name": "FC_DL_LngTankHeatLeakCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LngTankHeatLeakCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-LNG 液化与再气化-冷箱BOG卸料",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 140,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "储罐日蒸发率BOR(漏热+绝热层)核算；入参fArea/fInsulK/fDeltaT/fLatentH，出参fHeatLeakW/fBorPct"
+  },
+  {
+   "name": "FB_DL_LyophilStopperingSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_LyophilStopperingSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-制药冻干与灭菌釜-升华SIP",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 256,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "真空/充氮压塞(搁板下压+液压保持+泄漏判定)状态机；入参fChamberPress/fShelfPos/fHydPress，出参bStopperDone/fN2ValveOut/eState"
+  },
+  {
+   "name": "FC_DL_LyophilCollapseTempCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LyophilCollapseTempCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-制药冻干与灭菌釜-升华SIP",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 168,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "崩解温度判据(电阻法拐点+冰晶软化)；入参afProdTemp/afResistance/afRampRate，出参fTgCollapse/bRisk"
+  },
+  {
+   "name": "FB_DL_LyophilCondenserThawSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_LyophilCondenserThawSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-制药冻干与灭菌釜-升华SIP",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 229,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "冷阱化霜-排水-复抽真空-复压时序；入参fCondTemp/fCondPress/fDefrostTemp，出参fDefrostValveOut/bReadyToRun/eState"
+  },
+  {
+   "name": "FC_DL_LyophilVialIceLoadCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LyophilVialIceLoadCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-制药冻干与灭菌釜-升华SIP",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 133,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "西林瓶冰层质量与冷阱负荷估算；入参nVialCount/fFillVol/fSolidPct/fIceDensity，出参fIceMass/fCondLoadKw"
+  },
+  {
+   "name": "FB_DL_LyophilVialLoadSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_LyophilVialLoadSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-制药冻干与灭菌釜-升华SIP",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 194,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "小门进出料与搁板就位联锁时序；入参bDoorClosed/bShelfHome/bVialPresent，出参bLoadPermit/bShelfCmd/eState"
+  },
+  {
+   "name": "FC_DL_LyophilN2BleedValveCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LyophilN2BleedValveCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-制药冻干与灭菌釜-升华SIP",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 135,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "掺气微压N2补气阀位(前馈+死区)计算；入参fPressAct/fPressSp/fLeakRate，出参fN2ValveOut/bInBand"
+  },
+  {
+   "name": "FB_DL_AutoclaveNelsonPurgeSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_AutoclaveNelsonPurgeSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-制药冻干与灭菌釜-升华SIP",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 224,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "灭菌釜空气排除(Nelson曲线判据)与升温许可时序；入参fChamberTemp/fChamberPress/fDrainTemp，出参bAirRemoved/fSteamValveOut/eState"
+  },
+  {
+   "name": "FC_DL_AutoclaveF0AccumCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_AutoclaveF0AccumCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-制药冻干与灭菌釜-升华SIP",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 125,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "F0灭菌强度累计(121.1C基准z=10C)；入参fChamberTemp/fSampleDt，出参fF0/fF0Rate"
+  },
+  {
+   "name": "FB_DL_AutoclaveCipDrainSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_AutoclaveCipDrainSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-制药冻干与灭菌釜-升华SIP",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 217,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "灭菌釜CIP排水-降温-保压冷却时序；入参bCipReq/fChamberTemp/fSumpLevel，出参bDrainCmd/fCoolValveOut/eState"
+  },
+  {
+   "name": "FC_DL_SipSteamQualityCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SipSteamQualityCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-制药冻干与灭菌釜-升华SIP",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 148,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Device"
+   },
+   "round": "R104",
+   "description": "纯蒸汽干度与不凝性气体判据(EN285口径)；入参fSteamTemp/fSteamPress/fNcgRise，出参fDryness/fNcgPct/bPass"
+  },
+  {
+   "name": "FB_DL_BlackLiquorEvapTrainSeq",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_BlackLiquorEvapTrainSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-纸浆黑液碱回收-固形物绿液苛化",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 275,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Algo"
+   },
+   "round": "R104",
+   "description": "多效蒸发效体投用/切出与出效固形物终点时序；入参afEffectTemp/afSolids/fVacuum，出参afSteamValveOut/bTargetReached/eState"
+  },
+  {
+   "name": "FC_DL_BlackLiquorSolidsCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_BlackLiquorSolidsCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-纸浆黑液碱回收-固形物绿液苛化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 120,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Algo"
+   },
+   "round": "R104",
+   "description": "黑液固形物浓度(密度-温度-碱比补偿)；入参fDensity/fLiquorTemp/fAlkaliRatio，出参fSolidsPct"
+  },
+  {
+   "name": "FB_DL_GreenLiquorCausticizingSeq",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_GreenLiquorCausticizingSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-纸浆黑液碱回收-固形物绿液苛化",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 239,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Algo"
+   },
+   "round": "R104",
+   "description": "苛化-澄清-过滤三段时序与过量灰补加；入参fGreenLiquorFlow/fLimeDose/fCausticity，出参fLimeValveOut/bSettleDone/eState"
+  },
+  {
+   "name": "FC_DL_GreenLiquorCausticityCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_GreenLiquorCausticityCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-纸浆黑液碱回收-固形物绿液苛化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 124,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Algo"
+   },
+   "round": "R104",
+   "description": "苛化度核算(滴定等效碱)；入参fOhConc/fCo3Conc/fTitreVol，出参fCausticityPct"
+  },
+  {
+   "name": "FB_DL_SmeltDissolvingTankSeq",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_SmeltDissolvingTankSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-纸浆黑液碱回收-固形物绿液苛化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 220,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Algo"
+   },
+   "round": "R104",
+   "description": "熔融物溶解槽注水-爆鸣防护-搅拌时序；入参fTankLevel/fSmeltTemp/fGasDetect，出参fWaterValveOut/bExplosionLatch/eState"
+  },
+  {
+   "name": "FC_DL_SmeltDissolvingDilutionCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_SmeltDissolvingDilutionCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-纸浆黑液碱回收-固形物绿液苛化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 130,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Algo"
+   },
+   "round": "R104",
+   "description": "熔融物溶解稀释比与绿液碱浓达标量；入参fSmeltMass/fSmeltAlkali/fTargetConc，出参fWaterAdd/fGreenLiquorVol"
+  },
+  {
+   "name": "FC_DL_LimeKilnReburnRatioCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_LimeKilnReburnRatioCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-纸浆黑液碱回收-固形物绿液苛化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 144,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Algo"
+   },
+   "round": "R104",
+   "description": "石灰窑回烧配比与有效钙估算；入参fLimeFeed/fCaco3Pct/fKilnTemp，出参fReburnRatio/fActiveCao"
+  },
+  {
+   "name": "FC_DL_GreenLiquorSulfidityCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_GreenLiquorSulfidityCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-纸浆黑液碱回收-固形物绿液苛化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 121,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Algo"
+   },
+   "round": "R104",
+   "description": "绿液硫化度与还原硫分配；入参fNa2s/fNaoh/fTotalTitre，出参fSulfidityPct/fRedSulfur"
+  },
+  {
+   "name": "FB_DL_RecoveryBoilerDraftSeq",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_RecoveryBoilerDraftSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-纸浆黑液碱回收-固形物绿液苛化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 250,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Algo"
+   },
+   "round": "R104",
+   "description": "碱回收炉送风配比与黑液喷枪吹扫时序；入参fO2Outlet/fFurnaceDraft/fLiquorPress，出参afFdFanOut/fNozzlePurgeOut"
+  },
+  {
+   "name": "FC_DL_BlackLiquorHeatingValueCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_BlackLiquorHeatingValueCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-纸浆黑液碱回收-固形物绿液苛化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 127,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Algo"
+   },
+   "round": "R104",
+   "description": "黑液绝干发热量(固形物+残碱贡献)核算；入参fSolidsPct/fOrganicsPct/fAlkaliPct，出参fHhvMjkg/fSteamPotential"
+  },
+  {
+   "name": "FC_DL_ChromeTanBasicityCalc",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_ChromeTanBasicityCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-皮革鞣制-铬鞣植鞣配比",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 142,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Base"
+   },
+   "round": "R104",
+   "description": "铬鞣液碱度与纯碱/还原糖配比；入参fCr2o3/fBasicitySp/fLiquorVol，出参fSodaDose/fSugarDose/fBasicityAct"
+  },
+  {
+   "name": "FC_DL_VegTanLiquorCalc",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_VegTanLiquorCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-皮革鞣制-铬鞣植鞣配比",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 126,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Base"
+   },
+   "round": "R104",
+   "description": "植鞣液浓度与栲胶补加量配比；入参fTanninPct/fLiquorVol/fBathTemp，出参fExtractDose/fBaumeEst"
+  },
+  {
+   "name": "FC_DL_TanPhGradientCalc",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_TanPhGradientCalc.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-皮革鞣制-铬鞣植鞣配比",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 124,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Base"
+   },
+   "round": "R104",
+   "description": "鞣制pH梯度与分段加酸量核算；入参fPhStart/fPhTarget/fBathVol，出参fAcidDose/fPhRamp"
+  },
+  {
+   "name": "FB_DL_TanDrumDoseSeq",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_TanDrumDoseSeq.st",
+   "function_tags": [
+    "r104",
+    "自研原创/行业族-皮革鞣制-铬鞣植鞣配比",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 227,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T10:39:51+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R104-DL_Base"
+   },
+   "round": "R104",
+   "description": "转鼓分段加料(水-酸-鞣剂-提碱)时序与液比联锁；入参bStart/fLiquorRatio/fPhAct，出参bDoseDone/fPumpCmd/eState"
   }
  ],
  "counts": {
-  "DL_Base": 270,
+  "DL_Base": 274,
   "DL_MathData": 483,
-  "DL_Algo": 262,
-  "DL_Device": 392,
+  "DL_Algo": 272,
+  "DL_Device": 412,
   "DL_Motion": 254,
-  "DL_Process": 668
+  "DL_Process": 678
  },
  "provenance": {
   "version": 1,
@@ -54768,5 +55824,5 @@
   "code_reuse_count": 0,
   "coverage": "100% (all components carry origin object)"
  },
- "library_version": "2.93.0"
+ "library_version": "2.94.0"
 }

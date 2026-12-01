@@ -1,0 +1,36 @@
+{
+ "total": 1,
+ "pass": 0,
+ "major": 1,
+ "block": 0,
+ "results": [
+  {
+   "file": "FB_DL_TanDrumDoseSeq.st",
+   "path": "DL_Base\\FB_DL_TanDrumDoseSeq.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 50,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fPumpCmd"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 43,
+     "detail": "bStart 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 49,
+     "detail": "bDoseDone 缺中英双语注释"
+    }
+   ]
+  }
+ ]
+}

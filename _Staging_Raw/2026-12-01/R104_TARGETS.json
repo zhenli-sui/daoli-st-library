@@ -1,0 +1,402 @@
+{
+ "round": "R104",
+ "total": 44,
+ "items": [
+  {
+   "no": 1,
+   "name": "FB_DL_SulfuricContactTowerSeq",
+   "kind": "FB",
+   "cat": "DL_Process",
+   "family": "F1",
+   "complex": true,
+   "spec": "接触法转化器分段温控与转化段切换状态机；入参afBedTemp/fSo2Inlet/fO2Ratio，出参bBedReady/fBedTrimOut/eState"
+  },
+  {
+   "no": 2,
+   "name": "FC_DL_SulfuricConversionRateCalc",
+   "kind": "FC",
+   "cat": "DL_Process",
+   "family": "F1",
+   "complex": false,
+   "spec": "SO2分段平衡转化率与平衡限幅(含温度补偿)；入参afBedTemp/fSo2In/fO2In，出参fConvRate/fEquilLimit"
+  },
+  {
+   "no": 3,
+   "name": "FB_DL_SulfuricAbsorptionAcidLoopSeq",
+   "kind": "FB",
+   "cat": "DL_Process",
+   "family": "F1",
+   "complex": false,
+   "spec": "吸收塔循环酸浓度调节与串酸切换时序；入参fAcidStrength/fAcidTemp/fAcidFlow，出参fMakeupValveOut/eState"
+  },
+  {
+   "no": 4,
+   "name": "FC_DL_SulfuricAcidDilutionCalc",
+   "kind": "FC",
+   "cat": "DL_Process",
+   "family": "F1",
+   "complex": false,
+   "spec": "浓硫酸稀释加水量与混合温升平衡；入参fAcidMass/fC1/fC2/fT0，出参fWaterAdd/fTmixEst"
+  },
+  {
+   "no": 5,
+   "name": "FC_DL_SulfuricAcidDensityConcCalc",
+   "kind": "FC",
+   "cat": "DL_Process",
+   "family": "F1",
+   "complex": false,
+   "spec": "硫酸浓度-密度-冰点三元换算(20C基准)；入参fDensity/fTemp/eMode，出参fConcPct/fFreezeC"
+  },
+  {
+   "no": 6,
+   "name": "FB_DL_NitricAbsorberTraySeq",
+   "kind": "FB",
+   "cat": "DL_Process",
+   "family": "F1",
+   "complex": false,
+   "spec": "硝酸吸收塔塔板冷却水与液位分段时序；入参afTrayLevel/fCwTemp/fAbsPress，出参fCwValveOut/bTrayOk"
+  },
+  {
+   "no": 7,
+   "name": "FC_DL_NitricAbsorptionYieldCalc",
+   "kind": "FC",
+   "cat": "DL_Process",
+   "family": "F1",
+   "complex": false,
+   "spec": "硝酸吸收率与NOx出口平衡核算；入参fNoxIn/fNoxOut/fFlueFlow/fAbsPress，出参fAbsYield/fNo2Share"
+  },
+  {
+   "no": 8,
+   "name": "FB_DL_NitricTailGasScrSeq",
+   "kind": "FB",
+   "cat": "DL_Process",
+   "family": "F1",
+   "complex": true,
+   "spec": "尾气SCR脱硝喷氨-吹扫-温窗联锁状态机；入参fNoxOut/fFlueTemp/fNh3Press，出参fNh3ValveOut/bScrPermit/eState"
+  },
+  {
+   "no": 9,
+   "name": "FC_DL_NitricAmmoniaSlipCalc",
+   "kind": "FC",
+   "cat": "DL_Process",
+   "family": "F1",
+   "complex": false,
+   "spec": "氨逃逸与喷氨摩尔比NSR计算；入参fNoxIn/fNh3Dosed/fFlueFlow，出参fNsr/fSlipPpm"
+  },
+  {
+   "no": 10,
+   "name": "FB_DL_NitricAcidBleachSeq",
+   "kind": "FB",
+   "cat": "DL_Process",
+   "family": "F1",
+   "complex": false,
+   "spec": "硝酸漂白塔脱NO2空气量与终点判定时序；入参fNo2Resid/fAirFlow/fBleachTemp，出参fAirValveOut/bBleachDone"
+  },
+  {
+   "no": 11,
+   "name": "FB_DL_LngMrCompositionTrimSeq",
+   "kind": "FB",
+   "cat": "DL_Device",
+   "family": "F2",
+   "complex": true,
+   "spec": "混合冷剂配比(N2/CH4/C2/C3/iC4)多阀调节状态机；入参afMolPct/afMolPctSp/fSuctionPress，出参afTrimOut/bStable"
+  },
+  {
+   "no": 12,
+   "name": "FC_DL_LngMrEnthalpyCalc",
+   "kind": "FC",
+   "cat": "DL_Device",
+   "family": "F2",
+   "complex": false,
+   "spec": "混合冷剂泡露点与单位制冷量估算；入参afMolPct/fPress/fTemp，出参fRefCapacity/fDewC/fBubbleC"
+  },
+  {
+   "no": 13,
+   "name": "FB_DL_LngBogRecondenserSeq",
+   "kind": "FB",
+   "cat": "DL_Device",
+   "family": "F2",
+   "complex": true,
+   "spec": "BOG再冷凝器液位-压力-负荷协调状态机；入参fBogFlow/fCondLevel/fCondPress，出参fLiquidValveOut/bTripLatch/eState"
+  },
+  {
+   "no": 14,
+   "name": "FC_DL_LngBogRateCalc",
+   "kind": "FC",
+   "cat": "DL_Device",
+   "family": "F2",
+   "complex": false,
+   "spec": "BOG产生量(漏热+卸料闪蒸+置换)估算；入参fTankVol/fFillPct/fAmbTemp/fFlashRatio，出参fBogNm3h"
+  },
+  {
+   "no": 15,
+   "name": "FB_DL_LngLoadingArmSeq",
+   "kind": "FB",
+   "cat": "DL_Device",
+   "family": "F2",
+   "complex": false,
+   "spec": "槽车卸料臂对接-预冷-卸料-吹扫-脱离时序；入参bQcOk/bEsdOk/fArmAngle，出参fArmCmd/bPerfLatch/eState"
+  },
+  {
+   "no": 16,
+   "name": "FC_DL_LngVaporReturnBalanceCalc",
+   "kind": "FC",
+   "cat": "DL_Device",
+   "family": "F2",
+   "complex": false,
+   "spec": "卸料回气量与槽车压力平衡核算；入参fLiquidFlow/fVaporFlow/fTruckPress，出参fReturnNeed/fPressDev"
+  },
+  {
+   "no": 17,
+   "name": "FB_DL_LngSubmergedPumpSeq",
+   "kind": "FB",
+   "cat": "DL_Device",
+   "family": "F2",
+   "complex": false,
+   "spec": "潜液泵防汽蚀启停与最小淹没深度判定；入参fPumpLevel/fNpshAvail/fMotorCurrent，出参bPumpRun/fSpeedOut/bCavLatch"
+  },
+  {
+   "no": 18,
+   "name": "FC_DL_LngStratificationIndexCalc",
+   "kind": "FC",
+   "cat": "DL_Device",
+   "family": "F2",
+   "complex": false,
+   "spec": "储罐分层与翻滚判据(密度差x层高)；入参afDensity/afLayerH/fHeatIn，出参fStratIndex/bRolloverRisk"
+  },
+  {
+   "no": 19,
+   "name": "FB_DL_LngRegasVaporizerSeq",
+   "kind": "FB",
+   "cat": "DL_Device",
+   "family": "F2",
+   "complex": false,
+   "spec": "再气化器出口温控与海水/空温列切换；入参fOutletTemp/fSeawaterTemp/fGasFlow，出参fHeatValveOut/bSwitchReq"
+  },
+  {
+   "no": 20,
+   "name": "FC_DL_LngTankHeatLeakCalc",
+   "kind": "FC",
+   "cat": "DL_Device",
+   "family": "F2",
+   "complex": false,
+   "spec": "储罐日蒸发率BOR(漏热+绝热层)核算；入参fArea/fInsulK/fDeltaT/fLatentH，出参fHeatLeakW/fBorPct"
+  },
+  {
+   "no": 21,
+   "name": "FB_DL_LyophilStopperingSeq",
+   "kind": "FB",
+   "cat": "DL_Device",
+   "family": "F3",
+   "complex": true,
+   "spec": "真空/充氮压塞(搁板下压+液压保持+泄漏判定)状态机；入参fChamberPress/fShelfPos/fHydPress，出参bStopperDone/fN2ValveOut/eState"
+  },
+  {
+   "no": 22,
+   "name": "FC_DL_LyophilCollapseTempCalc",
+   "kind": "FC",
+   "cat": "DL_Device",
+   "family": "F3",
+   "complex": false,
+   "spec": "崩解温度判据(电阻法拐点+冰晶软化)；入参afProdTemp/afResistance/afRampRate，出参fTgCollapse/bRisk"
+  },
+  {
+   "no": 23,
+   "name": "FB_DL_LyophilCondenserThawSeq",
+   "kind": "FB",
+   "cat": "DL_Device",
+   "family": "F3",
+   "complex": true,
+   "spec": "冷阱化霜-排水-复抽真空-复压时序；入参fCondTemp/fCondPress/fDefrostTemp，出参fDefrostValveOut/bReadyToRun/eState"
+  },
+  {
+   "no": 24,
+   "name": "FC_DL_LyophilVialIceLoadCalc",
+   "kind": "FC",
+   "cat": "DL_Device",
+   "family": "F3",
+   "complex": false,
+   "spec": "西林瓶冰层质量与冷阱负荷估算；入参nVialCount/fFillVol/fSolidPct/fIceDensity，出参fIceMass/fCondLoadKw"
+  },
+  {
+   "no": 25,
+   "name": "FB_DL_LyophilVialLoadSeq",
+   "kind": "FB",
+   "cat": "DL_Device",
+   "family": "F3",
+   "complex": false,
+   "spec": "小门进出料与搁板就位联锁时序；入参bDoorClosed/bShelfHome/bVialPresent，出参bLoadPermit/bShelfCmd/eState"
+  },
+  {
+   "no": 26,
+   "name": "FC_DL_LyophilN2BleedValveCalc",
+   "kind": "FC",
+   "cat": "DL_Device",
+   "family": "F3",
+   "complex": false,
+   "spec": "掺气微压N2补气阀位(前馈+死区)计算；入参fPressAct/fPressSp/fLeakRate，出参fN2ValveOut/bInBand"
+  },
+  {
+   "no": 27,
+   "name": "FB_DL_AutoclaveNelsonPurgeSeq",
+   "kind": "FB",
+   "cat": "DL_Device",
+   "family": "F3",
+   "complex": false,
+   "spec": "灭菌釜空气排除(Nelson曲线判据)与升温许可时序；入参fChamberTemp/fChamberPress/fDrainTemp，出参bAirRemoved/fSteamValveOut/eState"
+  },
+  {
+   "no": 28,
+   "name": "FC_DL_AutoclaveF0AccumCalc",
+   "kind": "FC",
+   "cat": "DL_Device",
+   "family": "F3",
+   "complex": false,
+   "spec": "F0灭菌强度累计(121.1C基准z=10C)；入参fChamberTemp/fSampleDt，出参fF0/fF0Rate"
+  },
+  {
+   "no": 29,
+   "name": "FB_DL_AutoclaveCipDrainSeq",
+   "kind": "FB",
+   "cat": "DL_Device",
+   "family": "F3",
+   "complex": false,
+   "spec": "灭菌釜CIP排水-降温-保压冷却时序；入参bCipReq/fChamberTemp/fSumpLevel，出参bDrainCmd/fCoolValveOut/eState"
+  },
+  {
+   "no": 30,
+   "name": "FC_DL_SipSteamQualityCalc",
+   "kind": "FC",
+   "cat": "DL_Device",
+   "family": "F3",
+   "complex": false,
+   "spec": "纯蒸汽干度与不凝性气体判据(EN285口径)；入参fSteamTemp/fSteamPress/fNcgRise，出参fDryness/fNcgPct/bPass"
+  },
+  {
+   "no": 31,
+   "name": "FB_DL_BlackLiquorEvapTrainSeq",
+   "kind": "FB",
+   "cat": "DL_Algo",
+   "family": "F4",
+   "complex": true,
+   "spec": "多效蒸发效体投用/切出与出效固形物终点时序；入参afEffectTemp/afSolids/fVacuum，出参afSteamValveOut/bTargetReached/eState"
+  },
+  {
+   "no": 32,
+   "name": "FC_DL_BlackLiquorSolidsCalc",
+   "kind": "FC",
+   "cat": "DL_Algo",
+   "family": "F4",
+   "complex": false,
+   "spec": "黑液固形物浓度(密度-温度-碱比补偿)；入参fDensity/fLiquorTemp/fAlkaliRatio，出参fSolidsPct"
+  },
+  {
+   "no": 33,
+   "name": "FB_DL_GreenLiquorCausticizingSeq",
+   "kind": "FB",
+   "cat": "DL_Algo",
+   "family": "F4",
+   "complex": true,
+   "spec": "苛化-澄清-过滤三段时序与过量灰补加；入参fGreenLiquorFlow/fLimeDose/fCausticity，出参fLimeValveOut/bSettleDone/eState"
+  },
+  {
+   "no": 34,
+   "name": "FC_DL_GreenLiquorCausticityCalc",
+   "kind": "FC",
+   "cat": "DL_Algo",
+   "family": "F4",
+   "complex": false,
+   "spec": "苛化度核算(滴定等效碱)；入参fOhConc/fCo3Conc/fTitreVol，出参fCausticityPct"
+  },
+  {
+   "no": 35,
+   "name": "FB_DL_SmeltDissolvingTankSeq",
+   "kind": "FB",
+   "cat": "DL_Algo",
+   "family": "F4",
+   "complex": false,
+   "spec": "熔融物溶解槽注水-爆鸣防护-搅拌时序；入参fTankLevel/fSmeltTemp/fGasDetect，出参fWaterValveOut/bExplosionLatch/eState"
+  },
+  {
+   "no": 36,
+   "name": "FC_DL_SmeltDissolvingDilutionCalc",
+   "kind": "FC",
+   "cat": "DL_Algo",
+   "family": "F4",
+   "complex": false,
+   "spec": "熔融物溶解稀释比与绿液碱浓达标量；入参fSmeltMass/fSmeltAlkali/fTargetConc，出参fWaterAdd/fGreenLiquorVol"
+  },
+  {
+   "no": 37,
+   "name": "FC_DL_LimeKilnReburnRatioCalc",
+   "kind": "FC",
+   "cat": "DL_Algo",
+   "family": "F4",
+   "complex": false,
+   "spec": "石灰窑回烧配比与有效钙估算；入参fLimeFeed/fCaco3Pct/fKilnTemp，出参fReburnRatio/fActiveCao"
+  },
+  {
+   "no": 38,
+   "name": "FC_DL_GreenLiquorSulfidityCalc",
+   "kind": "FC",
+   "cat": "DL_Algo",
+   "family": "F4",
+   "complex": false,
+   "spec": "绿液硫化度与还原硫分配；入参fNa2s/fNaoh/fTotalTitre，出参fSulfidityPct/fRedSulfur"
+  },
+  {
+   "no": 39,
+   "name": "FB_DL_RecoveryBoilerDraftSeq",
+   "kind": "FB",
+   "cat": "DL_Algo",
+   "family": "F4",
+   "complex": false,
+   "spec": "碱回收炉送风配比与黑液喷枪吹扫时序；入参fO2Outlet/fFurnaceDraft/fLiquorPress，出参afFdFanOut/fNozzlePurgeOut"
+  },
+  {
+   "no": 40,
+   "name": "FC_DL_BlackLiquorHeatingValueCalc",
+   "kind": "FC",
+   "cat": "DL_Algo",
+   "family": "F4",
+   "complex": false,
+   "spec": "黑液绝干发热量(固形物+残碱贡献)核算；入参fSolidsPct/fOrganicsPct/fAlkaliPct，出参fHhvMjkg/fSteamPotential"
+  },
+  {
+   "no": 41,
+   "name": "FC_DL_ChromeTanBasicityCalc",
+   "kind": "FC",
+   "cat": "DL_Base",
+   "family": "F5",
+   "complex": false,
+   "spec": "铬鞣液碱度与纯碱/还原糖配比；入参fCr2o3/fBasicitySp/fLiquorVol，出参fSodaDose/fSugarDose/fBasicityAct"
+  },
+  {
+   "no": 42,
+   "name": "FC_DL_VegTanLiquorCalc",
+   "kind": "FC",
+   "cat": "DL_Base",
+   "family": "F5",
+   "complex": false,
+   "spec": "植鞣液浓度与栲胶补加量配比；入参fTanninPct/fLiquorVol/fBathTemp，出参fExtractDose/fBaumeEst"
+  },
+  {
+   "no": 43,
+   "name": "FC_DL_TanPhGradientCalc",
+   "kind": "FC",
+   "cat": "DL_Base",
+   "family": "F5",
+   "complex": false,
+   "spec": "鞣制pH梯度与分段加酸量核算；入参fPhStart/fPhTarget/fBathVol，出参fAcidDose/fPhRamp"
+  },
+  {
+   "no": 44,
+   "name": "FB_DL_TanDrumDoseSeq",
+   "kind": "FB",
+   "cat": "DL_Base",
+   "family": "F5",
+   "complex": false,
+   "spec": "转鼓分段加料(水-酸-鞣剂-提碱)时序与液比联锁；入参bStart/fLiquorRatio/fPhAct，出参bDoseDone/fPumpCmd/eState"
+  }
+ ]
+}

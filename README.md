@@ -1,18 +1,19 @@
 # 道莅工业自动化标准代码库 / Daoli Industrial ST Library
 
-[![Total Components](https://img.shields.io/badge/Total%20Components-2329%20%2F%2010%2C000-blue)](CHANGELOG.md)
+[![Total Components](https://img.shields.io/badge/Total%20Components-2373%20%2F%2010%2C000-blue)](CHANGELOG.md)
 [![Level 0](https://img.shields.io/badge/Level%200%20DL--Base-266%20open-success)](DL_Base/VERSION.md)
 [![Level 0 DL_MathData](https://img.shields.io/badge/Level%200%20DL--MathData-483%20open-success)](DL_MathData/VERSION.md)
 [![Level 1 DL_Algo](https://img.shields.io/badge/Level%201%20DL--Algo-252%20open-yellow)](DL_Algo/VERSION.md)
 [![Level 1 DL_Device](https://img.shields.io/badge/Level%201%20DL--Device-392%20open-yellow)](DL_Device/VERSION.md)
 [![Level 1 DL_Motion](https://img.shields.io/badge/Level%201%20DL--Motion-234%20open-yellow)](DL_Motion/VERSION.md)
 [![Level 2 DL_Process](https://img.shields.io/badge/Level%202%20DL--Process-658%20open-yellow)](DL_Process/VERSION.md)
-[![SFT Corpus](https://img.shields.io/badge/SFT%20Corpus-2368%20records-informational)](_AI_Training_Dataset/daoli_st_sft_dataset.jsonl)
+[![SFT Corpus](https://img.shields.io/badge/SFT%20Corpus-2412%20records-informational)](_AI_Training_Dataset/daoli_st_sft_dataset.jsonl)
 [![Platform](https://img.shields.io/badge/Platform-CODESYS%20%7C%20TwinCAT%203%20%7C%20InoProShop-informational)](README.md)
 [![IEC 61131-3](https://img.shields.io/badge/IEC-61131--3%20ST-orange)](README.md)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-> **Total Components: 2,329 / 10,000 (23.29%)** ｜ **Phase 2: 常态节奏 10~20 件/轮（R60 起按 R249/R193/R362 动态下调）** ｜ **Version: v2.93.0** ｜ **SFT 语料: 2,368 条** ｜ **全库约 383,621 行（磁盘 .st 实测口径）**
+> **Total Components: 2,373 / 10,000 (23.73%)** ｜ **Phase 2: 常态节奏 10~20 件/轮（R60 起按 R249/R193/R362 动态下调）** ｜ **Version: v2.94.0** ｜ **SFT 语料: 2,412 条** ｜ **全库约 391,722 行（磁盘 .st 实测口径）**
+> **R104（2026-12-01 · SH-R104 补差冲刺）**：**44 件入册（C4 8 / 简单 36）**，五族全为词根饱和度 0 真空域——硫酸/硝酸生产 10 · LNG 液化与再气化 10 · 制药冻干与灭菌釜 10 · 纸浆黑液碱回收 10 · 皮革鞣制 4；总库 2,329→**2,373**（23.73%），v2.94.0，SFT 2,368→**2,412**，+8,101 行，墙钟 44′。**QG-2 44/44 PASS**（主控串行直调，`l2_check` 相对路径批量假 FAIL 再次复发，改自建脚本）；**QG-3 回代 10 件零偏差、查重命中 0**；返修 3 件（`_fRisk` 未声明 E048 第 4 次复发 / 冻干冰层质量 10 倍低估 / 出口闸前预置），复裁 3 次全 44/44。三方对账归零：registry 2,373 ≡ 磁盘 2,373，JSONL 2,412。**流失率 0**。
 > **R97/R98（2026-11-30 收尾补齐轮）**：**31 件入册**（S4 L1/L2 44/44 PASS + S5 审校 PASS），总库 2,119→**2,161**，v2.89.0，SFT 2,158→**2,200**。R97 于 11-29 04:42 因 S4 返修复裁子代理返回空致会话中断、僵尸锁 42h（11-29/11-30 连续停摆）；本轮删僵尸锁、31 件双 PASS 入库、2 件语义重复拒收隔离、11 件 BLOCK/MAJOR 经 S6 定点修复 + 11/11 复裁 PASS 已入库；三方对账归零。开源队列 318 条（green 235/yellow 83，可用 302、已消费 0）。**第一瓶颈：任务 ACTIVE 却不触发的调度停摆（非配置问题），需外部看门狗。**
 
 > **R90（2026-11-25 第 3 轮 · 冲刺）**：**40 件入册（复杂 4 + 简单 36，4 族×10 件模板派生）**——RO/NF 膜法水处理族 10（回收率/膜通量/渗透压/净驱动压/浓差极化/LSI 结垢指数/浓水目标/段间压降/产水品质监视 + RoMembraneFlushSeq C4）·压缩空气系统能效族 10（比功率/FAD/压力露点/泄漏率/储罐容积/管路压降/喷嘴耗气/加卸载回差/干燥机再生损耗 + AirCompressorMasterSeq C4）·锂电极片涂布辊压族 10（湿膜厚度/面密度/辊压间隙/线载荷/孔隙率/压实比/烘箱热量/溶剂衡算/分区张力 + CoaterGapTrimSeq C4）·浮法玻璃锡槽退火族 10（锡槽温度插值/带宽/厚度/退火温降率/残余应力/保护气配比/锡渣速率/切裁优化/退火窑升温序 + FloatBathTopRollSeq C5）；总库 1,842→**1,882**，v2.82.0，SFT **1921**。**L2 闸：40/40 PASS = 100%，零 FAIL 零 EXEMPT（连续第 13 轮）**，串行 jobs=1，单件均 0.37 s，负向对照 8/8 全命中；**跨文件 ENUM 冲突检查：新增 6 个 ENUM 与存量 1,842 件零重名**（R87 起常驻维度）。审校全量 40 件：BLOCK 3（主控复核 3/3 成立、误判率 0%，全部已修并返修复裁）/ MAJOR 1 / MINOR 8，拒收 0，三道去重判重 0；修复件 0（非当日首轮，配额归零）。开源队列 232→**234 行**，本轮四族（RO 膜法/纸机流送/浮法玻璃/锂电涂布）ST 开源实测命中见 HARVEST_R90。
