@@ -1,0 +1,3516 @@
+{
+ "n_new": 44,
+ "n_old_disk": 2161,
+ "n_registry": 2161,
+ "intra_hits": [
+  [
+   "SIGFULL",
+   "FC_DL_FgdInletSo2LoadCalc",
+   "FC_DL_FgdOutletSo2LoadCalc",
+   "入参名+类型+顺序+返回类型全同"
+  ]
+ ],
+ "items": [
+  {
+   "name": "FC_DL_LimestoneDissolutionCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 7,
+   "n_out": 5,
+   "ins": [
+    "ftempc:REAL",
+    "fph:REAL",
+    "fd50um:REAL",
+    "fkbase:REAL",
+    "fkt:REAL",
+    "fkph:REAL",
+    "fd50refum:REAL"
+   ],
+   "outs": [
+    "ftempfac:REAL",
+    "fphfac:REAL",
+    "fsizefac:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "d78c4a8845f7f9d2",
+   "siglib": "89664894e5660f35",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "dissolution",
+    "limestone"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_So2RemovalEffCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 2,
+   "n_out": 3,
+   "ins": [
+    "finmgnm3:REAL",
+    "foutmgnm3:REAL"
+   ],
+   "outs": [
+    "fratio:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "90ec30ca18e58c31",
+   "siglib": "43f2f529446877de",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "eff",
+    "removal"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FC_DL_TrayMurphreeEffCalc",
+     [
+      "calc",
+      "eff"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_PhSlopeEffCalc",
+     [
+      "calc",
+      "eff"
+     ],
+     "(* ========================================================="
+    ],
+    [
+     "FC_DL_DryerMoistureRemovalCalc",
+     [
+      "calc",
+      "removal"
+     ],
+     "FC_DL_DryerMoistureRemovalCalc | C2 | DL_Process"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_CaSulfurMolarRatioCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 2,
+   "n_out": 4,
+   "ins": [
+    "fcaco3kgh:REAL",
+    "fso2kgh:REAL"
+   ],
+   "outs": [
+    "fncakmolh:REAL",
+    "fnskmolh:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "6ce50ea92a069cbd",
+   "siglib": "2b5be6c2f1385be7",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "molar",
+    "ratio",
+    "sulfur"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_FermentAttenuationCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FB_DL_RatioStationCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "FB_DL_RatioStationCalc  —  比值站：随动设定 = K×主流量 + 偏置 / Ratio sta"
+    ],
+    [
+     "FC_DL_GearContactRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "DL Factory R88 | FC_DL_GearContactRatioCalc"
+    ],
+    [
+     "FC_DL_HumidityRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "函数：FC_DL_HumidityRatioCalc ｜ 中文名称：含湿量计算（焓湿图族拆分②）"
+    ],
+    [
+     "FC_DL_MinRefluxRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_MsaGrrRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "(* ============ DL_Algo / FC_DL_MsaGrrRatioCalc ============"
+    ],
+    [
+     "FC_DL_ShaftMisalignRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_ShaftOrbitRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_TimeRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "FC_DL_TimeRatioCalc —— 两个 TIME 的无量纲比值"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_GypsumQualityIndexCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 9,
+   "n_out": 5,
+   "ins": [
+    "fmoistpct:REAL",
+    "fpuritypct:REAL",
+    "fclppm:REAL",
+    "fwtmoist:REAL",
+    "fwtpurity:REAL",
+    "fwtcl:REAL",
+    "fmoistnorm:REAL",
+    "fpuritynorm:REAL",
+    "fclnorm:REAL"
+   ],
+   "outs": [
+    "fsubmoist:REAL",
+    "fsubpurity:REAL",
+    "fsubcl:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "1af84785d25a9d21",
+   "siglib": "229803ae785c8b7a",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "gypsum",
+    "index",
+    "quality"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FC_DL_SidebandIndexCalc",
+     [
+      "calc",
+      "index"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_DieCastPorosityRiskIndexCalc",
+     [
+      "calc",
+      "index"
+     ],
+     "Component : FC_DL_DieCastPorosityRiskIndexCalc"
+    ],
+    [
+     "FC_DL_InventoryAgeIndexCalc",
+     [
+      "calc",
+      "index"
+     ],
+     "DL Factory R83 | FC_DL_InventoryAgeIndexCalc"
+    ],
+    [
+     "FC_DL_PadWearIndexCalc",
+     [
+      "calc",
+      "index"
+     ],
+     "组件名 : FC_DL_PadWearIndexCalc"
+    ],
+    [
+     "FC_DL_AirQualityClassifyCalc",
+     [
+      "calc",
+      "quality"
+     ],
+     "组件名 : FC_DL_AirQualityClassifyCalc"
+    ],
+    [
+     "FC_DL_ExtrusionDieWearIndexCalc",
+     [
+      "calc",
+      "index"
+     ],
+     "Component : FC_DL_ExtrusionDieWearIndexCalc"
+    ],
+    [
+     "FC_DL_GreenStrengthIndexCalc",
+     [
+      "calc",
+      "index"
+     ],
+     "Component : FC_DL_GreenStrengthIndexCalc"
+    ],
+    [
+     "FC_DL_NozzleClogIndexCalc",
+     [
+      "calc",
+      "index"
+     ],
+     "组件名 : FC_DL_NozzleClogIndexCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_AbsorberPhTrimCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 5,
+   "n_out": 4,
+   "ins": [
+    "fph:REAL",
+    "fphset:REAL",
+    "fdeadband:REAL",
+    "fgain:REAL",
+    "ftrimmaxpct:REAL"
+   ],
+   "outs": [
+    "fdeviation:REAL",
+    "bindeadband:BOOL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "afe163b47c1571ac",
+   "siglib": "0cb5c9c0977450da",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "absorber",
+    "calc",
+    "trim"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_StanleySteerAngleCalc"
+   ],
+   "semantic_cands": [],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_MistEliminatorDpCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 3,
+   "n_out": 3,
+   "ins": [
+    "fdpactpa:REAL",
+    "fdpcleanpa:REAL",
+    "fdpfoulpa:REAL"
+   ],
+   "outs": [
+    "fdprisepa:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "bd70ee32ccd4565f",
+   "siglib": "5e0130f439d763cd",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "eliminator",
+    "mist"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_FiberDiameterFromDrawRateCalc",
+    "FC_DL_PotlineCurrentEfficiencyCalc",
+    "FC_DL_SizeApplicatorPickupCalc"
+   ],
+   "semantic_cands": [],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_OxidationAirRatioCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 3,
+   "n_out": 3,
+   "ins": [
+    "fo2kgh:REAL",
+    "fso2kgh:REAL",
+    "ftheofactor:REAL"
+   ],
+   "outs": [
+    "fo2theokgh:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "77731e361727337e",
+   "siglib": "5e0130f439d763cd",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "air",
+    "calc",
+    "oxidation",
+    "ratio"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_FiberDiameterFromDrawRateCalc",
+    "FC_DL_PotlineCurrentEfficiencyCalc",
+    "FC_DL_SizeApplicatorPickupCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FB_DL_RatioStationCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "FB_DL_RatioStationCalc  —  比值站：随动设定 = K×主流量 + 偏置 / Ratio sta"
+    ],
+    [
+     "FC_DL_GearContactRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "DL Factory R88 | FC_DL_GearContactRatioCalc"
+    ],
+    [
+     "FC_DL_HumidityRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "函数：FC_DL_HumidityRatioCalc ｜ 中文名称：含湿量计算（焓湿图族拆分②）"
+    ],
+    [
+     "FC_DL_MinRefluxRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_MixAirStateCalc",
+     [
+      "air",
+      "calc"
+     ],
+     "函数：FC_DL_MixAirStateCalc ｜ 中文名称：回风/新风混合点状态计算（焓湿图族拆分⑤）"
+    ],
+    [
+     "FC_DL_MsaGrrRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "(* ============ DL_Algo / FC_DL_MsaGrrRatioCalc ============"
+    ],
+    [
+     "FC_DL_ShaftMisalignRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_ShaftOrbitRatioCalc",
+     [
+      "calc",
+      "ratio"
+     ],
+     "(*=========================================================="
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_SulfiteOxidationRateCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 2,
+   "n_out": 3,
+   "ins": [
+    "fo2pct:REAL",
+    "fkexp:REAL"
+   ],
+   "outs": [
+    "fexparg:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "8c06a23ec371576f",
+   "siglib": "43f2f529446877de",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "oxidation",
+    "rate",
+    "sulfite"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FC_DL_ScannerReadRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "DL Factory R83 | FC_DL_ScannerReadRateCalc"
+    ],
+    [
+     "FC_DL_FiberDiameterFromDrawRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "FC_DL_FiberDiameterFromDrawRateCalc v1.0.0"
+    ],
+    [
+     "FC_DL_PneuLeakRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "组件名 : FC_DL_PneuLeakRateCalc"
+    ],
+    [
+     "FC_DL_SprayFlowRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "Name: FC_DL_SprayFlowRateCalc"
+    ],
+    [
+     "FC_DL_UpsLoadRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "FC_DL_UpsLoadRateCalc | C1 | DL_Device"
+    ],
+    [
+     "FB_DL_EventRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_ElectrolyzerH2RateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "DL Factory R88 | FC_DL_ElectrolyzerH2RateCalc"
+    ],
+    [
+     "FC_DL_EpitaxyGrowthRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "DL Factory R88 | FC_DL_EpitaxyGrowthRateCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_FgdWasteWaterBalanceCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 4,
+   "n_out": 4,
+   "ins": [
+    "fclinkgh:REAL",
+    "fgypth:REAL",
+    "fgypclpct:REAL",
+    "fwwclgl:REAL"
+   ],
+   "outs": [
+    "fclgypkgh:REAL",
+    "fclnetkgh:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "c0af20a960a181b4",
+   "siglib": "e0ecabea8a68f61e",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "balance",
+    "calc",
+    "fgd",
+    "waste",
+    "water"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_CipCausticStrengthCalc",
+    "FC_DL_GearRatioCalc",
+    "FC_DL_PotlineCrustBreakerEnergyCalc",
+    "FC_DL_PotlineMetalLevelCalc",
+    "FC_DL_PurePursuitCurvatureCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_FuelCellWaterBalanceCalc",
+     [
+      "balance",
+      "calc",
+      "water"
+     ],
+     "DL Factory R88 | FC_DL_FuelCellWaterBalanceCalc"
+    ],
+    [
+     "FC_DL_BushingPowerBalanceCalc",
+     [
+      "balance",
+      "calc"
+     ],
+     "FC_DL_BushingPowerBalanceCalc v1.0.0"
+    ],
+    [
+     "FC_DL_ChilledWaterDeltaTCalc",
+     [
+      "calc",
+      "water"
+     ],
+     "FC_DL_ChilledWaterDeltaTCalc | C1 | DL_Device"
+    ],
+    [
+     "FC_DL_CoaterSolventBalanceCalc",
+     [
+      "balance",
+      "calc"
+     ],
+     "Name: FC_DL_CoaterSolventBalanceCalc"
+    ],
+    [
+     "FC_DL_DieThermalBalanceCalc",
+     [
+      "balance",
+      "calc"
+     ],
+     "Component : FC_DL_DieThermalBalanceCalc"
+    ],
+    [
+     "FC_DL_GrateCoolerAirBalanceCalc",
+     [
+      "balance",
+      "calc"
+     ],
+     "Name: FC_DL_GrateCoolerAirBalanceCalc"
+    ],
+    [
+     "FC_DL_MashStrikeWaterTempCalc",
+     [
+      "calc",
+      "water"
+     ],
+     "Component : FC_DL_MashStrikeWaterTempCalc"
+    ],
+    [
+     "FC_DL_RinseWaterVolumeCalc",
+     [
+      "calc",
+      "water"
+     ],
+     "组件名 : FC_DL_RinseWaterVolumeCalc"
+    ]
+   ],
+   "fpl_sig_match": [
+    "FC_DL_GearRatioCalc"
+   ]
+  },
+  {
+   "name": "FB_DL_FgdAbsorberLevelSeq",
+   "kind": "FB",
+   "ret": null,
+   "n_in": 11,
+   "n_out": 7,
+   "ins": [
+    "benable:BOOL",
+    "bstart:BOOL",
+    "breset:BOOL",
+    "bdischen:BOOL",
+    "flevelm:REAL",
+    "flvlfilldonem:REAL",
+    "flvllowm:REAL",
+    "bpumprunfb:BOOL",
+    "tlvltimeout:TIME",
+    "tdischmin:TIME",
+    "tpumpfbdelay:TIME"
+   ],
+   "outs": [
+    "ephase:E_DL_FGDLVLPHASE",
+    "bcmdfeedvalve:BOOL",
+    "bcmdpump:BOOL",
+    "bdone:BOOL",
+    "berror:BOOL",
+    "uerrorid:UDINT",
+    "ncyclecnt:UDINT"
+   ],
+   "sigfull": "7d1309f1df68ea5a",
+   "siglib": "f7271010f70f471a",
+   "all_real": false,
+   "func": "(*==============================================================================",
+   "toks": [
+    "absorber",
+    "fgd",
+    "level",
+    "seq"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_FgdInletSo2LoadCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 3,
+   "n_out": 3,
+   "ins": [
+    "fflownm3h:REAL",
+    "fso2wetmgnm3:REAL",
+    "fh2opct:REAL"
+   ],
+   "outs": [
+    "fso2drymgnm3:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "cdd702aa395006ad",
+   "siglib": "5e0130f439d763cd",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "fgd",
+    "inlet",
+    "load"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_FiberDiameterFromDrawRateCalc",
+    "FC_DL_PotlineCurrentEfficiencyCalc",
+    "FC_DL_SizeApplicatorPickupCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_CraneLoadMomentCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "FC_DL_CraneLoadMomentCalc | C2 | DL_Algo"
+    ],
+    [
+     "FC_DL_CementMillLoadCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "DL Factory R84 | FC_DL_CementMillLoadCalc"
+    ],
+    [
+     "FC_DL_ChipLoadPerToothCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "DL Factory R84 | FC_DL_ChipLoadPerToothCalc"
+    ],
+    [
+     "FC_DL_UpsLoadRateCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "FC_DL_UpsLoadRateCalc | C1 | DL_Device"
+    ],
+    [
+     "FC_DL_SkateWheelLoadCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "组件名 : FC_DL_SkateWheelLoadCalc"
+    ],
+    [
+     "FC_DL_AirCompLoadUnloadHystCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "Name: FC_DL_AirCompLoadUnloadHystCalc"
+    ],
+    [
+     "FC_DL_BeerCoolingLoadCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "FC_DL_BeerCoolingLoadCalc v1.0.0"
+    ],
+    [
+     "FC_DL_CalenderLineLoadCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "Name: FC_DL_CalenderLineLoadCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_FgdOutletSo2LoadCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 3,
+   "n_out": 3,
+   "ins": [
+    "fflownm3h:REAL",
+    "fso2wetmgnm3:REAL",
+    "fh2opct:REAL"
+   ],
+   "outs": [
+    "fso2drymgnm3:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "cdd702aa395006ad",
+   "siglib": "5e0130f439d763cd",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "fgd",
+    "load",
+    "outlet"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_FiberDiameterFromDrawRateCalc",
+    "FC_DL_PotlineCurrentEfficiencyCalc",
+    "FC_DL_SizeApplicatorPickupCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_CraneLoadMomentCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "FC_DL_CraneLoadMomentCalc | C2 | DL_Algo"
+    ],
+    [
+     "FC_DL_CementMillLoadCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "DL Factory R84 | FC_DL_CementMillLoadCalc"
+    ],
+    [
+     "FC_DL_ChipLoadPerToothCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "DL Factory R84 | FC_DL_ChipLoadPerToothCalc"
+    ],
+    [
+     "FC_DL_UpsLoadRateCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "FC_DL_UpsLoadRateCalc | C1 | DL_Device"
+    ],
+    [
+     "FC_DL_SkateWheelLoadCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "组件名 : FC_DL_SkateWheelLoadCalc"
+    ],
+    [
+     "FC_DL_AirCompLoadUnloadHystCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "Name: FC_DL_AirCompLoadUnloadHystCalc"
+    ],
+    [
+     "FC_DL_BeerCoolingLoadCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "FC_DL_BeerCoolingLoadCalc v1.0.0"
+    ],
+    [
+     "FC_DL_CalenderLineLoadCalc",
+     [
+      "calc",
+      "load"
+     ],
+     "Name: FC_DL_CalenderLineLoadCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_FgdRemovalMarginCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 2,
+   "n_out": 4,
+   "ins": [
+    "flimitmgnm3:REAL",
+    "foutactmgnm3:REAL"
+   ],
+   "outs": [
+    "fmarginpct:REAL",
+    "bmarginok:BOOL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "6cdb3515a21b2127",
+   "siglib": "adb9adb05a5191ba",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "fgd",
+    "margin",
+    "removal"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FB_DL_FanSurgeMarginCalc",
+     [
+      "calc",
+      "margin"
+     ],
+     "功能块：FB_DL_FanSurgeMarginCalc ｜ 中文名称：风机喘振裕度在线计算与分级预警"
+    ],
+    [
+     "FC_DL_HoistOverwindMarginCalc",
+     [
+      "calc",
+      "margin"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_DryerMoistureRemovalCalc",
+     [
+      "calc",
+      "removal"
+     ],
+     "FC_DL_DryerMoistureRemovalCalc | C2 | DL_Process"
+    ],
+    [
+     "FC_DL_LyoCollapseTempMarginCalc",
+     [
+      "calc",
+      "margin"
+     ],
+     "Name: FC_DL_LyoCollapseTempMarginCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_LimestoneFeedRateCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 3,
+   "n_out": 4,
+   "ins": [
+    "fso2loadkgh:REAL",
+    "fmolarratiotgt:REAL",
+    "fpuritypct:REAL"
+   ],
+   "outs": [
+    "fncakmolh:REAL",
+    "fpurecaco3kgh:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "886ece01da4454ab",
+   "siglib": "e10cc8f82eed979c",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "feed",
+    "limestone",
+    "rate"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_AckermannSteerPairCalc",
+    "FC_DL_PotlineAluminaFeedRateCalc",
+    "FC_DL_PotlineBathRatioCalc",
+    "FC_DL_PotlineBusbarShuntCalc",
+    "FC_DL_WortBoilEvaporationCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_PotlineAluminaFeedRateCalc",
+     [
+      "calc",
+      "feed",
+      "rate"
+     ],
+     "FC_DL_PotlineAluminaFeedRateCalc v1.0.0"
+    ],
+    [
+     "FC_DL_FeedThermalCondCalc",
+     [
+      "calc",
+      "feed"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_ScannerReadRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "DL Factory R83 | FC_DL_ScannerReadRateCalc"
+    ],
+    [
+     "FC_DL_FiberDiameterFromDrawRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "FC_DL_FiberDiameterFromDrawRateCalc v1.0.0"
+    ],
+    [
+     "FC_DL_PneuLeakRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "组件名 : FC_DL_PneuLeakRateCalc"
+    ],
+    [
+     "FC_DL_SprayFlowRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "Name: FC_DL_SprayFlowRateCalc"
+    ],
+    [
+     "FC_DL_UpsLoadRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "FC_DL_UpsLoadRateCalc | C1 | DL_Device"
+    ],
+    [
+     "FB_DL_EventRateCalc",
+     [
+      "calc",
+      "rate"
+     ],
+     "(*=========================================================="
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_CokeOvenHeatBalanceCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 5,
+   "n_out": 4,
+   "ins": [
+    "fgasnm3t:REAL",
+    "fqnetmjnm3:REAL",
+    "fdemandmjt:REAL",
+    "fwalllossmjt:REAL",
+    "fleaklossmjt:REAL"
+   ],
+   "outs": [
+    "fsupplymjt:REAL",
+    "ftotallossmjt:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "d378156f5ae23eb0",
+   "siglib": "4bbdfbad9c293a87",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "balance",
+    "calc",
+    "coke",
+    "heat",
+    "oven"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FC_DL_FuelCellWaterBalanceCalc",
+     [
+      "balance",
+      "calc"
+     ],
+     "DL Factory R88 | FC_DL_FuelCellWaterBalanceCalc"
+    ],
+    [
+     "FC_DL_FlatWallHeatLossCalc",
+     [
+      "calc",
+      "heat"
+     ],
+     "Component : FC_DL_FlatWallHeatLossCalc"
+    ],
+    [
+     "FC_DL_HeatTracePowerCalc",
+     [
+      "calc",
+      "heat"
+     ],
+     "Component : FC_DL_HeatTracePowerCalc"
+    ],
+    [
+     "FC_DL_TankHeatLossCalc",
+     [
+      "calc",
+      "heat"
+     ],
+     "Component : FC_DL_TankHeatLossCalc"
+    ],
+    [
+     "FC_DL_BushingPowerBalanceCalc",
+     [
+      "balance",
+      "calc"
+     ],
+     "FC_DL_BushingPowerBalanceCalc v1.0.0"
+    ],
+    [
+     "FC_DL_KilnSpecificHeatCalc",
+     [
+      "calc",
+      "heat"
+     ],
+     "DL Factory R84 | FC_DL_KilnSpecificHeatCalc"
+    ],
+    [
+     "FC_DL_CoaterDryZoneHeatCalc",
+     [
+      "calc",
+      "heat"
+     ],
+     "Name: FC_DL_CoaterDryZoneHeatCalc"
+    ],
+    [
+     "FC_DL_CoaterSolventBalanceCalc",
+     [
+      "balance",
+      "calc"
+     ],
+     "Name: FC_DL_CoaterSolventBalanceCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_CokingTimeEstimateCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 4,
+   "n_out": 3,
+   "ins": [
+    "fwidthmm:REAL",
+    "ffluetempc:REAL",
+    "ftrefc:REAL",
+    "fkreg:REAL"
+   ],
+   "outs": [
+    "fdeltatc:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "ed74a6782e26f508",
+   "siglib": "3adc81b7a59d175e",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "coking",
+    "estimate",
+    "time"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_BeltLengthCalc",
+    "FC_DL_FiberCoolingAirflowCalc",
+    "FC_DL_WortAerationRateCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_CraneCycleTimeEstimate",
+     [
+      "estimate",
+      "time"
+     ],
+     "FC_DL_CraneCycleTimeEstimate | C2 | DL_Algo"
+    ],
+    [
+     "FC_DL_DiverterLeadTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "DL Factory R83 | FC_DL_DiverterLeadTimeCalc"
+    ],
+    [
+     "FC_DL_SCurveTimeOptCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "Name: FC_DL_SCurveTimeOptCalc"
+    ],
+    [
+     "FC_DL_SettleTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "FC_DL_SettleTimeCalc v1.0.0"
+    ],
+    [
+     "FC_DL_VacuumPumpdownTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "DL Factory R88 | FC_DL_VacuumPumpdownTimeCalc"
+    ],
+    [
+     "FC_DL_AsrsCycleTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "DL Factory R83 | FC_DL_AsrsCycleTimeCalc"
+    ],
+    [
+     "FC_DL_BatteryBackupTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "FC_DL_BatteryBackupTimeCalc | C2 | DL_Device"
+    ],
+    [
+     "FC_DL_BissFrameTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "(* ============ DL_Device / FC_DL_BissFrameTimeCalc ========"
+    ]
+   ],
+   "fpl_sig_match": [
+    "FC_DL_BeltLengthCalc"
+   ]
+  },
+  {
+   "name": "FC_DL_OvenPushForceCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 2,
+   "n_out": 3,
+   "ins": [
+    "fipusha:REAL",
+    "finorma:REAL"
+   ],
+   "outs": [
+    "bhighidx:BOOL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "00f7eaa3f57527b2",
+   "siglib": "89c37be691e21dbc",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "force",
+    "oven",
+    "push"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_MsaTotalVariationCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_CuttingForceCalc",
+     [
+      "calc",
+      "force"
+     ],
+     "DL Factory R84 | FC_DL_CuttingForceCalc"
+    ],
+    [
+     "FC_DL_HydroCylForceCalc",
+     [
+      "calc",
+      "force"
+     ],
+     "组件名 : FC_DL_HydroCylForceCalc"
+    ],
+    [
+     "FC_DL_SheetPeelForceCalc",
+     [
+      "calc",
+      "force"
+     ],
+     "组件名 : FC_DL_SheetPeelForceCalc"
+    ],
+    [
+     "FC_DL_VacuumPadForceCalc",
+     [
+      "calc",
+      "force"
+     ],
+     "组件名 : FC_DL_VacuumPadForceCalc"
+    ],
+    [
+     "FC_DL_DoorObstructForceCalc",
+     [
+      "calc",
+      "force"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_MoldClampForceCalc",
+     [
+      "calc",
+      "force"
+     ],
+     "FC_DL_MoldClampForceCalc | C2 | DL_Process"
+    ],
+    [
+     "FC_DL_TabletCrushForceCalc",
+     [
+      "calc",
+      "force"
+     ],
+     "DL Factory R84 | FC_DL_TabletCrushForceCalc"
+    ],
+    [
+     "FC_DL_TireCurePressForceCalc",
+     [
+      "calc",
+      "force"
+     ],
+     "Name: FC_DL_TireCurePressForceCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_CdqHeatRecoveryCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 6,
+   "n_out": 4,
+   "ins": [
+    "fsteamth:REAL",
+    "frecovmjt:REAL",
+    "fcoketh:REAL",
+    "fcoketempc:REAL",
+    "ftambc:REAL",
+    "fcpkjkgk:REAL"
+   ],
+   "outs": [
+    "frecovmjh:REAL",
+    "fsensiblemjh:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "87208ff051dda435",
+   "siglib": "c7b8c2a3fb2bd1f8",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "cdq",
+    "heat",
+    "recovery"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_MashStepInfusionCalc",
+    "FC_DL_PotlineCellVoltageBudgetCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_GrateCoolerHeatRecoveryCalc",
+     [
+      "calc",
+      "heat",
+      "recovery"
+     ],
+     "Name: FC_DL_GrateCoolerHeatRecoveryCalc"
+    ],
+    [
+     "FC_DL_FlatWallHeatLossCalc",
+     [
+      "calc",
+      "heat"
+     ],
+     "Component : FC_DL_FlatWallHeatLossCalc"
+    ],
+    [
+     "FC_DL_HeatTracePowerCalc",
+     [
+      "calc",
+      "heat"
+     ],
+     "Component : FC_DL_HeatTracePowerCalc"
+    ],
+    [
+     "FC_DL_TankHeatLossCalc",
+     [
+      "calc",
+      "heat"
+     ],
+     "Component : FC_DL_TankHeatLossCalc"
+    ],
+    [
+     "FC_DL_KilnSpecificHeatCalc",
+     [
+      "calc",
+      "heat"
+     ],
+     "DL Factory R84 | FC_DL_KilnSpecificHeatCalc"
+    ],
+    [
+     "FB_DL_BeltHeatRecovery",
+     [
+      "heat",
+      "recovery"
+     ],
+     "组件名 Component  : FB_DL_BeltHeatRecovery"
+    ],
+    [
+     "FC_DL_CoaterDryZoneHeatCalc",
+     [
+      "calc",
+      "heat"
+     ],
+     "Name: FC_DL_CoaterDryZoneHeatCalc"
+    ],
+    [
+     "FC_DL_ExtrusionBilletHeatCalc",
+     [
+      "calc",
+      "heat"
+     ],
+     "Component : FC_DL_ExtrusionBilletHeatCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_CokeBulkDensityCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 2,
+   "n_out": 3,
+   "ins": [
+    "fbddrytm3:REAL",
+    "fmoistpct:REAL"
+   ],
+   "outs": [
+    "fmoistfrac:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "9da8dfd8ff721887",
+   "siglib": "43f2f529446877de",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "bulk",
+    "calc",
+    "coke",
+    "density"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FC_DL_BitDensityCalc",
+     [
+      "calc",
+      "density"
+     ],
+     "(* ============ DL_Base / FC_DL_BitDensityCalc ============"
+    ],
+    [
+     "FC_DL_PlasmaPowerDensityCalc",
+     [
+      "calc",
+      "density"
+     ],
+     "DL Factory R88 | FC_DL_PlasmaPowerDensityCalc"
+    ],
+    [
+     "FC_DL_AnodeCurrentDensityCalc",
+     [
+      "calc",
+      "density"
+     ],
+     "DL Factory R83 | FC_DL_AnodeCurrentDensityCalc"
+    ],
+    [
+     "FC_DL_CathodeTapDensityCalc",
+     [
+      "calc",
+      "density"
+     ],
+     "Component : FC_DL_CathodeTapDensityCalc"
+    ],
+    [
+     "FC_DL_PowderFillDensityCalc",
+     [
+      "calc",
+      "density"
+     ],
+     "Component : FC_DL_PowderFillDensityCalc"
+    ],
+    [
+     "FC_DL_UnderflowDensityCalc",
+     [
+      "calc",
+      "density"
+     ],
+     "Name: FC_DL_UnderflowDensityCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_CokeOvenDoorLossCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 5,
+   "n_out": 3,
+   "ins": [
+    "fdoorcount:REAL",
+    "fdooraream2:REAL",
+    "fsurftempc:REAL",
+    "ftambc:REAL",
+    "fklosskwm2:REAL"
+   ],
+   "outs": [
+    "flosskw:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "64a75afbddc6d93d",
+   "siglib": "ba89ad964f726e44",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "coke",
+    "door",
+    "loss",
+    "oven"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_DiacetylRestWindowCalc",
+    "FC_DL_KegFillingCounterPressureCalc",
+    "FC_DL_YeastPitchRateCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_FlatWallHeatLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Component : FC_DL_FlatWallHeatLossCalc"
+    ],
+    [
+     "FC_DL_PipeInsulationLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Component : FC_DL_PipeInsulationLossCalc"
+    ],
+    [
+     "FC_DL_TankHeatLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Component : FC_DL_TankHeatLossCalc"
+    ],
+    [
+     "FB_DL_OvenDoorInterlock",
+     [
+      "door",
+      "oven"
+     ],
+     "功能块：FB_DL_OvenDoorInterlock ｜ 中文名称：烘箱炉门-氮气-温区三联锁"
+    ],
+    [
+     "FC_DL_DoorClosingEnergyCalc",
+     [
+      "calc",
+      "door"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_DoorDwellTimeCalc",
+     [
+      "calc",
+      "door"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_DoorObstructForceCalc",
+     [
+      "calc",
+      "door"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_AirDryerPurgeLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Name: FC_DL_AirDryerPurgeLossCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_CokeReactivityCriCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 2,
+   "n_out": 3,
+   "ins": [
+    "fmassinitg:REAL",
+    "fmassafterg:REAL"
+   ],
+   "outs": [
+    "fmasslossg:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "cf10b4fc44205cf0",
+   "siglib": "43f2f529446877de",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "coke",
+    "cri",
+    "reactivity"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_CoalBlendMoistureCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 8,
+   "n_out": 3,
+   "ins": [
+    "fw1pct:REAL",
+    "fw2pct:REAL",
+    "fw3pct:REAL",
+    "fw4pct:REAL",
+    "fm1pct:REAL",
+    "fm2pct:REAL",
+    "fm3pct:REAL",
+    "fm4pct:REAL"
+   ],
+   "outs": [
+    "fwsum:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "ebf41720e6940a76",
+   "siglib": "4bb1e4e9c193ab46",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "blend",
+    "calc",
+    "coal",
+    "moisture"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FC_DL_CakeMoistureDryCalc",
+     [
+      "calc",
+      "moisture"
+     ],
+     "FC_DL_CakeMoistureDryCalc v1.0.0"
+    ],
+    [
+     "FC_DL_MoistureContentCalc",
+     [
+      "calc",
+      "moisture"
+     ],
+     "FC_DL_MoistureContentCalc v1.0.0"
+    ],
+    [
+     "FC_DL_BlendUniformityCalc",
+     [
+      "blend",
+      "calc"
+     ],
+     "DL Factory R84 | FC_DL_BlendUniformityCalc"
+    ],
+    [
+     "FC_DL_CathodeMoistureSpecCalc",
+     [
+      "calc",
+      "moisture"
+     ],
+     "Component : FC_DL_CathodeMoistureSpecCalc"
+    ],
+    [
+     "FC_DL_DryerMoistureRemovalCalc",
+     [
+      "calc",
+      "moisture"
+     ],
+     "FC_DL_DryerMoistureRemovalCalc | C2 | DL_Process"
+    ],
+    [
+     "FC_DL_GreenSandMoistureTargetCalc",
+     [
+      "calc",
+      "moisture"
+     ],
+     "FC_DL_GreenSandMoistureTargetCalc | C2 | DL_Process"
+    ],
+    [
+     "FC_DL_LeafConditioningMoistureCalc",
+     [
+      "calc",
+      "moisture"
+     ],
+     "FC_DL_LeafConditioningMoistureCalc | C2 | DL_Process"
+    ],
+    [
+     "FC_DL_LyoResidualMoistureCalc",
+     [
+      "calc",
+      "moisture"
+     ],
+     "Name: FC_DL_LyoResidualMoistureCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_ByproductGasYieldCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 2,
+   "n_out": 2,
+   "ins": [
+    "fgasnm3h:REAL",
+    "fcoalth:REAL"
+   ],
+   "outs": [
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "23f1514ca7a37e95",
+   "siglib": "9cc5a64abc77ecba",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "byproduct",
+    "calc",
+    "gas",
+    "yield"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FC_DL_BiogasYieldCalc",
+     [
+      "calc",
+      "yield"
+     ],
+     "道莅工业代码库 / Daoli Industrial ST Library"
+    ],
+    [
+     "FC_DL_WeighBatchYieldCalc",
+     [
+      "calc",
+      "yield"
+     ],
+     "组件名 : FC_DL_WeighBatchYieldCalc"
+    ],
+    [
+     "FC_DL_WortExtractYieldCalc",
+     [
+      "calc",
+      "yield"
+     ],
+     "Component : FC_DL_WortExtractYieldCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FB_DL_CokeOvenPushSeq",
+   "kind": "FB",
+   "ret": null,
+   "n_in": 12,
+   "n_out": 8,
+   "ins": [
+    "benable:BOOL",
+    "bstart:BOOL",
+    "breset:BOOL",
+    "bpushpermit:BOOL",
+    "bpushdonei:BOOL",
+    "bcoaldonei:BOOL",
+    "blevdonei:BOOL",
+    "brunfb:BOOL",
+    "tpushto:TIME",
+    "tcoalto:TIME",
+    "tlevto:TIME",
+    "tfbdelay:TIME"
+   ],
+   "outs": [
+    "ephase:E_DL_COKESEQPHASE",
+    "bcmdpush:BOOL",
+    "bcmdcoal:BOOL",
+    "bcmdleveller:BOOL",
+    "bdone:BOOL",
+    "berror:BOOL",
+    "uerrorid:UDINT",
+    "ncyclecnt:UDINT"
+   ],
+   "sigfull": "ba3fcbd4740387fa",
+   "siglib": "f4fa977b44cf4492",
+   "all_real": false,
+   "func": "(*==============================================================================",
+   "toks": [
+    "coke",
+    "oven",
+    "push",
+    "seq"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FB_DL_OvenCureProfileSeq",
+     [
+      "oven",
+      "seq"
+     ],
+     "Name: FB_DL_OvenCureProfileSeq"
+    ],
+    [
+     "FB_DL_CuringOvenSeq",
+     [
+      "oven",
+      "seq"
+     ],
+     "(*=========================================================="
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_OilSeedExtractionYieldCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 2,
+   "n_out": 3,
+   "ins": [
+    "foilinpct:REAL",
+    "fresoilpct:REAL"
+   ],
+   "outs": [
+    "frecoverypct:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "9dc2435a4830b729",
+   "siglib": "43f2f529446877de",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "extraction",
+    "oil",
+    "seed",
+    "yield"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FC_DL_BiogasYieldCalc",
+     [
+      "calc",
+      "yield"
+     ],
+     "道莅工业代码库 / Daoli Industrial ST Library"
+    ],
+    [
+     "FC_DL_QuenchOilTempRiseCalc",
+     [
+      "calc",
+      "oil"
+     ],
+     "Component : FC_DL_QuenchOilTempRiseCalc"
+    ],
+    [
+     "FC_DL_ReExtractionFactorCalc",
+     [
+      "calc",
+      "extraction"
+     ],
+     "Component : FC_DL_ReExtractionFactorCalc"
+    ],
+    [
+     "FC_DL_WeighBatchYieldCalc",
+     [
+      "calc",
+      "yield"
+     ],
+     "组件名 : FC_DL_WeighBatchYieldCalc"
+    ],
+    [
+     "FC_DL_WortExtractYieldCalc",
+     [
+      "calc",
+      "yield"
+     ],
+     "Component : FC_DL_WortExtractYieldCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_HexaneResidualChk",
+   "kind": "FC",
+   "ret": "BOOL",
+   "n_in": 3,
+   "n_out": 3,
+   "ins": [
+    "fresmgkg:REAL",
+    "flimitmgkg:REAL",
+    "fhystmgkg:REAL"
+   ],
+   "outs": [
+    "fuppertrip:REAL",
+    "flowertrip:REAL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "605d31a7cc51cae3",
+   "siglib": "8a5492bed8a5aec2",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "chk",
+    "hexane",
+    "residual"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_Hysteresis"
+   ],
+   "semantic_cands": [],
+   "fpl_sig_match": [
+    "FC_DL_Hysteresis"
+   ]
+  },
+  {
+   "name": "FC_DL_DegumPhosAcidDoseCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 4,
+   "n_out": 4,
+   "ins": [
+    "foilkgh:REAL",
+    "fphosppm:REAL",
+    "fkstoich:REAL",
+    "facidpct:REAL"
+   ],
+   "outs": [
+    "fphoskgh:REAL",
+    "fpureacidkgh:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "79dde2a9a49529b4",
+   "siglib": "e0ecabea8a68f61e",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "acid",
+    "calc",
+    "degum",
+    "dose",
+    "phos"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_CipCausticStrengthCalc",
+    "FC_DL_GearRatioCalc",
+    "FC_DL_PotlineCrustBreakerEnergyCalc",
+    "FC_DL_PotlineMetalLevelCalc",
+    "FC_DL_PurePursuitCurvatureCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_BleachChemicalDoseCalc",
+     [
+      "calc",
+      "dose"
+     ],
+     "Name: FC_DL_BleachChemicalDoseCalc"
+    ],
+    [
+     "FC_DL_CoagulantDoseCalc",
+     [
+      "calc",
+      "dose"
+     ],
+     "组件名 : FC_DL_CoagulantDoseCalc"
+    ],
+    [
+     "FC_DL_PolymerDoseCalc",
+     [
+      "calc",
+      "dose"
+     ],
+     "道莅工业代码库 / Daoli Industrial ST Library"
+    ],
+    [
+     "FC_DL_ReStripAcidDosageCalc",
+     [
+      "acid",
+      "calc"
+     ],
+     "Component : FC_DL_ReStripAcidDosageCalc"
+    ]
+   ],
+   "fpl_sig_match": [
+    "FC_DL_GearRatioCalc"
+   ]
+  },
+  {
+   "name": "FC_DL_BleachingEarthDoseCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 6,
+   "n_out": 4,
+   "ins": [
+    "fcoloridx:REAL",
+    "fcolorref:REAL",
+    "fffapct:REAL",
+    "fbasepct:REAL",
+    "fkcolor:REAL",
+    "fkffa:REAL"
+   ],
+   "outs": [
+    "fcolorterm:REAL",
+    "fffaterm:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "62e5e95f5eb6f1b7",
+   "siglib": "c7b8c2a3fb2bd1f8",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "bleaching",
+    "calc",
+    "dose",
+    "earth"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_MashStepInfusionCalc",
+    "FC_DL_PotlineCellVoltageBudgetCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_BleachChemicalDoseCalc",
+     [
+      "calc",
+      "dose"
+     ],
+     "Name: FC_DL_BleachChemicalDoseCalc"
+    ],
+    [
+     "FC_DL_CoagulantDoseCalc",
+     [
+      "calc",
+      "dose"
+     ],
+     "组件名 : FC_DL_CoagulantDoseCalc"
+    ],
+    [
+     "FC_DL_PolymerDoseCalc",
+     [
+      "calc",
+      "dose"
+     ],
+     "道莅工业代码库 / Daoli Industrial ST Library"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_DeodorizerSteamCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 4,
+   "n_out": 3,
+   "ins": [
+    "foilth:REAL",
+    "fffainpct:REAL",
+    "fsteambasekgpt:REAL",
+    "fkffa:REAL"
+   ],
+   "outs": [
+    "fsteamkgpt:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "f8517adee5dcef7b",
+   "siglib": "3adc81b7a59d175e",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "deodorizer",
+    "steam"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_BeltLengthCalc",
+    "FC_DL_FiberCoolingAirflowCalc",
+    "FC_DL_WortAerationRateCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_DryerSteamDemandCalc",
+     [
+      "calc",
+      "steam"
+     ],
+     "DL Factory R84 | FC_DL_DryerSteamDemandCalc"
+    ],
+    [
+     "FC_DL_TireCureBladderSteamCalc",
+     [
+      "calc",
+      "steam"
+     ],
+     "Name: FC_DL_TireCureBladderSteamCalc"
+    ],
+    [
+     "FC_DL_TireCureSteamQualityCalc",
+     [
+      "calc",
+      "steam"
+     ],
+     "Name: FC_DL_TireCureSteamQualityCalc"
+    ]
+   ],
+   "fpl_sig_match": [
+    "FC_DL_BeltLengthCalc"
+   ]
+  },
+  {
+   "name": "FC_DL_OilFfaNeutralizationCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 3,
+   "n_out": 3,
+   "ins": [
+    "foilkgh:REAL",
+    "fffapct:REAL",
+    "fnaohpct:REAL"
+   ],
+   "outs": [
+    "fpurenaohkgh:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "444822dc8e676e10",
+   "siglib": "5e0130f439d763cd",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "ffa",
+    "neutralization",
+    "oil"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_FiberDiameterFromDrawRateCalc",
+    "FC_DL_PotlineCurrentEfficiencyCalc",
+    "FC_DL_SizeApplicatorPickupCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_QuenchOilTempRiseCalc",
+     [
+      "calc",
+      "oil"
+     ],
+     "Component : FC_DL_QuenchOilTempRiseCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_WinterizationTempCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 5,
+   "n_out": 3,
+   "ins": [
+    "fcloudpntc:REAL",
+    "fcoolratech:REAL",
+    "fmargink:REAL",
+    "fkrate:REAL",
+    "ftempminc:REAL"
+   ],
+   "outs": [
+    "frateterm:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "8a6ab6418d48204b",
+   "siglib": "ba89ad964f726e44",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "temp",
+    "winterization"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_DiacetylRestWindowCalc",
+    "FC_DL_KegFillingCounterPressureCalc",
+    "FC_DL_YeastPitchRateCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_WetBulbTempCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "函数：FC_DL_WetBulbTempCalc ｜ 中文名称：湿球温度估算（焓湿图族拆分③）"
+    ],
+    [
+     "FC_DL_BushingTempZoneCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "FC_DL_BushingTempZoneCalc v1.0.0"
+    ],
+    [
+     "FC_DL_CrahSupplyTempResetCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "FC_DL_CrahSupplyTempResetCalc | C2 | DL_Device"
+    ],
+    [
+     "FC_DL_MartensiteFinishTempCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "Component : FC_DL_MartensiteFinishTempCalc"
+    ],
+    [
+     "FC_DL_BilletTempUniformCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "Name: FC_DL_BilletTempUniformCalc"
+    ],
+    [
+     "FC_DL_FloatBathTempProfileCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "Name: FC_DL_FloatBathTempProfileCalc"
+    ],
+    [
+     "FC_DL_GrateCoolerClinkerTempCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "Name: FC_DL_GrateCoolerClinkerTempCalc"
+    ],
+    [
+     "FC_DL_LyoCollapseTempMarginCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "Name: FC_DL_LyoCollapseTempMarginCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_OilRefiningLossCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 2,
+   "n_out": 3,
+   "ins": [
+    "finoilth:REAL",
+    "foutoilth:REAL"
+   ],
+   "outs": [
+    "flossth:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "c375e407985e33af",
+   "siglib": "43f2f529446877de",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "loss",
+    "oil",
+    "refining"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FC_DL_FlatWallHeatLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Component : FC_DL_FlatWallHeatLossCalc"
+    ],
+    [
+     "FC_DL_PipeInsulationLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Component : FC_DL_PipeInsulationLossCalc"
+    ],
+    [
+     "FC_DL_TankHeatLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Component : FC_DL_TankHeatLossCalc"
+    ],
+    [
+     "FC_DL_AirDryerPurgeLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Name: FC_DL_AirDryerPurgeLossCalc"
+    ],
+    [
+     "FC_DL_QuenchOilTempRiseCalc",
+     [
+      "calc",
+      "oil"
+     ],
+     "Component : FC_DL_QuenchOilTempRiseCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_ExpellerPressPowerCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 3,
+   "n_out": 3,
+   "ins": [
+    "fmotorkw:REAL",
+    "ffeedth:REAL",
+    "fspecmaxkwht:REAL"
+   ],
+   "outs": [
+    "bhighspec:BOOL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "0fbced3c9e4adb93",
+   "siglib": "11e221a53e3aa5de",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "expeller",
+    "power",
+    "press"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_PowerFactorCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_HeatTracePowerCalc",
+     [
+      "calc",
+      "power"
+     ],
+     "Component : FC_DL_HeatTracePowerCalc"
+    ],
+    [
+     "FC_DL_BushingPowerBalanceCalc",
+     [
+      "calc",
+      "power"
+     ],
+     "FC_DL_BushingPowerBalanceCalc v1.0.0"
+    ],
+    [
+     "FC_DL_PlasmaPowerDensityCalc",
+     [
+      "calc",
+      "power"
+     ],
+     "DL Factory R88 | FC_DL_PlasmaPowerDensityCalc"
+    ],
+    [
+     "FC_DL_PowerFactorCalc",
+     [
+      "calc",
+      "power"
+     ],
+     "FC_DL_PowerFactorCalc v1.0.0"
+    ],
+    [
+     "FC_DL_AirCompSpecificPowerCalc",
+     [
+      "calc",
+      "power"
+     ],
+     "Name: FC_DL_AirCompSpecificPowerCalc"
+    ],
+    [
+     "FC_DL_BallMillPowerDrawCalc",
+     [
+      "calc",
+      "power"
+     ],
+     "Name: FC_DL_BallMillPowerDrawCalc"
+    ],
+    [
+     "FC_DL_PressSectionDewaterCalc",
+     [
+      "calc",
+      "press"
+     ],
+     "DL Factory R84 | FC_DL_PressSectionDewaterCalc"
+    ],
+    [
+     "FC_DL_TireCurePressForceCalc",
+     [
+      "calc",
+      "press"
+     ],
+     "Name: FC_DL_TireCurePressForceCalc"
+    ]
+   ],
+   "fpl_sig_match": [
+    "FC_DL_PowerFactorCalc"
+   ]
+  },
+  {
+   "name": "FB_DL_OilRefineryBatchSeq",
+   "kind": "FB",
+   "ret": null,
+   "n_in": 13,
+   "n_out": 9,
+   "ins": [
+    "benable:BOOL",
+    "bstart:BOOL",
+    "breset:BOOL",
+    "bdegumdonei:BOOL",
+    "bneutraldonei:BOOL",
+    "bbleachdonei:BOOL",
+    "bdeodordonei:BOOL",
+    "brunfb:BOOL",
+    "tdegumto:TIME",
+    "tneutralto:TIME",
+    "tbleachto:TIME",
+    "tdeodorto:TIME",
+    "tfbdelay:TIME"
+   ],
+   "outs": [
+    "ephase:E_DL_OILSEQPHASE",
+    "bcmddegum:BOOL",
+    "bcmdneutral:BOOL",
+    "bcmdbleach:BOOL",
+    "bcmddeodor:BOOL",
+    "bdone:BOOL",
+    "berror:BOOL",
+    "uerrorid:UDINT",
+    "nbatchcnt:UDINT"
+   ],
+   "sigfull": "3b340e35d7623bad",
+   "siglib": "41866aaaf65e0046",
+   "all_real": false,
+   "func": "(*==============================================================================",
+   "toks": [
+    "batch",
+    "oil",
+    "refinery",
+    "seq"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FB_DL_BatchDoseSeq",
+     [
+      "batch",
+      "seq"
+     ],
+     "FB_DL_BatchDoseSeq —— 批次定量给料顺控（预给/快给/慢给/落料/校验 五相）"
+    ],
+    [
+     "FB_DL_BatchTransferSeq",
+     [
+      "batch",
+      "seq"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FB_DL_DyeBatchRecipeSeq",
+     [
+      "batch",
+      "seq"
+     ],
+     "DL Factory R83 | FB_DL_DyeBatchRecipeSeq"
+    ],
+    [
+     "FB_DL_JiggerBatchRecipeSeq",
+     [
+      "batch",
+      "seq"
+     ],
+     "Name: FB_DL_JiggerBatchRecipeSeq"
+    ],
+    [
+     "FB_DL_SugarPanBatchSeq",
+     [
+      "batch",
+      "seq"
+     ],
+     "(*=========================================================="
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_FlakeIceCapacityCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 5,
+   "n_out": 4,
+   "ins": [
+    "fnomcaptd:REAL",
+    "fambtc:REAL",
+    "fwatertc:REAL",
+    "fkamb:REAL",
+    "fkwater:REAL"
+   ],
+   "outs": [
+    "fambfac:REAL",
+    "fwaterfac:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "5b0ca5d8905db9d5",
+   "siglib": "4bbdfbad9c293a87",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "capacity",
+    "flake",
+    "ice"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FC_DL_CrahCoolingCapacityCalc",
+     [
+      "calc",
+      "capacity"
+     ],
+     "FC_DL_CrahCoolingCapacityCalc | C2 | DL_Device"
+    ],
+    [
+     "FC_DL_WebAccumulatorCapacityCalc",
+     [
+      "calc",
+      "capacity"
+     ],
+     "Component : FC_DL_WebAccumulatorCapacityCalc"
+    ],
+    [
+     "FC_DL_CathodeCapacityFadeCalc",
+     [
+      "calc",
+      "capacity"
+     ],
+     "Component : FC_DL_CathodeCapacityFadeCalc"
+    ],
+    [
+     "FC_DL_LyoIceVaporPressureCalc",
+     [
+      "calc",
+      "ice"
+     ],
+     "Name: FC_DL_LyoIceVaporPressureCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_IceHarvestTimeCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 3,
+   "n_out": 3,
+   "ins": [
+    "ficethkmm:REAL",
+    "fbasesec:REAL",
+    "fkthk:REAL"
+   ],
+   "outs": [
+    "fthktermsec:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "c6088271fbf049de",
+   "siglib": "5e0130f439d763cd",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "harvest",
+    "ice",
+    "time"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_FiberDiameterFromDrawRateCalc",
+    "FC_DL_PotlineCurrentEfficiencyCalc",
+    "FC_DL_SizeApplicatorPickupCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_DiverterLeadTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "DL Factory R83 | FC_DL_DiverterLeadTimeCalc"
+    ],
+    [
+     "FC_DL_SCurveTimeOptCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "Name: FC_DL_SCurveTimeOptCalc"
+    ],
+    [
+     "FC_DL_SettleTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "FC_DL_SettleTimeCalc v1.0.0"
+    ],
+    [
+     "FC_DL_VacuumPumpdownTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "DL Factory R88 | FC_DL_VacuumPumpdownTimeCalc"
+    ],
+    [
+     "FC_DL_AsrsCycleTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "DL Factory R83 | FC_DL_AsrsCycleTimeCalc"
+    ],
+    [
+     "FC_DL_BatteryBackupTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "FC_DL_BatteryBackupTimeCalc | C2 | DL_Device"
+    ],
+    [
+     "FC_DL_BissFrameTimeCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "(* ============ DL_Device / FC_DL_BissFrameTimeCalc ========"
+    ],
+    [
+     "FC_DL_TimeRatioCalc",
+     [
+      "calc",
+      "time"
+     ],
+     "FC_DL_TimeRatioCalc —— 两个 TIME 的无量纲比值"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_IceStorageSocCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 3,
+   "n_out": 3,
+   "ins": [
+    "ficecapkg:REAL",
+    "ficeremainkg:REAL",
+    "fmeltratekgh:REAL"
+   ],
+   "outs": [
+    "femptyesth:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "15cb2bc861a6a57b",
+   "siglib": "5e0130f439d763cd",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "ice",
+    "soc",
+    "storage"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_FiberDiameterFromDrawRateCalc",
+    "FC_DL_PotlineCurrentEfficiencyCalc",
+    "FC_DL_SizeApplicatorPickupCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_LyoIceVaporPressureCalc",
+     [
+      "calc",
+      "ice"
+     ],
+     "Name: FC_DL_LyoIceVaporPressureCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_IceWaterFilmThkCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 3,
+   "n_out": 2,
+   "ins": [
+    "ficemasskg:REAL",
+    "fsurfaream2:REAL",
+    "frhoicekgm3:REAL"
+   ],
+   "outs": [
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "256daf9104e7d5d7",
+   "siglib": "54afcbd6a302eda8",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "film",
+    "ice",
+    "thk",
+    "water"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_MoistureContentCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_FuelCellWaterBalanceCalc",
+     [
+      "calc",
+      "water"
+     ],
+     "DL Factory R88 | FC_DL_FuelCellWaterBalanceCalc"
+    ],
+    [
+     "FC_DL_ChilledWaterDeltaTCalc",
+     [
+      "calc",
+      "water"
+     ],
+     "FC_DL_ChilledWaterDeltaTCalc | C1 | DL_Device"
+    ],
+    [
+     "FC_DL_PaintFilmThicknessCalc",
+     [
+      "calc",
+      "film"
+     ],
+     "Name: FC_DL_PaintFilmThicknessCalc"
+    ],
+    [
+     "FB_DL_ShrinkFilmUsageCalc",
+     [
+      "calc",
+      "film"
+     ],
+     "Component : FB_DL_ShrinkFilmUsageCalc"
+    ],
+    [
+     "FC_DL_AnodizeFilmThicknessCalc",
+     [
+      "calc",
+      "film"
+     ],
+     "Component : FC_DL_AnodizeFilmThicknessCalc"
+    ],
+    [
+     "FC_DL_CvdFilmStressCalc",
+     [
+      "calc",
+      "film"
+     ],
+     "DL Factory R88 | FC_DL_CvdFilmStressCalc"
+    ],
+    [
+     "FC_DL_FilmSheetResistanceCalc",
+     [
+      "calc",
+      "film"
+     ],
+     "DL Factory R88 | FC_DL_FilmSheetResistanceCalc"
+    ],
+    [
+     "FC_DL_LyoIceVaporPressureCalc",
+     [
+      "calc",
+      "ice"
+     ],
+     "Name: FC_DL_LyoIceVaporPressureCalc"
+    ]
+   ],
+   "fpl_sig_match": [
+    "FC_DL_MoistureContentCalc"
+   ]
+  },
+  {
+   "name": "FC_DL_IceHopperLevelCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 4,
+   "n_out": 4,
+   "ins": [
+    "fdistmeasm:REAL",
+    "fhopperhm:REAL",
+    "fairtempc:REAL",
+    "freftempc:REAL"
+   ],
+   "outs": [
+    "fcorrfac:REAL",
+    "fdistactm:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "94fb7197e485007f",
+   "siglib": "e0ecabea8a68f61e",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "hopper",
+    "ice",
+    "level"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_CipCausticStrengthCalc",
+    "FC_DL_GearRatioCalc",
+    "FC_DL_PotlineCrustBreakerEnergyCalc",
+    "FC_DL_PotlineMetalLevelCalc",
+    "FC_DL_PurePursuitCurvatureCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_ElevatorLevelOffsetCalc",
+     [
+      "calc",
+      "level"
+     ],
+     "(*=========================================================="
+    ],
+    [
+     "FC_DL_LyoIceVaporPressureCalc",
+     [
+      "calc",
+      "ice"
+     ],
+     "Name: FC_DL_LyoIceVaporPressureCalc"
+    ],
+    [
+     "FC_DL_PotlineMetalLevelCalc",
+     [
+      "calc",
+      "level"
+     ],
+     "FC_DL_PotlineMetalLevelCalc v1.0.0"
+    ]
+   ],
+   "fpl_sig_match": [
+    "FC_DL_GearRatioCalc"
+   ]
+  },
+  {
+   "name": "FC_DL_IceMeltLossCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 2,
+   "n_out": 3,
+   "ins": [
+    "fmass0kg:REAL",
+    "fmass1kg:REAL"
+   ],
+   "outs": [
+    "flossmasskg:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "016c5b77737491f8",
+   "siglib": "43f2f529446877de",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "ice",
+    "loss",
+    "melt"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [
+    [
+     "FC_DL_FlatWallHeatLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Component : FC_DL_FlatWallHeatLossCalc"
+    ],
+    [
+     "FC_DL_PipeInsulationLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Component : FC_DL_PipeInsulationLossCalc"
+    ],
+    [
+     "FC_DL_TankHeatLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Component : FC_DL_TankHeatLossCalc"
+    ],
+    [
+     "FC_DL_AirDryerPurgeLossCalc",
+     [
+      "calc",
+      "loss"
+     ],
+     "Name: FC_DL_AirDryerPurgeLossCalc"
+    ],
+    [
+     "FC_DL_LyoIceVaporPressureCalc",
+     [
+      "calc",
+      "ice"
+     ],
+     "Name: FC_DL_LyoIceVaporPressureCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_IceSheetGrowthCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 6,
+   "n_out": 4,
+   "ins": [
+    "ftwarmc:REAL",
+    "ftcoldc:REAL",
+    "fthkmm:REAL",
+    "fkeffwmk:REAL",
+    "frhoicekgm3:REAL",
+    "flatentkjkg:REAL"
+   ],
+   "outs": [
+    "fdeltatk:REAL",
+    "fratems:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "b21bd2d7ac381a91",
+   "siglib": "c7b8c2a3fb2bd1f8",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "growth",
+    "ice",
+    "sheet"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_MashStepInfusionCalc",
+    "FC_DL_PotlineCellVoltageBudgetCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_SheetPeelForceCalc",
+     [
+      "calc",
+      "sheet"
+     ],
+     "组件名 : FC_DL_SheetPeelForceCalc"
+    ],
+    [
+     "FC_DL_EpitaxyGrowthRateCalc",
+     [
+      "calc",
+      "growth"
+     ],
+     "DL Factory R88 | FC_DL_EpitaxyGrowthRateCalc"
+    ],
+    [
+     "FC_DL_FilmSheetResistanceCalc",
+     [
+      "calc",
+      "sheet"
+     ],
+     "DL Factory R88 | FC_DL_FilmSheetResistanceCalc"
+    ],
+    [
+     "FC_DL_LyoIceVaporPressureCalc",
+     [
+      "calc",
+      "ice"
+     ],
+     "Name: FC_DL_LyoIceVaporPressureCalc"
+    ]
+   ],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FC_DL_IceEvapSurfTempCalc",
+   "kind": "FC",
+   "ret": "REAL",
+   "n_in": 4,
+   "n_out": 4,
+   "ins": [
+    "ftevapc:REAL",
+    "fheatfluxwm2:REAL",
+    "fthkmm:REAL",
+    "fkeffwmk:REAL"
+   ],
+   "outs": [
+    "fsurftc:REAL",
+    "fsubzeromargink:REAL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "d355a4516b7d76a6",
+   "siglib": "e0ecabea8a68f61e",
+   "all_real": true,
+   "func": "(*==============================================================================",
+   "toks": [
+    "calc",
+    "evap",
+    "ice",
+    "surf",
+    "temp"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [
+    "FC_DL_CipCausticStrengthCalc",
+    "FC_DL_GearRatioCalc",
+    "FC_DL_PotlineCrustBreakerEnergyCalc",
+    "FC_DL_PotlineMetalLevelCalc",
+    "FC_DL_PurePursuitCurvatureCalc"
+   ],
+   "semantic_cands": [
+    [
+     "FC_DL_WetBulbTempCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "函数：FC_DL_WetBulbTempCalc ｜ 中文名称：湿球温度估算（焓湿图族拆分③）"
+    ],
+    [
+     "FC_DL_BushingTempZoneCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "FC_DL_BushingTempZoneCalc v1.0.0"
+    ],
+    [
+     "FC_DL_CrahSupplyTempResetCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "FC_DL_CrahSupplyTempResetCalc | C2 | DL_Device"
+    ],
+    [
+     "FC_DL_MartensiteFinishTempCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "Component : FC_DL_MartensiteFinishTempCalc"
+    ],
+    [
+     "FC_DL_BilletTempUniformCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "Name: FC_DL_BilletTempUniformCalc"
+    ],
+    [
+     "FC_DL_FloatBathTempProfileCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "Name: FC_DL_FloatBathTempProfileCalc"
+    ],
+    [
+     "FC_DL_GrateCoolerClinkerTempCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "Name: FC_DL_GrateCoolerClinkerTempCalc"
+    ],
+    [
+     "FC_DL_LyoCollapseTempMarginCalc",
+     [
+      "calc",
+      "temp"
+     ],
+     "Name: FC_DL_LyoCollapseTempMarginCalc"
+    ]
+   ],
+   "fpl_sig_match": [
+    "FC_DL_GearRatioCalc"
+   ]
+  },
+  {
+   "name": "FC_DL_IceBinFullChk",
+   "kind": "FC",
+   "ret": "BOOL",
+   "n_in": 6,
+   "n_out": 5,
+   "ins": [
+    "blevelfullsig:BOOL",
+    "flevelm:REAL",
+    "flevellimm:REAL",
+    "ftorquepct:REAL",
+    "ftorquelimpct:REAL",
+    "btimefullsig:BOOL"
+   ],
+   "outs": [
+    "blevelok:BOOL",
+    "btorqueok:BOOL",
+    "btimeok:BOOL",
+    "bvalid:BOOL",
+    "uerrorid:UDINT"
+   ],
+   "sigfull": "d914d197eb84ec45",
+   "siglib": "181f189cf9fe1e04",
+   "all_real": false,
+   "func": "(*==============================================================================",
+   "toks": [
+    "bin",
+    "chk",
+    "full",
+    "ice"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [],
+   "fpl_sig_match": []
+  },
+  {
+   "name": "FB_DL_IceHarvestSeq",
+   "kind": "FB",
+   "ret": null,
+   "n_in": 13,
+   "n_out": 8,
+   "ins": [
+    "benable:BOOL",
+    "bstart:BOOL",
+    "breset:BOOL",
+    "bharvestdonei:BOOL",
+    "bconveydonei:BOOL",
+    "bbinfullin:BOOL",
+    "bbindonei:BOOL",
+    "brunfb:BOOL",
+    "tharvestto:TIME",
+    "tconveyto:TIME",
+    "tbinto:TIME",
+    "tfbdelay:TIME",
+    "tbinfulldelay:TIME"
+   ],
+   "outs": [
+    "ephase:E_DL_ICESEQPHASE",
+    "bcmdhotgas:BOOL",
+    "bcmdconvey:BOOL",
+    "bcmdbindoor:BOOL",
+    "bdone:BOOL",
+    "berror:BOOL",
+    "uerrorid:UDINT",
+    "ncyclecnt:UDINT"
+   ],
+   "sigfull": "7351f69db0416eb6",
+   "siglib": "24562cd6579ae5f3",
+   "all_real": false,
+   "func": "(*==============================================================================",
+   "toks": [
+    "harvest",
+    "ice",
+    "seq"
+   ],
+   "name_hit_registry": false,
+   "name_hit_disk": [],
+   "name_hit_norm": [],
+   "sigfull_hit": [],
+   "siglib_hit": [],
+   "siglib_hit_allreal": [],
+   "semantic_cands": [],
+   "fpl_sig_match": []
+  }
+ ]
+}

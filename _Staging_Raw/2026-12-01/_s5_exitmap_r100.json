@@ -1,0 +1,876 @@
+[
+ {
+  "file": "FB_DL_FgdAbsorberLevelSeq.st",
+  "kind": "FB",
+  "fc": null,
+  "outs": [
+   "ePhase",
+   "bCmdFeedValve",
+   "bCmdPump",
+   "bDone",
+   "bError",
+   "uErrorId",
+   "nCycleCnt"
+  ],
+  "assigns": {
+   "ePhase": [],
+   "bCmdFeedValve": [
+    123,
+    130,
+    134,
+    137,
+    145,
+    152,
+    173,
+    178,
+    191
+   ],
+   "bCmdPump": [
+    124,
+    131,
+    146,
+    153,
+    156,
+    162,
+    165,
+    174,
+    179,
+    192
+   ],
+   "bDone": [
+    93
+   ],
+   "bError": [
+    102,
+    140,
+    168,
+    182,
+    190
+   ],
+   "uErrorId": [
+    175,
+    198
+   ],
+   "nCycleCnt": [
+    103,
+    112,
+    158
+   ]
+  },
+  "returns": [],
+  "fc_assigns": [],
+  "case_labels": [
+   "eFgdLvlIdle",
+   "eFgdLvlFill",
+   "eFgdLvlHold",
+   "eFgdLvlDrain",
+   "eFgdLvlFault",
+   "ePhase",
+   "eFgdLvlIdle",
+   "eFgdLvlFill",
+   "eFgdLvlHold",
+   "eFgdLvlDrain",
+   "eFgdLvlFault"
+  ]
+ },
+ {
+  "file": "FB_DL_CokeOvenPushSeq.st",
+  "kind": "FB",
+  "fc": null,
+  "outs": [
+   "ePhase",
+   "bCmdPush",
+   "bCmdCoal",
+   "bCmdLeveller",
+   "bDone",
+   "bError",
+   "uErrorId",
+   "nCycleCnt"
+  ],
+  "assigns": {
+   "ePhase": [],
+   "bCmdPush": [
+    121,
+    129,
+    134,
+    137,
+    145,
+    160,
+    177,
+    183,
+    197
+   ],
+   "bCmdCoal": [
+    122,
+    130,
+    146,
+    149,
+    152,
+    161,
+    178,
+    184,
+    198
+   ],
+   "bCmdLeveller": [
+    123,
+    131,
+    147,
+    162,
+    164,
+    169,
+    179,
+    185,
+    199
+   ],
+   "bDone": [
+    93
+   ],
+   "bError": [
+    102,
+    140,
+    155,
+    172,
+    188,
+    196
+   ],
+   "uErrorId": [
+    180,
+    205
+   ],
+   "nCycleCnt": [
+    103,
+    112,
+    166
+   ]
+  },
+  "returns": [],
+  "fc_assigns": [],
+  "case_labels": [
+   "eCokeSeqIdle",
+   "eCokeSeqPush",
+   "eCokeSeqCoal",
+   "eCokeSeqLevel",
+   "eCokeSeqFault",
+   "ePhase",
+   "eCokeSeqIdle",
+   "eCokeSeqPush",
+   "eCokeSeqCoal",
+   "eCokeSeqLevel",
+   "eCokeSeqFault"
+  ]
+ },
+ {
+  "file": "FB_DL_OilRefineryBatchSeq.st",
+  "kind": "FB",
+  "fc": null,
+  "outs": [
+   "ePhase",
+   "bCmdDegum",
+   "bCmdNeutral",
+   "bCmdBleach",
+   "bCmdDeodor",
+   "bDone",
+   "bError",
+   "uErrorId",
+   "nBatchCnt"
+  ],
+  "assigns": {
+   "ePhase": [],
+   "bCmdDegum": [
+    133,
+    142,
+    148,
+    151,
+    159,
+    175,
+    191,
+    209,
+    216,
+    231
+   ],
+   "bCmdNeutral": [
+    134,
+    143,
+    160,
+    164,
+    167,
+    176,
+    192,
+    210,
+    217,
+    232
+   ],
+   "bCmdBleach": [
+    135,
+    144,
+    161,
+    177,
+    180,
+    183,
+    193,
+    211,
+    218,
+    233
+   ],
+   "bCmdDeodor": [
+    136,
+    145,
+    162,
+    178,
+    194,
+    196,
+    201,
+    212,
+    219,
+    234
+   ],
+   "bDone": [
+    105
+   ],
+   "bError": [
+    114,
+    154,
+    170,
+    186,
+    204,
+    222,
+    230
+   ],
+   "uErrorId": [
+    213,
+    240
+   ],
+   "nBatchCnt": [
+    115,
+    124,
+    198
+   ]
+  },
+  "returns": [],
+  "fc_assigns": [],
+  "case_labels": [
+   "eOilSeqIdle",
+   "eOilSeqDegum",
+   "eOilSeqNeutral",
+   "eOilSeqBleach",
+   "eOilSeqDeodor",
+   "eOilSeqFault",
+   "ePhase",
+   "eOilSeqIdle",
+   "eOilSeqDegum",
+   "eOilSeqNeutral",
+   "eOilSeqBleach",
+   "eOilSeqDeodor",
+   "eOilSeqFault"
+  ]
+ },
+ {
+  "file": "FB_DL_IceHarvestSeq.st",
+  "kind": "FB",
+  "fc": null,
+  "outs": [
+   "ePhase",
+   "bCmdHotGas",
+   "bCmdConvey",
+   "bCmdBinDoor",
+   "bDone",
+   "bError",
+   "uErrorId",
+   "nCycleCnt"
+  ],
+  "assigns": {
+   "ePhase": [],
+   "bCmdHotGas": [
+    129,
+    137,
+    142,
+    145,
+    153,
+    168,
+    185,
+    191,
+    205
+   ],
+   "bCmdConvey": [
+    130,
+    138,
+    154,
+    157,
+    160,
+    169,
+    186,
+    192,
+    206
+   ],
+   "bCmdBinDoor": [
+    131,
+    139,
+    155,
+    170,
+    172,
+    177,
+    187,
+    193,
+    207
+   ],
+   "bDone": [
+    101
+   ],
+   "bError": [
+    110,
+    148,
+    163,
+    180,
+    196,
+    204
+   ],
+   "uErrorId": [
+    188,
+    213
+   ],
+   "nCycleCnt": [
+    111,
+    120,
+    174
+   ]
+  },
+  "returns": [],
+  "fc_assigns": [],
+  "case_labels": [
+   "eIceSeqIdle",
+   "eIceSeqHarvest",
+   "eIceSeqConvey",
+   "eIceSeqBin",
+   "eIceSeqFault",
+   "ePhase",
+   "eIceSeqIdle",
+   "eIceSeqHarvest",
+   "eIceSeqConvey",
+   "eIceSeqBin",
+   "eIceSeqFault"
+  ]
+ },
+ {
+  "file": "FC_DL_HexaneResidualChk.st",
+  "kind": "FC",
+  "fc": "FC_DL_HexaneResidualChk",
+  "outs": [
+   "fUpperTrip",
+   "fLowerTrip",
+   "uErrorId"
+  ],
+  "assigns": {
+   "fUpperTrip": [
+    57,
+    92
+   ],
+   "fLowerTrip": [
+    58,
+    93
+   ],
+   "uErrorId": [
+    56,
+    69,
+    75,
+    84,
+    88,
+    98
+   ]
+  },
+  "returns": [
+   70,
+   76
+  ],
+  "fc_assigns": [
+   55,
+   113
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_AbsorberPhTrimCalc.st",
+  "kind": "FC",
+  "fc": "FC_DL_AbsorberPhTrimCalc",
+  "outs": [
+   "fDeviation",
+   "bInDeadband",
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "fDeviation": [
+    56,
+    93
+   ],
+   "bInDeadband": [
+    57,
+    97
+   ],
+   "bValid": [
+    54,
+    116
+   ],
+   "uErrorId": [
+    55,
+    72,
+    79,
+    83,
+    86,
+    112
+   ]
+  },
+  "returns": [
+   73,
+   87,
+   113
+  ],
+  "fc_assigns": [
+   53,
+   98,
+   105,
+   111
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_CokingTimeEstimateCalc.st",
+  "kind": "FC",
+  "fc": "FC_DL_CokingTimeEstimateCalc",
+  "outs": [
+   "fDeltaTC",
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "fDeltaTC": [
+    51,
+    68
+   ],
+   "bValid": [
+    49,
+    97
+   ],
+   "uErrorId": [
+    50,
+    63,
+    70,
+    80,
+    83,
+    93
+   ]
+  },
+  "returns": [
+   64,
+   71,
+   94
+  ],
+  "fc_assigns": [
+   48,
+   87,
+   92
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_FgdInletSo2LoadCalc.st",
+  "kind": "FC",
+  "fc": "FC_DL_FgdInletSo2LoadCalc",
+  "outs": [
+   "fSo2DryMgNm3",
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "fSo2DryMgNm3": [
+    51,
+    90
+   ],
+   "bValid": [
+    49,
+    101
+   ],
+   "uErrorId": [
+    50,
+    62,
+    68,
+    78,
+    82,
+    86,
+    97
+   ]
+  },
+  "returns": [
+   63,
+   69,
+   98
+  ],
+  "fc_assigns": [
+   48,
+   91,
+   96
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_FgdOutletSo2LoadCalc.st",
+  "kind": "FC",
+  "fc": "FC_DL_FgdOutletSo2LoadCalc",
+  "outs": [
+   "fSo2DryMgNm3",
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "fSo2DryMgNm3": [
+    52,
+    91
+   ],
+   "bValid": [
+    50,
+    102
+   ],
+   "uErrorId": [
+    51,
+    63,
+    69,
+    79,
+    83,
+    87,
+    98
+   ]
+  },
+  "returns": [
+   64,
+   70,
+   99
+  ],
+  "fc_assigns": [
+   49,
+   92,
+   97
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_IceBinFullChk.st",
+  "kind": "FC",
+  "fc": "FC_DL_IceBinFullChk",
+  "outs": [
+   "bLevelOk",
+   "bTorqueOk",
+   "bTimeOk",
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "bLevelOk": [
+    58,
+    98
+   ],
+   "bTorqueOk": [
+    59,
+    99
+   ],
+   "bTimeOk": [
+    60,
+    100
+   ],
+   "bValid": [
+    56,
+    105
+   ],
+   "uErrorId": [
+    57,
+    73,
+    79,
+    90,
+    94
+   ]
+  },
+  "returns": [
+   74,
+   80
+  ],
+  "fc_assigns": [
+   55,
+   103
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_IceStorageSocCalc.st",
+  "kind": "FC",
+  "fc": "FC_DL_IceStorageSocCalc",
+  "outs": [
+   "fEmptyEstH",
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "fEmptyEstH": [
+    51,
+    89,
+    96
+   ],
+   "bValid": [
+    49,
+    101
+   ],
+   "uErrorId": [
+    50,
+    62,
+    68,
+    78,
+    82,
+    97
+   ]
+  },
+  "returns": [
+   63,
+   69,
+   98
+  ],
+  "fc_assigns": [
+   48,
+   86,
+   95
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_IceWaterFilmThkCalc.st",
+  "kind": "FC",
+  "fc": "FC_DL_IceWaterFilmThkCalc",
+  "outs": [
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "bValid": [
+    47,
+    89
+   ],
+   "uErrorId": [
+    48,
+    59,
+    65,
+    75,
+    85
+   ]
+  },
+  "returns": [
+   60,
+   66,
+   86
+  ],
+  "fc_assigns": [
+   46,
+   79,
+   84
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_LimestoneFeedRateCalc.st",
+  "kind": "FC",
+  "fc": "FC_DL_LimestoneFeedRateCalc",
+  "outs": [
+   "fNCaKmolH",
+   "fPureCaCO3KgH",
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "fNCaKmolH": [
+    56,
+    90
+   ],
+   "fPureCaCO3KgH": [
+    57,
+    91
+   ],
+   "bValid": [
+    54,
+    102
+   ],
+   "uErrorId": [
+    55,
+    68,
+    74,
+    81,
+    86,
+    98
+   ]
+  },
+  "returns": [
+   69,
+   75,
+   99
+  ],
+  "fc_assigns": [
+   53,
+   92,
+   97
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_MistEliminatorDpCalc.st",
+  "kind": "FC",
+  "fc": "FC_DL_MistEliminatorDpCalc",
+  "outs": [
+   "fDpRisePa",
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "fDpRisePa": [
+    48,
+    71
+   ],
+   "bValid": [
+    46,
+    91
+   ],
+   "uErrorId": [
+    47,
+    58,
+    65,
+    80,
+    87
+   ]
+  },
+  "returns": [
+   59,
+   66,
+   88
+  ],
+  "fc_assigns": [
+   45,
+   72,
+   76,
+   79,
+   86
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_OvenPushForceCalc.st",
+  "kind": "FC",
+  "fc": "FC_DL_OvenPushForceCalc",
+  "outs": [
+   "bHighIdx",
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "bHighIdx": [
+    47,
+    79
+   ],
+   "bValid": [
+    45,
+    90
+   ],
+   "uErrorId": [
+    46,
+    55,
+    61,
+    69,
+    76,
+    86
+   ]
+  },
+  "returns": [
+   56,
+   62,
+   87
+  ],
+  "fc_assigns": [
+   44,
+   73,
+   75,
+   85
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_So2RemovalEffCalc.st",
+  "kind": "FC",
+  "fc": "FC_DL_So2RemovalEffCalc",
+  "outs": [
+   "fRatio",
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "fRatio": [
+    44,
+    70,
+    82
+   ],
+   "bValid": [
+    42,
+    87
+   ],
+   "uErrorId": [
+    43,
+    52,
+    58,
+    66,
+    75,
+    83
+   ]
+  },
+  "returns": [
+   53,
+   59,
+   84
+  ],
+  "fc_assigns": [
+   41,
+   71,
+   74,
+   81
+  ],
+  "case_labels": []
+ },
+ {
+  "file": "FC_DL_SulfiteOxidationRateCalc.st",
+  "kind": "FC",
+  "fc": "FC_DL_SulfiteOxidationRateCalc",
+  "outs": [
+   "fExpArg",
+   "bValid",
+   "uErrorId"
+  ],
+  "assigns": {
+   "fExpArg": [
+    49,
+    74
+   ],
+   "bValid": [
+    47,
+    88
+   ],
+   "uErrorId": [
+    48,
+    58,
+    66,
+    70,
+    81
+   ]
+  },
+  "returns": [
+   59,
+   82
+  ],
+  "fc_assigns": [
+   46,
+   75,
+   80,
+   86
+  ],
+  "case_labels": []
+ }
+]

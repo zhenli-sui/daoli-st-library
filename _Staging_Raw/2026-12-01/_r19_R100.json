@@ -1,0 +1,196 @@
+{
+ "total": 5,
+ "pass": 5,
+ "major": 0,
+ "block": 0,
+ "results": [
+  {
+   "file": "FB_DL_FgdAbsorberLevelSeq.st",
+   "path": "DL_Process/FB_DL_FgdAbsorberLevelSeq.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 6,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 95,
+     "detail": "锁存量 _uFaultCode 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 96,
+     "detail": "锁存量 _bDoneI 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 97,
+     "detail": "锁存量 _bFaultLatch 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 98,
+     "detail": "锁存量 _ePhase 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 72,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 86,
+     "detail": "ePhase 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_CokeOvenPushSeq.st",
+   "path": "DL_Process/FB_DL_CokeOvenPushSeq.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 5,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 71,
+     "detail": "锁存量 _uFaultCode 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 72,
+     "detail": "锁存量 _bDoneI 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 73,
+     "detail": "锁存量 _bFaultLatch 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 47,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 61,
+     "detail": "ePhase 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_OilRefineryBatchSeq.st",
+   "path": "DL_Process/FB_DL_OilRefineryBatchSeq.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 5,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 81,
+     "detail": "锁存量 _uFaultCode 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 82,
+     "detail": "锁存量 _bDoneI 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 83,
+     "detail": "锁存量 _bFaultLatch 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 55,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 70,
+     "detail": "ePhase 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_IceHarvestSeq.st",
+   "path": "DL_Device/FB_DL_IceHarvestSeq.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 5,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 77,
+     "detail": "锁存量 _uFaultCode 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 78,
+     "detail": "锁存量 _bDoneI 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 79,
+     "detail": "锁存量 _bFaultLatch 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 52,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 67,
+     "detail": "ePhase 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_OilFfaNeutralizationCalc.st",
+   "path": "DL_Process/FC_DL_OilFfaNeutralizationCalc.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 27,
+     "detail": "fOilKgH 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 32,
+     "detail": "fPureNaohKgH 缺中英双语注释"
+    }
+   ]
+  }
+ ]
+}

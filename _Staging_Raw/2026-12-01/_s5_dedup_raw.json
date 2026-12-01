@@ -1,0 +1,1038 @@
+[
+ {
+  "no": 1,
+  "name": "FC_DL_CasterOscWaveformCalc",
+  "cat": "DL_Motion",
+  "kind": "FC",
+  "title": "非正弦振动波形离散化：振幅/振频/偏斜率→上下行时间比、位移-速度-加速度曲线表",
+  "in_n": 0,
+  "out_n": 6,
+  "sm": false,
+  "sig": "f24489061fb5533a",
+  "sigkey": "FC||aabbfn|0|6|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_CasterOscWaveformCalc"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 2,
+  "name": "FC_DL_CasterNegStripRatioCalc",
+  "cat": "DL_Motion",
+  "kind": "FC",
+  "title": "负滑脱时间与负滑脱率由波形与拉速反算，附振痕深度经验估算",
+  "in_n": 0,
+  "out_n": 6,
+  "sm": false,
+  "sig": "0706ccb89e53e5cf",
+  "sigkey": "FC||bbfffn|0|6|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_CasterNegStripRatioCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_WebAccumulatorCapacityCalc",
+   "FC_DL_BentoniteAdditiveCalc",
+   "FC_DL_RePhaseRatioCalc",
+   "FC_DL_HeatTracePowerCalc",
+   "FC_DL_InsulationThicknessCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 3,
+  "name": "FC_DL_CasterOscLeadRateCalc",
+  "cat": "DL_Motion",
+  "kind": "FC",
+  "title": "振动领先率与同步误差计算，给出最佳振频匹配区间",
+  "in_n": 0,
+  "out_n": 6,
+  "sm": false,
+  "sig": "0706ccb89e53e5cf",
+  "sigkey": "FC||bbfffn|0|6|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_CasterOscLeadRateCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_WebAccumulatorCapacityCalc",
+   "FC_DL_BentoniteAdditiveCalc",
+   "FC_DL_RePhaseRatioCalc",
+   "FC_DL_HeatTracePowerCalc",
+   "FC_DL_InsulationThicknessCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 4,
+  "name": "FC_DL_CasterMoldSlagFeedCalc",
+  "cat": "DL_Motion",
+  "kind": "FC",
+  "title": "保护渣消耗速率与渣膜厚度：按断面周长、拉速与渣耗 kg/t 折算 L/min 与",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "b2cd1ee1f0327bbc",
+  "sigkey": "FC||bbffn|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_CasterMoldSlagFeedCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_WebGuideCamberCalc",
+   "FC_DL_WebGuideDeadbandCalc",
+   "FC_DL_WebRewindTaperCalc",
+   "FC_DL_WebSagCalc",
+   "FC_DL_WebTensionFromDancerCalc",
+   "FC_DL_CathodeD50TargetCalc",
+   "FC_DL_CathodeLiExcessCalc",
+   "FC_DL_CathodeMillThroughputCalc",
+   "FC_DL_CathodeMoistureSpecCalc",
+   "FC_DL_CathodeO2PartialPressureCalc",
+   "FC_DL_ReOrganicLoadingCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 5,
+  "name": "FB_DL_CasterOscTableAxisLimit",
+  "cat": "DL_Motion",
+  "kind": "FB",
+  "title": "结晶器振动台伺服轴运动封装：软限位、加速度与加加速度限幅、跟随误差分级",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "e859fac622288cce",
+  "sigkey": "FB||bbffn|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_CasterOscTableAxisLimit"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 6,
+  "name": "FB_DL_CasterOscSyncGuard",
+  "cat": "DL_Motion",
+  "kind": "FB",
+  "title": "振动-拉速同步偏差守护：偏差超限降速拉速给定，跨拍锁存待复位（R20）",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "e859fac622288cce",
+  "sigkey": "FB||bbffn|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_CasterOscSyncGuard"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 7,
+  "name": "FB_DL_CasterSecondaryWaterCtrl",
+  "cat": "DL_Motion",
+  "kind": "FB",
+  "title": "二冷水比水量随拉速比例给定：四段冷却区独立比水量参数化，含水量低限联锁",
+  "in_n": 2,
+  "out_n": 5,
+  "sm": false,
+  "sig": "279ea93c4bd8e977",
+  "sigkey": "FB|aa|abbfn|2|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_CasterSecondaryWaterCtrl"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 8,
+  "name": "FC_DL_CasterShellThicknessCalc",
+  "cat": "DL_Motion",
+  "kind": "FC",
+  "title": "凝固坯壳厚度平方根定律与冶金长度：mm/min 与 m 双量纲换算（R23）",
+  "in_n": 0,
+  "out_n": 6,
+  "sm": false,
+  "sig": "0706ccb89e53e5cf",
+  "sigkey": "FC||bbfffn|0|6|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_CasterShellThicknessCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_WebAccumulatorCapacityCalc",
+   "FC_DL_BentoniteAdditiveCalc",
+   "FC_DL_RePhaseRatioCalc",
+   "FC_DL_HeatTracePowerCalc",
+   "FC_DL_InsulationThicknessCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 9,
+  "name": "FB_DL_CasterStartCastSeq",
+  "cat": "DL_Motion",
+  "kind": "FB",
+  "title": "开浇全序状态机：准备-引锭-起步-拉速爬坡-过渡坯-正常浇注-封顶，28 项错误",
+  "in_n": 1,
+  "out_n": 6,
+  "sm": true,
+  "sig": "066f7828d6e2163d",
+  "sigkey": "FB|a|bbeffn|1|6|76",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_CasterStartCastSeq"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 10,
+  "name": "FB_DL_CasterWidthRampSeq",
+  "cat": "DL_Motion",
+  "kind": "FB",
+  "title": "结晶器在线调宽过渡序状态机：窄面松开-步进调宽-夹紧-锥度复核，26 项错误码、",
+  "in_n": 1,
+  "out_n": 6,
+  "sm": true,
+  "sig": "9c4b09b0d0f8f46b",
+  "sigkey": "FB|a|abbefn|1|6|66",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_CasterWidthRampSeq"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 11,
+  "name": "FC_DL_SmtPlaceTactTimeCalc",
+  "cat": "DL_Motion",
+  "kind": "FC",
+  "title": "贴装节拍与理论产能：XY 行程/加速度梯形曲线+取放时间→s/点 与 CPH（R",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "b2cd1ee1f0327bbc",
+  "sigkey": "FC||bbffn|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_SmtPlaceTactTimeCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_WebGuideCamberCalc",
+   "FC_DL_WebGuideDeadbandCalc",
+   "FC_DL_WebRewindTaperCalc",
+   "FC_DL_WebSagCalc",
+   "FC_DL_WebTensionFromDancerCalc",
+   "FC_DL_CathodeD50TargetCalc",
+   "FC_DL_CathodeLiExcessCalc",
+   "FC_DL_CathodeMillThroughputCalc",
+   "FC_DL_CathodeMoistureSpecCalc",
+   "FC_DL_CathodeO2PartialPressureCalc",
+   "FC_DL_ReOrganicLoadingCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 12,
+  "name": "FC_DL_SmtTapeIndexCalc",
+  "cat": "DL_Motion",
+  "kind": "FC",
+  "title": "编带飞达步距推进与剩余料数：4/8/12mm 编带、空料孔计数、跨拍剩余量锁存（",
+  "in_n": 0,
+  "out_n": 6,
+  "sm": false,
+  "sig": "4be8344c4447f730",
+  "sigkey": "FC||bbbfnn|0|6|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_SmtTapeIndexCalc"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 13,
+  "name": "FC_DL_SmtPickDepthCalc",
+  "cat": "DL_Motion",
+  "kind": "FC",
+  "title": "吸嘴取料下压深度与 Z 轴补偿：元件厚度、编带盖膜厚度、基板翘曲叠加",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "b2cd1ee1f0327bbc",
+  "sigkey": "FC||bbffn|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_SmtPickDepthCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_WebGuideCamberCalc",
+   "FC_DL_WebGuideDeadbandCalc",
+   "FC_DL_WebRewindTaperCalc",
+   "FC_DL_WebSagCalc",
+   "FC_DL_WebTensionFromDancerCalc",
+   "FC_DL_CathodeD50TargetCalc",
+   "FC_DL_CathodeLiExcessCalc",
+   "FC_DL_CathodeMillThroughputCalc",
+   "FC_DL_CathodeMoistureSpecCalc",
+   "FC_DL_CathodeO2PartialPressureCalc",
+   "FC_DL_ReOrganicLoadingCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 14,
+  "name": "FC_DL_SmtVisionOffsetCalc",
+  "cat": "DL_Motion",
+  "kind": "FC",
+  "title": "视觉对中偏差→XYθ 贴装补偿量：像素到 mm 标定换算与旋转中心解耦（R23）",
+  "in_n": 0,
+  "out_n": 6,
+  "sm": false,
+  "sig": "0706ccb89e53e5cf",
+  "sigkey": "FC||bbfffn|0|6|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_SmtVisionOffsetCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_WebAccumulatorCapacityCalc",
+   "FC_DL_BentoniteAdditiveCalc",
+   "FC_DL_RePhaseRatioCalc",
+   "FC_DL_HeatTracePowerCalc",
+   "FC_DL_InsulationThicknessCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 15,
+  "name": "FB_DL_SmtMountHeadAxisLimit",
+  "cat": "DL_Motion",
+  "kind": "FB",
+  "title": "贴装头 Z 轴与 θ 轴限幅封装：软限位、碰撞探测、吸嘴偏摆抑制",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "e859fac622288cce",
+  "sigkey": "FB||bbffn|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_SmtMountHeadAxisLimit"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 16,
+  "name": "FB_DL_SmtFeederBankGuard",
+  "cat": "DL_Motion",
+  "kind": "FB",
+  "title": "飞达组料尽/编带断裂/供料异常联锁：位号级报警与整机降速，跨拍锁存（R20/R2",
+  "in_n": 2,
+  "out_n": 5,
+  "sm": false,
+  "sig": "c46d90432427f4ac",
+  "sigkey": "FB|aa|abbnn|2|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_SmtFeederBankGuard"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 17,
+  "name": "FB_DL_SmtPickBlowSeq",
+  "cat": "DL_Motion",
+  "kind": "FB",
+  "title": "吸嘴真空吸取/吹卸时序与真空度闭环监视：四相推进、真空不足重取、吹卸残余吸附检测",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": true,
+  "sig": "16c10e1cf8ecd62e",
+  "sigkey": "FB||bbefn|0|5|39",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_SmtPickBlowSeq"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 18,
+  "name": "FC_DL_SmtStencilSqueegeeCalc",
+  "cat": "DL_Motion",
+  "kind": "FC",
+  "title": "锡膏印刷刮刀速度/压力与面积比：开口面积比、刮刀角度→锡膏转移量（R23）",
+  "in_n": 0,
+  "out_n": 6,
+  "sm": false,
+  "sig": "0706ccb89e53e5cf",
+  "sigkey": "FC||bbfffn|0|6|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_SmtStencilSqueegeeCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_WebAccumulatorCapacityCalc",
+   "FC_DL_BentoniteAdditiveCalc",
+   "FC_DL_RePhaseRatioCalc",
+   "FC_DL_HeatTracePowerCalc",
+   "FC_DL_InsulationThicknessCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 19,
+  "name": "FB_DL_SmtNozzleSwapSeq",
+  "cat": "DL_Motion",
+  "kind": "FB",
+  "title": "吸嘴自动更换序状态机：回库-吹卸-对位-插拔-校验-复位，25 项错误码、多库位",
+  "in_n": 1,
+  "out_n": 6,
+  "sm": true,
+  "sig": "e82d498b6334c8db",
+  "sigkey": "FB|a|bbbefn|1|6|67",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_SmtNozzleSwapSeq"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 20,
+  "name": "FB_DL_SmtBoardMountSeq",
+  "cat": "DL_Motion",
+  "kind": "FB",
+  "title": "整板贴装批次序状态机：进板-夹紧-基准标记识别-逐点贴装-复检-出板，30 项错",
+  "in_n": 1,
+  "out_n": 6,
+  "sm": true,
+  "sig": "1cf2f32f480c0951",
+  "sigkey": "FB|a|bbefnn|1|6|77",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_SmtBoardMountSeq"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 21,
+  "name": "FC_DL_AsphaltGradationPassCalc",
+  "cat": "DL_Algo",
+  "kind": "FC",
+  "title": "级配通过率与级配曲线：12 级筛孔累计通过率、级配指数与规范包络越界判定",
+  "in_n": 2,
+  "out_n": 6,
+  "sm": false,
+  "sig": "f9212295be0456b3",
+  "sigkey": "FC|aa|abbbfn|2|6|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_AsphaltGradationPassCalc"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 22,
+  "name": "FC_DL_AsphaltMarshallModulusCalc",
+  "cat": "DL_Algo",
+  "kind": "FC",
+  "title": "马歇尔稳定度与流值→马歇尔模数 kN/mm，附温度与加载速率修正",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "b2cd1ee1f0327bbc",
+  "sigkey": "FC||bbffn|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_AsphaltMarshallModulusCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_WebGuideCamberCalc",
+   "FC_DL_WebGuideDeadbandCalc",
+   "FC_DL_WebRewindTaperCalc",
+   "FC_DL_WebSagCalc",
+   "FC_DL_WebTensionFromDancerCalc",
+   "FC_DL_CathodeD50TargetCalc",
+   "FC_DL_CathodeLiExcessCalc",
+   "FC_DL_CathodeMillThroughputCalc",
+   "FC_DL_CathodeMoistureSpecCalc",
+   "FC_DL_CathodeO2PartialPressureCalc",
+   "FC_DL_ReOrganicLoadingCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 23,
+  "name": "FC_DL_AsphaltVoidParamCalc",
+  "cat": "DL_Algo",
+  "kind": "FC",
+  "title": "空隙率 VV/VMA/VFA：毛体积相对密度、理论最大相对密度与沥青用量三算",
+  "in_n": 0,
+  "out_n": 6,
+  "sm": false,
+  "sig": "0706ccb89e53e5cf",
+  "sigkey": "FC||bbfffn|0|6|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_AsphaltVoidParamCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_WebAccumulatorCapacityCalc",
+   "FC_DL_BentoniteAdditiveCalc",
+   "FC_DL_RePhaseRatioCalc",
+   "FC_DL_HeatTracePowerCalc",
+   "FC_DL_InsulationThicknessCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 24,
+  "name": "FC_DL_AsphaltBinderFilmCalc",
+  "cat": "DL_Algo",
+  "kind": "FC",
+  "title": "沥青膜厚 μm：集料比表面积与有效沥青含量的量纲换算（R23，含算例 11.1 ",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "b2cd1ee1f0327bbc",
+  "sigkey": "FC||bbffn|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_AsphaltBinderFilmCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_WebGuideCamberCalc",
+   "FC_DL_WebGuideDeadbandCalc",
+   "FC_DL_WebRewindTaperCalc",
+   "FC_DL_WebSagCalc",
+   "FC_DL_WebTensionFromDancerCalc",
+   "FC_DL_CathodeD50TargetCalc",
+   "FC_DL_CathodeLiExcessCalc",
+   "FC_DL_CathodeMillThroughputCalc",
+   "FC_DL_CathodeMoistureSpecCalc",
+   "FC_DL_CathodeO2PartialPressureCalc",
+   "FC_DL_ReOrganicLoadingCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 25,
+  "name": "FB_DL_AsphaltDrumTempCtrl",
+  "cat": "DL_Algo",
+  "kind": "FB",
+  "title": "骨料烘干滚筒出口温度闭环：燃烧器给定+料帘前馈，含超温切断与低温湿料联锁",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "e859fac622288cce",
+  "sigkey": "FB||bbffn|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_AsphaltDrumTempCtrl"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 26,
+  "name": "FB_DL_AsphaltBinderTankCtrl",
+  "cat": "DL_Algo",
+  "kind": "FB",
+  "title": "沥青罐双区加热保温控制：导热油阀分程、高温老化保护、罐位联锁",
+  "in_n": 2,
+  "out_n": 5,
+  "sm": false,
+  "sig": "279ea93c4bd8e977",
+  "sigkey": "FB|aa|abbfn|2|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_AsphaltBinderTankCtrl"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 27,
+  "name": "FB_DL_AsphaltHotBinGuard",
+  "cat": "DL_Algo",
+  "kind": "FB",
+  "title": "热料仓料位/溢料/串仓联锁：五仓料位分级、满仓禁卸、串仓锁存（R20）",
+  "in_n": 2,
+  "out_n": 6,
+  "sm": false,
+  "sig": "f97d6c95f76c4691",
+  "sigkey": "FB|aa|aabbnn|2|6|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_AsphaltHotBinGuard"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 28,
+  "name": "FC_DL_AsphaltMixTempWindowCalc",
+  "cat": "DL_Algo",
+  "kind": "FC",
+  "title": "拌和与压实温度窗口：沥青黏温曲线（Saal 式）反算等黏温度区间与施工裕度（R2",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "d4463b11f2fe9dec",
+  "sigkey": "FC||bffff|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_AsphaltMixTempWindowCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_CraneCycleTimeEstimate"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 29,
+  "name": "FB_DL_AsphaltMixDesignSeq",
+  "cat": "DL_Algo",
+  "kind": "FB",
+  "title": "配合比设计试验序状态机：试拌-成型-击实-养生-稳定度/流值-体积指标-报告，2",
+  "in_n": 2,
+  "out_n": 6,
+  "sm": true,
+  "sig": "b5f3e151e8346413",
+  "sigkey": "FB|aa|bbefnn|2|6|110",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_AsphaltMixDesignSeq"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 30,
+  "name": "FB_DL_AsphaltRapTransitionSeq",
+  "cat": "DL_Algo",
+  "kind": "FB",
+  "title": "RAP 再生料掺配过渡序状态机：新料/RAP 比例切换、温度补偿、阶梯过渡，26",
+  "in_n": 0,
+  "out_n": 6,
+  "sm": true,
+  "sig": "df8da7c6dbfed9e7",
+  "sigkey": "FB||bbeffn|0|6|85",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_AsphaltRapTransitionSeq"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 31,
+  "name": "FC_DL_AsuProductYieldCalc",
+  "cat": "DL_Process",
+  "kind": "FC",
+  "title": "进塔空气量与氧氮氩产品物料平衡：Nm³/h 标态换算与氧提取率（R23，含算例 ",
+  "in_n": 0,
+  "out_n": 4,
+  "sm": false,
+  "sig": "8030156a2c74c4ac",
+  "sigkey": "FC||bfff|0|4|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_AsuProductYieldCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_CoatingPanSprayCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 32,
+  "name": "FC_DL_AsuTraceImpurityCalc",
+  "cat": "DL_Process",
+  "kind": "FC",
+  "title": "分子筛出口露点与 CO2/碳氢残留裕度：ppm/ppb 与 ℃ 露点双向折算",
+  "in_n": 0,
+  "out_n": 4,
+  "sm": false,
+  "sig": "8030156a2c74c4ac",
+  "sigkey": "FC||bfff|0|4|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_AsuTraceImpurityCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_CoatingPanSprayCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 33,
+  "name": "FC_DL_AsuExpanderIsentropicCalc",
+  "cat": "DL_Process",
+  "kind": "FC",
+  "title": "透平膨胀机等熵效率与制冷量：进出口压力温度→焓降与单位制冷量 kJ/kg（R23",
+  "in_n": 0,
+  "out_n": 4,
+  "sm": false,
+  "sig": "8030156a2c74c4ac",
+  "sigkey": "FC||bfff|0|4|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_AsuExpanderIsentropicCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_CoatingPanSprayCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 34,
+  "name": "FC_DL_AsuO2PurityCalc",
+  "cat": "DL_Process",
+  "kind": "FC",
+  "title": "产品氧纯度与粗氩馏分氧含量关系：上塔回流比与氩提取率联算",
+  "in_n": 0,
+  "out_n": 4,
+  "sm": false,
+  "sig": "8030156a2c74c4ac",
+  "sigkey": "FC||bfff|0|4|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_AsuO2PurityCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_CoatingPanSprayCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 35,
+  "name": "FB_DL_AsuExpanderSpeedGuard",
+  "cat": "DL_Process",
+  "kind": "FB",
+  "title": "膨胀机超速/喘振/带液保护：三路判据分级、超速即切、跨拍锁存待复位（R20）",
+  "in_n": 0,
+  "out_n": 4,
+  "sm": false,
+  "sig": "c503a8b2d275eb2d",
+  "sigkey": "FB||bbfn|0|4|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_AsuExpanderSpeedGuard"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 36,
+  "name": "FB_DL_AsuLowerTowerLevelCtrl",
+  "cat": "DL_Process",
+  "kind": "FB",
+  "title": "下塔液空液位闭环：节流阀分程+液位高低限联锁，防液泛与抽空",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "e859fac622288cce",
+  "sigkey": "FB||bbffn|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_AsuLowerTowerLevelCtrl"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 37,
+  "name": "FB_DL_AsuPerliteGuard",
+  "cat": "DL_Process",
+  "kind": "FB",
+  "title": "冷箱跑冷与保温监测：珠光砂温度梯度、结霜点定位与分级报警（R20 锁存）",
+  "in_n": 1,
+  "out_n": 5,
+  "sm": false,
+  "sig": "aab48a56a391fa77",
+  "sigkey": "FB|a|bbfnn|1|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_AsuPerliteGuard"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 38,
+  "name": "FC_DL_AsuCooldownRateCalc",
+  "cat": "DL_Process",
+  "kind": "FC",
+  "title": "冷箱冷却降温速率与积液时间估算：℃/h 与 h 换算（R23，含算例 4.5 K",
+  "in_n": 0,
+  "out_n": 4,
+  "sm": false,
+  "sig": "8030156a2c74c4ac",
+  "sigkey": "FC||bfff|0|4|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_AsuCooldownRateCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_CoatingPanSprayCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 39,
+  "name": "FB_DL_AsuMolecularSieveSwitchSeq",
+  "cat": "DL_Process",
+  "kind": "FB",
+  "title": "分子筛纯化器切换再生序状态机：吸附-卸压-加热-冷吹-充压-并列，25 项错误码",
+  "in_n": 1,
+  "out_n": 5,
+  "sm": true,
+  "sig": "c8ff9922e8e603c4",
+  "sigkey": "FB|a|abben|1|5|93",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_AsuMolecularSieveSwitchSeq"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 40,
+  "name": "FB_DL_AsuColdBoxCooldownSeq",
+  "cat": "DL_Process",
+  "kind": "FB",
+  "title": "冷箱冷却积液开车序状态机：吹扫-降温-下塔积液-上塔积液-调纯-出氧，31 项错",
+  "in_n": 1,
+  "out_n": 6,
+  "sm": true,
+  "sig": "5d1bc533f6f06f23",
+  "sigkey": "FB|a|bbeffn|1|6|114",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_AsuColdBoxCooldownSeq"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 41,
+  "name": "FC_DL_SaltCrystMagmaDensityCalc",
+  "cat": "DL_Base",
+  "kind": "FC",
+  "title": "盐浆（晶浆）密度与固含量互算：含 NaCl 溶解度温度修正与母液夹带（R23，含",
+  "in_n": 0,
+  "out_n": 4,
+  "sm": false,
+  "sig": "8030156a2c74c4ac",
+  "sigkey": "FC||bfff|0|4|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_SaltCrystMagmaDensityCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_CoatingPanSprayCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 42,
+  "name": "FC_DL_SaltCrystUniformityCalc",
+  "cat": "DL_Base",
+  "kind": "FC",
+  "title": "晶粒分级粒径分布：筛分级数组→D10/D50/D90、变异系数 CV 与均匀度指",
+  "in_n": 2,
+  "out_n": 5,
+  "sm": false,
+  "sig": "d96de6195ffcc565",
+  "sigkey": "FC|aa|bffff|2|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_SaltCrystUniformityCalc"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 43,
+  "name": "FC_DL_SaltCrystMetastableWidthCalc",
+  "cat": "DL_Base",
+  "kind": "FC",
+  "title": "介稳区宽度与过饱和度裕度：饱和浓度温变曲线→可用过饱和窗口与晶核爆发判据（R23",
+  "in_n": 0,
+  "out_n": 4,
+  "sm": false,
+  "sig": "8030156a2c74c4ac",
+  "sigkey": "FC||bfff|0|4|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FC_DL_SaltCrystMetastableWidthCalc"
+   ]
+  ],
+  "sig_hit": [
+   "FC_DL_CoatingPanSprayCalc"
+  ],
+  "api_hit": [],
+  "sem": []
+ },
+ {
+  "no": 44,
+  "name": "FB_DL_SaltCrystMotherLiquorGuard",
+  "cat": "DL_Base",
+  "kind": "FB",
+  "title": "母液排放与杂质富集联锁：硫酸根/钙镁富集度累计、定时定量排放、跨拍锁存（R20/",
+  "in_n": 0,
+  "out_n": 5,
+  "sm": false,
+  "sig": "e859fac622288cce",
+  "sigkey": "FB||bbffn|0|5|0",
+  "name_hit": [
+   [
+    "EXACT",
+    "FB_DL_SaltCrystMotherLiquorGuard"
+   ]
+  ],
+  "sig_hit": [],
+  "api_hit": [],
+  "sem": []
+ }
+]

@@ -1,0 +1,57 @@
+{
+ "total": 5,
+ "pass": 0,
+ "fail": 5,
+ "verified_total": 5,
+ "unverified": 0,
+ "seed": 0,
+ "jobs": 1,
+ "iface_excluded": [],
+ "results": [
+  {
+   "file": "_Staging_Raw/2026-12-01/_negctl/NEG1_no_end_method.st",
+   "name": "NEG1_no_end_method.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E006 Missing expected Token [KeywordEndMethod]",
+   "dep_rounds": 0,
+   "dep_count": 0
+  },
+  {
+   "file": "_Staging_Raw/2026-12-01/_negctl/NEG2_undeclared_symbol.st",
+   "name": "NEG2_undeclared_symbol.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E048 Could not resolve reference to _bDoneTypo",
+   "dep_rounds": 0,
+   "dep_count": 0
+  },
+  {
+   "file": "_Staging_Raw/2026-12-01/_negctl/NEG3_missing_end_if.st",
+   "name": "NEG3_missing_end_if.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E006 Missing expected Token [KeywordEndIf, KeywordElseIf, KeywordElse]",
+   "dep_rounds": 0,
+   "dep_count": 0
+  },
+  {
+   "file": "_Staging_Raw/2026-12-01/_negctl/NEG4_missing_end_var.st",
+   "name": "NEG4_missing_end_var.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E007 Unexpected token: expected KeywordEndVar but found 'VAR_OUTPUT",
+   "dep_rounds": 0,
+   "dep_count": 0
+  },
+  {
+   "file": "_Staging_Raw/2026-12-01/_negctl/NEG5_single_token.st",
+   "name": "NEG5_single_token.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E007 Unexpected token: expected KeywordOf but found OFF",
+   "dep_rounds": 0,
+   "dep_count": 0
+  }
+ ]
+}

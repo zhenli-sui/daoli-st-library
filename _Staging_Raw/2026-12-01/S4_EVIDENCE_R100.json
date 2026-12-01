@@ -1,0 +1,371 @@
+[
+ {
+  "name": "FC_DL_LimestoneDissolutionCalc",
+  "path": "DL_Process/FC_DL_LimestoneDissolutionCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_So2RemovalEffCalc",
+  "path": "DL_Process/FC_DL_So2RemovalEffCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_CaSulfurMolarRatioCalc",
+  "path": "DL_Process/FC_DL_CaSulfurMolarRatioCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_GypsumQualityIndexCalc",
+  "path": "DL_Process/FC_DL_GypsumQualityIndexCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_AbsorberPhTrimCalc",
+  "path": "DL_Process/FC_DL_AbsorberPhTrimCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_MistEliminatorDpCalc",
+  "path": "DL_Process/FC_DL_MistEliminatorDpCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_OxidationAirRatioCalc",
+  "path": "DL_Process/FC_DL_OxidationAirRatioCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_SulfiteOxidationRateCalc",
+  "path": "DL_Process/FC_DL_SulfiteOxidationRateCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_FgdWasteWaterBalanceCalc",
+  "path": "DL_Process/FC_DL_FgdWasteWaterBalanceCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FB_DL_FgdAbsorberLevelSeq",
+  "path": "DL_Process/FB_DL_FgdAbsorberLevelSeq.st",
+  "l2": "FAIL",
+  "l2_err": "E048 Could not resolve reference to _ePhase",
+  "gate": "MAJOR",
+  "gate_major": [
+   {
+    "line": 51,
+    "code": "R19_NF_UNGUARDED",
+    "detail": "REAL/LREAL 入参 fLvlFillDoneM 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+   },
+   {
+    "line": 52,
+    "code": "R19_NF_UNGUARDED",
+    "detail": "REAL/LREAL 入参 fLvlLowM 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_FgdInletSo2LoadCalc",
+  "path": "DL_Process/FC_DL_FgdInletSo2LoadCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_FgdOutletSo2LoadCalc",
+  "path": "DL_Process/FC_DL_FgdOutletSo2LoadCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_FgdRemovalMarginCalc",
+  "path": "DL_Process/FC_DL_FgdRemovalMarginCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_LimestoneFeedRateCalc",
+  "path": "DL_Process/FC_DL_LimestoneFeedRateCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_CokeOvenHeatBalanceCalc",
+  "path": "DL_Process/FC_DL_CokeOvenHeatBalanceCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_CokingTimeEstimateCalc",
+  "path": "DL_Process/FC_DL_CokingTimeEstimateCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_OvenPushForceCalc",
+  "path": "DL_Process/FC_DL_OvenPushForceCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_CdqHeatRecoveryCalc",
+  "path": "DL_Process/FC_DL_CdqHeatRecoveryCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_CokeBulkDensityCalc",
+  "path": "DL_Process/FC_DL_CokeBulkDensityCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_CokeOvenDoorLossCalc",
+  "path": "DL_Process/FC_DL_CokeOvenDoorLossCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_CokeReactivityCriCalc",
+  "path": "DL_Process/FC_DL_CokeReactivityCriCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_CoalBlendMoistureCalc",
+  "path": "DL_Process/FC_DL_CoalBlendMoistureCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_ByproductGasYieldCalc",
+  "path": "DL_Process/FC_DL_ByproductGasYieldCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FB_DL_CokeOvenPushSeq",
+  "path": "DL_Process/FB_DL_CokeOvenPushSeq.st",
+  "l2": "FAIL",
+  "l2_err": "E048 Could not resolve reference to _ePhase",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_OilSeedExtractionYieldCalc",
+  "path": "DL_Process/FC_DL_OilSeedExtractionYieldCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_HexaneResidualChk",
+  "path": "DL_Process/FC_DL_HexaneResidualChk.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "MAJOR",
+  "gate_major": [
+   {
+    "line": 39,
+    "code": "R19_EXIT_FROZEN",
+    "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fUpperTrip, fLowerTrip"
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_DegumPhosAcidDoseCalc",
+  "path": "DL_Process/FC_DL_DegumPhosAcidDoseCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_BleachingEarthDoseCalc",
+  "path": "DL_Process/FC_DL_BleachingEarthDoseCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_DeodorizerSteamCalc",
+  "path": "DL_Process/FC_DL_DeodorizerSteamCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_OilFfaNeutralizationCalc",
+  "path": "DL_Process/FC_DL_OilFfaNeutralizationCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_WinterizationTempCalc",
+  "path": "DL_Process/FC_DL_WinterizationTempCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_OilRefiningLossCalc",
+  "path": "DL_Process/FC_DL_OilRefiningLossCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_ExpellerPressPowerCalc",
+  "path": "DL_Process/FC_DL_ExpellerPressPowerCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FB_DL_OilRefineryBatchSeq",
+  "path": "DL_Process/FB_DL_OilRefineryBatchSeq.st",
+  "l2": "FAIL",
+  "l2_err": "E048 Could not resolve reference to _ePhase",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_FlakeIceCapacityCalc",
+  "path": "DL_Device/FC_DL_FlakeIceCapacityCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_IceHarvestTimeCalc",
+  "path": "DL_Device/FC_DL_IceHarvestTimeCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_IceStorageSocCalc",
+  "path": "DL_Device/FC_DL_IceStorageSocCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_IceWaterFilmThkCalc",
+  "path": "DL_Device/FC_DL_IceWaterFilmThkCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_IceHopperLevelCalc",
+  "path": "DL_Device/FC_DL_IceHopperLevelCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_IceMeltLossCalc",
+  "path": "DL_Device/FC_DL_IceMeltLossCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_IceSheetGrowthCalc",
+  "path": "DL_Device/FC_DL_IceSheetGrowthCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_IceEvapSurfTempCalc",
+  "path": "DL_Device/FC_DL_IceEvapSurfTempCalc.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FC_DL_IceBinFullChk",
+  "path": "DL_Device/FC_DL_IceBinFullChk.st",
+  "l2": "PASS",
+  "l2_err": "",
+  "gate": "PASS",
+  "gate_major": []
+ },
+ {
+  "name": "FB_DL_IceHarvestSeq",
+  "path": "DL_Device/FB_DL_IceHarvestSeq.st",
+  "l2": "FAIL",
+  "l2_err": "E048 Could not resolve reference to _ePhase",
+  "gate": "PASS",
+  "gate_major": []
+ }
+]

@@ -1,0 +1,30 @@
+{
+ "round": "R102-NEG",
+ "ts": "2026-12-01T06:23:20+08:00",
+ "total": 1,
+ "pass": 0,
+ "major": 0,
+ "block": 1,
+ "results": [
+  {
+   "file": "N6_missing_END_METHOD.st",
+   "name": "N6_missing_END_METHOD",
+   "issues": [
+    {
+     "level": "BLOCK",
+     "code": "SYN_CROSS_END",
+     "line": 10,
+     "detail": "END_FUNCTION_BLOCK 与最近开块 METHOD(L5) 交叉"
+    },
+    {
+     "level": "MINOR",
+     "code": "VER_HEADER",
+     "line": 0,
+     "detail": "文件头缺 VERSION: x.y.z"
+    }
+   ],
+   "verdict": "BLOCK",
+   "lines": 11
+  }
+ ]
+}

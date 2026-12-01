@@ -1,0 +1,3102 @@
+{
+ "FC_DL_CasterOscWaveformCalc.st": {
+  "outs": [
+   "afPosMm",
+   "afVelMms",
+   "fUpDownRatio",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   187,
+   214
+  ],
+  "cov": 6,
+  "tot_pts": 21,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 188,
+    "hi": 195,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 5,
+    "gap": [
+     "afPosMm",
+     "afVelMms"
+    ]
+   },
+   {
+    "type": "ELSIF",
+    "lo": 197,
+    "hi": 200,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 4,
+    "gap": [
+     "afPosMm",
+     "afVelMms"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 202,
+    "hi": 213,
+    "cond": "",
+    "n_asg": 6,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "IF",
+    "lo": 188,
+    "hi": 195,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 5,
+    "gap": [
+     "afPosMm",
+     "afVelMms"
+    ]
+   },
+   {
+    "type": "ELSIF",
+    "lo": 197,
+    "hi": 200,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 4,
+    "gap": [
+     "afPosMm",
+     "afVelMms"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 202,
+    "hi": 213,
+    "cond": "",
+    "n_asg": 6,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   101,
+   102,
+   106,
+   107,
+   108,
+   109
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_CasterNegStripRatioCalc.st": {
+  "outs": [
+   "fNegStripS",
+   "fNegStripRatio",
+   "fOscMarkDepthMm",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   181,
+   205
+  ],
+  "cov": 6,
+  "tot_pts": 24,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 182,
+    "hi": 191,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 7,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 193,
+    "hi": 198,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 200,
+    "hi": 204,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 200,
+    "hi": 204,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   93,
+   94,
+   95,
+   96,
+   97,
+   98
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_CasterOscLeadRateCalc.st": {
+  "outs": [
+   "fLeadRateAct",
+   "fFreqBest",
+   "fSyncErrPct",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   137,
+   161
+  ],
+  "cov": 6,
+  "tot_pts": 24,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 138,
+    "hi": 147,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 7,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 149,
+    "hi": 154,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 156,
+    "hi": 160,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 156,
+    "hi": 160,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   82,
+   83,
+   84,
+   85,
+   86,
+   87
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_CasterMoldSlagFeedCalc.st": {
+  "outs": [
+   "fPowderFeedLmin",
+   "fFilmThkMm",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   138,
+   159
+  ],
+  "cov": 5,
+  "tot_pts": 20,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 139,
+    "hi": 147,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 149,
+    "hi": 153,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 155,
+    "hi": 158,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 155,
+    "hi": 158,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   84,
+   85,
+   86,
+   87,
+   88
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_CasterOscTableAxisLimit.st": {
+  "outs": [
+   "fPosActMm",
+   "fVelActMms",
+   "bInPos",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   218,
+   244
+  ],
+  "cov": 5,
+  "tot_pts": 16,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 219,
+    "hi": 228,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 230,
+    "hi": 234,
+    "cond": "ELSIF _bFaultLatch THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 236,
+    "hi": 243,
+    "cond": "",
+    "n_asg": 5,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [
+   {
+    "line": 240,
+    "var": "bInPos",
+    "refs": [
+     "bEnable",
+     "fPosFbMm",
+     "fPosTolMm"
+    ],
+    "rhs": "bEnable AND (ABS(_fPosSpCl - fPosFbMm) <= fPosTolMm)"
+   }
+  ],
+  "outside_pts": [],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_CasterOscSyncGuard.st": {
+  "outs": [
+   "fCastSpeedOut",
+   "fSyncDevPct",
+   "bTripped",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   163,
+   185
+  ],
+  "cov": 5,
+  "tot_pts": 16,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 164,
+    "hi": 172,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 174,
+    "hi": 178,
+    "cond": "ELSIF _bTripLatch THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 180,
+    "hi": 184,
+    "cond": "",
+    "n_asg": 5,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [
+   {
+    "line": 182,
+    "var": "fCastSpeedOut",
+    "refs": [
+     "fCastSpeedSp"
+    ],
+    "rhs": "fCastSpeedSp"
+   }
+  ],
+  "outside_pts": [],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_CasterSecondaryWaterCtrl.st": {
+  "outs": [
+   "afWaterLmin",
+   "fTotalM3h",
+   "bReady",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   202,
+   236
+  ],
+  "cov": 5,
+  "tot_pts": 21,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 203,
+    "hi": 215,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 217,
+    "hi": 225,
+    "cond": "ELSIF _bLowLatch THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 227,
+    "hi": 235,
+    "cond": "",
+    "n_asg": 5,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [
+   {
+    "line": 235,
+    "var": "bReady",
+    "refs": [
+     "bEnable"
+    ],
+    "rhs": "bEnable AND _bFin AND _bDom AND _bOutFin"
+   }
+  ],
+  "outside_pts": [
+   92,
+   96,
+   97,
+   98,
+   99
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_CasterShellThicknessCalc.st": {
+  "outs": [
+   "fShellThkMm",
+   "fMetLengthM",
+   "fSolidFrac",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   138,
+   162
+  ],
+  "cov": 6,
+  "tot_pts": 24,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 139,
+    "hi": 148,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 7,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 150,
+    "hi": 155,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 157,
+    "hi": 161,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 157,
+    "hi": 161,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   81,
+   82,
+   83,
+   84,
+   85,
+   86
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_CasterStartCastSeq.st": {
+  "outs": [
+   "eState",
+   "fCastSpeedSp",
+   "fMoldOscFreqCpm",
+   "bDone",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   381,
+   404
+  ],
+  "cov": 6,
+  "tot_pts": 15,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 382,
+    "hi": 395,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) OR _bFaultLatch THEN",
+    "n_asg": 9,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 397,
+    "hi": 403,
+    "cond": "",
+    "n_asg": 6,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [],
+  "case_dup": {
+   "_eState": {
+    "E_DL_CasterStartPhase.eCssIdle": [
+     214
+    ],
+    "E_DL_CasterStartPhase.eCssPrepare": [
+     239
+    ],
+    "E_DL_CasterStartPhase.eCssDummyBar": [
+     249
+    ],
+    "E_DL_CasterStartPhase.eCssStartRamp": [
+     262
+    ],
+    "E_DL_CasterStartPhase.eCssTransition": [
+     284
+    ],
+    "E_DL_CasterStartPhase.eCssSteady": [
+     301
+    ],
+    "E_DL_CasterStartPhase.eCssCapOff": [
+     309
+    ],
+    "E_DL_CasterStartPhase.eCssDone": [
+     320
+    ],
+    "E_DL_CasterStartPhase.eCssFault": [
+     326,
+     329
+    ]
+   },
+   "_bPrevState": {
+    "E_DL_CasterStartPhase.eCssIdle": [
+     215
+    ],
+    "E_DL_CasterStartPhase.eCssPrepare": [
+     240
+    ],
+    "E_DL_CasterStartPhase.eCssDummyBar": [
+     250
+    ],
+    "E_DL_CasterStartPhase.eCssStartRamp": [
+     263
+    ],
+    "E_DL_CasterStartPhase.eCssTransition": [
+     285
+    ],
+    "E_DL_CasterStartPhase.eCssSteady": [
+     302
+    ],
+    "E_DL_CasterStartPhase.eCssCapOff": [
+     310
+    ]
+   },
+   "_nCode": {
+    "E_DL_CasterStartPhase.eCssPrepare": [
+     221,
+     224,
+     227,
+     230,
+     233,
+     236,
+     242
+    ],
+    "E_DL_CasterStartPhase.eCssDummyBar": [
+     252
+    ],
+    "E_DL_CasterStartPhase.eCssStartRamp": [
+     259,
+     265,
+     269
+    ],
+    "E_DL_CasterStartPhase.eCssTransition": [
+     278,
+     281
+    ],
+    "E_DL_CasterStartPhase.eCssSteady": [
+     292,
+     295,
+     298,
+     303
+    ],
+    "E_DL_CasterStartPhase.eCssCapOff": [
+     313
+    ],
+    "E_DL_CasterStartPhase.eCssFault": [
+     330
+    ]
+   }
+  },
+  "n_case": 9
+ },
+ "FB_DL_CasterWidthRampSeq.st": {
+  "outs": [
+   "eState",
+   "afNarrowFaceSp",
+   "fTaperActPct",
+   "bDone",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   379,
+   413
+  ],
+  "cov": 6,
+  "tot_pts": 21,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 380,
+    "hi": 397,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) OR _bFaultLatch THEN",
+    "n_asg": 9,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 399,
+    "hi": 412,
+    "cond": "",
+    "n_asg": 7,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [
+   {
+    "line": 393,
+    "var": "afNarrowFaceSp",
+    "refs": [
+     "afNarrowFacePos"
+    ],
+    "rhs": "afNarrowFacePos[_nIdx]"
+   },
+   {
+    "line": 406,
+    "var": "afNarrowFaceSp",
+    "refs": [
+     "afNarrowFacePos"
+    ],
+    "rhs": "afNarrowFacePos[_nIdx]"
+   }
+  ],
+  "outside_pts": [
+   139,
+   143,
+   144,
+   145,
+   146
+  ],
+  "case_dup": {
+   "_nCode": {
+    "E_DL_CasterWidthPhase.eCwrIdle": [
+     219,
+     222,
+     225
+    ],
+    "E_DL_CasterWidthPhase.eCwrUnclamp": [
+     235,
+     241
+    ],
+    "E_DL_CasterWidthPhase.eCwrStepMove": [
+     247,
+     250,
+     253,
+     258,
+     261
+    ],
+    "E_DL_CasterWidthPhase.eCwrClamp": [
+     292
+    ],
+    "E_DL_CasterWidthPhase.eCwrTaperChk": [
+     298,
+     301,
+     307,
+     310
+    ],
+    "E_DL_CasterWidthPhase.eCwrFault": [
+     330
+    ]
+   },
+   "_eState": {
+    "E_DL_CasterWidthPhase.eCwrIdle": [
+     228
+    ],
+    "E_DL_CasterWidthPhase.eCwrUnclamp": [
+     238
+    ],
+    "E_DL_CasterWidthPhase.eCwrStepMove": [
+     281
+    ],
+    "E_DL_CasterWidthPhase.eCwrClamp": [
+     289
+    ],
+    "E_DL_CasterWidthPhase.eCwrTaperChk": [
+     313
+    ],
+    "E_DL_CasterWidthPhase.eCwrDone": [
+     321
+    ],
+    "E_DL_CasterWidthPhase.eCwrFault": [
+     326,
+     329
+    ]
+   },
+   "_bPrevState": {
+    "E_DL_CasterWidthPhase.eCwrIdle": [
+     229
+    ],
+    "E_DL_CasterWidthPhase.eCwrUnclamp": [
+     239
+    ],
+    "E_DL_CasterWidthPhase.eCwrStepMove": [
+     282
+    ],
+    "E_DL_CasterWidthPhase.eCwrClamp": [
+     290
+    ],
+    "E_DL_CasterWidthPhase.eCwrTaperChk": [
+     314
+    ]
+   }
+  },
+  "n_case": 7
+ },
+ "FC_DL_SmtPlaceTactTimeCalc.st": {
+  "outs": [
+   "fCycleSPerPt",
+   "fCph",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   124,
+   145
+  ],
+  "cov": 5,
+  "tot_pts": 20,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 125,
+    "hi": 133,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 135,
+    "hi": 139,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 141,
+    "hi": 144,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 141,
+    "hi": 144,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   73,
+   74,
+   75,
+   76,
+   77
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_SmtTapeIndexCalc.st": {
+  "outs": [
+   "fAdvanceMm",
+   "nRemainPocket",
+   "bNearEnd",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   109,
+   133
+  ],
+  "cov": 6,
+  "tot_pts": 24,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 110,
+    "hi": 119,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 7,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 121,
+    "hi": 126,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 128,
+    "hi": 132,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 128,
+    "hi": 132,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   70,
+   71,
+   72,
+   73,
+   74,
+   75
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_SmtPickDepthCalc.st": {
+  "outs": [
+   "fPickDepthMm",
+   "fZCompMm",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   121,
+   142
+  ],
+  "cov": 5,
+  "tot_pts": 20,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 122,
+    "hi": 130,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 132,
+    "hi": 136,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 138,
+    "hi": 141,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 138,
+    "hi": 141,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   70,
+   71,
+   72,
+   73,
+   74
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_SmtVisionOffsetCalc.st": {
+  "outs": [
+   "fCompXMm",
+   "fCompYMm",
+   "fCompThetaDeg",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   169,
+   193
+  ],
+  "cov": 6,
+  "tot_pts": 24,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 170,
+    "hi": 179,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 7,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 181,
+    "hi": 186,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 188,
+    "hi": 192,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 188,
+    "hi": 192,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   88,
+   89,
+   90,
+   91,
+   92,
+   93
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_SmtMountHeadAxisLimit.st": {
+  "outs": [
+   "fZActMm",
+   "fThetaActDeg",
+   "bInPos",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   195,
+   222
+  ],
+  "cov": 5,
+  "tot_pts": 16,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 196,
+    "hi": 206,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 7,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 208,
+    "hi": 212,
+    "cond": "ELSIF _bFaultLatch THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 214,
+    "hi": 221,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bInPos"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 214,
+    "hi": 221,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bInPos"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_SmtFeederBankGuard.st": {
+  "outs": [
+   "nFaultSlot",
+   "afSlotRunHr",
+   "bDegrade",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   190,
+   224
+  ],
+  "cov": 5,
+  "tot_pts": 21,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 191,
+    "hi": 203,
+    "cond": "IF (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 205,
+    "hi": 213,
+    "cond": "ELSIF _bAnyAlarm THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 215,
+    "hi": 223,
+    "cond": "",
+    "n_asg": 5,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [
+   {
+    "line": 208,
+    "var": "bDegrade",
+    "refs": [
+     "nDegradeCnt"
+    ],
+    "rhs": "(_nAlarmCnt >= nDegradeCnt)"
+   }
+  ],
+  "outside_pts": [
+   86,
+   89,
+   90,
+   91,
+   92
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_SmtPickBlowSeq.st": {
+  "outs": [
+   "eState",
+   "fVacOutKpa",
+   "bPicked",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   239,
+   259
+  ],
+  "cov": 5,
+  "tot_pts": 13,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 240,
+    "hi": 252,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) OR _bFaultLatch THEN",
+    "n_asg": 8,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 254,
+    "hi": 258,
+    "cond": "",
+    "n_asg": 5,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [],
+  "case_dup": {
+   "_eState": {
+    "E_DL_SmtPickPhase.eSpbIdle": [
+     154
+    ],
+    "E_DL_SmtPickPhase.eSpbVacOn": [
+     160,
+     165
+    ],
+    "E_DL_SmtPickPhase.eSpbVerify": [
+     180
+    ],
+    "E_DL_SmtPickPhase.eSpbBlow": [
+     186
+    ],
+    "E_DL_SmtPickPhase.eSpbBlowChk": [
+     194
+    ],
+    "E_DL_SmtPickPhase.eSpbDone": [
+     203
+    ],
+    "E_DL_SmtPickPhase.eSpbFault": [
+     209,
+     212
+    ]
+   },
+   "_nCode": {
+    "E_DL_SmtPickPhase.eSpbVacOn": [
+     162,
+     167
+    ],
+    "E_DL_SmtPickPhase.eSpbVerify": [
+     175,
+     179
+    ],
+    "E_DL_SmtPickPhase.eSpbBlowChk": [
+     196
+    ],
+    "E_DL_SmtPickPhase.eSpbFault": [
+     213
+    ]
+   }
+  },
+  "n_case": 7
+ },
+ "FC_DL_SmtStencilSqueegeeCalc.st": {
+  "outs": [
+   "fPressN",
+   "fPasteVolMm3",
+   "fAreaRatio",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   157,
+   181
+  ],
+  "cov": 6,
+  "tot_pts": 24,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 158,
+    "hi": 167,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 7,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 169,
+    "hi": 174,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 176,
+    "hi": 180,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 176,
+    "hi": 180,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   90,
+   91,
+   92,
+   93,
+   94,
+   95
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_SmtNozzleSwapSeq.st": {
+  "outs": [
+   "eState",
+   "fCarrierPosMm",
+   "bNozzleOk",
+   "bDone",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   337,
+   361
+  ],
+  "cov": 6,
+  "tot_pts": 16,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 338,
+    "hi": 353,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) OR _bFaultLatch THEN",
+    "n_asg": 10,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 355,
+    "hi": 360,
+    "cond": "",
+    "n_asg": 6,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [],
+  "case_dup": {
+   "_nCode": {
+    "E_DL_SmtSwapPhase.eSnsIdle": [
+     192,
+     195,
+     197
+    ],
+    "E_DL_SmtSwapPhase.eSnsHome": [
+     209,
+     212
+    ],
+    "E_DL_SmtSwapPhase.eSnsBlowOff": [
+     222,
+     228
+    ],
+    "E_DL_SmtSwapPhase.eSnsAlign": [
+     235,
+     238
+    ],
+    "E_DL_SmtSwapPhase.eSnsInsert": [
+     248,
+     251
+    ],
+    "E_DL_SmtSwapPhase.eSnsVerify": [
+     265
+    ],
+    "E_DL_SmtSwapPhase.eSnsReset": [
+     276
+    ],
+    "E_DL_SmtSwapPhase.eSnsFault": [
+     293
+    ]
+   },
+   "_eState": {
+    "E_DL_SmtSwapPhase.eSnsIdle": [
+     201
+    ],
+    "E_DL_SmtSwapPhase.eSnsHome": [
+     215
+    ],
+    "E_DL_SmtSwapPhase.eSnsBlowOff": [
+     225
+    ],
+    "E_DL_SmtSwapPhase.eSnsAlign": [
+     241
+    ],
+    "E_DL_SmtSwapPhase.eSnsInsert": [
+     254
+    ],
+    "E_DL_SmtSwapPhase.eSnsVerify": [
+     262
+    ],
+    "E_DL_SmtSwapPhase.eSnsReset": [
+     273
+    ],
+    "E_DL_SmtSwapPhase.eSnsDone": [
+     283
+    ],
+    "E_DL_SmtSwapPhase.eSnsFault": [
+     289,
+     292
+    ]
+   },
+   "_bPrevState": {
+    "E_DL_SmtSwapPhase.eSnsIdle": [
+     202
+    ],
+    "E_DL_SmtSwapPhase.eSnsHome": [
+     216
+    ],
+    "E_DL_SmtSwapPhase.eSnsBlowOff": [
+     226
+    ],
+    "E_DL_SmtSwapPhase.eSnsAlign": [
+     242
+    ],
+    "E_DL_SmtSwapPhase.eSnsInsert": [
+     255
+    ],
+    "E_DL_SmtSwapPhase.eSnsVerify": [
+     263
+    ],
+    "E_DL_SmtSwapPhase.eSnsReset": [
+     274
+    ]
+   }
+  },
+  "n_case": 9
+ },
+ "FB_DL_SmtBoardMountSeq.st": {
+  "outs": [
+   "eState",
+   "nPtDone",
+   "fBoardCycleS",
+   "bDone",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   370,
+   392
+  ],
+  "cov": 6,
+  "tot_pts": 15,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 371,
+    "hi": 384,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) OR _bFaultLatch THEN",
+    "n_asg": 9,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 386,
+    "hi": 391,
+    "cond": "",
+    "n_asg": 6,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [],
+  "case_dup": {
+   "_nCode": {
+    "E_DL_SmtBoardPhase.eSbmIdle": [
+     200,
+     203,
+     206,
+     209
+    ],
+    "E_DL_SmtBoardPhase.eSbmBoardIn": [
+     222,
+     225
+    ],
+    "E_DL_SmtBoardPhase.eSbmClamp": [
+     232,
+     235
+    ],
+    "E_DL_SmtBoardPhase.eSbmMarkId": [
+     244,
+     247,
+     250,
+     253,
+     256,
+     259
+    ],
+    "E_DL_SmtBoardPhase.eSbmMount": [
+     268,
+     271,
+     274,
+     277
+    ],
+    "E_DL_SmtBoardPhase.eSbmRecheck": [
+     292,
+     295
+    ],
+    "E_DL_SmtBoardPhase.eSbmBoardOut": [
+     304,
+     307
+    ],
+    "E_DL_SmtBoardPhase.eSbmFault": [
+     326
+    ]
+   },
+   "_eState": {
+    "E_DL_SmtBoardPhase.eSbmIdle": [
+     212,
+     215
+    ],
+    "E_DL_SmtBoardPhase.eSbmBoardIn": [
+     226
+    ],
+    "E_DL_SmtBoardPhase.eSbmClamp": [
+     238
+    ],
+    "E_DL_SmtBoardPhase.eSbmMarkId": [
+     262
+    ],
+    "E_DL_SmtBoardPhase.eSbmMount": [
+     285
+    ],
+    "E_DL_SmtBoardPhase.eSbmRecheck": [
+     298
+    ],
+    "E_DL_SmtBoardPhase.eSbmBoardOut": [
+     311
+    ],
+    "E_DL_SmtBoardPhase.eSbmDone": [
+     317
+    ],
+    "E_DL_SmtBoardPhase.eSbmFault": [
+     322,
+     325
+    ]
+   },
+   "_bPrevState": {
+    "E_DL_SmtBoardPhase.eSbmIdle": [
+     213,
+     216
+    ],
+    "E_DL_SmtBoardPhase.eSbmBoardIn": [
+     227
+    ],
+    "E_DL_SmtBoardPhase.eSbmClamp": [
+     239
+    ],
+    "E_DL_SmtBoardPhase.eSbmMarkId": [
+     263
+    ],
+    "E_DL_SmtBoardPhase.eSbmMount": [
+     286
+    ],
+    "E_DL_SmtBoardPhase.eSbmRecheck": [
+     299
+    ],
+    "E_DL_SmtBoardPhase.eSbmBoardOut": [
+     312
+    ]
+   }
+  },
+  "n_case": 9
+ },
+ "FC_DL_AsphaltGradationPassCalc.st": {
+  "outs": [
+   "afPassPct",
+   "fGradationMod",
+   "bInEnvelope",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   218,
+   254
+  ],
+  "cov": 6,
+  "tot_pts": 24,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 219,
+    "hi": 232,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 7,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 234,
+    "hi": 243,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 245,
+    "hi": 253,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 245,
+    "hi": 253,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   88,
+   92,
+   93,
+   94,
+   95,
+   96
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_AsphaltMarshallModulusCalc.st": {
+  "outs": [
+   "fMarshallMod",
+   "fTempCorrFactor",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   131,
+   152
+  ],
+  "cov": 5,
+  "tot_pts": 20,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 132,
+    "hi": 140,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 142,
+    "hi": 146,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 148,
+    "hi": 151,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 148,
+    "hi": 151,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   79,
+   80,
+   81,
+   82,
+   83
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_AsphaltVoidParamCalc.st": {
+  "outs": [
+   "fVv",
+   "fVma",
+   "fVfa",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   134,
+   158
+  ],
+  "cov": 6,
+  "tot_pts": 24,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 135,
+    "hi": 144,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 7,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 146,
+    "hi": 151,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 153,
+    "hi": 157,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 153,
+    "hi": 157,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   80,
+   81,
+   82,
+   83,
+   84,
+   85
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_AsphaltBinderFilmCalc.st": {
+  "outs": [
+   "fFilmThkUm",
+   "fBinderVolM3",
+   "bValid",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   124,
+   145
+  ],
+  "cov": 5,
+  "tot_pts": 20,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 125,
+    "hi": 133,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 135,
+    "hi": 139,
+    "cond": "ELSIF NOT _bOutFin THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 141,
+    "hi": 144,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "ELSE",
+    "lo": 141,
+    "hi": 144,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   76,
+   77,
+   78,
+   79,
+   80
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_AsphaltDrumTempCtrl.st": {
+  "outs": [
+   "fBurnerOutPct",
+   "fTempErrC",
+   "bReady",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   184,
+   212
+  ],
+  "cov": 5,
+  "tot_pts": 26,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 185,
+    "hi": 193,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 195,
+    "hi": 199,
+    "cond": "ELSIF _bOvertemp THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 201,
+    "hi": 205,
+    "cond": "ELSIF _bWetLatch THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 207,
+    "hi": 211,
+    "cond": "",
+    "n_asg": 5,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [
+   {
+    "line": 210,
+    "var": "bReady",
+    "refs": [
+     "bEnable"
+    ],
+    "rhs": "bEnable AND _bFin AND _bDom"
+   }
+  ],
+  "outside_pts": [
+   87,
+   88,
+   89,
+   90,
+   91
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_AsphaltBinderTankCtrl.st": {
+  "outs": [
+   "afValveOutPct",
+   "fTempAvgC",
+   "bReady",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   233,
+   265
+  ],
+  "cov": 5,
+  "tot_pts": 31,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 234,
+    "hi": 243,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 7,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 245,
+    "hi": 250,
+    "cond": "ELSIF _bAgingLtch THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 252,
+    "hi": 257,
+    "cond": "ELSIF _bLevelLtch THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 259,
+    "hi": 264,
+    "cond": "",
+    "n_asg": 6,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [
+   {
+    "line": 263,
+    "var": "bReady",
+    "refs": [
+     "bEnable"
+    ],
+    "rhs": "bEnable AND _bFin AND _bDom"
+   }
+  ],
+  "outside_pts": [
+   94,
+   95,
+   96,
+   97,
+   98,
+   99
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_AsphaltHotBinGuard.st": {
+  "outs": [
+   "afBinLevelOut",
+   "abBinAlarm",
+   "nBinBlocked",
+   "bOverflow",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   240,
+   258
+  ],
+  "cov": 4,
+  "tot_pts": 21,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 241,
+    "hi": 248,
+    "cond": "IF _bForceSafe THEN",
+    "n_asg": 4,
+    "gap": [
+     "bFault",
+     "nErrCode"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 250,
+    "hi": 257,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault",
+     "nErrCode"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "IF",
+    "lo": 241,
+    "hi": 248,
+    "cond": "IF _bForceSafe THEN",
+    "n_asg": 4,
+    "gap": [
+     "bFault",
+     "nErrCode"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 250,
+    "hi": 257,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "bFault",
+     "nErrCode"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   92,
+   93,
+   94,
+   95,
+   222,
+   224,
+   226,
+   229,
+   230,
+   232,
+   233,
+   235,
+   236
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_AsphaltMixTempWindowCalc.st": {
+  "outs": [
+   "fMixTempLoC",
+   "fMixTempHiC",
+   "fCompTempLoC",
+   "fCompTempHiC",
+   "bValid"
+  ],
+  "n_out": 5,
+  "dec": [
+   200,
+   212
+  ],
+  "cov": 5,
+  "tot_pts": 15,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 201,
+    "hi": 205,
+    "cond": "IF _bFin AND _bDom AND _bOutFin AND _bMono THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 207,
+    "hi": 211,
+    "cond": "",
+    "n_asg": 5,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   102,
+   103,
+   104,
+   105,
+   106
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_AsphaltMixDesignSeq.st": {
+  "outs": [
+   "eState",
+   "nSpecDone",
+   "fOacActPct",
+   "bAccept",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   450,
+   472
+  ],
+  "cov": 5,
+  "tot_pts": 22,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 451,
+    "hi": 459,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSIF",
+    "lo": 461,
+    "hi": 465,
+    "cond": "ELSIF _nCodeLatch <> 0 THEN",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 467,
+    "hi": 471,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "IF",
+    "lo": 451,
+    "hi": 459,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSIF",
+    "lo": 461,
+    "hi": 465,
+    "cond": "ELSIF _nCodeLatch <> 0 THEN",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 467,
+    "hi": 471,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   157,
+   158,
+   159,
+   160,
+   161,
+   473
+  ],
+  "case_dup": {},
+  "n_case": 7
+ },
+ "FB_DL_AsphaltRapTransitionSeq.st": {
+  "outs": [
+   "eState",
+   "fRapRatioOut",
+   "fTempCompC",
+   "bDone",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   432,
+   454
+  ],
+  "cov": 5,
+  "tot_pts": 22,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 433,
+    "hi": 441,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSIF",
+    "lo": 443,
+    "hi": 447,
+    "cond": "ELSIF _nLatch <> 0 THEN",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 449,
+    "hi": 453,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "IF",
+    "lo": 433,
+    "hi": 441,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSIF",
+    "lo": 443,
+    "hi": 447,
+    "cond": "ELSIF _nLatch <> 0 THEN",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 449,
+    "hi": 453,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   153,
+   154,
+   155,
+   156,
+   157,
+   455
+  ],
+  "case_dup": {},
+  "n_case": 4
+ },
+ "FC_DL_AsuProductYieldCalc.st": {
+  "outs": [
+   "fO2ResourceNm3h",
+   "fO2RecoveryPct",
+   "fArPotentialNm3h",
+   "bValid"
+  ],
+  "n_out": 4,
+  "dec": [
+   141,
+   151
+  ],
+  "cov": 4,
+  "tot_pts": 12,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 142,
+    "hi": 145,
+    "cond": "IF _bFin AND _bDom AND _bOutFin AND _bBalance THEN",
+    "n_asg": 4,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 147,
+    "hi": 150,
+    "cond": "",
+    "n_asg": 4,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   73,
+   74,
+   75,
+   76
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_AsuTraceImpurityCalc.st": {
+  "outs": [
+   "fDewMarginC",
+   "fCo2MarginPct",
+   "fHcIndex",
+   "bValid"
+  ],
+  "n_out": 4,
+  "dec": [
+   154,
+   164
+  ],
+  "cov": 4,
+  "tot_pts": 12,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 155,
+    "hi": 158,
+    "cond": "IF _bFin AND _bDom AND _bOutFin AND _bChain THEN",
+    "n_asg": 4,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 160,
+    "hi": 163,
+    "cond": "",
+    "n_asg": 4,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   82,
+   83,
+   84,
+   85
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_AsuExpanderIsentropicCalc.st": {
+  "outs": [
+   "fIsenEff",
+   "fRefrigKjKg",
+   "fRefrigKw",
+   "bValid"
+  ],
+  "n_out": 4,
+  "dec": [
+   146,
+   156
+  ],
+  "cov": 4,
+  "tot_pts": 12,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 147,
+    "hi": 150,
+    "cond": "IF _bPhys AND _bOutFin THEN",
+    "n_asg": 4,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 152,
+    "hi": 155,
+    "cond": "",
+    "n_asg": 4,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   83,
+   84,
+   85,
+   86
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_AsuO2PurityCalc.st": {
+  "outs": [
+   "fO2ImpurityPpm",
+   "fArYieldPct",
+   "fPurityMargin",
+   "bValid"
+  ],
+  "n_out": 4,
+  "dec": [
+   123,
+   133
+  ],
+  "cov": 4,
+  "tot_pts": 12,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 124,
+    "hi": 127,
+    "cond": "IF _bFin AND _bDom AND _bOutFin THEN",
+    "n_asg": 4,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 129,
+    "hi": 132,
+    "cond": "",
+    "n_asg": 4,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   76,
+   77,
+   78,
+   79
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_AsuExpanderSpeedGuard.st": {
+  "outs": [
+   "fSpeedTripRpm",
+   "bTripped",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 4,
+  "dec": [
+   181,
+   200
+  ],
+  "cov": 4,
+  "tot_pts": 17,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 182,
+    "hi": 189,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 191,
+    "hi": 194,
+    "cond": "ELSIF _bTripLatch THEN",
+    "n_asg": 4,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 196,
+    "hi": 199,
+    "cond": "",
+    "n_asg": 4,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   91,
+   92,
+   93,
+   94
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_AsuLowerTowerLevelCtrl.st": {
+  "outs": [
+   "fValveOutPct",
+   "fLevelErrPct",
+   "bReady",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   197,
+   231
+  ],
+  "cov": 5,
+  "tot_pts": 31,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 198,
+    "hi": 206,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 208,
+    "hi": 212,
+    "cond": "ELSIF _bHiLatch THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 214,
+    "hi": 218,
+    "cond": "ELSIF _bLoLatch THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 220,
+    "hi": 224,
+    "cond": "ELSIF _bDpLow THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 226,
+    "hi": 230,
+    "cond": "",
+    "n_asg": 5,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [
+   {
+    "line": 229,
+    "var": "bReady",
+    "refs": [
+     "bEnable"
+    ],
+    "rhs": "bEnable AND _bFin AND _bDom"
+   }
+  ],
+  "outside_pts": [
+   97,
+   98,
+   99,
+   100,
+   101
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_AsuPerliteGuard.st": {
+  "outs": [
+   "fColdLossPct",
+   "nHotSpotIdx",
+   "bAlarm",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   206,
+   234
+  ],
+  "cov": 5,
+  "tot_pts": 26,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 207,
+    "hi": 215,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 217,
+    "hi": 221,
+    "cond": "ELSIF _bDeep THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 223,
+    "hi": 227,
+    "cond": "ELSIF _bAlarmLatch THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 229,
+    "hi": 233,
+    "cond": "",
+    "n_asg": 5,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   94,
+   95,
+   96,
+   97,
+   98
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_AsuCooldownRateCalc.st": {
+  "outs": [
+   "fRateKh",
+   "fCooldownH",
+   "fTotalRefrigKj",
+   "bValid"
+  ],
+  "n_out": 4,
+  "dec": [
+   137,
+   147
+  ],
+  "cov": 4,
+  "tot_pts": 12,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 138,
+    "hi": 141,
+    "cond": "IF _bFin AND _bDom AND _bOutFin AND _bPos AND (_fRateTmp <= DL_ACR_RATE_MAX) THEN",
+    "n_asg": 4,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 143,
+    "hi": 146,
+    "cond": "",
+    "n_asg": 4,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   80,
+   81,
+   82,
+   83
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_AsuMolecularSieveSwitchSeq.st": {
+  "outs": [
+   "eState",
+   "afValveCmd",
+   "bSwitchDone",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   484,
+   515
+  ],
+  "cov": 4,
+  "tot_pts": 18,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 485,
+    "hi": 496,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSIF",
+    "lo": 498,
+    "hi": 505,
+    "cond": "ELSIF _nLatch <> 0 THEN",
+    "n_asg": 4,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 507,
+    "hi": 514,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "eState"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "IF",
+    "lo": 485,
+    "hi": 496,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSIF",
+    "lo": 498,
+    "hi": 505,
+    "cond": "ELSIF _nLatch <> 0 THEN",
+    "n_asg": 4,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 507,
+    "hi": 514,
+    "cond": "",
+    "n_asg": 4,
+    "gap": [
+     "eState"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   147,
+   150,
+   151,
+   152,
+   516
+  ],
+  "case_dup": {},
+  "n_case": 5
+ },
+ "FB_DL_AsuColdBoxCooldownSeq.st": {
+  "outs": [
+   "eState",
+   "fExpanderLoadPct",
+   "fCooldownProgPct",
+   "bDone",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 6,
+  "dec": [
+   526,
+   548
+  ],
+  "cov": 5,
+  "tot_pts": 22,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 527,
+    "hi": 535,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSIF",
+    "lo": 537,
+    "hi": 541,
+    "cond": "ELSIF _nLatch <> 0 THEN",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 543,
+    "hi": 547,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   }
+  ],
+  "gap_branches": [
+   {
+    "type": "IF",
+    "lo": 527,
+    "hi": 535,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSIF",
+    "lo": 537,
+    "hi": 541,
+    "cond": "ELSIF _nLatch <> 0 THEN",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   },
+   {
+    "type": "ELSE",
+    "lo": 543,
+    "hi": 547,
+    "cond": "",
+    "n_asg": 5,
+    "gap": [
+     "eState"
+    ]
+   }
+  ],
+  "fault_ref_input": [],
+  "outside_pts": [
+   164,
+   165,
+   166,
+   167,
+   168,
+   549
+  ],
+  "case_dup": {},
+  "n_case": 7
+ },
+ "FC_DL_SaltCrystMagmaDensityCalc.st": {
+  "outs": [
+   "fSolidVolPct",
+   "fSolidGL",
+   "fSaturationPct",
+   "bValid"
+  ],
+  "n_out": 4,
+  "dec": [
+   146,
+   156
+  ],
+  "cov": 4,
+  "tot_pts": 12,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 147,
+    "hi": 150,
+    "cond": "IF _bFin AND _bDom AND _bOutFin THEN",
+    "n_asg": 4,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 152,
+    "hi": 155,
+    "cond": "",
+    "n_asg": 4,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   85,
+   86,
+   87,
+   88
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_SaltCrystUniformityCalc.st": {
+  "outs": [
+   "fD10Mm",
+   "fD50Mm",
+   "fD90Mm",
+   "fCvPct",
+   "bValid"
+  ],
+  "n_out": 5,
+  "dec": [
+   278,
+   290
+  ],
+  "cov": 5,
+  "tot_pts": 15,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 279,
+    "hi": 283,
+    "cond": "IF _bFin AND _bDom AND _bOutFin AND _bMono AND _bD10 AND _bD50 AND _bD90 THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 285,
+    "hi": 289,
+    "cond": "",
+    "n_asg": 5,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   95,
+   96,
+   97,
+   98,
+   99
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FC_DL_SaltCrystMetastableWidthCalc.st": {
+  "outs": [
+   "fSuperSatRatio",
+   "fMetastableWidthK",
+   "fNucleationIndex",
+   "bValid"
+  ],
+  "n_out": 4,
+  "dec": [
+   157,
+   167
+  ],
+  "cov": 4,
+  "tot_pts": 12,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 158,
+    "hi": 161,
+    "cond": "IF _bFin AND _bDom AND _bOutFin THEN",
+    "n_asg": 4,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 163,
+    "hi": 166,
+    "cond": "",
+    "n_asg": 4,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   83,
+   84,
+   85,
+   86
+  ],
+  "case_dup": {},
+  "n_case": 0
+ },
+ "FB_DL_SaltCrystMotherLiquorGuard.st": {
+  "outs": [
+   "fPurgeValvePct",
+   "fEnrichRatio",
+   "bPurgeReq",
+   "bFault",
+   "nErrCode"
+  ],
+  "n_out": 5,
+  "dec": [
+   236,
+   258
+  ],
+  "cov": 5,
+  "tot_pts": 21,
+  "branches": [
+   {
+    "type": "IF",
+    "lo": 237,
+    "hi": 245,
+    "cond": "IF (NOT _bFin) OR (NOT _bDom) OR (NOT _bOutFin) THEN",
+    "n_asg": 6,
+    "gap": []
+   },
+   {
+    "type": "ELSIF",
+    "lo": 247,
+    "hi": 251,
+    "cond": "ELSIF _nCodeLatch <> 0 THEN",
+    "n_asg": 5,
+    "gap": []
+   },
+   {
+    "type": "ELSE",
+    "lo": 253,
+    "hi": 257,
+    "cond": "",
+    "n_asg": 5,
+    "gap": []
+   }
+  ],
+  "gap_branches": [],
+  "fault_ref_input": [],
+  "outside_pts": [
+   107,
+   108,
+   109,
+   110,
+   111
+  ],
+  "case_dup": {},
+  "n_case": 0
+ }
+}

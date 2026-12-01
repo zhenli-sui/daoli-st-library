@@ -14,7 +14,7 @@
 - **机检**（本轮主控预筛，非 S4 裁决）：r19_gate 对 31 件单件抽样 PASS；dl_gate --all 全库 2163 → PASS 2066 / MAJOR 58 / BLOCK 39（PROPERTY 存量债务，与昨日持平）。
 - **拒收列名**：FC_DL_HoistSpeedDiagramCalc、FC_DL_ElevatorDoorProfileCalc（均与库内 FC_DL_CalcMoveTime 语义等价、仅单位换皮，S0 维持拒收→隔离 `_quarantine/R97/`）。
 - 口径体检：l2_check 桩替代已标 `verified=False` 并剔除分母（L330），口径正确。
-- CI 结论：未推送（push 走 gh_api_push.py，挂账待下轮）。
+- CI 结论：本地 commit **10f5026** 成功；gh_api_push.py API 推送启动（4603 文件）但受本轮 90s 窗口中断于 ~400 blobs，远端同步挂账下轮重跑（git 直推被代理拦截）。
 
 ## S6 定点修复（11 件 BLOCK/MAJOR）
 - `dlf-fixer` 原生召唤，耗时 12m30s。到场发现 11 件中 **7 件盘上已带修复痕迹**（S5 缺陷单基于修复前快照），S6 逐件复核成立、记「零改动」；**4 件实际补修**：RestartAttemptLimiter(rTrig 上升沿单拍清 _nUsed)/GearboxVibSignatureScan(改调属主内核+删自赋值)/ElevatorDoorCycleSeq(N-3 负转矩分列)/DoorReopenLatch(N-5 接入 fGapMm + N-15 域闸)。

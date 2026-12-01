@@ -1,0 +1,57 @@
+{
+ "total": 5,
+ "pass": 0,
+ "fail": 5,
+ "verified_total": 5,
+ "unverified": 0,
+ "seed": 0,
+ "jobs": 1,
+ "iface_excluded": [],
+ "results": [
+  {
+   "file": "C:\\Library\\_Staging_Raw\\2026-12-01\\_poison\\P1_missing_END_METHOD.st",
+   "name": "P1_missing_END_METHOD.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E006 Missing expected Token [KeywordEndMethod]",
+   "dep_rounds": 0,
+   "dep_count": 0
+  },
+  {
+   "file": "C:\\Library\\_Staging_Raw\\2026-12-01\\_poison\\P2_undeclared_symbol.st",
+   "name": "P2_undeclared_symbol.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E048 Could not resolve reference to _fGhost",
+   "dep_rounds": 0,
+   "dep_count": 0
+  },
+  {
+   "file": "C:\\Library\\_Staging_Raw\\2026-12-01\\_poison\\P3_missing_END_IF.st",
+   "name": "P3_missing_END_IF.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E006 Missing expected Token [KeywordEndIf, KeywordElseIf, KeywordElse]",
+   "dep_rounds": 0,
+   "dep_count": 0
+  },
+  {
+   "file": "C:\\Library\\_Staging_Raw\\2026-12-01\\_poison\\P4_missing_END_VAR.st",
+   "name": "P4_missing_END_VAR.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E007 Unexpected token: expected KeywordEndVar but found 'VAR_OUTPUT",
+   "dep_rounds": 0,
+   "dep_count": 0
+  },
+  {
+   "file": "C:\\Library\\_Staging_Raw\\2026-12-01\\_poison\\P5_single_token_pollution.st",
+   "name": "P5_single_token_pollution.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E007 Unexpected token: expected expression but found ;",
+   "dep_rounds": 0,
+   "dep_count": 0
+  }
+ ]
+}

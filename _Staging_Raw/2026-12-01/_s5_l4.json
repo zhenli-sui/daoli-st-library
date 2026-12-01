@@ -1,0 +1,2803 @@
+[
+ {
+  "name": "FC_DL_CasterOscWaveformCalc",
+  "no": 1,
+  "outs": {
+   "afPosMm": "X",
+   "afVelMms": "X",
+   "fUpDownRatio": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "afPosMm": [
+    101,
+    203
+   ],
+   "afVelMms": [
+    102,
+    204
+   ],
+   "fUpDownRatio": [
+    106,
+    195,
+    200,
+    207,
+    209
+   ],
+   "bValid": [
+    107,
+    194,
+    199,
+    212
+   ],
+   "bFault": [
+    108,
+    188,
+    197
+   ],
+   "nErrCode": [
+    109,
+    190,
+    192,
+    198,
+    213
+   ]
+  },
+  "fin": [
+   187,
+   214
+  ],
+  "n_blocks": 9,
+  "unassigned": {},
+  "branch_gap": {
+   "afPosMm": [
+    0,
+    1
+   ],
+   "afVelMms": [
+    0,
+    1
+   ],
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": [
+   [
+    "_fPi",
+    "REAL"
+   ],
+   [
+    "_fAmp",
+    "REAL"
+   ],
+   [
+    "_fSkew",
+    "REAL"
+   ],
+   [
+    "_fFreqHz",
+    "REAL"
+   ],
+   [
+    "_fPeriodS",
+    "REAL"
+   ],
+   [
+    "_fRUp",
+    "REAL"
+   ],
+   [
+    "_fRDown",
+    "REAL"
+   ],
+   [
+    "_fKUp",
+    "REAL"
+   ],
+   [
+    "_fKDown",
+    "REAL"
+   ],
+   [
+    "_fTau",
+    "REAL"
+   ],
+   [
+    "_fTheta",
+    "REAL"
+   ],
+   [
+    "_fVelScale",
+    "REAL"
+   ],
+   [
+    "_fCosT",
+    "REAL"
+   ],
+   [
+    "_fSinT",
+    "REAL"
+   ],
+   [
+    "_fVelPeakDn",
+    "REAL"
+   ],
+   [
+    "_fCastMms",
+    "REAL"
+   ],
+   [
+    "_afPosTmp",
+    "ARRAY[1..32] OF REAL"
+   ],
+   [
+    "_afVelTmp",
+    "ARRAY[1..32] OF REAL"
+   ],
+   [
+    "_nSeg",
+    "INT"
+   ],
+   [
+    "_nIdx",
+    "INT"
+   ],
+   [
+    "_nCode",
+    "INT"
+   ],
+   [
+    "_nWalk",
+    "INT"
+   ],
+   [
+    "_bFin",
+    "BOOL"
+   ],
+   [
+    "_bDom",
+    "BOOL"
+   ],
+   [
+    "_bOutFin",
+    "BOOL"
+   ],
+   [
+    "_bCalc",
+    "BOOL"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_CasterNegStripRatioCalc",
+  "no": 2,
+  "outs": {
+   "fNegStripS": "F",
+   "fNegStripRatio": "F",
+   "fOscMarkDepthMm": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fNegStripS": [
+    93,
+    189,
+    196,
+    200
+   ],
+   "fNegStripRatio": [
+    94,
+    190,
+    197,
+    201
+   ],
+   "fOscMarkDepthMm": [
+    95,
+    191,
+    198,
+    202
+   ],
+   "bValid": [
+    96,
+    188,
+    195,
+    203
+   ],
+   "bFault": [
+    97,
+    182,
+    193
+   ],
+   "nErrCode": [
+    98,
+    184,
+    186,
+    194,
+    204
+   ]
+  },
+  "fin": [
+   181,
+   205
+  ],
+  "n_blocks": 11,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": [
+   [
+    "_fPi",
+    "REAL"
+   ],
+   [
+    "_bFin",
+    "BOOL"
+   ],
+   [
+    "_bDom",
+    "BOOL"
+   ],
+   [
+    "_bOutFin",
+    "BOOL"
+   ],
+   [
+    "_bCalc",
+    "BOOL"
+   ],
+   [
+    "_bNoStrip",
+    "BOOL"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_CasterOscLeadRateCalc",
+  "no": 3,
+  "outs": {
+   "fLeadRateAct": "F",
+   "fFreqBest": "F",
+   "fSyncErrPct": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fLeadRateAct": [
+    82,
+    145,
+    152,
+    156
+   ],
+   "fFreqBest": [
+    83,
+    146,
+    153,
+    157
+   ],
+   "fSyncErrPct": [
+    84,
+    147,
+    154,
+    158
+   ],
+   "bValid": [
+    85,
+    144,
+    151,
+    159
+   ],
+   "bFault": [
+    86,
+    138,
+    149
+   ],
+   "nErrCode": [
+    87,
+    140,
+    142,
+    150,
+    160
+   ]
+  },
+  "fin": [
+   137,
+   161
+  ],
+  "n_blocks": 5,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": [
+   [
+    "_fPi",
+    "REAL"
+   ],
+   [
+    "_fCastMms",
+    "REAL"
+   ],
+   [
+    "_fVelPeak",
+    "REAL"
+   ],
+   [
+    "_fLeadSp",
+    "REAL"
+   ],
+   [
+    "_fLeadActTmp",
+    "REAL"
+   ],
+   [
+    "_fFreqBestTmp",
+    "REAL"
+   ],
+   [
+    "_fSyncTmp",
+    "REAL"
+   ],
+   [
+    "_fFreqLo",
+    "REAL"
+   ],
+   [
+    "_fFreqHi",
+    "REAL"
+   ],
+   [
+    "_bFin",
+    "BOOL"
+   ],
+   [
+    "_bDom",
+    "BOOL"
+   ],
+   [
+    "_bOutFin",
+    "BOOL"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_CasterMoldSlagFeedCalc",
+  "no": 4,
+  "outs": {
+   "fPowderFeedLmin": "F",
+   "fFilmThkMm": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fPowderFeedLmin": [
+    84,
+    146,
+    152,
+    155
+   ],
+   "fFilmThkMm": [
+    85,
+    147,
+    153,
+    156
+   ],
+   "bValid": [
+    86,
+    145,
+    151,
+    157
+   ],
+   "bFault": [
+    87,
+    139,
+    149
+   ],
+   "nErrCode": [
+    88,
+    141,
+    143,
+    150,
+    158
+   ]
+  },
+  "fin": [
+   138,
+   159
+  ],
+  "n_blocks": 5,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": [
+   [
+    "_bFin",
+    "BOOL"
+   ],
+   [
+    "_bDom",
+    "BOOL"
+   ],
+   [
+    "_bOutFin",
+    "BOOL"
+   ]
+  ]
+ },
+ {
+  "name": "FB_DL_CasterOscTableAxisLimit",
+  "no": 5,
+  "outs": {
+   "fPosActMm": "F",
+   "fVelActMms": "F",
+   "bInPos": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fPosActMm": [
+    226,
+    232,
+    238
+   ],
+   "fVelActMms": [
+    227,
+    233,
+    239
+   ],
+   "bInPos": [
+    228,
+    234,
+    240
+   ],
+   "bFault": [
+    220,
+    230,
+    236
+   ],
+   "nErrCode": [
+    222,
+    224,
+    231,
+    237
+   ]
+  },
+  "fin": [
+   218,
+   244
+  ],
+  "n_blocks": 14,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_CasterOscSyncGuard",
+  "no": 6,
+  "outs": {
+   "fCastSpeedOut": "F",
+   "fSyncDevPct": "F",
+   "bTripped": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fCastSpeedOut": [
+    170,
+    176,
+    182
+   ],
+   "fSyncDevPct": [
+    171,
+    177,
+    183
+   ],
+   "bTripped": [
+    172,
+    178,
+    184
+   ],
+   "bFault": [
+    164,
+    174,
+    180
+   ],
+   "nErrCode": [
+    166,
+    168,
+    175,
+    181
+   ]
+  },
+  "fin": [
+   163,
+   185
+  ],
+  "n_blocks": 11,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "tonHold",
+    "TON"
+   ]
+  ]
+ },
+ {
+  "name": "FB_DL_CasterSecondaryWaterCtrl",
+  "no": 7,
+  "outs": {
+   "afWaterLmin": "X",
+   "fTotalM3h": "F",
+   "bReady": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "afWaterLmin": [
+    92,
+    211,
+    221,
+    231
+   ],
+   "fTotalM3h": [
+    96,
+    214,
+    224,
+    234
+   ],
+   "bReady": [
+    97,
+    215,
+    225,
+    235
+   ],
+   "bFault": [
+    98,
+    203,
+    217,
+    227
+   ],
+   "nErrCode": [
+    99,
+    205,
+    207,
+    218,
+    228
+   ]
+  },
+  "fin": [
+   202,
+   236
+  ],
+  "n_blocks": 24,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "_afWaterTmp",
+    "ARRAY[1..4] OF REAL"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_CasterShellThicknessCalc",
+  "no": 8,
+  "outs": {
+   "fShellThkMm": "F",
+   "fMetLengthM": "F",
+   "fSolidFrac": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fShellThkMm": [
+    81,
+    146,
+    153,
+    157
+   ],
+   "fMetLengthM": [
+    82,
+    147,
+    154,
+    158
+   ],
+   "fSolidFrac": [
+    83,
+    148,
+    155,
+    159
+   ],
+   "bValid": [
+    84,
+    145,
+    152,
+    160
+   ],
+   "bFault": [
+    85,
+    139,
+    150
+   ],
+   "nErrCode": [
+    86,
+    141,
+    143,
+    151,
+    161
+   ]
+  },
+  "fin": [
+   138,
+   162
+  ],
+  "n_blocks": 6,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_CasterStartCastSeq",
+  "no": 9,
+  "outs": {
+   "eState": "X",
+   "fCastSpeedSp": "F",
+   "fMoldOscFreqCpm": "F",
+   "bDone": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "eState": [
+    395,
+    402
+   ],
+   "fCastSpeedSp": [
+    393,
+    399
+   ],
+   "fMoldOscFreqCpm": [
+    394,
+    400
+   ],
+   "bDone": [
+    383,
+    401
+   ],
+   "bFault": [
+    382,
+    397
+   ],
+   "nErrCode": [
+    385,
+    387,
+    389,
+    391,
+    398
+   ]
+  },
+  "fin": [
+   381,
+   404
+  ],
+  "n_blocks": 28,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "tonPhase",
+    "TON"
+   ],
+   [
+    "rtRst",
+    "R_TRIG"
+   ]
+  ]
+ },
+ {
+  "name": "FB_DL_CasterWidthRampSeq",
+  "no": 10,
+  "outs": {
+   "eState": "X",
+   "afNarrowFaceSp": "X",
+   "fTaperActPct": "F",
+   "bDone": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "eState": [
+    397,
+    412
+   ],
+   "afNarrowFaceSp": [
+    139,
+    393,
+    404,
+    406
+   ],
+   "fTaperActPct": [
+    143,
+    396,
+    410
+   ],
+   "bDone": [
+    144,
+    381,
+    411
+   ],
+   "bFault": [
+    145,
+    380,
+    399
+   ],
+   "nErrCode": [
+    146,
+    383,
+    385,
+    387,
+    389,
+    400
+   ]
+  },
+  "fin": [
+   379,
+   413
+  ],
+  "n_blocks": 36,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "_afSpTmp",
+    "ARRAY[1..4] OF REAL"
+   ],
+   [
+    "tonPhase",
+    "TON"
+   ],
+   [
+    "rtRst",
+    "R_TRIG"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_SmtPlaceTactTimeCalc",
+  "no": 11,
+  "outs": {
+   "fCycleSPerPt": "F",
+   "fCph": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fCycleSPerPt": [
+    73,
+    132,
+    138,
+    141
+   ],
+   "fCph": [
+    74,
+    133,
+    139,
+    142
+   ],
+   "bValid": [
+    75,
+    131,
+    137,
+    143
+   ],
+   "bFault": [
+    76,
+    125,
+    135
+   ],
+   "nErrCode": [
+    77,
+    127,
+    129,
+    136,
+    144
+   ]
+  },
+  "fin": [
+   124,
+   145
+  ],
+  "n_blocks": 5,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": []
+ },
+ {
+  "name": "FC_DL_SmtTapeIndexCalc",
+  "no": 12,
+  "outs": {
+   "fAdvanceMm": "F",
+   "nRemainPocket": "I",
+   "bNearEnd": "B",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fAdvanceMm": [
+    70,
+    117,
+    124,
+    128
+   ],
+   "nRemainPocket": [
+    71,
+    118,
+    125,
+    129
+   ],
+   "bNearEnd": [
+    72,
+    119,
+    126,
+    130
+   ],
+   "bValid": [
+    73,
+    116,
+    123,
+    131
+   ],
+   "bFault": [
+    74,
+    110,
+    121
+   ],
+   "nErrCode": [
+    75,
+    112,
+    114,
+    122,
+    132
+   ]
+  },
+  "fin": [
+   109,
+   133
+  ],
+  "n_blocks": 4,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": []
+ },
+ {
+  "name": "FC_DL_SmtPickDepthCalc",
+  "no": 13,
+  "outs": {
+   "fPickDepthMm": "F",
+   "fZCompMm": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fPickDepthMm": [
+    70,
+    129,
+    135,
+    138
+   ],
+   "fZCompMm": [
+    71,
+    130,
+    136,
+    139
+   ],
+   "bValid": [
+    72,
+    128,
+    134,
+    140
+   ],
+   "bFault": [
+    73,
+    122,
+    132
+   ],
+   "nErrCode": [
+    74,
+    124,
+    126,
+    133,
+    141
+   ]
+  },
+  "fin": [
+   121,
+   142
+  ],
+  "n_blocks": 6,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": []
+ },
+ {
+  "name": "FC_DL_SmtVisionOffsetCalc",
+  "no": 14,
+  "outs": {
+   "fCompXMm": "F",
+   "fCompYMm": "F",
+   "fCompThetaDeg": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fCompXMm": [
+    88,
+    177,
+    184,
+    188
+   ],
+   "fCompYMm": [
+    89,
+    178,
+    185,
+    189
+   ],
+   "fCompThetaDeg": [
+    90,
+    179,
+    186,
+    190
+   ],
+   "bValid": [
+    91,
+    176,
+    183,
+    191
+   ],
+   "bFault": [
+    92,
+    170,
+    181
+   ],
+   "nErrCode": [
+    93,
+    172,
+    174,
+    182,
+    192
+   ]
+  },
+  "fin": [
+   169,
+   193
+  ],
+  "n_blocks": 6,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_SmtMountHeadAxisLimit",
+  "no": 15,
+  "outs": {
+   "fZActMm": "F",
+   "fThetaActDeg": "F",
+   "bInPos": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fZActMm": [
+    204,
+    210,
+    216
+   ],
+   "fThetaActDeg": [
+    205,
+    211,
+    217
+   ],
+   "bInPos": [
+    206,
+    212,
+    218
+   ],
+   "bFault": [
+    196,
+    208,
+    214
+   ],
+   "nErrCode": [
+    198,
+    200,
+    202,
+    209,
+    215
+   ]
+  },
+  "fin": [
+   195,
+   222
+  ],
+  "n_blocks": 12,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_SmtFeederBankGuard",
+  "no": 16,
+  "outs": {
+   "nFaultSlot": "I",
+   "afSlotRunHr": "X",
+   "bDegrade": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "nFaultSlot": [
+    89,
+    197,
+    207,
+    217
+   ],
+   "afSlotRunHr": [
+    86,
+    201,
+    211,
+    221
+   ],
+   "bDegrade": [
+    90,
+    198,
+    208,
+    218
+   ],
+   "bFault": [
+    91,
+    191,
+    205,
+    215
+   ],
+   "nErrCode": [
+    92,
+    193,
+    195,
+    206,
+    216
+   ]
+  },
+  "fin": [
+   190,
+   224
+  ],
+  "n_blocks": 23,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "_aTapeIn",
+    "ARRAY[1..16] OF BOOL"
+   ],
+   [
+    "_aErrIn",
+    "ARRAY[1..16] OF BOOL"
+   ],
+   [
+    "_abTapeLat",
+    "ARRAY[1..16] OF BOOL"
+   ],
+   [
+    "_abErrLat",
+    "ARRAY[1..16] OF BOOL"
+   ],
+   [
+    "_afRunHr",
+    "ARRAY[1..16] OF REAL"
+   ],
+   [
+    "_aTapeTon",
+    "ARRAY[1..16] OF TON"
+   ],
+   [
+    "_aErrTon",
+    "ARRAY[1..16] OF TON"
+   ]
+  ]
+ },
+ {
+  "name": "FB_DL_SmtPickBlowSeq",
+  "no": 17,
+  "outs": {
+   "eState": "X",
+   "fVacOutKpa": "F",
+   "bPicked": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "eState": [
+    252,
+    258
+   ],
+   "fVacOutKpa": [
+    242,
+    256
+   ],
+   "bPicked": [
+    241,
+    257
+   ],
+   "bFault": [
+    240,
+    254
+   ],
+   "nErrCode": [
+    244,
+    246,
+    248,
+    250,
+    255
+   ]
+  },
+  "fin": [
+   239,
+   259
+  ],
+  "n_blocks": 17,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "tonPick",
+    "TON"
+   ],
+   [
+    "tonBlow",
+    "TON"
+   ],
+   [
+    "rtRst",
+    "R_TRIG"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_SmtStencilSqueegeeCalc",
+  "no": 18,
+  "outs": {
+   "fPressN": "F",
+   "fPasteVolMm3": "F",
+   "fAreaRatio": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fPressN": [
+    90,
+    165,
+    172,
+    176
+   ],
+   "fPasteVolMm3": [
+    91,
+    166,
+    173,
+    177
+   ],
+   "fAreaRatio": [
+    92,
+    167,
+    174,
+    178
+   ],
+   "bValid": [
+    93,
+    164,
+    171,
+    179
+   ],
+   "bFault": [
+    94,
+    158,
+    169
+   ],
+   "nErrCode": [
+    95,
+    160,
+    162,
+    170,
+    180
+   ]
+  },
+  "fin": [
+   157,
+   181
+  ],
+  "n_blocks": 7,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_SmtNozzleSwapSeq",
+  "no": 19,
+  "outs": {
+   "eState": "X",
+   "fCarrierPosMm": "F",
+   "bNozzleOk": "B",
+   "bDone": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "eState": [
+    353,
+    360
+   ],
+   "fCarrierPosMm": [
+    351,
+    357
+   ],
+   "bNozzleOk": [
+    352,
+    358
+   ],
+   "bDone": [
+    339,
+    359
+   ],
+   "bFault": [
+    338,
+    355
+   ],
+   "nErrCode": [
+    341,
+    343,
+    345,
+    347,
+    349,
+    356
+   ]
+  },
+  "fin": [
+   337,
+   361
+  ],
+  "n_blocks": 27,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "tonPhase",
+    "TON"
+   ],
+   [
+    "rtRst",
+    "R_TRIG"
+   ]
+  ]
+ },
+ {
+  "name": "FB_DL_SmtBoardMountSeq",
+  "no": 20,
+  "outs": {
+   "eState": "X",
+   "nPtDone": "I",
+   "fBoardCycleS": "F",
+   "bDone": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "eState": [
+    384,
+    391
+   ],
+   "nPtDone": [
+    382,
+    388
+   ],
+   "fBoardCycleS": [
+    383,
+    389
+   ],
+   "bDone": [
+    372,
+    390
+   ],
+   "bFault": [
+    371,
+    386
+   ],
+   "nErrCode": [
+    374,
+    376,
+    378,
+    380,
+    387
+   ]
+  },
+  "fin": [
+   370,
+   392
+  ],
+  "n_blocks": 29,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "tonPhase",
+    "TON"
+   ],
+   [
+    "tonBoard",
+    "TON"
+   ],
+   [
+    "rtRst",
+    "R_TRIG"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_AsphaltGradationPassCalc",
+  "no": 21,
+  "outs": {
+   "afPassPct": "X",
+   "fGradationMod": "F",
+   "bInEnvelope": "B",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "afPassPct": [
+    88,
+    230,
+    241,
+    247
+   ],
+   "fGradationMod": [
+    92,
+    227,
+    238,
+    250
+   ],
+   "bInEnvelope": [
+    93,
+    226,
+    237,
+    251
+   ],
+   "bValid": [
+    94,
+    225,
+    236,
+    252
+   ],
+   "bFault": [
+    95,
+    219,
+    234
+   ],
+   "nErrCode": [
+    96,
+    221,
+    223,
+    235,
+    253
+   ]
+  },
+  "fin": [
+   218,
+   254
+  ],
+  "n_blocks": 29,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": [
+   [
+    "_afPassTmp",
+    "ARRAY[1..12] OF REAL"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_AsphaltMarshallModulusCalc",
+  "no": 22,
+  "outs": {
+   "fMarshallMod": "F",
+   "fTempCorrFactor": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fMarshallMod": [
+    79,
+    139,
+    145,
+    148
+   ],
+   "fTempCorrFactor": [
+    80,
+    140,
+    146,
+    149
+   ],
+   "bValid": [
+    81,
+    138,
+    144,
+    150
+   ],
+   "bFault": [
+    82,
+    132,
+    142
+   ],
+   "nErrCode": [
+    83,
+    134,
+    136,
+    143,
+    151
+   ]
+  },
+  "fin": [
+   131,
+   152
+  ],
+  "n_blocks": 6,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": []
+ },
+ {
+  "name": "FC_DL_AsphaltVoidParamCalc",
+  "no": 23,
+  "outs": {
+   "fVv": "F",
+   "fVma": "F",
+   "fVfa": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fVv": [
+    80,
+    142,
+    149,
+    153
+   ],
+   "fVma": [
+    81,
+    143,
+    150,
+    154
+   ],
+   "fVfa": [
+    82,
+    144,
+    151,
+    155
+   ],
+   "bValid": [
+    83,
+    141,
+    148,
+    156
+   ],
+   "bFault": [
+    84,
+    135,
+    146
+   ],
+   "nErrCode": [
+    85,
+    137,
+    139,
+    147,
+    157
+   ]
+  },
+  "fin": [
+   134,
+   158
+  ],
+  "n_blocks": 6,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": []
+ },
+ {
+  "name": "FC_DL_AsphaltBinderFilmCalc",
+  "no": 24,
+  "outs": {
+   "fFilmThkUm": "F",
+   "fBinderVolM3": "F",
+   "bValid": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fFilmThkUm": [
+    76,
+    132,
+    138,
+    141
+   ],
+   "fBinderVolM3": [
+    77,
+    133,
+    139,
+    142
+   ],
+   "bValid": [
+    78,
+    131,
+    137,
+    143
+   ],
+   "bFault": [
+    79,
+    125,
+    135
+   ],
+   "nErrCode": [
+    80,
+    127,
+    129,
+    136,
+    144
+   ]
+  },
+  "fin": [
+   124,
+   145
+  ],
+  "n_blocks": 6,
+  "unassigned": {},
+  "branch_gap": {
+   "bFault": [
+    2
+   ]
+  },
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_AsphaltDrumTempCtrl",
+  "no": 25,
+  "outs": {
+   "fBurnerOutPct": "F",
+   "fTempErrC": "F",
+   "bReady": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fBurnerOutPct": [
+    87,
+    186,
+    196,
+    202,
+    208
+   ],
+   "fTempErrC": [
+    88,
+    187,
+    197,
+    203,
+    209
+   ],
+   "bReady": [
+    89,
+    188,
+    198,
+    204,
+    210
+   ],
+   "bFault": [
+    90,
+    185,
+    195,
+    201,
+    207
+   ],
+   "nErrCode": [
+    91,
+    190,
+    192,
+    199,
+    205,
+    211
+   ]
+  },
+  "fin": [
+   184,
+   212
+  ],
+  "n_blocks": 13,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "tonWet",
+    "TON"
+   ]
+  ]
+ },
+ {
+  "name": "FB_DL_AsphaltBinderTankCtrl",
+  "no": 26,
+  "outs": {
+   "afValveOutPct": "X",
+   "fTempAvgC": "F",
+   "bReady": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "afValveOutPct": [
+    94,
+    95,
+    235,
+    236,
+    246,
+    247,
+    253,
+    254,
+    260,
+    261
+   ],
+   "fTempAvgC": [
+    96,
+    237,
+    248,
+    255,
+    262
+   ],
+   "bReady": [
+    97,
+    238,
+    249,
+    256,
+    263
+   ],
+   "bFault": [
+    98,
+    234,
+    245,
+    252,
+    259
+   ],
+   "nErrCode": [
+    99,
+    240,
+    242,
+    250,
+    257,
+    264
+   ]
+  },
+  "fin": [
+   233,
+   265
+  ],
+  "n_blocks": 22,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "_afErr",
+    "ARRAY[1..2] OF REAL"
+   ],
+   [
+    "_afValve",
+    "ARRAY[1..2] OF REAL"
+   ]
+  ]
+ },
+ {
+  "name": "FB_DL_AsphaltHotBinGuard",
+  "no": 27,
+  "outs": {
+   "afBinLevelOut": "X",
+   "abBinAlarm": "X",
+   "nBinBlocked": "I",
+   "bOverflow": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "afBinLevelOut": [
+    245,
+    254
+   ],
+   "abBinAlarm": [
+    246,
+    255
+   ],
+   "nBinBlocked": [
+    95,
+    241,
+    250
+   ],
+   "bOverflow": [
+    92,
+    242,
+    251
+   ],
+   "bFault": [
+    93,
+    222,
+    229,
+    232,
+    235
+   ],
+   "nErrCode": [
+    94,
+    224,
+    226,
+    230,
+    233,
+    236
+   ]
+  },
+  "fin": [
+   221,
+   237
+  ],
+  "n_blocks": 21,
+  "unassigned": {},
+  "branch_gap": {
+   "afBinLevelOut": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "abBinAlarm": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "nBinBlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "bOverflow": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "noinit": [
+   [
+    "_afLevelTmp",
+    "ARRAY[1..5] OF REAL"
+   ],
+   [
+    "_abAlarmTmp",
+    "ARRAY[1..5] OF BOOL"
+   ],
+   [
+    "tonOver",
+    "TON"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_AsphaltMixTempWindowCalc",
+  "no": 28,
+  "outs": {
+   "fMixTempLoC": "F",
+   "fMixTempHiC": "F",
+   "fCompTempLoC": "F",
+   "fCompTempHiC": "F",
+   "bValid": "B"
+  },
+  "assign": {
+   "fMixTempLoC": [
+    102,
+    201,
+    207
+   ],
+   "fMixTempHiC": [
+    103,
+    202,
+    208
+   ],
+   "fCompTempLoC": [
+    104,
+    203,
+    209
+   ],
+   "fCompTempHiC": [
+    105,
+    204,
+    210
+   ],
+   "bValid": [
+    106,
+    205,
+    211
+   ]
+  },
+  "fin": [
+   200,
+   212
+  ],
+  "n_blocks": 6,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_AsphaltMixDesignSeq",
+  "no": 29,
+  "outs": {
+   "eState": "X",
+   "nSpecDone": "I",
+   "fOacActPct": "F",
+   "bAccept": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "eState": [
+    473
+   ],
+   "nSpecDone": [
+    158,
+    453,
+    463,
+    469
+   ],
+   "fOacActPct": [
+    157,
+    452,
+    462,
+    468
+   ],
+   "bAccept": [
+    159,
+    454,
+    464,
+    470
+   ],
+   "bFault": [
+    160,
+    451,
+    461,
+    467
+   ],
+   "nErrCode": [
+    161,
+    456,
+    458,
+    465,
+    471
+   ]
+  },
+  "fin": [
+   450,
+   472
+  ],
+  "n_blocks": 26,
+  "unassigned": {},
+  "branch_gap": {
+   "eState": [
+    0,
+    1,
+    2
+   ]
+  },
+  "noinit": [
+   [
+    "tonTrial",
+    "TON"
+   ],
+   [
+    "tonMold",
+    "TON"
+   ],
+   [
+    "tonCompact",
+    "TON"
+   ],
+   [
+    "tonCure",
+    "TON"
+   ],
+   [
+    "tonStability",
+    "TON"
+   ],
+   [
+    "tonVolume",
+    "TON"
+   ],
+   [
+    "tonReport",
+    "TON"
+   ],
+   [
+    "tonWatch",
+    "TON"
+   ]
+  ]
+ },
+ {
+  "name": "FB_DL_AsphaltRapTransitionSeq",
+  "no": 30,
+  "outs": {
+   "eState": "X",
+   "fRapRatioOut": "F",
+   "fTempCompC": "F",
+   "bDone": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "eState": [
+    455
+   ],
+   "fRapRatioOut": [
+    153,
+    434,
+    444,
+    450
+   ],
+   "fTempCompC": [
+    154,
+    435,
+    445,
+    451
+   ],
+   "bDone": [
+    155,
+    436,
+    446,
+    452
+   ],
+   "bFault": [
+    156,
+    433,
+    443,
+    449
+   ],
+   "nErrCode": [
+    157,
+    438,
+    440,
+    447,
+    453
+   ]
+  },
+  "fin": [
+   432,
+   454
+  ],
+  "n_blocks": 26,
+  "unassigned": {},
+  "branch_gap": {
+   "eState": [
+    0,
+    1,
+    2
+   ]
+  },
+  "noinit": [
+   [
+    "tonPreheat",
+    "TON"
+   ],
+   [
+    "tonRamp",
+    "TON"
+   ],
+   [
+    "tonSettle",
+    "TON"
+   ],
+   [
+    "tonVerify",
+    "TON"
+   ],
+   [
+    "tonWatch",
+    "TON"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_AsuProductYieldCalc",
+  "no": 31,
+  "outs": {
+   "fO2ResourceNm3h": "F",
+   "fO2RecoveryPct": "F",
+   "fArPotentialNm3h": "F",
+   "bValid": "B"
+  },
+  "assign": {
+   "fO2ResourceNm3h": [
+    73,
+    142,
+    147
+   ],
+   "fO2RecoveryPct": [
+    74,
+    143,
+    148
+   ],
+   "fArPotentialNm3h": [
+    75,
+    144,
+    149
+   ],
+   "bValid": [
+    76,
+    145,
+    150
+   ]
+  },
+  "fin": [
+   141,
+   151
+  ],
+  "n_blocks": 5,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FC_DL_AsuTraceImpurityCalc",
+  "no": 32,
+  "outs": {
+   "fDewMarginC": "F",
+   "fCo2MarginPct": "F",
+   "fHcIndex": "F",
+   "bValid": "B"
+  },
+  "assign": {
+   "fDewMarginC": [
+    82,
+    155,
+    160
+   ],
+   "fCo2MarginPct": [
+    83,
+    156,
+    161
+   ],
+   "fHcIndex": [
+    84,
+    157,
+    162
+   ],
+   "bValid": [
+    85,
+    158,
+    163
+   ]
+  },
+  "fin": [
+   154,
+   164
+  ],
+  "n_blocks": 4,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FC_DL_AsuExpanderIsentropicCalc",
+  "no": 33,
+  "outs": {
+   "fIsenEff": "F",
+   "fRefrigKjKg": "F",
+   "fRefrigKw": "F",
+   "bValid": "B"
+  },
+  "assign": {
+   "fIsenEff": [
+    83,
+    147,
+    152
+   ],
+   "fRefrigKjKg": [
+    84,
+    148,
+    153
+   ],
+   "fRefrigKw": [
+    85,
+    149,
+    154
+   ],
+   "bValid": [
+    86,
+    150,
+    155
+   ]
+  },
+  "fin": [
+   146,
+   156
+  ],
+  "n_blocks": 3,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FC_DL_AsuO2PurityCalc",
+  "no": 34,
+  "outs": {
+   "fO2ImpurityPpm": "F",
+   "fArYieldPct": "F",
+   "fPurityMargin": "F",
+   "bValid": "B"
+  },
+  "assign": {
+   "fO2ImpurityPpm": [
+    76,
+    124,
+    129
+   ],
+   "fArYieldPct": [
+    77,
+    125,
+    130
+   ],
+   "fPurityMargin": [
+    78,
+    126,
+    131
+   ],
+   "bValid": [
+    79,
+    127,
+    132
+   ]
+  },
+  "fin": [
+   123,
+   133
+  ],
+  "n_blocks": 3,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_AsuExpanderSpeedGuard",
+  "no": 35,
+  "outs": {
+   "fSpeedTripRpm": "F",
+   "bTripped": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fSpeedTripRpm": [
+    91,
+    183,
+    192,
+    197
+   ],
+   "bTripped": [
+    92,
+    184,
+    193,
+    198
+   ],
+   "bFault": [
+    93,
+    182,
+    191,
+    196
+   ],
+   "nErrCode": [
+    94,
+    186,
+    188,
+    194,
+    199
+   ]
+  },
+  "fin": [
+   181,
+   200
+  ],
+  "n_blocks": 10,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_AsuLowerTowerLevelCtrl",
+  "no": 36,
+  "outs": {
+   "fValveOutPct": "F",
+   "fLevelErrPct": "F",
+   "bReady": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fValveOutPct": [
+    97,
+    199,
+    209,
+    215,
+    221,
+    227
+   ],
+   "fLevelErrPct": [
+    98,
+    200,
+    210,
+    216,
+    222,
+    228
+   ],
+   "bReady": [
+    99,
+    201,
+    211,
+    217,
+    223,
+    229
+   ],
+   "bFault": [
+    100,
+    198,
+    208,
+    214,
+    220,
+    226
+   ],
+   "nErrCode": [
+    101,
+    203,
+    205,
+    212,
+    218,
+    224,
+    230
+   ]
+  },
+  "fin": [
+   197,
+   231
+  ],
+  "n_blocks": 12,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_AsuPerliteGuard",
+  "no": 37,
+  "outs": {
+   "fColdLossPct": "F",
+   "nHotSpotIdx": "I",
+   "bAlarm": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fColdLossPct": [
+    94,
+    208,
+    218,
+    224,
+    230
+   ],
+   "nHotSpotIdx": [
+    95,
+    209,
+    219,
+    225,
+    231
+   ],
+   "bAlarm": [
+    96,
+    210,
+    220,
+    226,
+    232
+   ],
+   "bFault": [
+    97,
+    207,
+    217,
+    223,
+    229
+   ],
+   "nErrCode": [
+    98,
+    212,
+    214,
+    221,
+    227,
+    233
+   ]
+  },
+  "fin": [
+   206,
+   234
+  ],
+  "n_blocks": 14,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FC_DL_AsuCooldownRateCalc",
+  "no": 38,
+  "outs": {
+   "fRateKh": "F",
+   "fCooldownH": "F",
+   "fTotalRefrigKj": "F",
+   "bValid": "B"
+  },
+  "assign": {
+   "fRateKh": [
+    80,
+    138,
+    143
+   ],
+   "fCooldownH": [
+    81,
+    139,
+    144
+   ],
+   "fTotalRefrigKj": [
+    82,
+    140,
+    145
+   ],
+   "bValid": [
+    83,
+    141,
+    146
+   ]
+  },
+  "fin": [
+   137,
+   147
+  ],
+  "n_blocks": 4,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_AsuMolecularSieveSwitchSeq",
+  "no": 39,
+  "outs": {
+   "eState": "X",
+   "afValveCmd": "X",
+   "bSwitchDone": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "eState": [
+    516
+   ],
+   "afValveCmd": [
+    147,
+    489,
+    502,
+    511
+   ],
+   "bSwitchDone": [
+    150,
+    486,
+    499,
+    508
+   ],
+   "bFault": [
+    151,
+    485,
+    498,
+    507
+   ],
+   "nErrCode": [
+    152,
+    493,
+    495,
+    505,
+    514
+   ]
+  },
+  "fin": [
+   484,
+   515
+  ],
+  "n_blocks": 37,
+  "unassigned": {},
+  "branch_gap": {
+   "eState": [
+    0,
+    1,
+    2
+   ]
+  },
+  "noinit": [
+   [
+    "_afValveTmp",
+    "ARRAY[1..8] OF REAL"
+   ],
+   [
+    "tonDepress",
+    "TON"
+   ],
+   [
+    "tonHeat",
+    "TON"
+   ],
+   [
+    "tonCool",
+    "TON"
+   ],
+   [
+    "tonRepress",
+    "TON"
+   ],
+   [
+    "tonParallel",
+    "TON"
+   ],
+   [
+    "tonWatch",
+    "TON"
+   ]
+  ]
+ },
+ {
+  "name": "FB_DL_AsuColdBoxCooldownSeq",
+  "no": 40,
+  "outs": {
+   "eState": "X",
+   "fExpanderLoadPct": "F",
+   "fCooldownProgPct": "F",
+   "bDone": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "eState": [
+    549
+   ],
+   "fExpanderLoadPct": [
+    164,
+    528,
+    538,
+    544
+   ],
+   "fCooldownProgPct": [
+    165,
+    529,
+    539,
+    545
+   ],
+   "bDone": [
+    166,
+    530,
+    540,
+    546
+   ],
+   "bFault": [
+    167,
+    527,
+    537,
+    543
+   ],
+   "nErrCode": [
+    168,
+    532,
+    534,
+    541,
+    547
+   ]
+  },
+  "fin": [
+   526,
+   548
+  ],
+  "n_blocks": 34,
+  "unassigned": {},
+  "branch_gap": {
+   "eState": [
+    0,
+    1,
+    2
+   ]
+  },
+  "noinit": [
+   [
+    "tonPurge",
+    "TON"
+   ],
+   [
+    "tonCool",
+    "TON"
+   ],
+   [
+    "tonLower",
+    "TON"
+   ],
+   [
+    "tonUpper",
+    "TON"
+   ],
+   [
+    "tonPurify",
+    "TON"
+   ],
+   [
+    "tonOxygen",
+    "TON"
+   ],
+   [
+    "tonWatch",
+    "TON"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_SaltCrystMagmaDensityCalc",
+  "no": 41,
+  "outs": {
+   "fSolidVolPct": "F",
+   "fSolidGL": "F",
+   "fSaturationPct": "F",
+   "bValid": "B"
+  },
+  "assign": {
+   "fSolidVolPct": [
+    85,
+    147,
+    152
+   ],
+   "fSolidGL": [
+    86,
+    148,
+    153
+   ],
+   "fSaturationPct": [
+    87,
+    149,
+    154
+   ],
+   "bValid": [
+    88,
+    150,
+    155
+   ]
+  },
+  "fin": [
+   146,
+   156
+  ],
+  "n_blocks": 6,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FC_DL_SaltCrystUniformityCalc",
+  "no": 42,
+  "outs": {
+   "fD10Mm": "F",
+   "fD50Mm": "F",
+   "fD90Mm": "F",
+   "fCvPct": "F",
+   "bValid": "B"
+  },
+  "assign": {
+   "fD10Mm": [
+    95,
+    279,
+    285
+   ],
+   "fD50Mm": [
+    96,
+    280,
+    286
+   ],
+   "fD90Mm": [
+    97,
+    281,
+    287
+   ],
+   "fCvPct": [
+    98,
+    282,
+    288
+   ],
+   "bValid": [
+    99,
+    283,
+    289
+   ]
+  },
+  "fin": [
+   278,
+   290
+  ],
+  "n_blocks": 25,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "_afPassTmp",
+    "ARRAY[1..8] OF REAL"
+   ]
+  ]
+ },
+ {
+  "name": "FC_DL_SaltCrystMetastableWidthCalc",
+  "no": 43,
+  "outs": {
+   "fSuperSatRatio": "F",
+   "fMetastableWidthK": "F",
+   "fNucleationIndex": "F",
+   "bValid": "B"
+  },
+  "assign": {
+   "fSuperSatRatio": [
+    83,
+    158,
+    163
+   ],
+   "fMetastableWidthK": [
+    84,
+    159,
+    164
+   ],
+   "fNucleationIndex": [
+    85,
+    160,
+    165
+   ],
+   "bValid": [
+    86,
+    161,
+    166
+   ]
+  },
+  "fin": [
+   157,
+   167
+  ],
+  "n_blocks": 8,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": []
+ },
+ {
+  "name": "FB_DL_SaltCrystMotherLiquorGuard",
+  "no": 44,
+  "outs": {
+   "fPurgeValvePct": "F",
+   "fEnrichRatio": "F",
+   "bPurgeReq": "B",
+   "bFault": "B",
+   "nErrCode": "I"
+  },
+  "assign": {
+   "fPurgeValvePct": [
+    107,
+    238,
+    248,
+    254
+   ],
+   "fEnrichRatio": [
+    108,
+    239,
+    249,
+    255
+   ],
+   "bPurgeReq": [
+    109,
+    240,
+    250,
+    256
+   ],
+   "bFault": [
+    110,
+    237,
+    247,
+    253
+   ],
+   "nErrCode": [
+    111,
+    242,
+    244,
+    251,
+    257
+   ]
+  },
+  "fin": [
+   236,
+   258
+  ],
+  "n_blocks": 18,
+  "unassigned": {},
+  "branch_gap": {},
+  "noinit": [
+   [
+    "tonSec",
+    "TON"
+   ]
+  ]
+ }
+]

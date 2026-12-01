@@ -1,0 +1,2163 @@
+{
+ "A": [
+  {
+   "file": "FC_DL_CasterOscWaveformCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 50,
+   "vars": [
+    "afPosMm",
+    "afVelMms",
+    "fUpDownRatio"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 6/6 出口",
+   "gate": 180,
+   "dec": 187,
+   "pre": {
+    "afPosMm": [
+     [
+      101,
+      "0.0"
+     ]
+    ],
+    "afVelMms": [
+     [
+      102,
+      "0.0"
+     ]
+    ],
+    "fUpDownRatio": [
+     [
+      106,
+      "DL_CWF_RATIO_SAFE"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "afPosMm",
+    "afVelMms",
+    "bFault",
+    "bValid",
+    "fUpDownRatio",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_CasterNegStripRatioCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 47,
+   "vars": [
+    "fNegStripS",
+    "fNegStripRatio",
+    "fOscMarkDepthMm"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 6/6 出口",
+   "gate": null,
+   "dec": 181,
+   "pre": {
+    "fNegStripS": [
+     [
+      93,
+      "0.0"
+     ],
+     [
+      189,
+      "0.0"
+     ],
+     [
+      196,
+      "0.0"
+     ],
+     [
+      200,
+      "_fCalcTmp"
+     ]
+    ],
+    "fNegStripRatio": [
+     [
+      94,
+      "0.0"
+     ],
+     [
+      190,
+      "0.0"
+     ],
+     [
+      197,
+      "0.0"
+     ],
+     [
+      201,
+      "_fRatioTmp"
+     ]
+    ],
+    "fOscMarkDepthMm": [
+     [
+      95,
+      "0.0"
+     ],
+     [
+      191,
+      "0.0"
+     ],
+     [
+      198,
+      "0.0"
+     ],
+     [
+      202,
+      "_fDepthTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bValid",
+    "fNegStripRatio",
+    "fNegStripS",
+    "fOscMarkDepthMm",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_CasterOscLeadRateCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 43,
+   "vars": [
+    "fLeadRateAct",
+    "fFreqBest",
+    "fSyncErrPct"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 6/6 出口",
+   "gate": null,
+   "dec": 137,
+   "pre": {
+    "fLeadRateAct": [
+     [
+      82,
+      "0.0"
+     ],
+     [
+      145,
+      "0.0"
+     ],
+     [
+      152,
+      "0.0"
+     ],
+     [
+      156,
+      "_fLeadActTmp"
+     ]
+    ],
+    "fFreqBest": [
+     [
+      83,
+      "0.0"
+     ],
+     [
+      146,
+      "0.0"
+     ],
+     [
+      153,
+      "0.0"
+     ],
+     [
+      157,
+      "_fFreqBestTmp"
+     ]
+    ],
+    "fSyncErrPct": [
+     [
+      84,
+      "0.0"
+     ],
+     [
+      147,
+      "0.0"
+     ],
+     [
+      154,
+      "0.0"
+     ],
+     [
+      158,
+      "_fSyncTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bValid",
+    "fFreqBest",
+    "fLeadRateAct",
+    "fSyncErrPct",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_CasterMoldSlagFeedCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 45,
+   "vars": [
+    "fPowderFeedLmin",
+    "fFilmThkMm"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 5/5 出口",
+   "gate": null,
+   "dec": 138,
+   "pre": {
+    "fPowderFeedLmin": [
+     [
+      84,
+      "0.0"
+     ],
+     [
+      146,
+      "0.0"
+     ],
+     [
+      152,
+      "0.0"
+     ],
+     [
+      155,
+      "_fFeedTmp"
+     ]
+    ],
+    "fFilmThkMm": [
+     [
+      85,
+      "0.0"
+     ],
+     [
+      147,
+      "0.0"
+     ],
+     [
+      153,
+      "0.0"
+     ],
+     [
+      156,
+      "_fFilmTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bValid",
+    "fFilmThkMm",
+    "fPowderFeedLmin",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_CasterOscTableAxisLimit.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 58,
+   "vars": [
+    "fPosActMm",
+    "fVelActMms"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 5/5 出口",
+   "gate": null,
+   "dec": 218,
+   "pre": {
+    "fPosActMm": [
+     [
+      226,
+      "0.0"
+     ],
+     [
+      232,
+      "_fPosSpCl"
+     ],
+     [
+      238,
+      "_fPosTmp"
+     ]
+    ],
+    "fVelActMms": [
+     [
+      227,
+      "0.0"
+     ],
+     [
+      233,
+      "0.0"
+     ],
+     [
+      239,
+      "_fVelTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bInPos",
+    "fPosActMm",
+    "fVelActMms",
+    "nErrCode"
+   ],
+   "faultbr_refs": [
+    "bEnable",
+    "fPosFbMm",
+    "fPosTolMm"
+   ]
+  },
+  {
+   "file": "FB_DL_CasterOscSyncGuard.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 51,
+   "vars": [
+    "fCastSpeedOut",
+    "fSyncDevPct"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 5/5 出口",
+   "gate": null,
+   "dec": 163,
+   "pre": {
+    "fCastSpeedOut": [
+     [
+      170,
+      "0.0"
+     ],
+     [
+      176,
+      "_fSpeedTmp"
+     ],
+     [
+      182,
+      "fCastSpeedSp"
+     ]
+    ],
+    "fSyncDevPct": [
+     [
+      171,
+      "0.0"
+     ],
+     [
+      177,
+      "_fDevPeak"
+     ],
+     [
+      183,
+      "_fDevTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bTripped",
+    "fCastSpeedOut",
+    "fSyncDevPct",
+    "nErrCode"
+   ],
+   "faultbr_refs": [
+    "fCastSpeedSp"
+   ]
+  },
+  {
+   "file": "FB_DL_CasterSecondaryWaterCtrl.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 45,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afRatioLkg 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": 123,
+   "dec": 202,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_CasterSecondaryWaterCtrl.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 49,
+   "vars": [
+    "afWaterLmin",
+    "fTotalM3h"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 5/5 出口",
+   "gate": 123,
+   "dec": 202,
+   "pre": {
+    "afWaterLmin": [
+     [
+      92,
+      "0.0"
+     ]
+    ],
+    "fTotalM3h": [
+     [
+      96,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "afWaterLmin",
+    "bFault",
+    "bReady",
+    "fTotalM3h",
+    "nErrCode"
+   ],
+   "faultbr_refs": [
+    "bEnable"
+   ]
+  },
+  {
+   "file": "FC_DL_CasterShellThicknessCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 45,
+   "vars": [
+    "fShellThkMm",
+    "fMetLengthM",
+    "fSolidFrac"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 6/6 出口",
+   "gate": null,
+   "dec": 138,
+   "pre": {
+    "fShellThkMm": [
+     [
+      81,
+      "0.0"
+     ],
+     [
+      146,
+      "0.0"
+     ],
+     [
+      153,
+      "0.0"
+     ],
+     [
+      157,
+      "_fShellTmp"
+     ]
+    ],
+    "fMetLengthM": [
+     [
+      82,
+      "0.0"
+     ],
+     [
+      147,
+      "0.0"
+     ],
+     [
+      154,
+      "0.0"
+     ],
+     [
+      158,
+      "_fMetTmp"
+     ]
+    ],
+    "fSolidFrac": [
+     [
+      83,
+      "0.0"
+     ],
+     [
+      148,
+      "0.0"
+     ],
+     [
+      155,
+      "0.0"
+     ],
+     [
+      159,
+      "_fFracTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bValid",
+    "fMetLengthM",
+    "fShellThkMm",
+    "fSolidFrac",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_CasterStartCastSeq.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 70,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afZoneTemps 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": 182,
+   "dec": 381,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_CasterStartCastSeq.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 87,
+   "vars": [
+    "fCastSpeedSp",
+    "fMoldOscFreqCpm"
+   ],
+   "verdict": "A2_LEAK",
+   "note": "无预置出口: eState,fCastSpeedSp,fMoldOscFreqCpm,bDone,bFault,nErrCode",
+   "gate": 182,
+   "dec": 381,
+   "pre": {},
+   "faultbr_outs": [
+    "bDone",
+    "bFault",
+    "eState",
+    "fCastSpeedSp",
+    "fMoldOscFreqCpm",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_CasterWidthRampSeq.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 66,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afNarrowFacePos 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": 189,
+   "dec": 379,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_CasterWidthRampSeq.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 81,
+   "vars": [
+    "afNarrowFaceSp",
+    "fTaperActPct"
+   ],
+   "verdict": "A2_LEAK",
+   "note": "无预置出口: eState",
+   "gate": 189,
+   "dec": 379,
+   "pre": {
+    "afNarrowFaceSp": [
+     [
+      139,
+      "0.0"
+     ]
+    ],
+    "fTaperActPct": [
+     [
+      143,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "afNarrowFaceSp",
+    "bDone",
+    "bFault",
+    "eState",
+    "fTaperActPct",
+    "nErrCode"
+   ],
+   "faultbr_refs": [
+    "afNarrowFacePos"
+   ]
+  },
+  {
+   "file": "FC_DL_SmtPlaceTactTimeCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 42,
+   "vars": [
+    "fCycleSPerPt",
+    "fCph"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 5/5 出口",
+   "gate": null,
+   "dec": 124,
+   "pre": {
+    "fCycleSPerPt": [
+     [
+      73,
+      "0.0"
+     ],
+     [
+      132,
+      "0.0"
+     ],
+     [
+      138,
+      "0.0"
+     ],
+     [
+      141,
+      "_fCycleTmp"
+     ]
+    ],
+    "fCph": [
+     [
+      74,
+      "0.0"
+     ],
+     [
+      133,
+      "0.0"
+     ],
+     [
+      139,
+      "0.0"
+     ],
+     [
+      142,
+      "_fCphTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bValid",
+    "fCph",
+    "fCycleSPerPt",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_SmtTapeIndexCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 42,
+   "vars": [
+    "fAdvanceMm"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 6/6 出口",
+   "gate": null,
+   "dec": 109,
+   "pre": {
+    "fAdvanceMm": [
+     [
+      70,
+      "0.0"
+     ],
+     [
+      117,
+      "0.0"
+     ],
+     [
+      124,
+      "0.0"
+     ],
+     [
+      128,
+      "_fAdvTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bNearEnd",
+    "bValid",
+    "fAdvanceMm",
+    "nErrCode",
+    "nRemainPocket"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_SmtPickDepthCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 42,
+   "vars": [
+    "fPickDepthMm",
+    "fZCompMm"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 5/5 出口",
+   "gate": null,
+   "dec": 121,
+   "pre": {
+    "fPickDepthMm": [
+     [
+      70,
+      "0.0"
+     ],
+     [
+      129,
+      "0.0"
+     ],
+     [
+      135,
+      "0.0"
+     ],
+     [
+      138,
+      "_fDepthTmp"
+     ]
+    ],
+    "fZCompMm": [
+     [
+      71,
+      "0.0"
+     ],
+     [
+      130,
+      "0.0"
+     ],
+     [
+      136,
+      "0.0"
+     ],
+     [
+      139,
+      "_fCompTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bValid",
+    "fPickDepthMm",
+    "fZCompMm",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_SmtVisionOffsetCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 50,
+   "vars": [
+    "fCompXMm",
+    "fCompYMm",
+    "fCompThetaDeg"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 6/6 出口",
+   "gate": null,
+   "dec": 169,
+   "pre": {
+    "fCompXMm": [
+     [
+      88,
+      "0.0"
+     ],
+     [
+      177,
+      "0.0"
+     ],
+     [
+      184,
+      "0.0"
+     ],
+     [
+      188,
+      "_fCompXTmp"
+     ]
+    ],
+    "fCompYMm": [
+     [
+      89,
+      "0.0"
+     ],
+     [
+      178,
+      "0.0"
+     ],
+     [
+      185,
+      "0.0"
+     ],
+     [
+      189,
+      "_fCompYTmp"
+     ]
+    ],
+    "fCompThetaDeg": [
+     [
+      90,
+      "0.0"
+     ],
+     [
+      179,
+      "0.0"
+     ],
+     [
+      186,
+      "0.0"
+     ],
+     [
+      190,
+      "_fCompTTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bValid",
+    "fCompThetaDeg",
+    "fCompXMm",
+    "fCompYMm",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_SmtMountHeadAxisLimit.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 62,
+   "vars": [
+    "fZActMm",
+    "fThetaActDeg"
+   ],
+   "verdict": "A2_LEAK",
+   "note": "无预置出口: fZActMm,fThetaActDeg,bInPos,bFault,nErrCode",
+   "gate": 190,
+   "dec": 195,
+   "pre": {},
+   "faultbr_outs": [
+    "bFault",
+    "bInPos",
+    "fThetaActDeg",
+    "fZActMm",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_SmtFeederBankGuard.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 50,
+   "vars": [
+    "afSlotRunHr"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 5/5 出口",
+   "gate": 181,
+   "dec": 190,
+   "pre": {
+    "afSlotRunHr": [
+     [
+      86,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "afSlotRunHr",
+    "bDegrade",
+    "bFault",
+    "nErrCode",
+    "nFaultSlot"
+   ],
+   "faultbr_refs": [
+    "nDegradeCnt"
+   ]
+  },
+  {
+   "file": "FC_DL_SmtStencilSqueegeeCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 49,
+   "vars": [
+    "fPressN",
+    "fPasteVolMm3",
+    "fAreaRatio"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 6/6 出口",
+   "gate": null,
+   "dec": 157,
+   "pre": {
+    "fPressN": [
+     [
+      90,
+      "0.0"
+     ],
+     [
+      165,
+      "0.0"
+     ],
+     [
+      172,
+      "0.0"
+     ],
+     [
+      176,
+      "_fPressTmp"
+     ]
+    ],
+    "fPasteVolMm3": [
+     [
+      91,
+      "0.0"
+     ],
+     [
+      166,
+      "0.0"
+     ],
+     [
+      173,
+      "0.0"
+     ],
+     [
+      177,
+      "_fVolTmp"
+     ]
+    ],
+    "fAreaRatio": [
+     [
+      92,
+      "0.0"
+     ],
+     [
+      167,
+      "0.0"
+     ],
+     [
+      174,
+      "0.0"
+     ],
+     [
+      178,
+      "_fRatioTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bValid",
+    "fAreaRatio",
+    "fPasteVolMm3",
+    "fPressN",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_SmtNozzleSwapSeq.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 78,
+   "vars": [
+    "fCarrierPosMm"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 6/6 出口",
+   "gate": null,
+   "dec": 337,
+   "pre": {
+    "fCarrierPosMm": [
+     [
+      351,
+      "DL_SNS_POS_SAFE"
+     ],
+     [
+      357,
+      "_fPosTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bDone",
+    "bFault",
+    "bNozzleOk",
+    "eState",
+    "fCarrierPosMm",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_SmtBoardMountSeq.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 74,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afPtVision 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": 171,
+   "dec": 370,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_SmtBoardMountSeq.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 85,
+   "vars": [
+    "fBoardCycleS"
+   ],
+   "verdict": "A2_LEAK",
+   "note": "无预置出口: eState,nPtDone,fBoardCycleS,bDone,bFault,nErrCode",
+   "gate": 171,
+   "dec": 370,
+   "pre": {},
+   "faultbr_outs": [
+    "bDone",
+    "bFault",
+    "eState",
+    "fBoardCycleS",
+    "nErrCode",
+    "nPtDone"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsphaltGradationPassCalc.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 41,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afSieveMm 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": 103,
+   "dec": 218,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsphaltGradationPassCalc.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 42,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afRetainPct 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": 103,
+   "dec": 218,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsphaltGradationPassCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 46,
+   "vars": [
+    "afPassPct",
+    "fGradationMod"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 6/6 出口",
+   "gate": 103,
+   "dec": 218,
+   "pre": {
+    "afPassPct": [
+     [
+      88,
+      "0.0"
+     ]
+    ],
+    "fGradationMod": [
+     [
+      92,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "afPassPct",
+    "bFault",
+    "bInEnvelope",
+    "bValid",
+    "fGradationMod",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsphaltMarshallModulusCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 44,
+   "vars": [
+    "fMarshallMod",
+    "fTempCorrFactor"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 5/5 出口",
+   "gate": null,
+   "dec": 131,
+   "pre": {
+    "fMarshallMod": [
+     [
+      79,
+      "0.0"
+     ],
+     [
+      139,
+      "0.0"
+     ],
+     [
+      145,
+      "0.0"
+     ],
+     [
+      148,
+      "_fModTmp"
+     ]
+    ],
+    "fTempCorrFactor": [
+     [
+      80,
+      "1.0"
+     ],
+     [
+      140,
+      "1.0"
+     ],
+     [
+      146,
+      "1.0"
+     ],
+     [
+      149,
+      "_fFactorTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bValid",
+    "fMarshallMod",
+    "fTempCorrFactor",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsphaltVoidParamCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 47,
+   "vars": [
+    "fVv",
+    "fVma",
+    "fVfa"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 6/6 出口",
+   "gate": null,
+   "dec": 134,
+   "pre": {
+    "fVv": [
+     [
+      80,
+      "0.0"
+     ],
+     [
+      142,
+      "0.0"
+     ],
+     [
+      149,
+      "0.0"
+     ],
+     [
+      153,
+      "_fVvTmp"
+     ]
+    ],
+    "fVma": [
+     [
+      81,
+      "0.0"
+     ],
+     [
+      143,
+      "0.0"
+     ],
+     [
+      150,
+      "0.0"
+     ],
+     [
+      154,
+      "_fVmaTmp"
+     ]
+    ],
+    "fVfa": [
+     [
+      82,
+      "0.0"
+     ],
+     [
+      144,
+      "0.0"
+     ],
+     [
+      151,
+      "0.0"
+     ],
+     [
+      155,
+      "_fVfaTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bValid",
+    "fVfa",
+    "fVma",
+    "fVv",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsphaltBinderFilmCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 42,
+   "vars": [
+    "fFilmThkUm",
+    "fBinderVolM3"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 5/5 出口",
+   "gate": null,
+   "dec": 124,
+   "pre": {
+    "fFilmThkUm": [
+     [
+      76,
+      "0.0"
+     ],
+     [
+      132,
+      "0.0"
+     ],
+     [
+      138,
+      "0.0"
+     ],
+     [
+      141,
+      "_fFilmTmp"
+     ]
+    ],
+    "fBinderVolM3": [
+     [
+      77,
+      "0.0"
+     ],
+     [
+      133,
+      "0.0"
+     ],
+     [
+      139,
+      "0.0"
+     ],
+     [
+      142,
+      "_fVolTmp"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "bFault",
+    "bValid",
+    "fBinderVolM3",
+    "fFilmThkUm",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_AsphaltBinderTankCtrl.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 48,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afTempSpC 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": 217,
+   "dec": 233,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_AsphaltBinderTankCtrl.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 49,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afTempActC 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": 217,
+   "dec": 233,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_AsphaltBinderTankCtrl.st",
+   "code": "R19_EXIT_MISS",
+   "line": 53,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "实值出口 afValveOutPct 故障分支未赋值、闸前也无预置（需人工确认）",
+   "gate": 217,
+   "dec": 233,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_AsphaltHotBinGuard.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 47,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afBinLevelPct 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": null,
+   "dec": 240,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsphaltMixTempWindowCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 55,
+   "vars": [
+    "fMixTempLoC",
+    "fMixTempHiC",
+    "fCompTempLoC",
+    "fCompTempHiC"
+   ],
+   "verdict": "FP_NOVERDICT_FAULT",
+   "note": "未识别独立故障分支(故障与许可共段)",
+   "gate": null,
+   "dec": 200,
+   "pre": {
+    "fMixTempLoC": [
+     [
+      102,
+      "0.0"
+     ],
+     [
+      201,
+      "_fT1"
+     ],
+     [
+      207,
+      "0.0"
+     ]
+    ],
+    "fMixTempHiC": [
+     [
+      103,
+      "0.0"
+     ],
+     [
+      202,
+      "_fT2"
+     ],
+     [
+      208,
+      "0.0"
+     ]
+    ],
+    "fCompTempLoC": [
+     [
+      104,
+      "0.0"
+     ],
+     [
+      203,
+      "_fT3"
+     ],
+     [
+      209,
+      "0.0"
+     ]
+    ],
+    "fCompTempHiC": [
+     [
+      105,
+      "0.0"
+     ],
+     [
+      204,
+      "_fT4"
+     ],
+     [
+      210,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_AsphaltMixDesignSeq.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 85,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afMarshall 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": null,
+   "dec": 450,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_AsphaltMixDesignSeq.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 86,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afVoidReq 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": null,
+   "dec": 450,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsuProductYieldCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 45,
+   "vars": [
+    "fO2ResourceNm3h",
+    "fO2RecoveryPct",
+    "fArPotentialNm3h"
+   ],
+   "verdict": "FP_NOVERDICT_FAULT",
+   "note": "未识别独立故障分支(故障与许可共段)",
+   "gate": null,
+   "dec": 141,
+   "pre": {
+    "fO2ResourceNm3h": [
+     [
+      73,
+      "0.0"
+     ],
+     [
+      142,
+      "_fResTmp"
+     ],
+     [
+      147,
+      "0.0"
+     ]
+    ],
+    "fO2RecoveryPct": [
+     [
+      74,
+      "0.0"
+     ],
+     [
+      143,
+      "_fRecTmp"
+     ],
+     [
+      148,
+      "0.0"
+     ]
+    ],
+    "fArPotentialNm3h": [
+     [
+      75,
+      "0.0"
+     ],
+     [
+      144,
+      "_fArTmp"
+     ],
+     [
+      149,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsuTraceImpurityCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 48,
+   "vars": [
+    "fDewMarginC",
+    "fCo2MarginPct",
+    "fHcIndex"
+   ],
+   "verdict": "FP_NOVERDICT_FAULT",
+   "note": "未识别独立故障分支(故障与许可共段)",
+   "gate": null,
+   "dec": 154,
+   "pre": {
+    "fDewMarginC": [
+     [
+      82,
+      "0.0"
+     ],
+     [
+      155,
+      "_fMarginTmp"
+     ],
+     [
+      160,
+      "0.0"
+     ]
+    ],
+    "fCo2MarginPct": [
+     [
+      83,
+      "0.0"
+     ],
+     [
+      156,
+      "_fCo2Tmp"
+     ],
+     [
+      161,
+      "0.0"
+     ]
+    ],
+    "fHcIndex": [
+     [
+      84,
+      "0.0"
+     ],
+     [
+      157,
+      "_fHcTmp"
+     ],
+     [
+      162,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsuExpanderIsentropicCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 49,
+   "vars": [
+    "fIsenEff",
+    "fRefrigKjKg",
+    "fRefrigKw"
+   ],
+   "verdict": "FP_NOVERDICT_FAULT",
+   "note": "未识别独立故障分支(故障与许可共段)",
+   "gate": null,
+   "dec": 146,
+   "pre": {
+    "fIsenEff": [
+     [
+      83,
+      "0.0"
+     ],
+     [
+      147,
+      "_fEffTmp"
+     ],
+     [
+      152,
+      "0.0"
+     ]
+    ],
+    "fRefrigKjKg": [
+     [
+      84,
+      "0.0"
+     ],
+     [
+      148,
+      "_fHactTmp"
+     ],
+     [
+      153,
+      "0.0"
+     ]
+    ],
+    "fRefrigKw": [
+     [
+      85,
+      "0.0"
+     ],
+     [
+      149,
+      "_fKwTmp"
+     ],
+     [
+      154,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsuO2PurityCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 45,
+   "vars": [
+    "fO2ImpurityPpm",
+    "fArYieldPct",
+    "fPurityMargin"
+   ],
+   "verdict": "FP_NOVERDICT_FAULT",
+   "note": "未识别独立故障分支(故障与许可共段)",
+   "gate": null,
+   "dec": 123,
+   "pre": {
+    "fO2ImpurityPpm": [
+     [
+      76,
+      "0.0"
+     ],
+     [
+      124,
+      "_fImpTmp"
+     ],
+     [
+      129,
+      "0.0"
+     ]
+    ],
+    "fArYieldPct": [
+     [
+      77,
+      "0.0"
+     ],
+     [
+      125,
+      "_fYieldTmp"
+     ],
+     [
+      130,
+      "0.0"
+     ]
+    ],
+    "fPurityMargin": [
+     [
+      78,
+      "0.0"
+     ],
+     [
+      126,
+      "_fMargTmp"
+     ],
+     [
+      131,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_AsuPerliteGuard.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 48,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afSkinTempC 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": null,
+   "dec": 206,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_AsuPerliteGuard.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 50,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 fColdLossMaxPct 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": null,
+   "dec": 206,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_AsuCooldownRateCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 50,
+   "vars": [
+    "fRateKh",
+    "fCooldownH",
+    "fTotalRefrigKj"
+   ],
+   "verdict": "FP_NOVERDICT_FAULT",
+   "note": "未识别独立故障分支(故障与许可共段)",
+   "gate": null,
+   "dec": 137,
+   "pre": {
+    "fRateKh": [
+     [
+      80,
+      "0.0"
+     ],
+     [
+      138,
+      "_fRateTmp"
+     ],
+     [
+      143,
+      "0.0"
+     ]
+    ],
+    "fCooldownH": [
+     [
+      81,
+      "0.0"
+     ],
+     [
+      139,
+      "_fHourTmp"
+     ],
+     [
+      144,
+      "0.0"
+     ]
+    ],
+    "fTotalRefrigKj": [
+     [
+      82,
+      "0.0"
+     ],
+     [
+      140,
+      "_fTotalTmp"
+     ],
+     [
+      145,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_AsuMolecularSieveSwitchSeq.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 84,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afBedTempC 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": null,
+   "dec": 484,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_AsuMolecularSieveSwitchSeq.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 91,
+   "vars": [
+    "afValveCmd"
+   ],
+   "verdict": "FP_PREFILL",
+   "note": "预置覆盖 5/5 出口",
+   "gate": null,
+   "dec": 484,
+   "pre": {
+    "afValveCmd": [
+     [
+      147,
+      "DL_AMS_V_CLOSE"
+     ],
+     [
+      489,
+      "DL_AMS_V_CLOSE"
+     ],
+     [
+      502,
+      "DL_AMS_V_CLOSE"
+     ],
+     [
+      511,
+      "_afValveTmp[_nIdx]"
+     ]
+    ]
+   },
+   "faultbr_outs": [
+    "afValveCmd",
+    "bFault",
+    "bSwitchDone",
+    "nErrCode"
+   ],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FB_DL_AsuColdBoxCooldownSeq.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 94,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afTempC 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": null,
+   "dec": 526,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_SaltCrystMagmaDensityCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 50,
+   "vars": [
+    "fSolidVolPct",
+    "fSolidGL",
+    "fSaturationPct"
+   ],
+   "verdict": "FP_NOVERDICT_FAULT",
+   "note": "未识别独立故障分支(故障与许可共段)",
+   "gate": null,
+   "dec": 146,
+   "pre": {
+    "fSolidVolPct": [
+     [
+      85,
+      "0.0"
+     ],
+     [
+      147,
+      "_fVolTmp"
+     ],
+     [
+      152,
+      "0.0"
+     ]
+    ],
+    "fSolidGL": [
+     [
+      86,
+      "0.0"
+     ],
+     [
+      148,
+      "_fGlTmp"
+     ],
+     [
+      153,
+      "0.0"
+     ]
+    ],
+    "fSaturationPct": [
+     [
+      87,
+      "0.0"
+     ],
+     [
+      149,
+      "_fSatTmp"
+     ],
+     [
+      154,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_SaltCrystUniformityCalc.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 50,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afSieveMm 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": null,
+   "dec": 278,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_SaltCrystUniformityCalc.st",
+   "code": "R19_NF_UNGUARDED",
+   "line": 51,
+   "vars": [],
+   "verdict": "SEE_NF",
+   "note": "REAL/LREAL 入参 afRetainPct 未做非有限双判 (x<>x) OR ((x-x)<>0.0)",
+   "gate": null,
+   "dec": 278,
+   "pre": {},
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_SaltCrystUniformityCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 55,
+   "vars": [
+    "fD10Mm",
+    "fD50Mm",
+    "fD90Mm",
+    "fCvPct"
+   ],
+   "verdict": "FP_NOVERDICT_FAULT",
+   "note": "未识别独立故障分支(故障与许可共段)",
+   "gate": null,
+   "dec": 278,
+   "pre": {
+    "fD10Mm": [
+     [
+      95,
+      "0.0"
+     ],
+     [
+      279,
+      "_fD10Tmp"
+     ],
+     [
+      285,
+      "0.0"
+     ]
+    ],
+    "fD50Mm": [
+     [
+      96,
+      "0.0"
+     ],
+     [
+      280,
+      "_fD50Tmp"
+     ],
+     [
+      286,
+      "0.0"
+     ]
+    ],
+    "fD90Mm": [
+     [
+      97,
+      "0.0"
+     ],
+     [
+      281,
+      "_fD90Tmp"
+     ],
+     [
+      287,
+      "0.0"
+     ]
+    ],
+    "fCvPct": [
+     [
+      98,
+      "0.0"
+     ],
+     [
+      282,
+      "_fCvTmp"
+     ],
+     [
+      288,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  },
+  {
+   "file": "FC_DL_SaltCrystMetastableWidthCalc.st",
+   "code": "R19_EXIT_FROZEN",
+   "line": 50,
+   "vars": [
+    "fSuperSatRatio",
+    "fMetastableWidthK",
+    "fNucleationIndex"
+   ],
+   "verdict": "FP_NOVERDICT_FAULT",
+   "note": "未识别独立故障分支(故障与许可共段)",
+   "gate": null,
+   "dec": 157,
+   "pre": {
+    "fSuperSatRatio": [
+     [
+      83,
+      "0.0"
+     ],
+     [
+      158,
+      "_fSTmp"
+     ],
+     [
+      163,
+      "0.0"
+     ]
+    ],
+    "fMetastableWidthK": [
+     [
+      84,
+      "0.0"
+     ],
+     [
+      159,
+      "_fMszwTmp"
+     ],
+     [
+      164,
+      "0.0"
+     ]
+    ],
+    "fNucleationIndex": [
+     [
+      85,
+      "0.0"
+     ],
+     [
+      160,
+      "_fIdxTmp"
+     ],
+     [
+      165,
+      "0.0"
+     ]
+    ]
+   },
+   "faultbr_outs": [],
+   "faultbr_refs": []
+  }
+ ],
+ "C": [
+  {
+   "file": "FB_DL_CasterSecondaryWaterCtrl.st",
+   "line": 56,
+   "vars": [],
+   "detail": "保持量 _afWaterTmp 无显式初值（上电 0.0 可能被当有效指令下发）",
+   "decl": [],
+   "real": [],
+   "verdict": "FP_BOOL"
+  },
+  {
+   "file": "FB_DL_CasterWidthRampSeq.st",
+   "line": 89,
+   "vars": [],
+   "detail": "保持量 _afSpTmp 无显式初值（上电 0.0 可能被当有效指令下发）",
+   "decl": [],
+   "real": [],
+   "verdict": "FP_BOOL"
+  },
+  {
+   "file": "FB_DL_SmtFeederBankGuard.st",
+   "line": 56,
+   "vars": [],
+   "detail": "保持量 _aTapeIn 无显式初值（上电 0.0 可能被当有效指令下发）",
+   "decl": [],
+   "real": [],
+   "verdict": "FP_BOOL"
+  },
+  {
+   "file": "FB_DL_SmtFeederBankGuard.st",
+   "line": 57,
+   "vars": [],
+   "detail": "保持量 _aErrIn 无显式初值（上电 0.0 可能被当有效指令下发）",
+   "decl": [],
+   "real": [],
+   "verdict": "FP_BOOL"
+  },
+  {
+   "file": "FB_DL_SmtFeederBankGuard.st",
+   "line": 58,
+   "vars": [],
+   "detail": "保持量 _abTapeLat 无显式初值（上电 0.0 可能被当有效指令下发）",
+   "decl": [],
+   "real": [],
+   "verdict": "FP_BOOL"
+  },
+  {
+   "file": "FB_DL_SmtFeederBankGuard.st",
+   "line": 59,
+   "vars": [],
+   "detail": "保持量 _abErrLat 无显式初值（上电 0.0 可能被当有效指令下发）",
+   "decl": [],
+   "real": [],
+   "verdict": "FP_BOOL"
+  },
+  {
+   "file": "FB_DL_AsphaltBinderTankCtrl.st",
+   "line": 60,
+   "vars": [],
+   "detail": "保持量 _afErr 无显式初值（上电 0.0 可能被当有效指令下发）",
+   "decl": [],
+   "real": [],
+   "verdict": "FP_BOOL"
+  },
+  {
+   "file": "FB_DL_AsphaltBinderTankCtrl.st",
+   "line": 61,
+   "vars": [],
+   "detail": "保持量 _afValve 无显式初值（上电 0.0 可能被当有效指令下发）",
+   "decl": [],
+   "real": [],
+   "verdict": "FP_BOOL"
+  },
+  {
+   "file": "FB_DL_AsphaltHotBinGuard.st",
+   "line": 60,
+   "vars": [],
+   "detail": "保持量 _afLevelTmp 无显式初值（上电 0.0 可能被当有效指令下发）",
+   "decl": [],
+   "real": [],
+   "verdict": "FP_BOOL"
+  },
+  {
+   "file": "FB_DL_AsphaltHotBinGuard.st",
+   "line": 61,
+   "vars": [],
+   "detail": "保持量 _abAlarmTmp 无显式初值（上电 0.0 可能被当有效指令下发）",
+   "decl": [],
+   "real": [],
+   "verdict": "FP_BOOL"
+  },
+  {
+   "file": "FB_DL_AsuMolecularSieveSwitchSeq.st",
+   "line": 99,
+   "vars": [],
+   "detail": "保持量 _afValveTmp 无显式初值（上电 0.0 可能被当有效指令下发）",
+   "decl": [],
+   "real": [],
+   "verdict": "FP_BOOL"
+  }
+ ],
+ "stat": {
+  "A": {
+   "FP_PREFILL": 20,
+   "FP_NOVERDICT_FAULT": 9,
+   "A2_LEAK": 4,
+   "A3_MULTI_VERDICT": 0,
+   "SEE_NF": 18
+  },
+  "C": {
+   "TRUE": 0,
+   "FP_BOOL": 11
+  }
+ }
+}

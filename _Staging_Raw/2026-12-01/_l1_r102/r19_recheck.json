@@ -1,0 +1,1834 @@
+[
+ {
+  "name": "FC_DL_BofOxygenFlowCalc.st",
+  "outs_real": 4,
+  "rewrite_ok": 4,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bNaN",
+    "t": "BOOL",
+    "l": 37,
+    "real": false
+   },
+   {
+    "v": "_bInf",
+    "t": "BOOL",
+    "l": 38,
+    "real": false
+   },
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 39,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 40,
+    "real": false
+   },
+   {
+    "v": "_fDecarb",
+    "t": "LREAL",
+    "l": 41,
+    "real": true
+   },
+   {
+    "v": "_fO2",
+    "t": "LREAL",
+    "l": 42,
+    "real": true
+   },
+   {
+    "v": "_fFlow",
+    "t": "LREAL",
+    "l": 43,
+    "real": true
+   },
+   {
+    "v": "_fPerTon",
+    "t": "LREAL",
+    "l": 44,
+    "real": true
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 45,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_BofFluxChargeCalc.st",
+  "outs_real": 5,
+  "rewrite_ok": 5,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bNaN",
+    "t": "BOOL",
+    "l": 39,
+    "real": false
+   },
+   {
+    "v": "_bInf",
+    "t": "BOOL",
+    "l": 40,
+    "real": false
+   },
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 41,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 42,
+    "real": false
+   },
+   {
+    "v": "_fSiO2",
+    "t": "LREAL",
+    "l": 43,
+    "real": true
+   },
+   {
+    "v": "_fLime",
+    "t": "LREAL",
+    "l": 44,
+    "real": true
+   },
+   {
+    "v": "_fDolo",
+    "t": "LREAL",
+    "l": 45,
+    "real": true
+   },
+   {
+    "v": "_fFluor",
+    "t": "LREAL",
+    "l": 46,
+    "real": true
+   },
+   {
+    "v": "_fTotal",
+    "t": "LREAL",
+    "l": 47,
+    "real": true
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 48,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_BofOffGasHeatCalc.st",
+  "outs_real": 3,
+  "rewrite_ok": 3,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bNaN",
+    "t": "BOOL",
+    "l": 40,
+    "real": false
+   },
+   {
+    "v": "_bInf",
+    "t": "BOOL",
+    "l": 41,
+    "real": false
+   },
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 42,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 43,
+    "real": false
+   },
+   {
+    "v": "_fCoEq",
+    "t": "LREAL",
+    "l": 44,
+    "real": true
+   },
+   {
+    "v": "_fLhv",
+    "t": "LREAL",
+    "l": 45,
+    "real": true
+   },
+   {
+    "v": "_fHeat",
+    "t": "LREAL",
+    "l": 46,
+    "real": true
+   },
+   {
+    "v": "_bRecov",
+    "t": "BOOL",
+    "l": 47,
+    "real": false
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 48,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_BofDecarbRateCalc.st",
+  "outs_real": 3,
+  "rewrite_ok": 3,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bNaN",
+    "t": "BOOL",
+    "l": 36,
+    "real": false
+   },
+   {
+    "v": "_bInf",
+    "t": "BOOL",
+    "l": 37,
+    "real": false
+   },
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 38,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 39,
+    "real": false
+   },
+   {
+    "v": "_fDt",
+    "t": "LREAL",
+    "l": 40,
+    "real": true
+   },
+   {
+    "v": "_fC",
+    "t": "LREAL",
+    "l": 41,
+    "real": true
+   },
+   {
+    "v": "_fRemain",
+    "t": "LREAL",
+    "l": 42,
+    "real": true
+   },
+   {
+    "v": "_fRate",
+    "t": "LREAL",
+    "l": 43,
+    "real": true
+   },
+   {
+    "v": "_i",
+    "t": "INT",
+    "l": 44,
+    "real": false
+   },
+   {
+    "v": "_nSteps",
+    "t": "INT",
+    "l": 45,
+    "real": false
+   },
+   {
+    "v": "_bReached",
+    "t": "BOOL",
+    "l": 46,
+    "real": false
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 47,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_BofTapTempPredict.st",
+  "outs_real": 4,
+  "rewrite_ok": 4,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bNaN",
+    "t": "BOOL",
+    "l": 44,
+    "real": false
+   },
+   {
+    "v": "_bInf",
+    "t": "BOOL",
+    "l": 45,
+    "real": false
+   },
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 46,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 47,
+    "real": false
+   },
+   {
+    "v": "_fQReac",
+    "t": "LREAL",
+    "l": 48,
+    "real": true
+   },
+   {
+    "v": "_fQLoss",
+    "t": "LREAL",
+    "l": 49,
+    "real": true
+   },
+   {
+    "v": "_fQScrap",
+    "t": "LREAL",
+    "l": 50,
+    "real": true
+   },
+   {
+    "v": "_fQFlux",
+    "t": "LREAL",
+    "l": 51,
+    "real": true
+   },
+   {
+    "v": "_fQIn",
+    "t": "LREAL",
+    "l": 52,
+    "real": true
+   },
+   {
+    "v": "_fQOut",
+    "t": "LREAL",
+    "l": 53,
+    "real": true
+   },
+   {
+    "v": "_fSteel",
+    "t": "LREAL",
+    "l": 54,
+    "real": true
+   },
+   {
+    "v": "_fTap",
+    "t": "LREAL",
+    "l": 55,
+    "real": true
+   },
+   {
+    "v": "_bSat",
+    "t": "BOOL",
+    "l": 56,
+    "real": false
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 57,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_BofLanceHeightCtrl.st",
+  "outs_real": 2,
+  "rewrite_ok": 2,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_fErr",
+    "t": "LREAL",
+    "l": 74,
+    "real": true
+   },
+   {
+    "v": "_fDelta",
+    "t": "LREAL",
+    "l": 75,
+    "real": true
+   },
+   {
+    "v": "_fOutRaw",
+    "t": "LREAL",
+    "l": 76,
+    "real": true
+   },
+   {
+    "v": "_fStepMax",
+    "t": "LREAL",
+    "l": 78,
+    "real": true
+   },
+   {
+    "v": "_bTonIn",
+    "t": "BOOL",
+    "l": 79,
+    "real": false
+   },
+   {
+    "v": "_tDev",
+    "t": "TIME",
+    "l": 80,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_BofLadleTiltAxisLimit.st",
+  "outs_real": 2,
+  "rewrite_ok": 1,
+  "preset_ok": 0,
+  "frozen": [
+   "fPosCmd"
+  ],
+  "r21": [
+   {
+    "v": "_fStepMax",
+    "t": "LREAL",
+    "l": 72,
+    "real": true
+   },
+   {
+    "v": "_fDiff",
+    "t": "LREAL",
+    "l": 73,
+    "real": true
+   },
+   {
+    "v": "_fVel",
+    "t": "LREAL",
+    "l": 75,
+    "real": true
+   },
+   {
+    "v": "_bStallIn",
+    "t": "BOOL",
+    "l": 76,
+    "real": false
+   },
+   {
+    "v": "_tStall",
+    "t": "TIME",
+    "l": 77,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_BofSubLanceProbeSeq.st",
+  "outs_real": 0,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bProbeOk",
+    "t": "BOOL",
+    "l": 89,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_BofAlloyAddSeq.st",
+  "outs_real": 1,
+  "rewrite_ok": 1,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_fDev",
+    "t": "LREAL",
+    "l": 83,
+    "real": true
+   },
+   {
+    "v": "_fBinTgt",
+    "t": "LREAL",
+    "l": 84,
+    "real": true
+   },
+   {
+    "v": "_fBinAct",
+    "t": "LREAL",
+    "l": 85,
+    "real": true
+   },
+   {
+    "v": "_i",
+    "t": "INT",
+    "l": 86,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_BofBlowCycleSeq.st",
+  "outs_real": 1,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [
+   "fO2AccNm3"
+  ],
+  "r21": [
+   {
+    "v": "_fFlowDevPct",
+    "t": "LREAL",
+    "l": 127,
+    "real": true
+   },
+   {
+    "v": "_fFlowAdd",
+    "t": "LREAL",
+    "l": 129,
+    "real": true
+   },
+   {
+    "v": "_bProbeOk",
+    "t": "BOOL",
+    "l": 131,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GalvPickleAcidCalc.st",
+  "outs_real": 4,
+  "rewrite_ok": 4,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 39,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 40,
+    "real": false
+   },
+   {
+    "v": "_fUse",
+    "t": "LREAL",
+    "l": 41,
+    "real": true
+   },
+   {
+    "v": "_fMakeup",
+    "t": "LREAL",
+    "l": 42,
+    "real": true
+   },
+   {
+    "v": "_fFeGen",
+    "t": "LREAL",
+    "l": 43,
+    "real": true
+   },
+   {
+    "v": "_fBleed",
+    "t": "LREAL",
+    "l": 44,
+    "real": true
+   },
+   {
+    "v": "_fHead",
+    "t": "LREAL",
+    "l": 45,
+    "real": true
+   },
+   {
+    "v": "_bBleed",
+    "t": "BOOL",
+    "l": 46,
+    "real": false
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 47,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GalvFumeExhaustCalc.st",
+  "outs_real": 2,
+  "rewrite_ok": 2,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 35,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 36,
+    "real": false
+   },
+   {
+    "v": "_fArea",
+    "t": "LREAL",
+    "l": 37,
+    "real": true
+   },
+   {
+    "v": "_fQ",
+    "t": "LREAL",
+    "l": 38,
+    "real": true
+   },
+   {
+    "v": "_nStage",
+    "t": "INT",
+    "l": 39,
+    "real": false
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 40,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GalvCoatingMassCalc.st",
+  "outs_real": 3,
+  "rewrite_ok": 3,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 34,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 35,
+    "real": false
+   },
+   {
+    "v": "_fC",
+    "t": "LREAL",
+    "l": 36,
+    "real": true
+   },
+   {
+    "v": "_fTwo",
+    "t": "LREAL",
+    "l": 37,
+    "real": true
+   },
+   {
+    "v": "_fZinc",
+    "t": "LREAL",
+    "l": 38,
+    "real": true
+   },
+   {
+    "v": "_fDen",
+    "t": "LREAL",
+    "l": 39,
+    "real": true
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 40,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GalvStripTempDropCalc.st",
+  "outs_real": 4,
+  "rewrite_ok": 4,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 44,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 45,
+    "real": false
+   },
+   {
+    "v": "_fMDot",
+    "t": "LREAL",
+    "l": 46,
+    "real": true
+   },
+   {
+    "v": "_fArea",
+    "t": "LREAL",
+    "l": 47,
+    "real": true
+   },
+   {
+    "v": "_fQ",
+    "t": "LREAL",
+    "l": 48,
+    "real": true
+   },
+   {
+    "v": "_fDrop",
+    "t": "LREAL",
+    "l": 49,
+    "real": true
+   },
+   {
+    "v": "_fPot",
+    "t": "LREAL",
+    "l": 50,
+    "real": true
+   },
+   {
+    "v": "_bOk",
+    "t": "BOOL",
+    "l": 51,
+    "real": false
+   },
+   {
+    "v": "_bClamp",
+    "t": "BOOL",
+    "l": 52,
+    "real": false
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 53,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GalvZincDrossCalc.st",
+  "outs_real": 5,
+  "rewrite_ok": 5,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 41,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 42,
+    "real": false
+   },
+   {
+    "v": "_fTFac",
+    "t": "LREAL",
+    "l": 43,
+    "real": true
+   },
+   {
+    "v": "_fAFac",
+    "t": "LREAL",
+    "l": 44,
+    "real": true
+   },
+   {
+    "v": "_fDross",
+    "t": "LREAL",
+    "l": 45,
+    "real": true
+   },
+   {
+    "v": "_fAsh",
+    "t": "LREAL",
+    "l": 46,
+    "real": true
+   },
+   {
+    "v": "_fTotal",
+    "t": "LREAL",
+    "l": 47,
+    "real": true
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 48,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GalvZincPotTempCtrl.st",
+  "outs_real": 2,
+  "rewrite_ok": 1,
+  "preset_ok": 0,
+  "frozen": [
+   "afPwrKw"
+  ],
+  "r21": [
+   {
+    "v": "_afInteg",
+    "t": "ARRAY[1..3] OF LREAL",
+    "l": 63,
+    "real": true
+   },
+   {
+    "v": "_afU",
+    "t": "ARRAY[1..3] OF LREAL",
+    "l": 64,
+    "real": true
+   },
+   {
+    "v": "_afErr",
+    "t": "ARRAY[1..3] OF LREAL",
+    "l": 65,
+    "real": true
+   },
+   {
+    "v": "_fSumU",
+    "t": "LREAL",
+    "l": 66,
+    "real": true
+   },
+   {
+    "v": "_fMaxPv",
+    "t": "LREAL",
+    "l": 68,
+    "real": true
+   },
+   {
+    "v": "_i",
+    "t": "INT",
+    "l": 70,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GalvWiperGapCtrl.st",
+  "outs_real": 1,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [
+   "afGapCmdMm"
+  ],
+  "r21": [
+   {
+    "v": "_afCmd",
+    "t": "ARRAY[1..2] OF LREAL",
+    "l": 66,
+    "real": true
+   },
+   {
+    "v": "_bUpIn",
+    "t": "BOOL",
+    "l": 67,
+    "real": false
+   },
+   {
+    "v": "_bLoIn",
+    "t": "BOOL",
+    "l": 68,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GalvSinkRollSealGuard.st",
+  "outs_real": 0,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bDpBad",
+    "t": "BOOL",
+    "l": 71,
+    "real": false
+   },
+   {
+    "v": "_bTempBad",
+    "t": "BOOL",
+    "l": 72,
+    "real": false
+   },
+   {
+    "v": "_bLevelBad",
+    "t": "BOOL",
+    "l": 73,
+    "real": false
+   },
+   {
+    "v": "_nCnt",
+    "t": "INT",
+    "l": 74,
+    "real": false
+   },
+   {
+    "v": "_bWarn",
+    "t": "BOOL",
+    "l": 75,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GalvLineSpeedChainLimit.st",
+  "outs_real": 3,
+  "rewrite_ok": 2,
+  "preset_ok": 0,
+  "frozen": [
+   "afSpdCmdMpm"
+  ],
+  "r21": [
+   {
+    "v": "_fMin",
+    "t": "LREAL",
+    "l": 61,
+    "real": true
+   },
+   {
+    "v": "_fMax",
+    "t": "LREAL",
+    "l": 62,
+    "real": true
+   },
+   {
+    "v": "_fDev",
+    "t": "LREAL",
+    "l": 63,
+    "real": true
+   },
+   {
+    "v": "_afCmd",
+    "t": "ARRAY[1..4] OF LREAL",
+    "l": 64,
+    "real": true
+   },
+   {
+    "v": "_i",
+    "t": "INT",
+    "l": 65,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GalvPickleRinseSeq.st",
+  "outs_real": 0,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": []
+ },
+ {
+  "name": "FC_DL_GasifSlurryConcCalc.st",
+  "outs_real": 5,
+  "rewrite_ok": 5,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 38,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 39,
+    "real": false
+   },
+   {
+    "v": "_fMass",
+    "t": "LREAL",
+    "l": 40,
+    "real": true
+   },
+   {
+    "v": "_fDry",
+    "t": "LREAL",
+    "l": 41,
+    "real": true
+   },
+   {
+    "v": "_fWater",
+    "t": "LREAL",
+    "l": 42,
+    "real": true
+   },
+   {
+    "v": "_fAdd1",
+    "t": "LREAL",
+    "l": 43,
+    "real": true
+   },
+   {
+    "v": "_fAdd2",
+    "t": "LREAL",
+    "l": 44,
+    "real": true
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 45,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GasifOxygenCoalRatioCalc.st",
+  "outs_real": 4,
+  "rewrite_ok": 4,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 35,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 36,
+    "real": false
+   },
+   {
+    "v": "_fQ",
+    "t": "LREAL",
+    "l": 37,
+    "real": true
+   },
+   {
+    "v": "_fCoal",
+    "t": "LREAL",
+    "l": 38,
+    "real": true
+   },
+   {
+    "v": "_fO2",
+    "t": "LREAL",
+    "l": 39,
+    "real": true
+   },
+   {
+    "v": "_fRatio",
+    "t": "LREAL",
+    "l": 40,
+    "real": true
+   },
+   {
+    "v": "_fPurDen",
+    "t": "LREAL",
+    "l": 41,
+    "real": true
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 42,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GasifSyngasH2CoCalc.st",
+  "outs_real": 6,
+  "rewrite_ok": 6,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 31,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 32,
+    "real": false
+   },
+   {
+    "v": "_fTotal",
+    "t": "LREAL",
+    "l": 33,
+    "real": true
+   },
+   {
+    "v": "_fCo",
+    "t": "LREAL",
+    "l": 34,
+    "real": true
+   },
+   {
+    "v": "_fH2",
+    "t": "LREAL",
+    "l": 35,
+    "real": true
+   },
+   {
+    "v": "_fRatio",
+    "t": "LREAL",
+    "l": 36,
+    "real": true
+   },
+   {
+    "v": "_fInert",
+    "t": "LREAL",
+    "l": 37,
+    "real": true
+   },
+   {
+    "v": "_fEff",
+    "t": "LREAL",
+    "l": 38,
+    "real": true
+   },
+   {
+    "v": "_i",
+    "t": "INT",
+    "l": 39,
+    "real": false
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 40,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GasifCarbonConvCalc.st",
+  "outs_real": 3,
+  "rewrite_ok": 3,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 41,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 42,
+    "real": false
+   },
+   {
+    "v": "_fIn",
+    "t": "LREAL",
+    "l": 43,
+    "real": true
+   },
+   {
+    "v": "_fSlagC",
+    "t": "LREAL",
+    "l": 44,
+    "real": true
+   },
+   {
+    "v": "_fAshC",
+    "t": "LREAL",
+    "l": 45,
+    "real": true
+   },
+   {
+    "v": "_fGasC",
+    "t": "LREAL",
+    "l": 46,
+    "real": true
+   },
+   {
+    "v": "_fLoss",
+    "t": "LREAL",
+    "l": 47,
+    "real": true
+   },
+   {
+    "v": "_fConv",
+    "t": "LREAL",
+    "l": 48,
+    "real": true
+   },
+   {
+    "v": "_bClamp",
+    "t": "BOOL",
+    "l": 49,
+    "real": false
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 50,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GasifSlagViscosityCalc.st",
+  "outs_real": 3,
+  "rewrite_ok": 3,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 39,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 40,
+    "real": false
+   },
+   {
+    "v": "_fB",
+    "t": "LREAL",
+    "l": 41,
+    "real": true
+   },
+   {
+    "v": "_fNum",
+    "t": "LREAL",
+    "l": 42,
+    "real": true
+   },
+   {
+    "v": "_fDen",
+    "t": "LREAL",
+    "l": 43,
+    "real": true
+   },
+   {
+    "v": "_fTcv",
+    "t": "LREAL",
+    "l": 44,
+    "real": true
+   },
+   {
+    "v": "_fMar",
+    "t": "LREAL",
+    "l": 45,
+    "real": true
+   },
+   {
+    "v": "_bVisc",
+    "t": "BOOL",
+    "l": 46,
+    "real": false
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 47,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GasifBurnerO2Trim.st",
+  "outs_real": 2,
+  "rewrite_ok": 1,
+  "preset_ok": 0,
+  "frozen": [
+   "fRatioOut"
+  ],
+  "r21": [
+   {
+    "v": "_fRatioLim",
+    "t": "LREAL",
+    "l": 68,
+    "real": true
+   },
+   {
+    "v": "_fRatioStep",
+    "t": "LREAL",
+    "l": 70,
+    "real": true
+   },
+   {
+    "v": "_fO2",
+    "t": "LREAL",
+    "l": 71,
+    "real": true
+   },
+   {
+    "v": "_fCorr",
+    "t": "LREAL",
+    "l": 72,
+    "real": true
+   },
+   {
+    "v": "_bLimited",
+    "t": "BOOL",
+    "l": 74,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GasifLockHopperSeq.st",
+  "outs_real": 0,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": []
+ },
+ {
+  "name": "FB_DL_GasifSlagWaterGuard.st",
+  "outs_real": 1,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [
+   "fLevelAvgMm"
+  ],
+  "r21": [
+   {
+    "v": "_fDev",
+    "t": "LREAL",
+    "l": 71,
+    "real": true
+   },
+   {
+    "v": "_fAvg",
+    "t": "LREAL",
+    "l": 72,
+    "real": true
+   },
+   {
+    "v": "_fLevelUse",
+    "t": "LREAL",
+    "l": 73,
+    "real": true
+   },
+   {
+    "v": "_bDevIn",
+    "t": "BOOL",
+    "l": 74,
+    "real": false
+   },
+   {
+    "v": "_bStuckIn",
+    "t": "BOOL",
+    "l": 75,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GasifAnalyzerValidGuard.st",
+  "outs_real": 2,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [
+   "fValidVal",
+   "fRateVal"
+  ],
+  "r21": [
+   {
+    "v": "_fRate",
+    "t": "LREAL",
+    "l": 68,
+    "real": true
+   },
+   {
+    "v": "_bDriftIn",
+    "t": "BOOL",
+    "l": 70,
+    "real": false
+   },
+   {
+    "v": "_bStuckIn",
+    "t": "BOOL",
+    "l": 71,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GasifHeatupSeq.st",
+  "outs_real": 0,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_fRateNow",
+    "t": "LREAL",
+    "l": 99,
+    "real": true
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GrainAirflowPerTonCalc.st",
+  "outs_real": 4,
+  "rewrite_ok": 4,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 39,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 40,
+    "real": false
+   },
+   {
+    "v": "_fVol",
+    "t": "LREAL",
+    "l": 41,
+    "real": true
+   },
+   {
+    "v": "_fMass",
+    "t": "LREAL",
+    "l": 42,
+    "real": true
+   },
+   {
+    "v": "_fFree",
+    "t": "LREAL",
+    "l": 43,
+    "real": true
+   },
+   {
+    "v": "_fPerTon",
+    "t": "LREAL",
+    "l": 44,
+    "real": true
+   },
+   {
+    "v": "_fChange",
+    "t": "LREAL",
+    "l": 45,
+    "real": true
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 46,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GrainEquilMoistureCalc.st",
+  "outs_real": 1,
+  "rewrite_ok": 1,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 35,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 36,
+    "real": false
+   },
+   {
+    "v": "_fEmc",
+    "t": "LREAL",
+    "l": 37,
+    "real": true
+   },
+   {
+    "v": "_bClamp",
+    "t": "BOOL",
+    "l": 38,
+    "real": false
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 39,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GrainTempGradientCalc.st",
+  "outs_real": 4,
+  "rewrite_ok": 4,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 36,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 37,
+    "real": false
+   },
+   {
+    "v": "_nClamp",
+    "t": "INT",
+    "l": 38,
+    "real": false
+   },
+   {
+    "v": "_fGrad",
+    "t": "LREAL",
+    "l": 39,
+    "real": true
+   },
+   {
+    "v": "_fMaxG",
+    "t": "LREAL",
+    "l": 40,
+    "real": true
+   },
+   {
+    "v": "_fAbsMax",
+    "t": "LREAL",
+    "l": 41,
+    "real": true
+   },
+   {
+    "v": "_fSum",
+    "t": "LREAL",
+    "l": 42,
+    "real": true
+   },
+   {
+    "v": "_fMean",
+    "t": "LREAL",
+    "l": 43,
+    "real": true
+   },
+   {
+    "v": "_fRisk",
+    "t": "LREAL",
+    "l": 44,
+    "real": true
+   },
+   {
+    "v": "_bRisk",
+    "t": "BOOL",
+    "l": 45,
+    "real": false
+   },
+   {
+    "v": "_i",
+    "t": "INT",
+    "l": 46,
+    "real": false
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 47,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FC_DL_GrainVentCriteriaCalc.st",
+  "outs_real": 1,
+  "rewrite_ok": 1,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bFin",
+    "t": "BOOL",
+    "l": 42,
+    "real": false
+   },
+   {
+    "v": "_bDom",
+    "t": "BOOL",
+    "l": 43,
+    "real": false
+   },
+   {
+    "v": "_bT",
+    "t": "BOOL",
+    "l": 44,
+    "real": false
+   },
+   {
+    "v": "_bD",
+    "t": "BOOL",
+    "l": 45,
+    "real": false
+   },
+   {
+    "v": "_bM",
+    "t": "BOOL",
+    "l": 46,
+    "real": false
+   },
+   {
+    "v": "_bF",
+    "t": "BOOL",
+    "l": 47,
+    "real": false
+   },
+   {
+    "v": "_bAll",
+    "t": "BOOL",
+    "l": 48,
+    "real": false
+   },
+   {
+    "v": "_fRec",
+    "t": "LREAL",
+    "l": 49,
+    "real": true
+   },
+   {
+    "v": "_bOutFin",
+    "t": "BOOL",
+    "l": 50,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GrainVentFanBankCtrl.st",
+  "outs_real": 0,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_i",
+    "t": "INT",
+    "l": 63,
+    "real": false
+   },
+   {
+    "v": "_nPickAdd",
+    "t": "INT",
+    "l": 64,
+    "real": false
+   },
+   {
+    "v": "_nPickDrop",
+    "t": "INT",
+    "l": 65,
+    "real": false
+   },
+   {
+    "v": "_fMinHours",
+    "t": "LREAL",
+    "l": 66,
+    "real": true
+   },
+   {
+    "v": "_fMaxHours",
+    "t": "LREAL",
+    "l": 67,
+    "real": true
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GrainFumigationInterlock.st",
+  "outs_real": 0,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bDualOk",
+    "t": "BOOL",
+    "l": 62,
+    "real": false
+   },
+   {
+    "v": "_bBothSingle",
+    "t": "BOOL",
+    "l": 63,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GrainShrinkLossGuard.st",
+  "outs_real": 3,
+  "rewrite_ok": 3,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_fDryIn",
+    "t": "LREAL",
+    "l": 62,
+    "real": true
+   },
+   {
+    "v": "_fDryOut",
+    "t": "LREAL",
+    "l": 63,
+    "real": true
+   },
+   {
+    "v": "_fLoss",
+    "t": "LREAL",
+    "l": 64,
+    "real": true
+   },
+   {
+    "v": "_bAlarm",
+    "t": "BOOL",
+    "l": 65,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GrainDustExplosionGuard.st",
+  "outs_real": 0,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_bDpBad",
+    "t": "BOOL",
+    "l": 67,
+    "real": false
+   },
+   {
+    "v": "_nCnt",
+    "t": "INT",
+    "l": 68,
+    "real": false
+   },
+   {
+    "v": "_bSparkIn",
+    "t": "BOOL",
+    "l": 69,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GrainDischargeScrewAxis.st",
+  "outs_real": 1,
+  "rewrite_ok": 1,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": [
+   {
+    "v": "_fStepUp",
+    "t": "LREAL",
+    "l": 76,
+    "real": true
+   },
+   {
+    "v": "_fStepDn",
+    "t": "LREAL",
+    "l": 77,
+    "real": true
+   },
+   {
+    "v": "_fTgt",
+    "t": "LREAL",
+    "l": 78,
+    "real": true
+   },
+   {
+    "v": "_bJamIn",
+    "t": "BOOL",
+    "l": 81,
+    "real": false
+   }
+  ]
+ },
+ {
+  "name": "FB_DL_GrainVentCycleSeq.st",
+  "outs_real": 0,
+  "rewrite_ok": 0,
+  "preset_ok": 0,
+  "frozen": [],
+  "r21": []
+ }
+]

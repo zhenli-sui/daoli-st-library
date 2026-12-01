@@ -1,0 +1,2388 @@
+{
+ "total": 40,
+ "pass": 3,
+ "major": 37,
+ "block": 0,
+ "results": [
+  {
+   "file": "FC_DL_BofOxygenFlowCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_BofOxygenFlowCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 27,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fDecarbKg, fO2VolNm3, fO2FlowNm3h, fO2PerTon"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fHmWeightT 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 27,
+     "detail": "fDecarbKg 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_BofFluxChargeCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_BofFluxChargeCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 28,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fSiO2Kg, fLimeKg, fDolomiteKg, fFluorKg"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fHmWeightT 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 28,
+     "detail": "fSiO2Kg 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_BofOffGasHeatCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_BofOffGasHeatCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 30,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fCoEqPct, fLhvMjNm3, fHeatKw"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fFlowNm3h 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 30,
+     "detail": "fCoEqPct 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_BofDecarbRateCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_BofDecarbRateCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 25,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fRemainMin, fRatePctMin, fFinalCPct"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "fCNowPct 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 25,
+     "detail": "fRemainMin 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_BofTapTempPredict.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_BofTapTempPredict.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 33,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fQInKj, fQOutKj, fSteelKg, fTapTempC"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 24,
+     "detail": "fHmWeightT 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 33,
+     "detail": "fQInKj 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_BofLanceHeightCtrl.st",
+   "path": "C:\\Library\\DL_Algo\\FB_DL_BofLanceHeightCtrl.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 5,
+   "n_minor": 11,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 55,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fHeightCmd, fOutPct"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 70,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 71,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 72,
+     "detail": "锁存量 _bOutFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 73,
+     "detail": "锁存量 _fErr 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 74,
+     "detail": "锁存量 _fDelta 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 75,
+     "detail": "锁存量 _fOutRaw 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 77,
+     "detail": "锁存量 _fStepMax 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 78,
+     "detail": "锁存量 _bTonIn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 79,
+     "detail": "锁存量 _tDev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 73,
+     "detail": "保持量 _fErr 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 74,
+     "detail": "保持量 _fDelta 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 75,
+     "detail": "保持量 _fOutRaw 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 77,
+     "detail": "保持量 _fStepMax 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 37,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 55,
+     "detail": "fHeightCmd 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_BofLadleTiltAxisLimit.st",
+   "path": "C:\\Library\\DL_Motion\\FB_DL_BofLadleTiltAxisLimit.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 5,
+   "n_minor": 12,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 51,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fPosCmd, fVelCmd"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 66,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 67,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 68,
+     "detail": "锁存量 _bOutFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 69,
+     "detail": "锁存量 _fTgtClamp 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 71,
+     "detail": "锁存量 _fStepMax 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 72,
+     "detail": "锁存量 _fDiff 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 73,
+     "detail": "锁存量 _fPosPrev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 75,
+     "detail": "锁存量 _bStallIn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 76,
+     "detail": "锁存量 _tStall 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 77,
+     "detail": "锁存量 _bFirst 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 71,
+     "detail": "保持量 _fStepMax 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 72,
+     "detail": "保持量 _fDiff 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 74,
+     "detail": "保持量 _fVel 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 75,
+     "detail": "保持量 _bStallIn 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 37,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 51,
+     "detail": "fPosCmd 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_BofSubLanceProbeSeq.st",
+   "path": "C:\\Library\\DL_Device\\FB_DL_BofSubLanceProbeSeq.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 7,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 79,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 84,
+     "detail": "锁存量 _bDonePulse 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 86,
+     "detail": "锁存量 _bStartPrev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 87,
+     "detail": "锁存量 _bCfgOk 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 88,
+     "detail": "锁存量 _bProbeOk 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 88,
+     "detail": "保持量 _bProbeOk 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 50,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 64,
+     "detail": "bDescendCmd 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_BofAlloyAddSeq.st",
+   "path": "C:\\Library\\DL_Process\\FB_DL_BofAlloyAddSeq.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 7,
+   "n_minor": 11,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 49,
+     "detail": "REAL/LREAL 入参 afTargetKg 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 50,
+     "detail": "REAL/LREAL 入参 afActualKg 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 63,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fTotalKg"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 77,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 78,
+     "detail": "锁存量 _bCfgOk 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 80,
+     "detail": "锁存量 _nClamp 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 82,
+     "detail": "锁存量 _fDev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 83,
+     "detail": "锁存量 _fBinTgt 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 84,
+     "detail": "锁存量 _fBinAct 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 85,
+     "detail": "锁存量 _i 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 86,
+     "detail": "锁存量 _bStartPrev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 87,
+     "detail": "锁存量 _bDonePulse 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 82,
+     "detail": "保持量 _fDev 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 83,
+     "detail": "保持量 _fBinTgt 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 84,
+     "detail": "保持量 _fBinAct 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 85,
+     "detail": "保持量 _i 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 46,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 60,
+     "detail": "anSelBin 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_BofBlowCycleSeq.st",
+   "path": "C:\\Library\\DL_Process\\FB_DL_BofBlowCycleSeq.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 7,
+   "n_minor": 11,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 88,
+     "detail": "REAL/LREAL 入参 fHmMinT 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 89,
+     "detail": "REAL/LREAL 入参 fHmMinTempC 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 90,
+     "detail": "REAL/LREAL 入参 fO2PressMinKpa 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 109,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fO2AccNm3"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 121,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 122,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 123,
+     "detail": "锁存量 _bOutFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 124,
+     "detail": "锁存量 _bStartPrev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 125,
+     "detail": "锁存量 _bDonePulse 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 126,
+     "detail": "锁存量 _fFlowDevPct 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 128,
+     "detail": "锁存量 _fFlowAdd 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 129,
+     "detail": "锁存量 _fDtSec 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 130,
+     "detail": "锁存量 _bProbeOk 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 126,
+     "detail": "保持量 _fFlowDevPct 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 128,
+     "detail": "保持量 _fFlowAdd 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 130,
+     "detail": "保持量 _bProbeOk 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 68,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 102,
+     "detail": "bChargeEn 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GalvPickleAcidCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_GalvPickleAcidCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 28,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fAcidUseKgH, fAcidMakeupLh, fFeGenKgH, fBleedLh"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "fStripKgH 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 28,
+     "detail": "fAcidUseKgH 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GalvFumeExhaustCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_GalvFumeExhaustCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 26,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fAreaM2, fExhaustM3h"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 17,
+     "detail": "fSlotLenM 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 26,
+     "detail": "fAreaM2 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GalvCoatingMassCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_GalvCoatingMassCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 25,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fCoatingGm2, fTwoSideGm2, fZincKgH"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 17,
+     "detail": "fPressKpa 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 25,
+     "detail": "fCoatingGm2 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GalvStripTempDropCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_GalvStripTempDropCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 32,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fMassFlowKgs, fAreaM2, fDropK, fPotTempC"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 20,
+     "detail": "fStripWidthM 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 32,
+     "detail": "fMassFlowKgs 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GalvZincDrossCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_GalvZincDrossCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 30,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fTempFactor, fAlFactor, fDrossKgH, fAshKgH"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "fFeInKgH 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 30,
+     "detail": "fTempFactor 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GalvZincPotTempCtrl.st",
+   "path": "C:\\Library\\DL_Algo\\FB_DL_GalvZincPotTempCtrl.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 7,
+   "n_minor": 13,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 37,
+     "detail": "REAL/LREAL 入参 afTempSpC 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 38,
+     "detail": "REAL/LREAL 入参 afTempPvC 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 47,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：afPwrKw, fPwrTotalKw"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 57,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 60,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 61,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 62,
+     "detail": "锁存量 _afInteg 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 63,
+     "detail": "锁存量 _afU 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 64,
+     "detail": "锁存量 _afErr 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 65,
+     "detail": "锁存量 _fSumU 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 66,
+     "detail": "锁存量 _fScale 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 67,
+     "detail": "锁存量 _fMaxPv 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 69,
+     "detail": "锁存量 _i 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 70,
+     "detail": "锁存量 _bOutFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 62,
+     "detail": "保持量 _afInteg 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 63,
+     "detail": "保持量 _afU 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 64,
+     "detail": "保持量 _afErr 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 65,
+     "detail": "保持量 _fSumU 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 35,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 47,
+     "detail": "afPwrKw 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GalvWiperGapCtrl.st",
+   "path": "C:\\Library\\DL_Device\\FB_DL_GalvWiperGapCtrl.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 6,
+   "n_minor": 9,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 37,
+     "detail": "REAL/LREAL 入参 afGapSpMm 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 38,
+     "detail": "REAL/LREAL 入参 afGapPvMm 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 46,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：afGapCmdMm"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 58,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 63,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 64,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 65,
+     "detail": "锁存量 _afCmd 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 66,
+     "detail": "锁存量 _bUpIn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 67,
+     "detail": "锁存量 _bLoIn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 68,
+     "detail": "锁存量 _bOutFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 65,
+     "detail": "保持量 _afCmd 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 66,
+     "detail": "保持量 _bUpIn 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 67,
+     "detail": "保持量 _bLoIn 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 35,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 46,
+     "detail": "afGapCmdMm 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GalvSinkRollSealGuard.st",
+   "path": "C:\\Library\\DL_Device\\FB_DL_GalvSinkRollSealGuard.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 4,
+   "n_minor": 9,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 65,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 68,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 69,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 70,
+     "detail": "锁存量 _bDpBad 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 71,
+     "detail": "锁存量 _bTempBad 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 72,
+     "detail": "锁存量 _bLevelBad 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 73,
+     "detail": "锁存量 _nCnt 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 70,
+     "detail": "保持量 _bDpBad 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 71,
+     "detail": "保持量 _bTempBad 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 72,
+     "detail": "保持量 _bLevelBad 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 73,
+     "detail": "保持量 _nCnt 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 39,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 51,
+     "detail": "bDpBad 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GalvLineSpeedChainLimit.st",
+   "path": "C:\\Library\\DL_Motion\\FB_DL_GalvLineSpeedChainLimit.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 6,
+   "n_minor": 11,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 37,
+     "detail": "REAL/LREAL 入参 afSpdSpMpm 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 43,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：afSpdCmdMpm, fSpdMinMpm, fDevMaxMpm"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 55,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 58,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 59,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 60,
+     "detail": "锁存量 _fMin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 61,
+     "detail": "锁存量 _fMax 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 62,
+     "detail": "锁存量 _fDev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 63,
+     "detail": "锁存量 _afCmd 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 64,
+     "detail": "锁存量 _i 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 65,
+     "detail": "锁存量 _bOutFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 60,
+     "detail": "保持量 _fMin 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 61,
+     "detail": "保持量 _fMax 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 62,
+     "detail": "保持量 _fDev 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 63,
+     "detail": "保持量 _afCmd 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 35,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 43,
+     "detail": "afSpdCmdMpm 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GalvPickleRinseSeq.st",
+   "path": "C:\\Library\\DL_Process\\FB_DL_GalvPickleRinseSeq.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 7,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 87,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 90,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 91,
+     "detail": "锁存量 _bCfgOk 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 92,
+     "detail": "锁存量 _bDonePulse 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 93,
+     "detail": "锁存量 _bStartPrev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 51,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 72,
+     "detail": "bCircPump 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GasifSlurryConcCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_GasifSlurryConcCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 27,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fMassKgH, fDryCoalKgH, fWaterKgH, fAdd1KgH"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fSlurryM3h 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 27,
+     "detail": "fMassKgH 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GasifOxygenCoalRatioCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_GasifOxygenCoalRatioCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 25,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fUnitO2Nm3Kg, fO2FlowNm3h, fO2CoalRatio, fCoalLoadKgH"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "fDryCoalKgH 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 25,
+     "detail": "fUnitO2Nm3Kg 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GasifSyngasH2CoCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_GasifSyngasH2CoCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 2,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 15,
+     "detail": "REAL/LREAL 入参 afCompPct 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 19,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fTotalPct, fCoNormPct, fH2NormPct, fH2CoRatio"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 15,
+     "detail": "afCompPct 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fTotalPct 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GasifCarbonConvCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_GasifCarbonConvCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 31,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fCarbonInKgH, fCarbonLossKgH, fConvPct"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 20,
+     "detail": "fDryCoalKgH 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 31,
+     "detail": "fCarbonInKgH 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GasifSlagViscosityCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_GasifSlagViscosityCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 29,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fBasicity, fCritTempC, fMarginK"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 17,
+     "detail": "fSiO2Pct 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 29,
+     "detail": "fBasicity 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GasifBurnerO2Trim.st",
+   "path": "C:\\Library\\DL_Algo\\FB_DL_GasifBurnerO2Trim.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 5,
+   "n_minor": 9,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 50,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fO2FlowSp, fRatioOut"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 61,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 64,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 65,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 67,
+     "detail": "锁存量 _fRatioLim 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 69,
+     "detail": "锁存量 _fRatioStep 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 71,
+     "detail": "锁存量 _fCorr 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 74,
+     "detail": "锁存量 _bOutFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 67,
+     "detail": "保持量 _fRatioLim 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 69,
+     "detail": "保持量 _fRatioStep 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 70,
+     "detail": "保持量 _fO2 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 71,
+     "detail": "保持量 _fCorr 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 35,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 50,
+     "detail": "fO2FlowSp 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GasifLockHopperSeq.st",
+   "path": "C:\\Library\\DL_Device\\FB_DL_GasifLockHopperSeq.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 4,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 80,
+     "detail": "锁存量 _bCfgOk 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 83,
+     "detail": "锁存量 _bStartPrev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 46,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 63,
+     "detail": "bVentValve 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GasifSlagWaterGuard.st",
+   "path": "C:\\Library\\DL_Device\\FB_DL_GasifSlagWaterGuard.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 5,
+   "n_minor": 10,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 55,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fLevelAvgMm"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 63,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 68,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 69,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 70,
+     "detail": "锁存量 _fDev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 71,
+     "detail": "锁存量 _fAvg 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 72,
+     "detail": "锁存量 _fLevelUse 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 73,
+     "detail": "锁存量 _bDevIn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 74,
+     "detail": "锁存量 _bStuckIn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 70,
+     "detail": "保持量 _fDev 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 71,
+     "detail": "保持量 _fAvg 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 72,
+     "detail": "保持量 _fLevelUse 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 73,
+     "detail": "保持量 _bDevIn 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 37,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 50,
+     "detail": "bPumpEn 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GasifAnalyzerValidGuard.st",
+   "path": "C:\\Library\\DL_Base\\FB_DL_GasifAnalyzerValidGuard.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 4,
+   "n_minor": 10,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 49,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fValidVal, fRateVal"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 60,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 63,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 64,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 65,
+     "detail": "锁存量 _fHold 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 66,
+     "detail": "锁存量 _fPrev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 67,
+     "detail": "锁存量 _fRate 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 69,
+     "detail": "锁存量 _bDriftIn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 70,
+     "detail": "锁存量 _bStuckIn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 67,
+     "detail": "保持量 _fRate 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 69,
+     "detail": "保持量 _bDriftIn 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 70,
+     "detail": "保持量 _bStuckIn 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 37,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 49,
+     "detail": "fValidVal 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GasifHeatupSeq.st",
+   "path": "C:\\Library\\DL_Process\\FB_DL_GasifHeatupSeq.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 8,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 94,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 95,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 96,
+     "detail": "锁存量 _bDonePulse 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 97,
+     "detail": "锁存量 _bStartPrev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 98,
+     "detail": "锁存量 _fRateNow 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 99,
+     "detail": "锁存量 _fTempPrev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 98,
+     "detail": "保持量 _fRateNow 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 54,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 78,
+     "detail": "bPurgeValve 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GrainAirflowPerTonCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_GrainAirflowPerTonCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 29,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fVolumeM3, fMassT, fAirPerTon, fAirChange"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 19,
+     "detail": "fLenM 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 29,
+     "detail": "fVolumeM3 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GrainEquilMoistureCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_GrainEquilMoistureCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 26,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fEmcPct"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 17,
+     "detail": "nGrainKind 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 26,
+     "detail": "fEmcPct 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GrainTempGradientCalc.st",
+   "path": "C:\\Library\\DL_MathData\\FC_DL_GrainTempGradientCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 2,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 18,
+     "detail": "REAL/LREAL 入参 afLayerTempC 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 25,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fMaxGradKpm, fAbsMaxGrad, fMeanTempC, fRiskIndex"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 18,
+     "detail": "afLayerTempC 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 25,
+     "detail": "fMaxGradKpm 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FC_DL_GrainVentCriteriaCalc.st",
+   "path": "C:\\Library\\DL_Algo\\FC_DL_GrainVentCriteriaCalc.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 1,
+   "n_minor": 2,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 35,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fRecHours"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 17,
+     "detail": "fGrainTempC 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 30,
+     "detail": "bCriTemp 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GrainVentFanBankCtrl.st",
+   "path": "C:\\Library\\DL_Algo\\FB_DL_GrainVentFanBankCtrl.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 5,
+   "n_minor": 10,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_NF_UNGUARDED",
+     "line": 42,
+     "detail": "REAL/LREAL 入参 afHours 未做非有限双判 (x<>x) OR ((x-x)<>0.0)"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 58,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 59,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 60,
+     "detail": "锁存量 _nMax 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 62,
+     "detail": "锁存量 _i 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 63,
+     "detail": "锁存量 _nPickAdd 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 64,
+     "detail": "锁存量 _nPickDrop 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 65,
+     "detail": "锁存量 _fMinHours 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 66,
+     "detail": "锁存量 _fMaxHours 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 62,
+     "detail": "保持量 _i 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 63,
+     "detail": "保持量 _nPickAdd 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 64,
+     "detail": "保持量 _nPickDrop 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 65,
+     "detail": "保持量 _fMinHours 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 36,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 46,
+     "detail": "abFanRun 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GrainFumigationInterlock.st",
+   "path": "C:\\Library\\DL_Base\\FB_DL_GrainFumigationInterlock.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 2,
+   "n_minor": 5,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 57,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 61,
+     "detail": "锁存量 _bDualOk 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 62,
+     "detail": "锁存量 _bBothSingle 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 61,
+     "detail": "保持量 _bDualOk 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 62,
+     "detail": "保持量 _bBothSingle 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 36,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 46,
+     "detail": "bVentPermit 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GrainShrinkLossGuard.st",
+   "path": "C:\\Library\\DL_Base\\FB_DL_GrainShrinkLossGuard.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 5,
+   "n_minor": 9,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 45,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fDryInKg, fDryOutKg, fLossPct"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 56,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 59,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 60,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 61,
+     "detail": "锁存量 _fDryIn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 62,
+     "detail": "锁存量 _fDryOut 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 63,
+     "detail": "锁存量 _fLoss 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 61,
+     "detail": "保持量 _fDryIn 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 62,
+     "detail": "保持量 _fDryOut 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 63,
+     "detail": "保持量 _fLoss 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 64,
+     "detail": "保持量 _bAlarm 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R4_DIV_UNGUARDED",
+     "line": 108,
+     "detail": "除以 _fDryIn 前 600 字符内未见非零/下限判据"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 35,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 45,
+     "detail": "fDryInKg 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GrainDustExplosionGuard.st",
+   "path": "C:\\Library\\DL_Base\\FB_DL_GrainDustExplosionGuard.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 3,
+   "n_minor": 8,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 61,
+     "detail": "锁存量 _eCause 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 64,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 65,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 66,
+     "detail": "锁存量 _bDpBad 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 67,
+     "detail": "锁存量 _nCnt 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 68,
+     "detail": "锁存量 _bSparkIn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 66,
+     "detail": "保持量 _bDpBad 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 67,
+     "detail": "保持量 _nCnt 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 68,
+     "detail": "保持量 _bSparkIn 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 38,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 49,
+     "detail": "bWarn 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GrainDischargeScrewAxis.st",
+   "path": "C:\\Library\\DL_Motion\\FB_DL_GrainDischargeScrewAxis.st",
+   "verdict": "MAJOR",
+   "n_block": 0,
+   "n_major": 5,
+   "n_minor": 9,
+   "issues": [
+    {
+     "level": "MAJOR",
+     "code": "R19_EXIT_FROZEN",
+     "line": 57,
+     "detail": "有非有限闸但故障分支未改写实值出口、且闸前无安全预置（NaN/Inf 会直穿）：fSpeedCmdRpm"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 72,
+     "detail": "锁存量 _bFin 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 73,
+     "detail": "锁存量 _bDom 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 75,
+     "detail": "锁存量 _fStepUp 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 76,
+     "detail": "锁存量 _fStepDn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 77,
+     "detail": "锁存量 _fTgt 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 80,
+     "detail": "锁存量 _bJamIn 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 81,
+     "detail": "锁存量 _bOutFinCheck 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 75,
+     "detail": "保持量 _fStepUp 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 76,
+     "detail": "保持量 _fStepDn 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 77,
+     "detail": "保持量 _fTgt 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MAJOR",
+     "code": "R21_NO_SAFE_INIT",
+     "line": 80,
+     "detail": "保持量 _bJamIn 无显式初值（上电 0.0 可能被当有效指令下发）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 39,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 57,
+     "detail": "fSpeedCmdRpm 缺中英双语注释"
+    }
+   ]
+  },
+  {
+   "file": "FB_DL_GrainVentCycleSeq.st",
+   "path": "C:\\Library\\DL_Process\\FB_DL_GrainVentCycleSeq.st",
+   "verdict": "PASS",
+   "n_block": 0,
+   "n_major": 0,
+   "n_minor": 5,
+   "issues": [
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 74,
+     "detail": "锁存量 _bCfgOk 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 75,
+     "detail": "锁存量 _bDonePulse 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R20_LATCH_NO_CLEAR",
+     "line": 76,
+     "detail": "锁存量 _bStartPrev 在复位/撤使能分支未见清零（跨拍陈值风险）"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 47,
+     "detail": "bEnable 缺中英双语注释"
+    },
+    {
+     "level": "MINOR",
+     "code": "R5_NO_BILINGUAL",
+     "line": 59,
+     "detail": "bFanEn 缺中英双语注释"
+    }
+   ]
+  }
+ ]
+}

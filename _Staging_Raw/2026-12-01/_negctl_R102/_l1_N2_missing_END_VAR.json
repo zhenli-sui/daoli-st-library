@@ -1,0 +1,72 @@
+{
+ "round": "R102-NEG",
+ "ts": "2026-12-01T06:23:19+08:00",
+ "total": 1,
+ "pass": 0,
+ "major": 0,
+ "block": 1,
+ "results": [
+  {
+   "file": "N2_missing_END_VAR.st",
+   "name": "N2_missing_END_VAR",
+   "issues": [
+    {
+     "level": "BLOCK",
+     "code": "SYN_STRAY_END",
+     "line": 222,
+     "detail": "END_FUNCTION_BLOCK 无匹配开块"
+    },
+    {
+     "level": "BLOCK",
+     "code": "SYN_UNCLOSED",
+     "line": 34,
+     "detail": "FUNCTION_BLOCK 未闭合"
+    },
+    {
+     "level": "BLOCK",
+     "code": "SYN_UNCLOSED",
+     "line": 56,
+     "detail": "VAR 未闭合"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 51,
+     "detail": "类型未识别：E_DL_GalvPotPhase"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 52,
+     "detail": "类型未识别：E_DL_GalvPotCause"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 57,
+     "detail": "类型未识别：E_DL_GalvPotPhase"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 58,
+     "detail": "类型未识别：E_DL_GalvPotCause"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 59,
+     "detail": "类型未识别：E_DL_GalvPotCause"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 73,
+     "detail": "类型未识别：R_TRIG"
+    }
+   ],
+   "verdict": "BLOCK",
+   "lines": 223
+  }
+ ]
+}

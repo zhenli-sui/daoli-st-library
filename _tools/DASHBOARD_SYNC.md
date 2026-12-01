@@ -23,7 +23,7 @@
 ## 三、标准同步流程（3 步，必须按序）
 
 ```bash
-SK="C:/Users/Administrator/AppData/Local/Programs/WorkBuddy/resources/app.asar.unpacked/resources/plugins/workbuddy-builtin/skills/library"
+SK="C:/Users/Administrator/AppData/Local/Programs/WorkBuddy/versions/5.12.1/resources/app.asar.unpacked/resources/plugins/workbuddy-builtin/skills/library"
 
 # 1. 拉取云端版本，建立本轮基线（会返回 work_dir 路径）
 python3 "$SK/page/prepare_page_edit.py" --node-id PUD2s8AwgtOg8otTa4Dyvl
@@ -72,6 +72,6 @@ python3 "$SK/page/finalize_page_edit.py" \
 ## 七、不要做的事
 
 1. 不把 `work_dir`、`.baseline/` 当产物上传或展示。
-2. 不在看板里写 token、内部 URL、工具调用过程、本地绝对路径（专家 `path` 字段属展示用途，可保留）。
+2. 不在看板里写内部 URL、工具调用过程、本地绝对路径（专家 `path` 字段属展示用途，可保留）。**修订 2026-12-01**：经创始人授权，token 消耗（估算口径，须标注「估算」）与工位评分已纳入产线运行视图 DPB-01~05，属必刷字段（见《产线章程》`C:\Library\_FACTORY\LINE_CHARTER.md` 第七节）。
 3. 不删除平台注入的 `data-page-node-id` 属性。
 4. 不同步到发布态（该页面当前未发布；一旦发布，同步后需再问是否更新发布版本）。

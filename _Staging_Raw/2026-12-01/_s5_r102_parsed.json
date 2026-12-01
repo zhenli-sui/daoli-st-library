@@ -1,0 +1,106 @@
+[
+ {
+  "path": "C:\\Library\\DL_MathData\\FC_DL_BofOxygenFlowCalc.st",
+  "nlines": 107,
+  "ins": [
+   [
+    "fHmWeightT",
+    "LREAL"
+   ],
+   [
+    "fCInitPct",
+    "LREAL"
+   ],
+   [
+    "fCTargetPct",
+    "LREAL"
+   ],
+   [
+    "fBlowMin",
+    "LREAL"
+   ],
+   [
+    "fO2MixCoef",
+    "LREAL"
+   ],
+   [
+    "fEps",
+    "LREAL"
+   ]
+  ],
+  "outs": [
+   [
+    "fDecarbKg",
+    "LREAL"
+   ],
+   [
+    "fO2VolNm3",
+    "LREAL"
+   ],
+   [
+    "fO2FlowNm3h",
+    "LREAL"
+   ],
+   [
+    "fO2PerTon",
+    "LREAL"
+   ],
+   [
+    "bValid",
+    "BOOL"
+   ],
+   [
+    "bBadInput",
+    "BOOL"
+   ],
+   [
+    "uErrId",
+    "UINT"
+   ]
+  ],
+  "inouts": [],
+  "vars": [
+   [
+    "_bNaN",
+    "BOOL"
+   ],
+   [
+    "_bInf",
+    "BOOL"
+   ],
+   [
+    "_bFin",
+    "BOOL"
+   ],
+   [
+    "_bDom",
+    "BOOL"
+   ],
+   [
+    "_fDecarb",
+    "LREAL"
+   ],
+   [
+    "_fO2",
+    "LREAL"
+   ],
+   [
+    "_fFlow",
+    "LREAL"
+   ],
+   [
+    "_fPerTon",
+    "LREAL"
+   ],
+   [
+    "_bOutFin",
+    "BOOL"
+   ]
+  ],
+  "enums": [],
+  "name": "FC_DL_BofOxygenFlowCalc",
+  "dir": "DL_MathData",
+  "ntype": "bofoxygenflowcalc",
+  "sp": "BofOxygenFlowCalc",
+  "name_hits": [],
+  "core": 

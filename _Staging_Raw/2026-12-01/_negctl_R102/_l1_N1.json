@@ -1,0 +1,66 @@
+{
+ "round": "R102-NEG",
+ "ts": "2026-12-01T06:23:33+08:00",
+ "total": 1,
+ "pass": 0,
+ "major": 0,
+ "block": 1,
+ "results": [
+  {
+   "file": "N1_missing_END_IF.st",
+   "name": "N1_missing_END_IF",
+   "issues": [
+    {
+     "level": "BLOCK",
+     "code": "SYN_CROSS_END",
+     "line": 248,
+     "detail": "END_FUNCTION_BLOCK 与最近开块 IF(L116) 交叉"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 57,
+     "detail": "类型未识别：E_DL_BofTiltPhase"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 58,
+     "detail": "类型未识别：E_DL_BofTiltCause"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 63,
+     "detail": "类型未识别：E_DL_BofTiltPhase"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 64,
+     "detail": "类型未识别：E_DL_BofTiltCause"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 65,
+     "detail": "类型未识别：E_DL_BofTiltCause"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 81,
+     "detail": "类型未识别：TON"
+    },
+    {
+     "level": "WARN",
+     "code": "DECL_UNKNOWN_TYPE",
+     "line": 82,
+     "detail": "类型未识别：R_TRIG"
+    }
+   ],
+   "verdict": "BLOCK",
+   "lines": 249
+  }
+ ]
+}

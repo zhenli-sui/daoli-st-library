@@ -1,0 +1,48 @@
+{
+ "total": 4,
+ "pass": 1,
+ "fail": 3,
+ "verified_total": 4,
+ "unverified": 0,
+ "seed": 0,
+ "jobs": 1,
+ "iface_excluded": [],
+ "results": [
+  {
+   "file": "_Staging_Raw/2026-12-01/_negctl_R102/N1_missing_END_IF.st",
+   "name": "N1_missing_END_IF.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E006 Missing expected Token [KeywordEndIf, KeywordElseIf, KeywordElse]",
+   "dep_rounds": 0,
+   "dep_count": 0
+  },
+  {
+   "file": "_Staging_Raw/2026-12-01/_negctl_R102/N4_e048_relapse.st",
+   "name": "N4_e048_relapse.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E048 Could not resolve reference to eCauseLatch",
+   "dep_rounds": 0,
+   "dep_count": 0
+  },
+  {
+   "file": "_Staging_Raw/2026-12-01/_negctl_R102/N5_token_poison.st",
+   "name": "N5_token_poison.st",
+   "rc": 1,
+   "pass": false,
+   "first_error": "E007 Unexpected token: expected expression but found ;",
+   "dep_rounds": 0,
+   "dep_count": 0
+  },
+  {
+   "file": "_Staging_Raw/2026-12-01/_negctl_R102/N7_sum_after_gate.st",
+   "name": "N7_sum_after_gate.st",
+   "rc": 0,
+   "pass": true,
+   "first_error": "",
+   "dep_rounds": 0,
+   "dep_count": 0
+  }
+ ]
+}

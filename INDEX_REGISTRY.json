@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
- "version": "v2.89.0",
- "total_components": 2161,
- "last_updated": "2026-11-30T22:32:11+08:00",
+ "version": "v2.93.0",
+ "total_components": 2329,
+ "last_updated": "2026-12-01T08:43:47+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -50631,15 +50631,4135 @@
    },
    "round": "R98",
    "description": "fenske-stage-calc；S4 L1/L2 44/44 PASS，S5 审校 PASS（R97 遗留收尾入库）"
+  },
+  {
+   "name": "FC_DL_LimestoneDissolutionCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LimestoneDissolutionCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 119,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "石灰石浆液溶解速率（温度/pH/粒径修正）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_So2RemovalEffCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_So2RemovalEffCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 88,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "进出口 SO2 浓度求脱硫效率；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_CaSulfurMolarRatioCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CaSulfurMolarRatioCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 92,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "钙硫摩尔比（CaCO3 投加/SO2 负荷）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_GypsumQualityIndexCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GypsumQualityIndexCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 147,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "石膏品质综合指数（含水/纯度/氯离子加权）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_AbsorberPhTrimCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AbsorberPhTrimCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 117,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "吸收塔 pH 死区+斜率修正输出；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_MistEliminatorDpCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MistEliminatorDpCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 92,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "除雾器压差结垢趋势折算；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_OxidationAirRatioCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_OxidationAirRatioCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 89,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "氧化风量/理论需氧比；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_SulfiteOxidationRateCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SulfiteOxidationRateCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 89,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "亚硫酸盐氧化率（烟气 O2 富余折算）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_FgdWasteWaterBalanceCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FgdWasteWaterBalanceCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 114,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "脱硫废水量衡算（氯离子平衡）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FB_DL_FgdAbsorberLevelSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_FgdAbsorberLevelSeq.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a",
+    "C4"
+   ],
+   "complexity": "C4",
+   "lines": 261,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "吸收塔液位与石膏排浆顺控（多状态机 C4）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_FgdInletSo2LoadCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FgdInletSo2LoadCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a2",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 102,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "入口 SO2 负荷折算（标态干基，族 A 微型参数化）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_FgdOutletSo2LoadCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FgdOutletSo2LoadCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a2",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 103,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "出口 SO2 负荷折算（族 A 微型参数化）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_FgdRemovalMarginCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FgdRemovalMarginCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a2",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 90,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "排放裕度（限值-出口实测，族 A 微型参数化）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_LimestoneFeedRateCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LimestoneFeedRateCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-a2",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 103,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "石灰石给料速率设定（SO2 负荷联动，族 A 微型参数化）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_CokeOvenHeatBalanceCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CokeOvenHeatBalanceCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-b",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 113,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "焦炉供热热平衡（煤气耗/热损）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_CokingTimeEstimateCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CokingTimeEstimateCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-b",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 98,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "结焦时间估算（炉宽/火道温度回归）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_OvenPushForceCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_OvenPushForceCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-b",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 91,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "推焦电流折算推焦阻力指数；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_CdqHeatRecoveryCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CdqHeatRecoveryCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-b",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 125,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "干熄焦热回收率（循环气体显热）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_CokeBulkDensityCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CokeBulkDensityCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-b",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 86,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "焦炭堆密度换算（含水修正）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_CokeOvenDoorLossCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CokeOvenDoorLossCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-b",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 100,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "焦炉炉门散热损失估算；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_CokeReactivityCriCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CokeReactivityCriCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-b",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 87,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "焦炭反应性 CRI 指数计算；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_CoalBlendMoistureCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CoalBlendMoistureCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-b",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 129,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "配煤加权水分；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_ByproductGasYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ByproductGasYieldCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-b",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 79,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "荒煤气产率（吨煤折算）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FB_DL_CokeOvenPushSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_CokeOvenPushSeq.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-b",
+    "C4"
+   ],
+   "complexity": "C4",
+   "lines": 215,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "推焦-装煤-平煤顺序控制（多状态机 C4）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_OilSeedExtractionYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_OilSeedExtractionYieldCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-c",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 94,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "浸出出油率（粕残油反算）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_HexaneResidualChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_HexaneResidualChk.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-c",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 114,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "溶剂残留限值判别（带迟滞）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_DegumPhosAcidDoseCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DegumPhosAcidDoseCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-c",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 109,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "脱胶磷酸投加量（磷含量联动）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_BleachingEarthDoseCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BleachingEarthDoseCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-c",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 121,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "白土投加量（色泽/FFA 联动）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_DeodorizerSteamCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DeodorizerSteamCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-c",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 104,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "脱臭汽提蒸汽耗量；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_OilFfaNeutralizationCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_OilFfaNeutralizationCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-c",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 99,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "游离脂肪酸中和碱液量；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_WinterizationTempCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WinterizationTempCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-c",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 106,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "冬化结晶目标温度（冷却速率联动）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_OilRefiningLossCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_OilRefiningLossCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-c",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 90,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "精炼综合损耗率；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_ExpellerPressPowerCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ExpellerPressPowerCalc.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-c",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 91,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "压榨机比功耗（吨料电耗）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FB_DL_OilRefineryBatchSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_OilRefineryBatchSeq.st",
+   "function_tags": [
+    "process",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-c",
+    "C4"
+   ],
+   "complexity": "C4",
+   "lines": 250,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Process"
+   },
+   "round": "R100",
+   "description": "脱胶-脱酸-脱色-脱臭批次顺控（多状态机 C4）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_FlakeIceCapacityCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_FlakeIceCapacityCalc.st",
+   "function_tags": [
+    "device",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-d",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 112,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Device"
+   },
+   "round": "R100",
+   "description": "片冰机制冰能力（环境/水温修正）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_IceHarvestTimeCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_IceHarvestTimeCalc.st",
+   "function_tags": [
+    "device",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-d",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 93,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Device"
+   },
+   "round": "R100",
+   "description": "脱冰热气时间估算（冰厚联动）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_IceStorageSocCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_IceStorageSocCalc.st",
+   "function_tags": [
+    "device",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-d",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 102,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Device"
+   },
+   "round": "R100",
+   "description": "蓄冰桶 SOC（融冰速率积分）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_IceWaterFilmThkCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_IceWaterFilmThkCalc.st",
+   "function_tags": [
+    "device",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-d",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 90,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Device"
+   },
+   "round": "R100",
+   "description": "结冰水膜厚度折算；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_IceHopperLevelCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_IceHopperLevelCalc.st",
+   "function_tags": [
+    "device",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-d",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 121,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Device"
+   },
+   "round": "R100",
+   "description": "冰仓料位超声修正折算；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_IceMeltLossCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_IceMeltLossCalc.st",
+   "function_tags": [
+    "device",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-d",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 90,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Device"
+   },
+   "round": "R100",
+   "description": "储运融冰损耗率；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_IceSheetGrowthCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_IceSheetGrowthCalc.st",
+   "function_tags": [
+    "device",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-d",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 116,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Device"
+   },
+   "round": "R100",
+   "description": "冰层生长速率（传热温差）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_IceEvapSurfTempCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_IceEvapSurfTempCalc.st",
+   "function_tags": [
+    "device",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-d",
+    "C1"
+   ],
+   "complexity": "C1",
+   "lines": 108,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Device"
+   },
+   "round": "R100",
+   "description": "蒸发器表面温度折算（防冰堵裕度）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_IceBinFullChk",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_IceBinFullChk.st",
+   "function_tags": [
+    "device",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-d",
+    "C2"
+   ],
+   "complexity": "C2",
+   "lines": 106,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Device"
+   },
+   "round": "R100",
+   "description": "冰满三判据判别（料位/扭矩/时间）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FB_DL_IceHarvestSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_IceHarvestSeq.st",
+   "function_tags": [
+    "device",
+    "clean-room",
+    "r100",
+    "factory",
+    "r99-d",
+    "C4"
+   ],
+   "complexity": "C4",
+   "lines": 223,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T02:30:57+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R100-DL_Device"
+   },
+   "round": "R100",
+   "description": "片冰脱冰-输冰-冰仓联锁顺控（多状态机 C4）；S4 L1/L2 PASS，S5 去重+定向扫查 PASS（R99 断轮抢回入库）"
+  },
+  {
+   "name": "FC_DL_RovingHankCountCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_RovingHankCountCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-棉纺",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 113,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "粗纱公制支数(Nm)与特数(tex)互算并做重量偏差补偿"
+  },
+  {
+   "name": "FC_DL_RingSpindleSpeedCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_RingSpindleSpeedCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-棉纺",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 119,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "环锭锭速与卷绕线速换算（含锭盘滑溜率修正）"
+  },
+  {
+   "name": "FC_DL_CardingSliverWeightCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_CardingSliverWeightCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-棉纺",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 115,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "梳棉生条定量(g/5m)与牵伸倍数换算"
+  },
+  {
+   "name": "FC_DL_WeavingWeftDensityCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_WeavingWeftDensityCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-棉纺",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 118,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "纬密(根/10cm)与筘号、坯布幅宽换算"
+  },
+  {
+   "name": "FB_DL_SliverCardingFeedCtrl",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_SliverCardingFeedCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-棉纺",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 225,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Algo"
+   },
+   "round": "R101",
+   "description": "梳棉机给棉罗拉单环PID（棉层厚度反馈）"
+  },
+  {
+   "name": "FB_DL_RingFrameYarnBreakWatch",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_RingFrameYarnBreakWatch.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-棉纺",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 169,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Device"
+   },
+   "round": "R101",
+   "description": "单锭断纱检测与锭子停转单状态机（含确认延时）"
+  },
+  {
+   "name": "FB_DL_CreelYarnTensionCtrl",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_CreelYarnTensionCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-棉纺",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 228,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Motion"
+   },
+   "round": "R101",
+   "description": "整经筒子架纱线张力单环（含张力锥度给定）"
+  },
+  {
+   "name": "FB_DL_LoomLetOffTensionCtrl",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_LoomLetOffTensionCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-棉纺",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 235,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Motion"
+   },
+   "round": "R101",
+   "description": "织机送经张力单环（经轴退绕直径前馈补偿）"
+  },
+  {
+   "name": "FB_DL_RingSpinningDoffCycleSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_RingSpinningDoffCycleSeq.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-棉纺",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 269,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Process"
+   },
+   "round": "R101",
+   "description": "环锭纺集体落纱全顺控：落纱定位→锭子刹车→纲领板下移→抓管→生头→复位，含中途急停与断点续行"
+  },
+  {
+   "name": "FB_DL_LoomWeavePatternChangeoverSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_LoomWeavePatternChangeoverSeq.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-棉纺",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 319,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Process"
+   },
+   "round": "R101",
+   "description": "织机品种更换配方切换顺控：纬密/经密/引纬时序/卷取比四组配方装载校验+在机品种安全退绕"
+  },
+  {
+   "name": "FC_DL_StarchSlurryBaumeCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_StarchSlurryBaumeCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-淀粉糖",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 106,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "淀粉乳波美度(°Bé)与密度、干物含量互算"
+  },
+  {
+   "name": "FC_DL_StarchLiquefactionDeCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_StarchLiquefactionDeCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-淀粉糖",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 123,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "液化DE值由还原糖与干物反算（含喷射液化温降修正）"
+  },
+  {
+   "name": "FC_DL_SaccharificationSugarBalanceCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_SaccharificationSugarBalanceCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-淀粉糖",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 126,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "糖化段糖分平衡与理论收率换算（DX/DP2/DP3组分加权）"
+  },
+  {
+   "name": "FC_DL_GlucoseSyrupBrixCompCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GlucoseSyrupBrixCompCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-淀粉糖",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 112,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "葡萄糖浆折光锤度温度补偿（20℃标准值折算）"
+  },
+  {
+   "name": "FC_DL_StarchSlurryFinenessCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_StarchSlurryFinenessCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-淀粉糖",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 110,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "淀粉乳细度（200目通过率）与筛余加权统计"
+  },
+  {
+   "name": "FB_DL_StarchJetCookerTempCtrl",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_StarchJetCookerTempCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-淀粉糖",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 213,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Algo"
+   },
+   "round": "R101",
+   "description": "喷射液化器出口温度单环PID（蒸汽阀限幅+无扰切换）"
+  },
+  {
+   "name": "FB_DL_GlutenSeparatorFeedCtrl",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_GlutenSeparatorFeedCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-淀粉糖",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 228,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Device"
+   },
+   "round": "R101",
+   "description": "麸质分离机（卧螺）进料量随差转速联动单环"
+  },
+  {
+   "name": "FB_DL_SyrupEvaporatorLevelCtrl",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_SyrupEvaporatorLevelCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-淀粉糖",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 252,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Algo"
+   },
+   "round": "R101",
+   "description": "糖浆多效蒸发器液位单环（防干锅+结垢降载）"
+  },
+  {
+   "name": "FB_DL_StarchSaccharificationBatchSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_StarchSaccharificationBatchSeq.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-淀粉糖",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 317,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Process"
+   },
+   "round": "R101",
+   "description": "糖化批次多段顺控：进料配比→pH调节→酶添加→升温保压→灭酶→冷却出料，含各段超时与安全回退"
+  },
+  {
+   "name": "FB_DL_GlucoseIonExchangeRegenSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_GlucoseIonExchangeRegenSeq.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-淀粉糖",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 301,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Process"
+   },
+   "round": "R101",
+   "description": "离交树脂再生配方切换顺控：反洗→再生→置换→正洗→备用，双塔交替与酸碱计量联锁"
+  },
+  {
+   "name": "FC_DL_CableStrandingLayLengthCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_CableStrandingLayLengthCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-线缆",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 123,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "绞线节距长度与节径比换算（含绞入率修正）"
+  },
+  {
+   "name": "FC_DL_CableConductorResistanceCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_CableConductorResistanceCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-线缆",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 119,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "导体直流电阻（20℃折算）与绞合系数换算"
+  },
+  {
+   "name": "FC_DL_CableInsulationWallCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_CableInsulationWallCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-线缆",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 112,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "绝缘厚度由外径与导体直径反算+最薄点判定"
+  },
+  {
+   "name": "FC_DL_CableArmoringWirePitchCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_CableArmoringWirePitchCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-线缆",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 117,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "钢丝铠装节距与覆盖率换算（含缠绕角）"
+  },
+  {
+   "name": "FB_DL_CablePayoffTensionCtrl",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_CablePayoffTensionCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-线缆",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 253,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Motion"
+   },
+   "round": "R101",
+   "description": "放线架张力单环（线盘直径递减前馈+断线急停）"
+  },
+  {
+   "name": "FB_DL_CableTapingHeadSyncCtrl",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_CableTapingHeadSyncCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-线缆",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 235,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Motion"
+   },
+   "round": "R101",
+   "description": "绕包带头与线速电子同步（搭盖率闭环）"
+  },
+  {
+   "name": "FB_DL_CableSheathCrossheadTempCtrl",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_CableSheathCrossheadTempCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-线缆",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 253,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Algo"
+   },
+   "round": "R101",
+   "description": "护套挤出机十字机头温区单环PID（超温降载）"
+  },
+  {
+   "name": "FB_DL_CableAccumulatorLoopCtrl",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_CableAccumulatorLoopCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-线缆",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 251,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Device"
+   },
+   "round": "R101",
+   "description": "储线器张力臂位置单环（换盘不停车缓冲）"
+  },
+  {
+   "name": "FB_DL_CableSheathLineStartupSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_CableSheathLineStartupSeq.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-线缆",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 296,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Process"
+   },
+   "round": "R101",
+   "description": "护套线开机顺控：预热→螺杆升温→排料→引线过模→水槽/牵引同步→收线，含各区温度未达禁止挤出联锁"
+  },
+  {
+   "name": "FB_DL_CableSizeChangeoverSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_CableSizeChangeoverSeq.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-线缆",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 314,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Process"
+   },
+   "round": "R101",
+   "description": "换规（换模）配方切换顺控：停机→排空→换模确认→新规格参数装载→首件测量放行"
+  },
+  {
+   "name": "FC_DL_MdfFiberResinRatioCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_MdfFiberResinRatioCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-人造板",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 113,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "纤维施胶比（绝干树脂/绝干纤维）与胶耗换算"
+  },
+  {
+   "name": "FC_DL_MdfMatDensityCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_MdfMatDensityCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-人造板",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 115,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "板坯铺装密度由定量、含水率与厚度换算"
+  },
+  {
+   "name": "FC_DL_MdfHotpressCureFactorCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_MdfHotpressCureFactorCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-人造板",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 133,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "热压固化因子（温度-时间等效）换算与判定"
+  },
+  {
+   "name": "FC_DL_MdfBoardThicknessDevCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_MdfBoardThicknessDevCalc.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-人造板",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 169,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_MathData"
+   },
+   "round": "R101",
+   "description": "板厚偏差在线统计（均值/极差/Cpk简化）"
+  },
+  {
+   "name": "FB_DL_MdfMatformerMatHeightCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MdfMatformerMatHeightCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-人造板",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 235,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Process"
+   },
+   "round": "R101",
+   "description": "铺装机板坯高度单环（铺装带速联动）"
+  },
+  {
+   "name": "FB_DL_MdfPrepressBeltTrackingCtrl",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_MdfPrepressBeltTrackingCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-人造板",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 222,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Motion"
+   },
+   "round": "R101",
+   "description": "预压机钢带纠偏单环（边部检测+死区）"
+  },
+  {
+   "name": "FB_DL_MdfSanderDustExtractCtrl",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_MdfSanderDustExtractCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-人造板",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 195,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Device"
+   },
+   "round": "R101",
+   "description": "砂光机除尘压差控制（脉冲清灰单状态机）"
+  },
+  {
+   "name": "FB_DL_MdfCoolingStarWheelCtrl",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_MdfCoolingStarWheelCtrl.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-人造板",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 169,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Device"
+   },
+   "round": "R101",
+   "description": "冷却翻板星轮节拍单状态机（堵板检测）"
+  },
+  {
+   "name": "FB_DL_MdfHotpressCycleSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MdfHotpressCycleSeq.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-人造板",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 298,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Process"
+   },
+   "round": "R101",
+   "description": "热压机周期顺控：装板→闭合→排气→保压→卸压→出板，含垫板超温与合模不到位联锁、中途退让"
+  },
+  {
+   "name": "FB_DL_MdfResinRecipeChangeoverSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MdfResinRecipeChangeoverSeq.st",
+   "function_tags": [
+    "r101",
+    "自研原创/行业族-人造板",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 340,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T04:33:12+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R101-DL_Process"
+   },
+   "round": "R101",
+   "description": "施胶配方切换顺控：胶种/固化剂/防水剂三路计量切换+管路置换+首板取样放行"
+  },
+  {
+   "name": "FC_DL_BofOxygenFlowCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_BofOxygenFlowCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-转炉炼钢",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 107,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "按炉容、入炉铁水碳与目标碳折算吹氧流量与累积氧量(Nm3/h, Nm3)"
+  },
+  {
+   "name": "FC_DL_BofFluxChargeCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_BofFluxChargeCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-转炉炼钢",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 123,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "按炉容、目标碱度与铁水硅量折算石灰/白云石/萤石配料量(kg)"
+  },
+  {
+   "name": "FC_DL_BofOffGasHeatCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_BofOffGasHeatCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-转炉炼钢",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 121,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "由转炉煤气 CO/CO2 组分与流量折算 CO 当量、回收热值与可回收判据"
+  },
+  {
+   "name": "FC_DL_BofDecarbRateCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_BofDecarbRateCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-转炉炼钢",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 128,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Algo"
+   },
+   "round": "R102",
+   "description": "脱碳速率一阶指数衰减模型：由当前碳与目标碳反算吹炼剩余时间"
+  },
+  {
+   "name": "FC_DL_BofTapTempPredict",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_BofTapTempPredict.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-转炉炼钢",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 148,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Algo"
+   },
+   "round": "R102",
+   "description": "出钢温度热平衡预测：铁水显热-废钢熔化潜热-渣料吸热-吹炼温升简化热平衡"
+  },
+  {
+   "name": "FB_DL_BofLanceHeightCtrl",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_BofLanceHeightCtrl.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-转炉炼钢",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 238,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Algo"
+   },
+   "round": "R102",
+   "description": "氧枪枪位单环闭环：给定枪位与流量前馈，含死区、速率限幅与超时保持"
+  },
+  {
+   "name": "FB_DL_BofLadleTiltAxisLimit",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_BofLadleTiltAxisLimit.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-转炉炼钢",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 250,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Motion"
+   },
+   "round": "R102",
+   "description": "钢包倾动轴运动封装：位置指令限幅、软限位、速度斜坡与堵转超时保护"
+  },
+  {
+   "name": "FB_DL_BofSubLanceProbeSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_BofSubLanceProbeSeq.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-转炉炼钢",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 261,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Device"
+   },
+   "round": "R102",
+   "description": "副枪测温取样动作时序：下降-吹氮-测温-取样-提升，含探头到位与超时兜底"
+  },
+  {
+   "name": "FB_DL_BofAlloyAddSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BofAlloyAddSeq.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-转炉炼钢",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 293,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Process"
+   },
+   "round": "R102",
+   "description": "合金加料顺控：料仓选择-称量-振打-投料-归零确认，多仓顺序与偏差报警"
+  },
+  {
+   "name": "FB_DL_BofBlowCycleSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BofBlowCycleSeq.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-转炉炼钢",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 432,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Process"
+   },
+   "round": "R102",
+   "description": "转炉吹炼全周期状态机：准备-兑铁-吹炼-测温取样-补吹-出钢-溅渣-复位，19 项错误码"
+  },
+  {
+   "name": "FC_DL_GalvPickleAcidCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GalvPickleAcidCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-热镀锌酸洗",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 121,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "酸洗槽游离酸与亚铁离子物料平衡：按过钢量与酸耗折算补酸/排酸量(L/h)"
+  },
+  {
+   "name": "FC_DL_GalvFumeExhaustCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GalvFumeExhaustCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-热镀锌酸洗",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 102,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "酸雾槽边排风量与槽面风速折算，按槽宽/槽长/罩型参数化给出风机档位建议(m3/h)"
+  },
+  {
+   "name": "FC_DL_GalvCoatingMassCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GalvCoatingMassCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-热镀锌酸洗",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 104,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "气刀抹拭镀层重量模型：按线速、气刀压力、刀唇间隙与带钢宽度折算双面克重(g/m2)"
+  },
+  {
+   "name": "FC_DL_GalvStripTempDropCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GalvStripTempDropCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-热镀锌酸洗",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 137,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "带钢自炉鼻至锌锅的辐射加对流温降计算与入锅温度校核（单位换算型）"
+  },
+  {
+   "name": "FC_DL_GalvZincDrossCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_GalvZincDrossCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-热镀锌酸洗",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 125,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Algo"
+   },
+   "round": "R102",
+   "description": "锌渣/锌灰生成速率模型：按锅温、铝含量、带入铁量与线速估算渣量(kg/h)"
+  },
+  {
+   "name": "FB_DL_GalvZincPotTempCtrl",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_GalvZincPotTempCtrl.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-热镀锌酸洗",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 224,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Algo"
+   },
+   "round": "R102",
+   "description": "锌锅三区感应加热温度闭环：三路独立 PID 加锅温上限联锁与功率分配"
+  },
+  {
+   "name": "FB_DL_GalvWiperGapCtrl",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_GalvWiperGapCtrl.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-热镀锌酸洗",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 213,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Device"
+   },
+   "round": "R102",
+   "description": "气刀刀唇间隙与气腔压力伺服：双面独立给定、间隙反馈校验与卡涩保护"
+  },
+  {
+   "name": "FB_DL_GalvSinkRollSealGuard",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_GalvSinkRollSealGuard.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-热镀锌酸洗",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 210,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Device"
+   },
+   "round": "R102",
+   "description": "沉没辊轴封与锌液位联合保护：密封气压差、轴承温度、液位三取二判据与分级报警"
+  },
+  {
+   "name": "FB_DL_GalvLineSpeedChainLimit",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_GalvLineSpeedChainLimit.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-热镀锌酸洗",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 208,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Motion"
+   },
+   "round": "R102",
+   "description": "全线速度链同步封装：入口/炉区/镀锌/出口多轴给定一致性校验与统一降速限幅"
+  },
+  {
+   "name": "FB_DL_GalvPickleRinseSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_GalvPickleRinseSeq.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-热镀锌酸洗",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 283,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Process"
+   },
+   "round": "R102",
+   "description": "酸洗-漂洗-烘干段序控状态机：槽液循环、挤干辊、补水、烘干升温 14 步 12 项错误码"
+  },
+  {
+   "name": "FC_DL_GasifSlurryConcCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GasifSlurryConcCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-煤气化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 104,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "煤浆浓度与密度、流量互算，含固含量与添加剂折算（1~3 组分参数化）"
+  },
+  {
+   "name": "FC_DL_GasifOxygenCoalRatioCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GasifOxygenCoalRatioCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-煤气化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 104,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "氧煤比与理论氧量计算：按煤质热值、氧纯度与负荷折算氧量(Nm3/h)"
+  },
+  {
+   "name": "FC_DL_GasifSyngasH2CoCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GasifSyngasH2CoCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-煤气化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 113,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "合成气组分归一与 H2/CO 比计算：8 组分数组输入、惰性气累计"
+  },
+  {
+   "name": "FC_DL_GasifCarbonConvCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_GasifCarbonConvCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-煤气化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 121,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Algo"
+   },
+   "round": "R102",
+   "description": "由渣样含碳、飞灰含碳与产气量反算碳转化率(%)及未转化损失"
+  },
+  {
+   "name": "FC_DL_GasifSlagViscosityCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_GasifSlagViscosityCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-煤气化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 104,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Algo"
+   },
+   "round": "R102",
+   "description": "渣黏度与温度操作窗口：按 SiO2/Al2O3/CaO/FeO 组分估算临界温度与裕度"
+  },
+  {
+   "name": "FB_DL_GasifBurnerO2Trim",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_GasifBurnerO2Trim.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-煤气化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 224,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Algo"
+   },
+   "round": "R102",
+   "description": "烧嘴氧量配比闭环：氧煤比主控加合成气组分反馈修正，含配比限幅与速率限制"
+  },
+  {
+   "name": "FB_DL_GasifLockHopperSeq",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_GasifLockHopperSeq.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-煤气化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 243,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Device"
+   },
+   "round": "R102",
+   "description": "锁斗煤粉加压输送时序：泄压-装料-加压-均压-排料多罐轮换，阀位校验与超时兜底"
+  },
+  {
+   "name": "FB_DL_GasifSlagWaterGuard",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_GasifSlagWaterGuard.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-煤气化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 209,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Device"
+   },
+   "round": "R102",
+   "description": "渣水池液位与捞渣机联锁保护：双液位偏差、低低液位停泵、捞渣机堵转跳车"
+  },
+  {
+   "name": "FB_DL_GasifAnalyzerValidGuard",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_GasifAnalyzerValidGuard.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-煤气化",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 200,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Base"
+   },
+   "round": "R102",
+   "description": "在线分析仪有效性校验与保持：量程越界、漂移、响应超时判定后维持上一有效值"
+  },
+  {
+   "name": "FB_DL_GasifHeatupSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_GasifHeatupSeq.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-煤气化",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 333,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Process"
+   },
+   "round": "R102",
+   "description": "气化炉烘炉-升温-投料状态机：点火-恒温-升温跟随-投料切换-切气，16 步 15 项错误码"
+  },
+  {
+   "name": "FC_DL_GrainAirflowPerTonCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GrainAirflowPerTonCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-粮食仓储",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 112,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "单位通风量换算：总风量除粮堆质量(m3/h·t)与换气次数，含仓容几何换算"
+  },
+  {
+   "name": "FC_DL_GrainEquilMoistureCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_GrainEquilMoistureCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-粮食仓储",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 94,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Algo"
+   },
+   "round": "R102",
+   "description": "粮食平衡水分经验式计算：按粮种枚举、仓温、相对湿度查算并线性插值"
+  },
+  {
+   "name": "FC_DL_GrainTempGradientCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GrainTempGradientCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-粮食仓储",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 121,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_MathData"
+   },
+   "round": "R102",
+   "description": "粮堆分层温度梯度计算：多层测点数组归一、层间梯度与结露风险指数输出"
+  },
+  {
+   "name": "FC_DL_GrainVentCriteriaCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_GrainVentCriteriaCalc.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-粮食仓储",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 117,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Algo"
+   },
+   "round": "R102",
+   "description": "通风适宜性判定：粮温、气温、露点差、平衡水分四判据组合输出可通风标志与推荐时长"
+  },
+  {
+   "name": "FB_DL_GrainVentFanBankCtrl",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_GrainVentFanBankCtrl.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-粮食仓储",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 203,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Algo"
+   },
+   "round": "R102",
+   "description": "通风机组群控：多风机轮换均压、运行小时均衡、压差反馈分档投切"
+  },
+  {
+   "name": "FB_DL_GrainFumigationInterlock",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_GrainFumigationInterlock.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-粮食仓储",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 153,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Base"
+   },
+   "round": "R102",
+   "description": "熏蒸作业互锁：挂牌期间禁通风、禁进出仓、禁风机启动，含解除条件与双重确认"
+  },
+  {
+   "name": "FB_DL_GrainShrinkLossGuard",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_GrainShrinkLossGuard.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-粮食仓储",
+    "factory",
+    "c1"
+   ],
+   "complexity": "C1",
+   "lines": 171,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Base"
+   },
+   "round": "R102",
+   "description": "储藏损耗与干物质损失监视：按出入库计量差与水分修正折算损耗率并超限报警"
+  },
+  {
+   "name": "FB_DL_GrainDustExplosionGuard",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_GrainDustExplosionGuard.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-粮食仓储",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 204,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Base"
+   },
+   "round": "R102",
+   "description": "粮食粉尘防爆联锁：除尘器压差、火花探测、泄爆阀与输送机停机四路联锁与分级报警"
+  },
+  {
+   "name": "FB_DL_GrainDischargeScrewAxis",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_GrainDischargeScrewAxis.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-粮食仓储",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 252,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Motion"
+   },
+   "round": "R102",
+   "description": "出仓螺旋输送轴运动封装：软启停斜坡、力矩限幅、堵料反转脱困与运行统计"
+  },
+  {
+   "name": "FB_DL_GrainVentCycleSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_GrainVentCycleSeq.st",
+   "function_tags": [
+    "r102",
+    "自研原创/行业族-粮食仓储",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 286,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T06:35:23+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R102-DL_Process"
+   },
+   "round": "R102",
+   "description": "分阶段通风周期状态机：预通风-主通风-间歇-降温-停机 12 步，含窗口失效中断与续行"
+  },
+  {
+   "name": "FC_DL_CasterOscWaveformCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_CasterOscWaveformCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-连铸结晶器非正弦振动与二冷水量",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 216,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "非正弦振动波形离散化：振幅/振频/偏斜率→上下行时间比、位移-速度-加速度曲线表"
+  },
+  {
+   "name": "FC_DL_CasterNegStripRatioCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_CasterNegStripRatioCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-连铸结晶器非正弦振动与二冷水量",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 207,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "负滑脱时间与负滑脱率由波形与拉速反算，附振痕深度经验估算"
+  },
+  {
+   "name": "FC_DL_CasterOscLeadRateCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_CasterOscLeadRateCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-连铸结晶器非正弦振动与二冷水量",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 163,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "振动领先率与同步误差计算，给出最佳振频匹配区间"
+  },
+  {
+   "name": "FC_DL_CasterMoldSlagFeedCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_CasterMoldSlagFeedCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-连铸结晶器非正弦振动与二冷水量",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 161,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "保护渣消耗速率与渣膜厚度：按断面周长、拉速与渣耗 kg/t 折算 L/min 与 mm"
+  },
+  {
+   "name": "FB_DL_CasterOscTableAxisLimit",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_CasterOscTableAxisLimit.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-连铸结晶器非正弦振动与二冷水量",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 245,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "结晶器振动台伺服轴运动封装：软限位、加速度与加加速度限幅、跟随误差分级"
+  },
+  {
+   "name": "FB_DL_CasterOscSyncGuard",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_CasterOscSyncGuard.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-连铸结晶器非正弦振动与二冷水量",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 186,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "振动-拉速同步偏差守护：偏差超限降速拉速给定，跨拍锁存待复位（R20）"
+  },
+  {
+   "name": "FB_DL_CasterSecondaryWaterCtrl",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_CasterSecondaryWaterCtrl.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-连铸结晶器非正弦振动与二冷水量",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 237,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "二冷水比水量随拉速比例给定：四段冷却区独立比水量参数化，含水量低限联锁"
+  },
+  {
+   "name": "FC_DL_CasterShellThicknessCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_CasterShellThicknessCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-连铸结晶器非正弦振动与二冷水量",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 164,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "凝固坯壳厚度平方根定律与冶金长度：mm/min 与 m 双量纲换算（R23）"
+  },
+  {
+   "name": "FB_DL_CasterStartCastSeq",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_CasterStartCastSeq.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-连铸结晶器非正弦振动与二冷水量",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 405,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "开浇全序状态机：准备-引锭-起步-拉速爬坡-过渡坯-正常浇注-封顶，28 项错误码、断点续行"
+  },
+  {
+   "name": "FB_DL_CasterWidthRampSeq",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_CasterWidthRampSeq.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-连铸结晶器非正弦振动与二冷水量",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 414,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "结晶器在线调宽过渡序状态机：窄面松开-步进调宽-夹紧-锥度复核，26 项错误码、同拍竞态防误动"
+  },
+  {
+   "name": "FC_DL_SmtPlaceTactTimeCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SmtPlaceTactTimeCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-SMT 表面贴装",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 147,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "贴装节拍与理论产能：XY 行程/加速度梯形曲线+取放时间→s/点 与 CPH（R23 量纲换算）"
+  },
+  {
+   "name": "FC_DL_SmtTapeIndexCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SmtTapeIndexCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-SMT 表面贴装",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 135,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "编带飞达步距推进与剩余料数：4/8/12mm 编带、空料孔计数、跨拍剩余量锁存（R20）"
+  },
+  {
+   "name": "FC_DL_SmtPickDepthCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SmtPickDepthCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-SMT 表面贴装",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 144,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "吸嘴取料下压深度与 Z 轴补偿：元件厚度、编带盖膜厚度、基板翘曲叠加"
+  },
+  {
+   "name": "FC_DL_SmtVisionOffsetCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SmtVisionOffsetCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-SMT 表面贴装",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 195,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "视觉对中偏差→XYθ 贴装补偿量：像素到 mm 标定换算与旋转中心解耦（R23）"
+  },
+  {
+   "name": "FB_DL_SmtMountHeadAxisLimit",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_SmtMountHeadAxisLimit.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-SMT 表面贴装",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 223,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "贴装头 Z 轴与 θ 轴限幅封装：软限位、碰撞探测、吸嘴偏摆抑制"
+  },
+  {
+   "name": "FB_DL_SmtFeederBankGuard",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_SmtFeederBankGuard.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-SMT 表面贴装",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 225,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "飞达组料尽/编带断裂/供料异常联锁：位号级报警与整机降速，跨拍锁存（R20/R21）"
+  },
+  {
+   "name": "FB_DL_SmtPickBlowSeq",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_SmtPickBlowSeq.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-SMT 表面贴装",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 260,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "吸嘴真空吸取/吹卸时序与真空度闭环监视：四相推进、真空不足重取、吹卸残余吸附检测"
+  },
+  {
+   "name": "FC_DL_SmtStencilSqueegeeCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SmtStencilSqueegeeCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-SMT 表面贴装",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 183,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "锡膏印刷刮刀速度/压力与面积比：开口面积比、刮刀角度→锡膏转移量（R23）"
+  },
+  {
+   "name": "FB_DL_SmtNozzleSwapSeq",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_SmtNozzleSwapSeq.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-SMT 表面贴装",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 362,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "吸嘴自动更换序状态机：回库-吹卸-对位-插拔-校验-复位，25 项错误码、多库位轮换与同拍竞态防护"
+  },
+  {
+   "name": "FB_DL_SmtBoardMountSeq",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_SmtBoardMountSeq.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-SMT 表面贴装",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 393,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Motion"
+   },
+   "round": "R103",
+   "description": "整板贴装批次序状态机：进板-夹紧-基准标记识别-逐点贴装-复检-出板，30 项错误码、断点续贴"
+  },
+  {
+   "name": "FC_DL_AsphaltGradationPassCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_AsphaltGradationPassCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-沥青混合料配合比与马歇尔指标",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 256,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Algo"
+   },
+   "round": "R103",
+   "description": "级配通过率与级配曲线：12 级筛孔累计通过率、级配指数与规范包络越界判定"
+  },
+  {
+   "name": "FC_DL_AsphaltMarshallModulusCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_AsphaltMarshallModulusCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-沥青混合料配合比与马歇尔指标",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 154,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Algo"
+   },
+   "round": "R103",
+   "description": "马歇尔稳定度与流值→马歇尔模数 kN/mm，附温度与加载速率修正"
+  },
+  {
+   "name": "FC_DL_AsphaltVoidParamCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_AsphaltVoidParamCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-沥青混合料配合比与马歇尔指标",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 160,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Algo"
+   },
+   "round": "R103",
+   "description": "空隙率 VV/VMA/VFA：毛体积相对密度、理论最大相对密度与沥青用量三算"
+  },
+  {
+   "name": "FC_DL_AsphaltBinderFilmCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_AsphaltBinderFilmCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-沥青混合料配合比与马歇尔指标",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 147,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Algo"
+   },
+   "round": "R103",
+   "description": "沥青膜厚 μm：集料比表面积与有效沥青含量的量纲换算（R23，含算例 11.1 μm）"
+  },
+  {
+   "name": "FB_DL_AsphaltDrumTempCtrl",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_AsphaltDrumTempCtrl.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-沥青混合料配合比与马歇尔指标",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 213,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Algo"
+   },
+   "round": "R103",
+   "description": "骨料烘干滚筒出口温度闭环：燃烧器给定+料帘前馈，含超温切断与低温湿料联锁"
+  },
+  {
+   "name": "FB_DL_AsphaltBinderTankCtrl",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_AsphaltBinderTankCtrl.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-沥青混合料配合比与马歇尔指标",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 266,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Algo"
+   },
+   "round": "R103",
+   "description": "沥青罐双区加热保温控制：导热油阀分程、高温老化保护、罐位联锁"
+  },
+  {
+   "name": "FB_DL_AsphaltHotBinGuard",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_AsphaltHotBinGuard.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-沥青混合料配合比与马歇尔指标",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 259,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Algo"
+   },
+   "round": "R103",
+   "description": "热料仓料位/溢料/串仓联锁：五仓料位分级、满仓禁卸、串仓锁存（R20）"
+  },
+  {
+   "name": "FC_DL_AsphaltMixTempWindowCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_AsphaltMixTempWindowCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-沥青混合料配合比与马歇尔指标",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 214,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Algo"
+   },
+   "round": "R103",
+   "description": "拌和与压实温度窗口：沥青黏温曲线（Saal 式）反算等黏温度区间与施工裕度（R23）"
+  },
+  {
+   "name": "FB_DL_AsphaltMixDesignSeq",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_AsphaltMixDesignSeq.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-沥青混合料配合比与马歇尔指标",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 474,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Algo"
+   },
+   "round": "R103",
+   "description": "配合比设计试验序状态机：试拌-成型-击实-养生-稳定度/流值-体积指标-报告，27 项错误码"
+  },
+  {
+   "name": "FB_DL_AsphaltRapTransitionSeq",
+   "category": "DL_Algo",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Algo\\FB_DL_AsphaltRapTransitionSeq.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-沥青混合料配合比与马歇尔指标",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 456,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Algo"
+   },
+   "round": "R103",
+   "description": "RAP 再生料掺配过渡序状态机：新料/RAP 比例切换、温度补偿、阶梯过渡，26 项错误码"
+  },
+  {
+   "name": "FC_DL_AsuProductYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AsuProductYieldCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-空分装置深冷精馏与膨胀机",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 153,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Process"
+   },
+   "round": "R103",
+   "description": "进塔空气量与氧氮氩产品物料平衡：Nm³/h 标态换算与氧提取率（R23，含算例 91.1%）"
+  },
+  {
+   "name": "FC_DL_AsuTraceImpurityCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AsuTraceImpurityCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-空分装置深冷精馏与膨胀机",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 166,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Process"
+   },
+   "round": "R103",
+   "description": "分子筛出口露点与 CO2/碳氢残留裕度：ppm/ppb 与 ℃ 露点双向折算"
+  },
+  {
+   "name": "FC_DL_AsuExpanderIsentropicCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AsuExpanderIsentropicCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-空分装置深冷精馏与膨胀机",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 158,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Process"
+   },
+   "round": "R103",
+   "description": "透平膨胀机等熵效率与制冷量：进出口压力温度→焓降与单位制冷量 kJ/kg（R23）"
+  },
+  {
+   "name": "FC_DL_AsuO2PurityCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AsuO2PurityCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-空分装置深冷精馏与膨胀机",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 135,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Process"
+   },
+   "round": "R103",
+   "description": "产品氧纯度与粗氩馏分氧含量关系：上塔回流比与氩提取率联算"
+  },
+  {
+   "name": "FB_DL_AsuExpanderSpeedGuard",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_AsuExpanderSpeedGuard.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-空分装置深冷精馏与膨胀机",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 201,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Process"
+   },
+   "round": "R103",
+   "description": "膨胀机超速/喘振/带液保护：三路判据分级、超速即切、跨拍锁存待复位（R20）"
+  },
+  {
+   "name": "FB_DL_AsuLowerTowerLevelCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_AsuLowerTowerLevelCtrl.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-空分装置深冷精馏与膨胀机",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 232,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Process"
+   },
+   "round": "R103",
+   "description": "下塔液空液位闭环：节流阀分程+液位高低限联锁，防液泛与抽空"
+  },
+  {
+   "name": "FB_DL_AsuPerliteGuard",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_AsuPerliteGuard.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-空分装置深冷精馏与膨胀机",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 235,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Process"
+   },
+   "round": "R103",
+   "description": "冷箱跑冷与保温监测：珠光砂温度梯度、结霜点定位与分级报警（R20 锁存）"
+  },
+  {
+   "name": "FC_DL_AsuCooldownRateCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AsuCooldownRateCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-空分装置深冷精馏与膨胀机",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 149,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Process"
+   },
+   "round": "R103",
+   "description": "冷箱冷却降温速率与积液时间估算：℃/h 与 h 换算（R23，含算例 4.5 K/h→49 h）"
+  },
+  {
+   "name": "FB_DL_AsuMolecularSieveSwitchSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_AsuMolecularSieveSwitchSeq.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-空分装置深冷精馏与膨胀机",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 517,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Process"
+   },
+   "round": "R103",
+   "description": "分子筛纯化器切换再生序状态机：吸附-卸压-加热-冷吹-充压-并列，25 项错误码、双塔同拍互斥"
+  },
+  {
+   "name": "FB_DL_AsuColdBoxCooldownSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_AsuColdBoxCooldownSeq.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-空分装置深冷精馏与膨胀机",
+    "factory",
+    "c4"
+   ],
+   "complexity": "C4",
+   "lines": 550,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Process"
+   },
+   "round": "R103",
+   "description": "冷箱冷却积液开车序状态机：吹扫-降温-下塔积液-上塔积液-调纯-出氧，31 项错误码、断点续行"
+  },
+  {
+   "name": "FC_DL_SaltCrystMagmaDensityCalc",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SaltCrystMagmaDensityCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-真空制盐蒸发结晶与盐浆密度",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 158,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Base"
+   },
+   "round": "R103",
+   "description": "盐浆（晶浆）密度与固含量互算：含 NaCl 溶解度温度修正与母液夹带（R23，含算例 1290 kg/m³↔9.4 %vol）"
+  },
+  {
+   "name": "FC_DL_SaltCrystUniformityCalc",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SaltCrystUniformityCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-真空制盐蒸发结晶与盐浆密度",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 292,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Base"
+   },
+   "round": "R103",
+   "description": "晶粒分级粒径分布：筛分级数组→D10/D50/D90、变异系数 CV 与均匀度指数"
+  },
+  {
+   "name": "FC_DL_SaltCrystMetastableWidthCalc",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SaltCrystMetastableWidthCalc.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-真空制盐蒸发结晶与盐浆密度",
+    "factory",
+    "c2"
+   ],
+   "complexity": "C2",
+   "lines": 169,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Base"
+   },
+   "round": "R103",
+   "description": "介稳区宽度与过饱和度裕度：饱和浓度温变曲线→可用过饱和窗口与晶核爆发判据（R23）"
+  },
+  {
+   "name": "FB_DL_SaltCrystMotherLiquorGuard",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_SaltCrystMotherLiquorGuard.st",
+   "function_tags": [
+    "r103",
+    "自研原创/行业族-真空制盐蒸发结晶与盐浆密度",
+    "factory",
+    "c3"
+   ],
+   "complexity": "C3",
+   "lines": 259,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-01T08:43:47+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（clean-room 自研）",
+    "license": "MIT",
+    "ref_tag": "R103-DL_Base"
+   },
+   "round": "R103",
+   "description": "母液排放与杂质富集联锁：硫酸根/钙镁富集度累计、定时定量排放、跨拍锁存（R20/R21）"
   }
  ],
  "counts": {
-  "DL_Base": 262,
-  "DL_MathData": 454,
-  "DL_Algo": 237,
-  "DL_Device": 372,
-  "DL_Motion": 226,
-  "DL_Process": 610
+  "DL_Base": 270,
+  "DL_MathData": 483,
+  "DL_Algo": 262,
+  "DL_Device": 392,
+  "DL_Motion": 254,
+  "DL_Process": 668
  },
  "provenance": {
   "version": 1,
@@ -50648,5 +54768,5 @@
   "code_reuse_count": 0,
   "coverage": "100% (all components carry origin object)"
  },
- "library_version": "2.89.0"
+ "library_version": "2.93.0"
 }

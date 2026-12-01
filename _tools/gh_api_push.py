@@ -103,7 +103,7 @@ _base_commit = _ref["object"]["sha"]
 _base_tree = api("GET", f"/git/commits/{_base_commit}")["tree"]["sha"]
 print("base tree:", _base_tree, "entries:", len(entries), flush=True)
 prev_tree = _base_tree
-CHUNK = 400
+CHUNK = 150  # R102: 400 块触发 422 "input too large"（树累计增大后单请求超时），降块重建
 for i in range(0, len(entries), CHUNK):
     chunk = entries[i:i + CHUNK]
     r = api("POST", "/git/trees", {"base_tree": prev_tree, "tree": chunk})
