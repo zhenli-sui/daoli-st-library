@@ -307,3 +307,14 @@ FB_DL_RTMFBTimer —— 经去重比对确认均为既有 F_GETCOMPANY / F_GETTI
 不得据此宣称全库自研。
 - AUTHOR-R134（2026-12-04）：新增 30 件，全部为道莅自研 clean-room 原创（origin.mode=original-author，MIT），
   未引入任何上游 OSS 代码；溯源依据为 GB/EN/ISO 标准与 OPC UA 规范（见各件头注 reference 字段）。
+
+## AUTHOR-R136（2026-12-04 · 30 件）
+
+本批次 30 个组件均为**道莅自研 clean-room 实现**，不派生自任何上游仓库代码，许可证 MIT。
+
+- 参考依据（仅引用公开标准与手册的方法与公式，未复制代码）：
+  《机械加工工艺手册》《机床设计手册》、GB/T 17421.1、GB/T 6403.4、ISO 4287、ISO 3685；
+  《粮食干燥与储运技术》《粮食储藏学》《粮食清理与输送设备》、GB/T 5497、LS/T 1202；
+  Modbus Application Protocol V1.1b3、Modbus over Serial Line V1.02。
+- 落位：DL_Process 20 件（机床 10 / 粮食 10）、DL_MathData 10 件（Modbus）。
+- 说明：本批不含任何 imported-oss 件；全库仍为「自研 + 导入」混合库，对外不得称全部自研。
