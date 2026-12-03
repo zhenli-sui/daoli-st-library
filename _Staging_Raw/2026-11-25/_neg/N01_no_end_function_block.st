@@ -1,0 +1,8 @@
+FUNCTION_BLOCK FB_NEG01_NoEndFb
+VAR_INPUT
+    xIn : BOOL;
+END_VAR
+VAR_OUTPUT
+    xOut : BOOL;
+END_VAR
+xOut := xIn;

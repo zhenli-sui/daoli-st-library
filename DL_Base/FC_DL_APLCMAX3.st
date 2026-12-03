@@ -1,0 +1,43 @@
+(*==============================================================================
+ * 组件名称 (Component)  : FC_DL_APLCMAX3
+ * 类型 (Type)           : FC
+ * 溯源 (Origin)         : 开源导入 · https://github.com/cangkui/AutoPLC ｜ 原 POU MAX3 ｜ License MIT
+ *                         来源文件：data/rag_data/st/st_case_code/MAX3.st
+ * 装配说明 (Assembly)   : 声明段 + 实现体 + 所需 DUT(0) 合并为单文件
+ * 适配范围 (Scope)      : 仅做命名规范化与 DUT 内联；剔除 TwinCAT 专有构造
+ * 版本 (Version)        : 1.0.0 ｜ 轮次 (Round) : IMPORT-APLC
+ * 免责 (Notice)         : 版权归上游作者，按 MIT 条款使用
+ *============================================================================*)
+// ---------------------------------------------------------------------------
+// 参数说明 / Parameter reference（R121-MAINT · 由 VAR_INPUT/VAR_OUTPUT/VAR_IN_OUT 真实声明逐行派生，
+// 类型与方向为源码原文，非推测；描述取原声明内联注释，原文无注释者标注「原文无注」）
+// [IN   ] in1                : REAL ｜ 原文无注
+// [IN   ] in2                : REAL ｜ 原文无注
+// [IN   ] in3                : REAL ｜ 原文无注
+// [RET  ] <return>           : REAL
+// 依据 / source: 上游文档 https://github.com/cangkui/AutoPLC（参数语义以该文档为准）
+// 注：上游未提供逐参注释，本表按声明顺序给出名称·类型·方向，解释以依据文档为准
+// 调用示例 / usage:  r := MAX3(in1 := 1.0, in2 := 1.0, in3 := 1.0);
+// 扫描周期 / scan:  FUNCTION 无内部状态，可在任意扫描按需调用，不跨周期保持
+// 运行环境 / env:  IEC 61131-3 标准 ST；第三方平台（CODESYS / TwinCAT / 汇川）移植见 LIBRARY_MANUAL
+// 测试状态 / test:  待执行（本表仅静态派生，未做运行期验证；执行记录须另附）
+// ---------------------------------------------------------------------------
+FUNCTION MAX3 : REAL
+VAR_INPUT
+    in1 : REAL;
+    in2 : REAL;
+    in3 : REAL;
+END_VAR
+MAX3 := MAX(MAX(IN1,IN2),IN3);
+
+
+(* revision history
+hm	1.1.2007	rev 1.0
+	original release
+
+hm	18. mar. 2011	rev 1.1
+	improve performance
+
+*)
+
+END_FUNCTION

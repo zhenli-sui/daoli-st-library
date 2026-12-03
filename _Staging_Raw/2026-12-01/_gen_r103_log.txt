@@ -1,0 +1,24 @@
+库内在册名称条数 = 2285
+本表件数 = 44
+名称全字匹配命中(区分大小写) = 0
+名称小写匹配命中(不区分大小写) = 0
+本表内部去重后条数 = 44 (应=44)
+令牌级近似(非通用宾语段≥1 且 Jaccard>0.34) 疑似条数 = 0
+
+--- 族根实测（全库小写子串） ---
+CasterOsc   caster=0 / continuouscast=0 / moldosc=0
+SmtMount    smt=0 / smd=0 / stencil=0 / pickplace=0 / placement=0
+AsphaltMix  asphalt=0 / marshall=0 / gradation=0 / bitumen=0
+AsuPlant    asu=7 / cryogen=0 / expander=0 / coldbox=0 / airsep=0
+SaltCryst   vacuumsalt=0 / saltcryst=0 / magma=0 / motherliquor=0
+
+复杂度分布: {'C2': 23, 'C3': 13, 'C4': 8}
+kind 分布: {'FC': 23, 'FB': 21}
+  CasterOsc   件数=10  C4=2  简单=8  连号=1-10  分类=DL_Motion
+  SmtMount    件数=10  C4=2  简单=8  连号=11-20  分类=DL_Motion
+  AsphaltMix  件数=10  C4=2  简单=8  连号=21-30  分类=DL_Algo
+  AsuPlant    件数=10  C4=2  简单=8  连号=31-40  分类=DL_Process
+  SaltCryst   件数= 4  C4=0  简单=4  连号=41-44  分类=DL_Base
+分类分布: {'DL_Motion': 20, 'DL_Algo': 10, 'DL_Process': 10, 'DL_Base': 4}
+
+已写出 r103_targets.json

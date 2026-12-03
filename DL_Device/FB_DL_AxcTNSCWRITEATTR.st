@@ -1,0 +1,84 @@
+(*==============================================================================
+ * 组件名称 (Component)  : FB_DL_AxcTNSCWRITEATTR
+ * 类型 (Type)           : FB
+ * 溯源 (Origin)         : 开源导入 · https://github.com/RWTH-EBC/AixOCAT ｜ 原 POU TN_SC_WRITE_ATTR ｜ License MIT
+ *                         来源文件：OSCAT/OSCAT/OSCAT/oscat_network/POUs/TELNET_VISION/TN_SC_WRITE_ATTR.TcPOU
+ * 装配说明 (Assembly)   : TwinCAT POU 的声明段 + 实现体 + 所需 DUT(1 个) 合并为单文件
+ * 适配范围 (Scope)      : 仅做命名规范化与 DUT 内联；过滤掉 TwinCAT 专有构造
+ *                         （IMPLEMENTS/EXTENDS/PROPERTY/METHOD/ACTION/PROGRAM）
+ * 版本 (Version)        : 1.0.0 ｜ 轮次 (Round) : IMPORT-tcpou
+ * 免责 (Notice)         : 版权归上游作者，按 MIT 条款使用
+ *============================================================================*)
+(* 依赖内联 (inlined): TN_SC_XY_ERROR *)
+FUNCTION TN_SC_XY_ERROR : BOOL
+VAR_INPUT
+	X : INT;
+	Y : INT;
+END_VAR
+
+(*
+version 1.0		10. mai 2010
+programmer		ks
+tested by		ks
+
+TN_SC_XY_ERROR prüft ob die angegenene Koordinaten gültig sind 
+*)
+(* min und max werte prüfen *)
+TN_SC_XY_ERROR := Y < 0 OR X < 0 OR Y > 23 OR X > 79;
+
+(* revision history
+ks	10. mai. 2010	rev 1.0
+	original version
+*)
+END_FUNCTION
+
+
+TYPE us_TN_SCREEN :
+STRUCT
+	bya_CHAR: ARRAY [0..1919] OF BYTE;
+	bya_COLOR: ARRAY [0..1919] OF BYTE;
+	bya_BACKUP: ARRAY [0..1919] OF BYTE;
+	bya_Line_Update: ARRAY [0..23] OF BOOL;
+	by_Input_Exten_Code: BYTE;
+	by_Input_ASCII_Code: BYTE;
+	bo_Input_ASCII_IsNum: BOOL;
+	in_Page_Number: INT; (* aktive Seiten-Nr. *)
+	in_Cursor_X: INT; (* Cursor X-Position *)
+	in_Cursor_Y: INT; (* Cursor Y-Position *)
+	in_EOS_Offset: INT; (* End of String Offset *)
+	by_Clear_Screen_Attr: BYTE; (* Clear-Screen Attr *)
+	bo_Clear_Screen: BOOL; (* Clear-Screen auslösen *)
+	bo_Modal_Dialog: BOOL; (* Modaler Dialog ist aktiv *)
+	bo_Menue_Bar_Dialog: BOOL; (* Menue Dialog ist aktiv *)
+END_STRUCT
+END_TYPE
+
+FUNCTION_BLOCK TN_SC_WRITE_ATTR
+VAR
+	in_Offset : INT;
+END_VAR
+VAR_INPUT
+	Iin_Y : INT;
+	Iin_X : INT;
+	Iby_ATTR : BYTE;
+END_VAR
+VAR_IN_OUT
+	Xus_TN_SCREEN : us_TN_SCREEN;
+END_VAR
+
+(*
+version 1.0		10. mai 2010
+programmer		ks
+tested by		ks
+
+TN_SC_WRITE_ATTR ändert an der angegebenen Koordinate den Farbcode
+*)
+IF TN_SC_XY_ERROR(Iin_X,Iin_Y) THEN RETURN; END_IF;
+in_Offset := (Iin_Y * 80) + Iin_X;
+Xus_TN_SCREEN.bya_COLOR[in_Offset] := Iby_ATTR; (* Attribute schreiben *)
+
+(* revision history
+ks	10. mai. 2010	rev 1.0
+	original version
+*)
+END_FUNCTION_BLOCK

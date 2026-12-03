@@ -1,0 +1,9 @@
+FUNCTION_BLOCK FB_NEG02_Undeclared
+VAR_INPUT
+    xIn : BOOL;
+END_VAR
+VAR_OUTPUT
+    xOut : BOOL;
+END_VAR
+xOut := xIn AND rThisSymbolWasNeverDeclared;
+END_FUNCTION_BLOCK

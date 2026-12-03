@@ -1,0 +1,44 @@
+1|FC_DL_LimestoneDissolutionCalc|DL_Process|石灰石浆液溶解速率（温度/pH/粒径修正）|C1|R99-A
+2|FC_DL_So2RemovalEffCalc|DL_Process|进出口 SO2 浓度求脱硫效率|C1|R99-A
+3|FC_DL_CaSulfurMolarRatioCalc|DL_Process|钙硫摩尔比（CaCO3 投加/SO2 负荷）|C1|R99-A
+4|FC_DL_GypsumQualityIndexCalc|DL_Process|石膏品质综合指数（含水/纯度/氯离子加权）|C2|R99-A
+5|FC_DL_AbsorberPhTrimCalc|DL_Process|吸收塔 pH 死区+斜率修正输出|C1|R99-A
+6|FC_DL_MistEliminatorDpCalc|DL_Process|除雾器压差结垢趋势折算|C1|R99-A
+7|FC_DL_OxidationAirRatioCalc|DL_Process|氧化风量/理论需氧比|C1|R99-A
+8|FC_DL_SulfiteOxidationRateCalc|DL_Process|亚硫酸盐氧化率（烟气 O2 富余折算）|C2|R99-A
+9|FC_DL_FgdWasteWaterBalanceCalc|DL_Process|脱硫废水量衡算（氯离子平衡）|C2|R99-A
+10|FB_DL_FgdAbsorberLevelSeq|DL_Process|吸收塔液位与石膏排浆顺控（多状态机 C4）|C4|R99-A
+11|FC_DL_FgdInletSo2LoadCalc|DL_Process|入口 SO2 负荷折算（标态干基，族 A 微型参数化）|C1|R99-A2
+12|FC_DL_FgdOutletSo2LoadCalc|DL_Process|出口 SO2 负荷折算（族 A 微型参数化）|C1|R99-A2
+13|FC_DL_FgdRemovalMarginCalc|DL_Process|排放裕度（限值-出口实测，族 A 微型参数化）|C1|R99-A2
+14|FC_DL_LimestoneFeedRateCalc|DL_Process|石灰石给料速率设定（SO2 负荷联动，族 A 微型参数化）|C1|R99-A2
+15|FC_DL_CokeOvenHeatBalanceCalc|DL_Process|焦炉供热热平衡（煤气耗/热损）|C2|R99-B
+16|FC_DL_CokingTimeEstimateCalc|DL_Process|结焦时间估算（炉宽/火道温度回归）|C2|R99-B
+17|FC_DL_OvenPushForceCalc|DL_Process|推焦电流折算推焦阻力指数|C1|R99-B
+18|FC_DL_CdqHeatRecoveryCalc|DL_Process|干熄焦热回收率（循环气体显热）|C1|R99-B
+19|FC_DL_CokeBulkDensityCalc|DL_Process|焦炭堆密度换算（含水修正）|C1|R99-B
+20|FC_DL_CokeOvenDoorLossCalc|DL_Process|焦炉炉门散热损失估算|C1|R99-B
+21|FC_DL_CokeReactivityCriCalc|DL_Process|焦炭反应性 CRI 指数计算|C2|R99-B
+22|FC_DL_CoalBlendMoistureCalc|DL_Process|配煤加权水分|C1|R99-B
+23|FC_DL_ByproductGasYieldCalc|DL_Process|荒煤气产率（吨煤折算）|C1|R99-B
+24|FB_DL_CokeOvenPushSeq|DL_Process|推焦-装煤-平煤顺序控制（多状态机 C4）|C4|R99-B
+25|FC_DL_OilSeedExtractionYieldCalc|DL_Process|浸出出油率（粕残油反算）|C1|R99-C
+26|FC_DL_HexaneResidualChk|DL_Process|溶剂残留限值判别（带迟滞）|C2|R99-C
+27|FC_DL_DegumPhosAcidDoseCalc|DL_Process|脱胶磷酸投加量（磷含量联动）|C1|R99-C
+28|FC_DL_BleachingEarthDoseCalc|DL_Process|白土投加量（色泽/FFA 联动）|C1|R99-C
+29|FC_DL_DeodorizerSteamCalc|DL_Process|脱臭汽提蒸汽耗量|C1|R99-C
+30|FC_DL_OilFfaNeutralizationCalc|DL_Process|游离脂肪酸中和碱液量|C1|R99-C
+31|FC_DL_WinterizationTempCalc|DL_Process|冬化结晶目标温度（冷却速率联动）|C2|R99-C
+32|FC_DL_OilRefiningLossCalc|DL_Process|精炼综合损耗率|C1|R99-C
+33|FC_DL_ExpellerPressPowerCalc|DL_Process|压榨机比功耗（吨料电耗）|C1|R99-C
+34|FB_DL_OilRefineryBatchSeq|DL_Process|脱胶-脱酸-脱色-脱臭批次顺控（多状态机 C4）|C4|R99-C
+35|FC_DL_FlakeIceCapacityCalc|DL_Device|片冰机制冰能力（环境/水温修正）|C1|R99-D
+36|FC_DL_IceHarvestTimeCalc|DL_Device|脱冰热气时间估算（冰厚联动）|C1|R99-D
+37|FC_DL_IceStorageSocCalc|DL_Device|蓄冰桶 SOC（融冰速率积分）|C2|R99-D
+38|FC_DL_IceWaterFilmThkCalc|DL_Device|结冰水膜厚度折算|C1|R99-D
+39|FC_DL_IceHopperLevelCalc|DL_Device|冰仓料位超声修正折算|C1|R99-D
+40|FC_DL_IceMeltLossCalc|DL_Device|储运融冰损耗率|C1|R99-D
+41|FC_DL_IceSheetGrowthCalc|DL_Device|冰层生长速率（传热温差）|C2|R99-D
+42|FC_DL_IceEvapSurfTempCalc|DL_Device|蒸发器表面温度折算（防冰堵裕度）|C1|R99-D
+43|FC_DL_IceBinFullChk|DL_Device|冰满三判据判别（料位/扭矩/时间）|C2|R99-D
+44|FB_DL_IceHarvestSeq|DL_Device|片冰脱冰-输冰-冰仓联锁顺控（多状态机 C4）|C4|R99-D
