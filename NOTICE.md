@@ -318,3 +318,12 @@ FB_DL_RTMFBTimer —— 经去重比对确认均为既有 F_GETCOMPANY / F_GETTI
   Modbus Application Protocol V1.1b3、Modbus over Serial Line V1.02。
 - 落位：DL_Process 20 件（机床 10 / 粮食 10）、DL_MathData 10 件（Modbus）。
 - 说明：本批不含任何 imported-oss 件；全库仍为「自研 + 导入」混合库，对外不得称全部自研。
+
+## NOTICE · AUTHOR-R137（2026-12-04）
+- 本批 30 件均为道莅自研工位 clean-room 原创，许可证 MIT，`origin.mode=original-author`，
+  未使用任何上游代码，亦未复制任何开源实现。
+- 参考依据（仅引用公开标准与手册的方法与公式）：
+  IEC 61400-1:2019、IEC 61400-12-1:2017、GB/T 19963.1-2021、DNV-ST-0126、《风力发电机组设计与制造》；
+  CiA 301 V4.2.0、CiA 302、ISO 11898-1；DL/T 645-2007、JJG 596。
+- 落位：DL_Process 10 件（风电）、DL_MathData 20 件（CANopen 10 / DL-T645 10）。
+- 说明：本批无 imported-oss 件；全库仍为「自研 + 导入」混合库，对外不得称全部自研。
