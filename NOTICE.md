@@ -305,3 +305,5 @@ FB_DL_RTMFBTimer —— 经去重比对确认均为既有 F_GETCOMPANY / F_GETTI
 
 对外口径：本库为「自研 + 导入」混合库，本轮 30 件全部为自研（origin.mode=original-author），
 不得据此宣称全库自研。
+- AUTHOR-R134（2026-12-04）：新增 30 件，全部为道莅自研 clean-room 原创（origin.mode=original-author，MIT），
+  未引入任何上游 OSS 代码；溯源依据为 GB/EN/ISO 标准与 OPC UA 规范（见各件头注 reference 字段）。
