@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.20.0",
- "total_components": 4660,
- "last_updated": "2026-12-04T11:10:52",
+ "total_components": 4690,
+ "last_updated": "2026-12-04T12:11:56",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -126137,15 +126137,695 @@
    "theme": "过程对象仿真",
    "bucket_hint": "B8",
    "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_EnipGetAttrSingleReqBuild",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipGetAttrSingleReqBuild.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "enipgetattrsinglereqbuild",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA The CIP Networks Library Vol 1（Common Industrial Protocol）",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 服务层"
+   },
+   "theme": "EtherNet/IP CIP 服务层",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_EnipSetAttrSingleReqBuild",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipSetAttrSingleReqBuild.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "enipsetattrsinglereqbuild",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA The CIP Networks Library Vol 1（Common Industrial Protocol）",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 服务层"
+   },
+   "theme": "EtherNet/IP CIP 服务层",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_EnipMultipleServiceOffsetTable",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipMultipleServiceOffsetTable.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "enipmultipleserviceoffsettable",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA The CIP Networks Library Vol 1（Common Industrial Protocol）",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 服务层"
+   },
+   "theme": "EtherNet/IP CIP 服务层",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_EnipServiceReplyStatusClassify",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipServiceReplyStatusClassify.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "enipservicereplystatusclassify",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA The CIP Networks Library Vol 1（Common Industrial Protocol）",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 服务层"
+   },
+   "theme": "EtherNet/IP CIP 服务层",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_EnipUnconnectedSendWrap",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipUnconnectedSendWrap.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "enipunconnectedsendwrap",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA The CIP Networks Library Vol 1（Common Industrial Protocol）",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 服务层"
+   },
+   "theme": "EtherNet/IP CIP 服务层",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_EnipForwardCloseReqBuild",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipForwardCloseReqBuild.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "enipforwardclosereqbuild",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA The CIP Networks Library Vol 1（Common Industrial Protocol）",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 服务层"
+   },
+   "theme": "EtherNet/IP CIP 服务层",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_EnipCipAttrReplyLengthCheck",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipCipAttrReplyLengthCheck.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "enipcipattrreplylengthcheck",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA The CIP Networks Library Vol 1（Common Industrial Protocol）",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 服务层"
+   },
+   "theme": "EtherNet/IP CIP 服务层",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_EnipCipStringDecode",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipCipStringDecode.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "enipcipstringdecode",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA The CIP Networks Library Vol 1（Common Industrial Protocol）",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 服务层"
+   },
+   "theme": "EtherNet/IP CIP 服务层",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_EnipCipElementWindowExtract",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipCipElementWindowExtract.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "enipcipelementwindowextract",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA The CIP Networks Library Vol 1（Common Industrial Protocol）",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 服务层"
+   },
+   "theme": "EtherNet/IP CIP 服务层",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_EnipCipServiceCodeClassify",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipCipServiceCodeClassify.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "enipcipservicecodeclassify",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA The CIP Networks Library Vol 1（Common Industrial Protocol）",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 服务层"
+   },
+   "theme": "EtherNet/IP CIP 服务层",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_SimNearToleranceJudge",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimNearToleranceJudge.st",
+   "function_tags": [
+    "simneartolerancejudge",
+    "simulation",
+    "test-harness",
+    "verification"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · IEC 61131-3 边沿与状态机语义 / ISA-18.2 记录环约定",
+    "license": "MIT",
+    "ref_tag": "测试判定与激励调度"
+   },
+   "theme": "测试判定与激励调度",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_SimRangeBandJudge",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimRangeBandJudge.st",
+   "function_tags": [
+    "simrangebandjudge",
+    "simulation",
+    "test-harness",
+    "verification"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · IEC 61131-3 边沿与状态机语义 / ISA-18.2 记录环约定",
+    "license": "MIT",
+    "ref_tag": "测试判定与激励调度"
+   },
+   "theme": "测试判定与激励调度",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_SimMonotonicJudge",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimMonotonicJudge.st",
+   "function_tags": [
+    "simmonotonicjudge",
+    "simulation",
+    "test-harness",
+    "verification"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · IEC 61131-3 边沿与状态机语义 / ISA-18.2 记录环约定",
+    "license": "MIT",
+    "ref_tag": "测试判定与激励调度"
+   },
+   "theme": "测试判定与激励调度",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FB_DL_SimSeqTimingJudge",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_SimSeqTimingJudge.st",
+   "function_tags": [
+    "simseqtimingjudge",
+    "simulation",
+    "test-harness",
+    "verification"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · IEC 61131-3 边沿与状态机语义 / ISA-18.2 记录环约定",
+    "license": "MIT",
+    "ref_tag": "测试判定与激励调度"
+   },
+   "theme": "测试判定与激励调度",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FB_DL_SimTestStepRunner",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_SimTestStepRunner.st",
+   "function_tags": [
+    "simteststeprunner",
+    "simulation",
+    "test-harness",
+    "verification"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · IEC 61131-3 边沿与状态机语义 / ISA-18.2 记录环约定",
+    "license": "MIT",
+    "ref_tag": "测试判定与激励调度"
+   },
+   "theme": "测试判定与激励调度",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_SimVerdictAggregate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimVerdictAggregate.st",
+   "function_tags": [
+    "simulation",
+    "simverdictaggregate",
+    "test-harness",
+    "verification"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · IEC 61131-3 边沿与状态机语义 / ISA-18.2 记录环约定",
+    "license": "MIT",
+    "ref_tag": "测试判定与激励调度"
+   },
+   "theme": "测试判定与激励调度",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FB_DL_SimTestRecordRing",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_SimTestRecordRing.st",
+   "function_tags": [
+    "simtestrecordring",
+    "simulation",
+    "test-harness",
+    "verification"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · IEC 61131-3 边沿与状态机语义 / ISA-18.2 记录环约定",
+    "license": "MIT",
+    "ref_tag": "测试判定与激励调度"
+   },
+   "theme": "测试判定与激励调度",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FB_DL_SimSteadyStateJudge",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_SimSteadyStateJudge.st",
+   "function_tags": [
+    "simsteadystatejudge",
+    "simulation",
+    "test-harness",
+    "verification"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · IEC 61131-3 边沿与状态机语义 / ISA-18.2 记录环约定",
+    "license": "MIT",
+    "ref_tag": "测试判定与激励调度"
+   },
+   "theme": "测试判定与激励调度",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FB_DL_SimPulseCountExpect",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_SimPulseCountExpect.st",
+   "function_tags": [
+    "simpulsecountexpect",
+    "simulation",
+    "test-harness",
+    "verification"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · IEC 61131-3 边沿与状态机语义 / ISA-18.2 记录环约定",
+    "license": "MIT",
+    "ref_tag": "测试判定与激励调度"
+   },
+   "theme": "测试判定与激励调度",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_SimQuietWindowJudge",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimQuietWindowJudge.st",
+   "function_tags": [
+    "simquietwindowjudge",
+    "simulation",
+    "test-harness",
+    "verification"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · IEC 61131-3 边沿与状态机语义 / ISA-18.2 记录环约定",
+    "license": "MIT",
+    "ref_tag": "测试判定与激励调度"
+   },
+   "theme": "测试判定与激励调度",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_PharmaBioReactorOtrCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaBioReactorOtrCalc.st",
+   "function_tags": [
+    "bioprocess",
+    "cell-culture",
+    "downstream",
+    "pharma",
+    "pharmabioreactorotrcalc"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 生物反应工程原理 / 生物分离工程 / Cytiva 层析与 UF-DF 手册",
+    "license": "MIT",
+    "ref_tag": "生物制药上游（细胞培养-收获-层析-超滤）"
+   },
+   "theme": "生物制药上游（细胞培养-收获-层析-超滤）",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_PharmaBioKlaEstimate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaBioKlaEstimate.st",
+   "function_tags": [
+    "bioprocess",
+    "cell-culture",
+    "downstream",
+    "pharma",
+    "pharmabioklaestimate"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 生物反应工程原理 / 生物分离工程 / Cytiva 层析与 UF-DF 手册",
+    "license": "MIT",
+    "ref_tag": "生物制药上游（细胞培养-收获-层析-超滤）"
+   },
+   "theme": "生物制药上游（细胞培养-收获-层析-超滤）",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_PharmaBioAgitPowerCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaBioAgitPowerCalc.st",
+   "function_tags": [
+    "bioprocess",
+    "cell-culture",
+    "downstream",
+    "pharma",
+    "pharmabioagitpowercalc"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 生物反应工程原理 / 生物分离工程 / Cytiva 层析与 UF-DF 手册",
+    "license": "MIT",
+    "ref_tag": "生物制药上游（细胞培养-收获-层析-超滤）"
+   },
+   "theme": "生物制药上游（细胞培养-收获-层析-超滤）",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_PharmaBioFedBatchFeedRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaBioFedBatchFeedRate.st",
+   "function_tags": [
+    "bioprocess",
+    "cell-culture",
+    "downstream",
+    "pharma",
+    "pharmabiofedbatchfeedrate"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 生物反应工程原理 / 生物分离工程 / Cytiva 层析与 UF-DF 手册",
+    "license": "MIT",
+    "ref_tag": "生物制药上游（细胞培养-收获-层析-超滤）"
+   },
+   "theme": "生物制药上游（细胞培养-收获-层析-超滤）",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_PharmaBioGrowthRateFit",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaBioGrowthRateFit.st",
+   "function_tags": [
+    "bioprocess",
+    "cell-culture",
+    "downstream",
+    "pharma",
+    "pharmabiogrowthratefit"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 生物反应工程原理 / 生物分离工程 / Cytiva 层析与 UF-DF 手册",
+    "license": "MIT",
+    "ref_tag": "生物制药上游（细胞培养-收获-层析-超滤）"
+   },
+   "theme": "生物制药上游（细胞培养-收获-层析-超滤）",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_PharmaBioHarvestSigmaFlux",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaBioHarvestSigmaFlux.st",
+   "function_tags": [
+    "bioprocess",
+    "cell-culture",
+    "downstream",
+    "pharma",
+    "pharmabioharvestsigmaflux"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 生物反应工程原理 / 生物分离工程 / Cytiva 层析与 UF-DF 手册",
+    "license": "MIT",
+    "ref_tag": "生物制药上游（细胞培养-收获-层析-超滤）"
+   },
+   "theme": "生物制药上游（细胞培养-收获-层析-超滤）",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_PharmaBioChromGradient",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaBioChromGradient.st",
+   "function_tags": [
+    "bioprocess",
+    "cell-culture",
+    "downstream",
+    "pharma",
+    "pharmabiochromgradient"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 生物反应工程原理 / 生物分离工程 / Cytiva 层析与 UF-DF 手册",
+    "license": "MIT",
+    "ref_tag": "生物制药上游（细胞培养-收获-层析-超滤）"
+   },
+   "theme": "生物制药上游（细胞培养-收获-层析-超滤）",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FB_DL_PharmaBioChromPoolCriteria",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_PharmaBioChromPoolCriteria.st",
+   "function_tags": [
+    "bioprocess",
+    "cell-culture",
+    "downstream",
+    "pharma",
+    "pharmabiochrompoolcriteria"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 生物反应工程原理 / 生物分离工程 / Cytiva 层析与 UF-DF 手册",
+    "license": "MIT",
+    "ref_tag": "生物制药上游（细胞培养-收获-层析-超滤）"
+   },
+   "theme": "生物制药上游（细胞培养-收获-层析-超滤）",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_PharmaBioUfDfDiavolume",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaBioUfDfDiavolume.st",
+   "function_tags": [
+    "bioprocess",
+    "cell-culture",
+    "downstream",
+    "pharma",
+    "pharmabioufdfdiavolume"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 生物反应工程原理 / 生物分离工程 / Cytiva 层析与 UF-DF 手册",
+    "license": "MIT",
+    "ref_tag": "生物制药上游（细胞培养-收获-层析-超滤）"
+   },
+   "theme": "生物制药上游（细胞培养-收获-层析-超滤）",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_PharmaBioVirusHoldTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaBioVirusHoldTime.st",
+   "function_tags": [
+    "bioprocess",
+    "cell-culture",
+    "downstream",
+    "pharma",
+    "pharmabiovirusholdtime"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T12:11:56",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 生物反应工程原理 / 生物分离工程 / Cytiva 层析与 UF-DF 手册",
+    "license": "MIT",
+    "ref_tag": "生物制药上游（细胞培养-收获-层析-超滤）"
+   },
+   "theme": "生物制药上游（细胞培养-收获-层析-超滤）",
+   "bucket_hint": "B7"
   }
  ],
  "counts": {
-  "DL_Base": 1247,
-  "DL_MathData": 732,
   "DL_Algo": 348,
-  "DL_Device": 1033,
+  "DL_Base": 1247,
+  "DL_Device": 1043,
+  "DL_MathData": 752,
   "DL_Motion": 275,
-  "DL_Process": 995
+  "DL_Process": 1025
  },
  "provenance": {
   "version": 1,

@@ -144,3 +144,19 @@ R132 开局三仓探针（AixOCAT / nautilus / SRCI_CLIENT_PLC）主语言均为
 4. `FB_DL_SimTankBreathing`：累计量改内部累加器，不依赖 VAR_OUTPUT 保持语义。
 5. `FB_DL_SimCrystallizer`：不饱和段成核/生长强制归零，避免负速率发散。
 共同待办（非本班欠账）：30 件测试状态均为「待执行」，若升 T3 需补边界用例的实测记录。
+
+## 十二、AUTHOR-R142（2026-12-04 12:00~12:2x）
+
+**本班新增质量欠账：0 件。** 30 件全部 T2（溯源 + 参数说明 + 调用示例 + 环境说明 + 扫描周期）。
+
+写盘前自审改正 6 处（均已落地，非欠账）：
+1. `FC_DL_EnipCipAttrReplyLengthCheck`：服务数据 `1+4=5` 字节补成 6 属合规，原逻辑把补位当违规判失败 → 改为「逻辑长 + 至多 1 字节补位」上限（bOdd 降为提示位）。
+2. `FC_DL_SimRangeBandJudge`：带外滞留区方向标错（5.98 判成 bUnderLo）→ 按 rHi−死区 / rLo+死区 切分方向。
+3. `FB_DL_PharmaBioChromPoolCriteria`：起收门限用本循环峰值会自证（UV 上升时当前值恒等峰值 → 立即起收）→ 改上一循环学习峰值 + bNeedTeach。
+4. `FB_DL_SimTestStepRunner`：停留时间按"每周期加常量"累计会系统性偏短 → 改时标差 + 余量结转 + 一次调用多步。
+5. `FC_DL_PharmaBioKlaEstimate`：示例值未回算（197 → 实算 586 1/h）→ 已改正。
+6. `FC_DL_PharmaBioAgitPowerCalc`：120 rpm 例子写了 240 rpm 的叶尖速度 → 改为 0.94 m/s。
+
+结构性债（非本班产生）：导入线连续 11 班净增 0（89 仓均为 docs/非 ST 主语言/整库副本），
+建议 IMPORT 配额降为每日 1 班探针；T0 1,146 件（28.2%）连续 7 班未降，需主动排 MAINTAIN。
+未登记散件 998 件仍待 tidy（≤45/轮）。以上 30 件测试状态均为「待执行」，升 T3 需补实测记录。

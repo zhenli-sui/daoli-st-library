@@ -10,6 +10,18 @@
 | 黄区 | OSCAT 自有许可、EPL、文档版权 | 借接口与算法思想，独立实现（clean-room），文件头致谢并登记 |
 | 红区 | GPL / AGPL / 闭源（西门子、罗克韦尔等） | 只借分类/参数域/命名组织，零代码行复用，仅登记提取点 |
 
+## AUTHOR-R142（2026-12-04）— 全自研原创，无外部代码行
+
+本班 30 件（EtherNet/IP CIP 服务层 10 / 测试判定与激励调度 10 / 生物制药上游 10）均为 clean-room 独立实现，
+未复制任何第三方源码。所依据的公开规范与手册已在各文件头「溯源」段逐件列明：
+ODVA《The CIP Networks Library Vol 1（Common Industrial Protocol）》第 3-3 / 3-5 节，
+《生物反应工程原理》（化学工业出版社）第 4~6 章、《生物分离工程》（化学工业出版社）第 3~5 章，
+Van't Riet (1979) Ind. Eng. Chem. Process Des. Dev. 18(3) kLa 关联式，
+Cytiva《Protein Purification Handbook》第 6 章、Merck Millipore UF/DF 技术手册，
+IEC 61131-3 边沿/状态机语义、IEC 60770（变送器死区）、ISA-18.2（事件记录环）、ISA-88（阶段停留时间）、
+ICH Q5A(R1) 低 pH 灭活原则、JJF 1059（不确定度分量叠加）。
+以上均为公开标准/规范文本，仅借其口径与判据，代码为自研。
+
 ## AUTHOR-R140（2026-12-04）— 全自研原创，无外部代码行
 
 本班 30 件（Modbus-TCP MBAP 事务层 10 / 矿山井下通风排水 10 / 半导体后道封测 10）均为 clean-room 独立实现，

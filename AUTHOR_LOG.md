@@ -30,3 +30,11 @@
 - 闸门 30/30、逆序捆绑复核 30/30、负向 3/3、示例联合 20/20
 - 口径变更：unit_audit B4 关键词增 enip/ethernet-ip/ethernetip（位移 0 件）
 - 自审 5 处修正（详见 QUALITY_DEBT 第十一节与战报第四节）
+
+## AUTHOR-R142 · 2026-12-04 12:00~12:2x（AUTHOR 班）
+- 独立语义 4,061 → 4,091（+30）；registry 4,690；T2 2,216；死链 0；重复组 378 未变
+- 包：B4 EtherNet/IP CIP 服务层 10（DL_MathData）｜B8 测试判定与激励调度 10（DL_Device）｜B7 生物制药上游 10（DL_Process）
+- 闸门 30/30（逐件独进程）、负向 3/3（E006/E007/E048/E031）、示例联合 30/30、按包整组联合 3/3、撞库 0
+- 归桶零位移：未改 unit_audit 关键词（B4 enip / B7 pharma / B8 simulation 标签）
+- 自审 6 处真缺陷已改（补位误判、回差方向、收集池门限自证、步骤时长偏短、两处示例算错）
+- 收尾：CHANGELOG v3.22.0；NOTICE AUTHOR-R142；QUALITY_DEBT 第十二节（本班欠账 0）
