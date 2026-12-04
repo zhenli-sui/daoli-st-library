@@ -74,7 +74,8 @@ def bucket_of(x):
     if any(k in name for k in ("modbus", "crc", "frame", "can_", "json", "csv", "checksum",
                                "serial", "tcp", "udp", "byteorder", "swapbyte",
                                "mqtt", "j1939", "mstp", "bacnet", "apdu", "bvlc", "dnp3",
-           "61850", "mms", "goose", "iec61850")):
+           "61850", "mms", "goose", "iec61850",
+           "enip", "ethernet/ip", "ethernetip")):
         return "B4"
     base = {
         "DL_Base": "B1", "DL_MathData": "B2",

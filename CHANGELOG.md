@@ -1,3 +1,10 @@
+# 变更日志
+
+## v3.21.0 — 2026-12-04（AUTHOR-R141）
+- 新增 30 件自研组件：B4 EtherNet/IP CIP 封装层 10、B7 制药无菌灌装 10、B8 过程对象仿真 10。
+- unit_audit.py 的 B4 关键词补 enip/ethernet-ip/ethernetip（存量位移 0 件）。
+- 独立语义 4,031 → 4,061；T2 2,156 → 2,186；死链 0。
+
 ## v3.20.0 — 2026-12-04（AUTHOR-R140）
 - 新增 30 件独立语义（4,001 → 4,031），全部 clean-room/MIT：
   - B4 Modbus-TCP MBAP 事务层 10（MBAP 头编解码：LEN=1+PDU、PID 恒 0、PDU≤253 拒收；事务号模 65536 环差

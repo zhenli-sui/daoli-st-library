@@ -134,3 +134,13 @@ R132 开局三仓探针（AixOCAT / nautilus / SRCI_CLIENT_PLC）主语言均为
   - `FC_DL_PkgWarpageCalc` 为等厚双金属自由条近似，多层封装实测通常低 2~4 倍，验收以 JESD22-B112 实测为准。
   - `FC_DL_ModbusTcpStreamReassembler` 单次调用只产出一帧，调用方须循环至 bFrameReady=FALSE。
   - `FC_DL_PkgMsFloorLifeCalc` 的 MSL1 以 1.0E6 h 代表「不受限」，非真实时限。
+
+## 十一、AUTHOR-R141（2026-12-04 11:05~12:50）
+本班新增 30 件全部达 T2（溯源 + 参数说明 + 调用示例 + 扫描周期 + 环境说明），**欠账 0 件**。
+已完成的自审修正（5 处，均在入库前改完）：
+1. `FC_DL_PharmaAsepticVisibleParticleRate`：`bBiasWarn` 恒 TRUE 改为可计算的 `bSampleWarn`（<1000 瓶）。
+2. `FB_DL_SimCycloneSeparator`：指数 2/3 分档事实写入头注（原写 1..5 连续）。
+3. `FB_DL_SimCycloneSeparator`：删除无工程依据的 `rEffTotal`。
+4. `FB_DL_SimTankBreathing`：累计量改内部累加器，不依赖 VAR_OUTPUT 保持语义。
+5. `FB_DL_SimCrystallizer`：不饱和段成核/生长强制归零，避免负速率发散。
+共同待办（非本班欠账）：30 件测试状态均为「待执行」，若升 T3 需补边界用例的实测记录。

@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.20.0",
- "total_components": 4630,
- "last_updated": "2026-12-04T10:22:20+08:00",
+ "total_components": 4660,
+ "last_updated": "2026-12-04T11:10:52",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -125403,6 +125403,740 @@
    "gate_mode": "per-file",
    "round": "AUTHOR-R140",
    "description": "芯片剪切强度：有效面积含点胶覆盖率、力与强度双判据"
+  },
+  {
+   "name": "FC_DL_EnipEncapsulationHeaderEncode",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipEncapsulationHeaderEncode.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "encapsulation",
+    "enipencapsulationheaderencode",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA EtherNet/IP Adaptation of CIP Vol1/Vol2",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 封装层"
+   },
+   "theme": "EtherNet/IP CIP 封装层",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_EnipEncapsulationHeaderDecode",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipEncapsulationHeaderDecode.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "encapsulation",
+    "enipencapsulationheaderdecode",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA EtherNet/IP Adaptation of CIP Vol1/Vol2",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 封装层"
+   },
+   "theme": "EtherNet/IP CIP 封装层",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_EnipCpfItemHeaderEncode",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipCpfItemHeaderEncode.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "cpf",
+    "encapsulation",
+    "enipcpfitemheaderencode",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA EtherNet/IP Adaptation of CIP Vol1/Vol2",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 封装层"
+   },
+   "theme": "EtherNet/IP CIP 封装层",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_EnipCpfItemScan",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipCpfItemScan.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "cpf",
+    "encapsulation",
+    "enipcpfitemscan",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA EtherNet/IP Adaptation of CIP Vol1/Vol2",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 封装层"
+   },
+   "theme": "EtherNet/IP CIP 封装层",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_EnipSendRrDataFrameBuild",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipSendRrDataFrameBuild.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "encapsulation",
+    "enipsendrrdataframebuild",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA EtherNet/IP Adaptation of CIP Vol1/Vol2",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 封装层"
+   },
+   "theme": "EtherNet/IP CIP 封装层",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_EnipSendUnitDataFrameBuild",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipSendUnitDataFrameBuild.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "encapsulation",
+    "enipsendunitdataframebuild",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA EtherNet/IP Adaptation of CIP Vol1/Vol2",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 封装层"
+   },
+   "theme": "EtherNet/IP CIP 封装层",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_EnipConnectedSeqTrack",
+   "category": "DL_MathData",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_MathData\\FB_DL_EnipConnectedSeqTrack.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "connection-integrity",
+    "encapsulation",
+    "enipconnectedseqtrack",
+    "ethernet-ip",
+    "protocol-frame",
+    "sequence"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA EtherNet/IP Adaptation of CIP Vol1/Vol2",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 封装层"
+   },
+   "theme": "EtherNet/IP CIP 封装层",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_EnipListIdentityReplyParse",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipListIdentityReplyParse.st",
+   "function_tags": [
+    "asset-discovery",
+    "byte-order",
+    "cip",
+    "device-identity",
+    "encapsulation",
+    "eniplistidentityreplyparse",
+    "ethernet-ip",
+    "protocol-frame"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA EtherNet/IP Adaptation of CIP Vol1/Vol2",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 封装层"
+   },
+   "theme": "EtherNet/IP CIP 封装层",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_EnipForwardOpenParamDecode",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipForwardOpenParamDecode.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "connection-parameters",
+    "encapsulation",
+    "enipforwardopenparamdecode",
+    "ethernet-ip",
+    "protocol-frame",
+    "rpi"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA EtherNet/IP Adaptation of CIP Vol1/Vol2",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 封装层"
+   },
+   "theme": "EtherNet/IP CIP 封装层",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_EnipCipPathSegmentEncode",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EnipCipPathSegmentEncode.st",
+   "function_tags": [
+    "byte-order",
+    "cip",
+    "encapsulation",
+    "enipcippathsegmentencode",
+    "epath",
+    "ethernet-ip",
+    "message-routing",
+    "protocol-frame"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · ODVA EtherNet/IP Adaptation of CIP Vol1/Vol2",
+    "license": "MIT",
+    "ref_tag": "EtherNet/IP CIP 封装层"
+   },
+   "theme": "EtherNet/IP CIP 封装层",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_PharmaAsepticTunnelFhCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaAsepticTunnelFhCalc.st",
+   "function_tags": [
+    "aseptic",
+    "depyrogenation",
+    "dry-heat",
+    "gmp",
+    "pharma",
+    "pharmaaseptictunnelfhcalc",
+    "sterile-filling"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 药典/GMP Annex 1/ISO 14644 系列",
+    "license": "MIT",
+    "ref_tag": "制药无菌灌装线"
+   },
+   "theme": "制药无菌灌装线",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_PharmaAsepticVialWashRinseCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaAsepticVialWashRinseCalc.st",
+   "function_tags": [
+    "aseptic",
+    "gmp",
+    "pharma",
+    "pharmaasepticvialwashrinsecalc",
+    "sterile-filling"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 药典/GMP Annex 1/ISO 14644 系列",
+    "license": "MIT",
+    "ref_tag": "制药无菌灌装线"
+   },
+   "theme": "制药无菌灌装线",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_PharmaAsepticFillingDoseCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaAsepticFillingDoseCalc.st",
+   "function_tags": [
+    "aseptic",
+    "gmp",
+    "pharma",
+    "pharmaasepticfillingdosecalc",
+    "sterile-filling"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 药典/GMP Annex 1/ISO 14644 系列",
+    "license": "MIT",
+    "ref_tag": "制药无菌灌装线"
+   },
+   "theme": "制药无菌灌装线",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_PharmaAsepticDoseTrimLoop",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_PharmaAsepticDoseTrimLoop.st",
+   "function_tags": [
+    "aseptic",
+    "gmp",
+    "pharma",
+    "pharmaasepticdosetrimloop",
+    "sterile-filling"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 药典/GMP Annex 1/ISO 14644 系列",
+    "license": "MIT",
+    "ref_tag": "制药无菌灌装线"
+   },
+   "theme": "制药无菌灌装线",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_PharmaAsepticLaminarAirflowCheck",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaAsepticLaminarAirflowCheck.st",
+   "function_tags": [
+    "aseptic",
+    "gmp",
+    "pharma",
+    "pharmaasepticlaminarairflowcheck",
+    "sterile-filling"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 药典/GMP Annex 1/ISO 14644 系列",
+    "license": "MIT",
+    "ref_tag": "制药无菌灌装线"
+   },
+   "theme": "制药无菌灌装线",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_PharmaAsepticIsolatorDpCascade",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaAsepticIsolatorDpCascade.st",
+   "function_tags": [
+    "aseptic",
+    "gmp",
+    "pharma",
+    "pharmaasepticisolatordpcascade",
+    "sterile-filling"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 药典/GMP Annex 1/ISO 14644 系列",
+    "license": "MIT",
+    "ref_tag": "制药无菌灌装线"
+   },
+   "theme": "制药无菌灌装线",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_PharmaAsepticSteamF0Calc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaAsepticSteamF0Calc.st",
+   "function_tags": [
+    "aseptic",
+    "gmp",
+    "moist-heat",
+    "pharma",
+    "pharmaasepticsteamf0calc",
+    "sterile-filling",
+    "sterilization"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 药典/GMP Annex 1/ISO 14644 系列",
+    "license": "MIT",
+    "ref_tag": "制药无菌灌装线"
+   },
+   "theme": "制药无菌灌装线",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_PharmaAsepticCapSealScore",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaAsepticCapSealScore.st",
+   "function_tags": [
+    "aseptic",
+    "gmp",
+    "pharma",
+    "pharmaasepticcapsealscore",
+    "sterile-filling"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 药典/GMP Annex 1/ISO 14644 系列",
+    "license": "MIT",
+    "ref_tag": "制药无菌灌装线"
+   },
+   "theme": "制药无菌灌装线",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_PharmaAsepticVisibleParticleRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaAsepticVisibleParticleRate.st",
+   "function_tags": [
+    "aseptic",
+    "gmp",
+    "pharma",
+    "pharmaasepticvisibleparticlerate",
+    "sterile-filling"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 药典/GMP Annex 1/ISO 14644 系列",
+    "license": "MIT",
+    "ref_tag": "制药无菌灌装线"
+   },
+   "theme": "制药无菌灌装线",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FC_DL_PharmaAsepticMediaFillAcceptance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PharmaAsepticMediaFillAcceptance.st",
+   "function_tags": [
+    "aseptic",
+    "gmp",
+    "pharma",
+    "pharmaasepticmediafillacceptance",
+    "sterile-filling"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 药典/GMP Annex 1/ISO 14644 系列",
+    "license": "MIT",
+    "ref_tag": "制药无菌灌装线"
+   },
+   "theme": "制药无菌灌装线",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_SimShellTubeHx",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SimShellTubeHx.st",
+   "function_tags": [
+    "plant-model",
+    "process-model",
+    "simshelltubehx",
+    "simulation"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 过程工程手册与集总参数模型",
+    "license": "MIT",
+    "ref_tag": "过程对象仿真"
+   },
+   "theme": "过程对象仿真",
+   "bucket_hint": "B8",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_SimSteamHeaderPressure",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SimSteamHeaderPressure.st",
+   "function_tags": [
+    "plant-model",
+    "process-model",
+    "simsteamheaderpressure",
+    "simulation"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 过程工程手册与集总参数模型",
+    "license": "MIT",
+    "ref_tag": "过程对象仿真"
+   },
+   "theme": "过程对象仿真",
+   "bucket_hint": "B8",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_SimFanDuctNetwork",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SimFanDuctNetwork.st",
+   "function_tags": [
+    "plant-model",
+    "process-model",
+    "simfanductnetwork",
+    "simulation"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 过程工程手册与集总参数模型",
+    "license": "MIT",
+    "ref_tag": "过程对象仿真"
+   },
+   "theme": "过程对象仿真",
+   "bucket_hint": "B8",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_SimPumpCavitation",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SimPumpCavitation.st",
+   "function_tags": [
+    "plant-model",
+    "process-model",
+    "simpumpcavitation",
+    "simulation"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 过程工程手册与集总参数模型",
+    "license": "MIT",
+    "ref_tag": "过程对象仿真"
+   },
+   "theme": "过程对象仿真",
+   "bucket_hint": "B8",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_SimTankBreathing",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SimTankBreathing.st",
+   "function_tags": [
+    "plant-model",
+    "process-model",
+    "simtankbreathing",
+    "simulation"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 过程工程手册与集总参数模型",
+    "license": "MIT",
+    "ref_tag": "过程对象仿真"
+   },
+   "theme": "过程对象仿真",
+   "bucket_hint": "B8",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_SimCrystallizer",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SimCrystallizer.st",
+   "function_tags": [
+    "plant-model",
+    "process-model",
+    "simcrystallizer",
+    "simulation"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 过程工程手册与集总参数模型",
+    "license": "MIT",
+    "ref_tag": "过程对象仿真"
+   },
+   "theme": "过程对象仿真",
+   "bucket_hint": "B8",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_SimFlashDrum",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SimFlashDrum.st",
+   "function_tags": [
+    "plant-model",
+    "process-model",
+    "simflashdrum",
+    "simulation"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 过程工程手册与集总参数模型",
+    "license": "MIT",
+    "ref_tag": "过程对象仿真"
+   },
+   "theme": "过程对象仿真",
+   "bucket_hint": "B8",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_SimPneumaticConveying",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SimPneumaticConveying.st",
+   "function_tags": [
+    "plant-model",
+    "process-model",
+    "simpneumaticconveying",
+    "simulation"
+   ],
+   "complexity": 8,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 过程工程手册与集总参数模型",
+    "license": "MIT",
+    "ref_tag": "过程对象仿真"
+   },
+   "theme": "过程对象仿真",
+   "bucket_hint": "B8",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_SimCycloneSeparator",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SimCycloneSeparator.st",
+   "function_tags": [
+    "plant-model",
+    "process-model",
+    "simcycloneseparator",
+    "simulation"
+   ],
+   "complexity": 9,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 过程工程手册与集总参数模型",
+    "license": "MIT",
+    "ref_tag": "过程对象仿真"
+   },
+   "theme": "过程对象仿真",
+   "bucket_hint": "B8",
+   "round": "AUTHOR-R141"
+  },
+  {
+   "name": "FB_DL_SimMembraneFlux",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SimMembraneFlux.st",
+   "function_tags": [
+    "plant-model",
+    "process-model",
+    "simmembraneflux",
+    "simulation"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-04T11:10:52",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 过程工程手册与集总参数模型",
+    "license": "MIT",
+    "ref_tag": "过程对象仿真"
+   },
+   "theme": "过程对象仿真",
+   "bucket_hint": "B8",
+   "round": "AUTHOR-R141"
   }
  ],
  "counts": {

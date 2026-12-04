@@ -357,3 +357,10 @@ FB_DL_RTMFBTimer —— 经去重比对确认均为既有 F_GETCOMPANY / F_GETTI
 - 落位：DL_MathData 10 件（IEC 61850）、DL_Process 20 件（制药 10 / 铸造 10）。
 - 说明：本批无 imported-oss 件；全库仍为「自研 + 导入」混合库，对外不得称全部自研。
 - 另注：同批次磁盘上存在 8 件未登记的 DNP3 文件，非本班产出、未纳入本批登记与计数。
+
+## AUTHOR-R141（2026-12-04）
+本批次 30 件全部为道莅自研（clean-room），非开源导入：
+- B4 EtherNet/IP CIP 封装层 ×10 —— 依据 ODVA《EtherNet/IP Adaptation of CIP》Vol1 第 2-4 节、Vol2 第 2-3/2-6 节；
+- B7 制药无菌灌装 ×10 —— 依据《中国药典》2020 通则 0102/0904/1421、EU GMP Annex 1(2022)、ISO 14644 系列；
+- B8 过程对象仿真 ×10 —— 依据换热/流体/结晶工程手册与集总参数模型，系数需现场标定。
+许可证：MIT（原创件，无上游代码）。
