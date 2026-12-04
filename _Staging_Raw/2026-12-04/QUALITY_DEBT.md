@@ -103,3 +103,12 @@ R132 开局三仓探针（AixOCAT / nautilus / SRCI_CLIENT_PLC）主语言均为
 - 本班新增 30 件全部 ≥T2（溯源 + 参数说明 + 调用示例 + 扫描周期 + 环境说明），新增欠账 0。
 - 已知薄弱项（非欠账，登记备查）：CANopen SYNC 周期用 INT 毫秒，周期 >32,767 ms 会溢出，
   本班已在头注声明周期上限，后续若做长周期场景需改 DINT。
+
+## 第八节 · AUTHOR-R138（2026-12-04 08:2x）
+- 本班新增 30 件全部 >=T2（溯源 + 参数说明 + 调用示例 + 扫描周期 + 环境说明），**新增欠账 0**。
+- 已知薄弱项（登记备查，非欠账）：
+  - FC_DL_J1939SpnExtract 位长上限 31（DINT 无法无损承载 32 位无符号），超长字段需分段取。
+  - FB_DL_J1939TpDtReassemble 窗口 56 字节（8 包），更长报文需上层分段续收。
+  - FB_DL_MstpTokenStateMachine 的 T_no_token 只置标志，发 PFM 由 FB_DL_MstpPollForMasterSeq 承担。
+- 存量抽检欠账：catalog_gen --gate 20 对本班所在子库抽检 DL_MathData 11/20、DL_Device 7/20，
+  失败件均为存量，需 MAINTAIN 班登记缺陷交 S6 定点修。

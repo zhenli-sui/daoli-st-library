@@ -33,7 +33,8 @@ REPO_PREFIX = re.compile(r"^(Osc|Axc|APLC|Fsc|Fcl|Rtn|Fct|Dcl|Tcg|Trs|Svst|Svs|P
 
 COMM_KW = ("modbus", "crc", "frame", "串口", "can", "报文", "协议", "json", "csv",
            "byteorder", "字节序", "checksum", "校验和", "socket", "tcp", "udp",
-           "register map", "寄存器映射", "heartbeat", "心跳", "reconnect", "重连")
+           "register map", "寄存器映射", "heartbeat", "心跳", "reconnect", "重连",
+           "j1939", "mstp", "bacnet", "apdu", "bvlc")
 ALARM_KW = ("alarm", "报警", "诊断", "diagnos", "fault", "故障", "maintenance", "维护",
             "watchdog", "看门狗", "health", "健康", "runtime hour", "运行时长", "事件记录")
 SIM_KW = ("simulat", "仿真", "virtual", "虚拟", "model", "模型", "inject", "注入")
@@ -69,7 +70,7 @@ def bucket_of(x):
         return "B5"
     if any(k in name for k in ("modbus", "crc", "frame", "can_", "json", "csv", "checksum",
                                "serial", "tcp", "udp", "byteorder", "swapbyte",
-                               "mqtt")):
+                               "mqtt", "j1939", "mstp", "bacnet", "apdu", "bvlc")):
         return "B4"
     base = {
         "DL_Base": "B1", "DL_MathData": "B2",

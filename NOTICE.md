@@ -10,6 +10,15 @@
 | 黄区 | OSCAT 自有许可、EPL、文档版权 | 借接口与算法思想，独立实现（clean-room），文件头致谢并登记 |
 | 红区 | GPL / AGPL / 闭源（西门子、罗克韦尔等） | 只借分类/参数域/命名组织，零代码行复用，仅登记提取点 |
 
+## AUTHOR-R138（2026-12-04）— 全自研原创，无外部代码行
+
+- 30 件全部 origin.mode = original-author，许可证 MIT，无上游 POU、无仓库副本、无 shim。
+- 依据的公开标准（仅借条款与参数语义，零代码复用）：
+  - SAE J1939-21 / -71 / -73 / -81（标识符与 PGN、TP.CM/TP.DT、参数组、DM1/FMI、NAME 仲裁）
+  - ASHRAE 135-2020（MS/TP 帧与令牌、BVLL、对象标识、APDU、COV、priority-array）、ISO 3309
+  - ISA-18.2-2016 / IEC 62682（报警关联、抑制、交接）、ISO 14224 / EN 13306（维修有效性、工单）、
+    IEC 60204-1（再启动保护）、Pearl《Causality》（do-演算反事实）
+
 ## AUTHOR-R125（2026-12-03）— 全自研原创，无外部代码行
 
 本节 30 件由道莅自研工位 clean-room 实现，`origin.mode=original-author`，**非衍生作品**，
