@@ -10,6 +10,15 @@
 | 黄区 | OSCAT 自有许可、EPL、文档版权 | 借接口与算法思想，独立实现（clean-room），文件头致谢并登记 |
 | 红区 | GPL / AGPL / 闭源（西门子、罗克韦尔等） | 只借分类/参数域/命名组织，零代码行复用，仅登记提取点 |
 
+## AUTHOR-R140（2026-12-04）— 全自研原创，无外部代码行
+
+本班 30 件（Modbus-TCP MBAP 事务层 10 / 矿山井下通风排水 10 / 半导体后道封测 10）均为 clean-room 独立实现，
+未复制任何第三方源码。所依据的公开规范与手册已在各文件头「溯源」段逐件列明：
+Modbus Application Protocol V1.1b3、Modbus TCP/IP Implementation Guide V1.0b、RFC 9293、
+《煤矿安全规程》(2016)、GB 16423-2020、GB 50451-2019、MT/T 1152、MT/T 421、GB 8918、
+IPC/JEDEC J-STD-020E、J-STD-033D、J-STD-029、JESD22-B117A、JESD22-B112A、JESD51-1/-14。
+以上均为公开标准/规范文本，仅借其口径与判据，代码为自研。
+
 ## AUTHOR-R138（2026-12-04）— 全自研原创，无外部代码行
 
 - 30 件全部 origin.mode = original-author，许可证 MIT，无上游 POU、无仓库副本、无 shim。

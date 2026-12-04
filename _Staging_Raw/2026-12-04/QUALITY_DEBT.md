@@ -123,3 +123,14 @@ R132 开局三仓探针（AixOCAT / nautilus / SRCI_CLIENT_PLC）主语言均为
   - `FC_DL_CastingSandMetalRatioCalc` 已撤（与既有 SandToMetalRatio 同义），勿再以别的名字重写。
 - 存量抽检：catalog_gen --gate 20 抽检 DL_MathData 16/20、DL_Process 18/20，失败件均非本班新增
   （本班 30 件联合编译 30/30 全过），计入存量缺陷待 MAINTAIN 班定点修。
+
+## 第十节 · AUTHOR-R140（2026-12-04）
+
+- 本班新增 30 件**欠账 0**：全部 ≥T2（溯源 + 参数说明 + 调用示例 + 扫描周期 + 运行环境逐件齐备），
+  无 T1 导入件，无需 30 天补档。
+- 测试状态统一「待执行（仅过静态编译闸）」，本班未做运行期核对，不虚报通过。
+- 已知边界（已在件内声明，非缺陷）：
+  - `FC_DL_PkgThetaJcCalc` 为一维串联**上界**估算，扩散角效应使实际 Rθjc 低 20~40%，不得替代 datasheet。
+  - `FC_DL_PkgWarpageCalc` 为等厚双金属自由条近似，多层封装实测通常低 2~4 倍，验收以 JESD22-B112 实测为准。
+  - `FC_DL_ModbusTcpStreamReassembler` 单次调用只产出一帧，调用方须循环至 bFrameReady=FALSE。
+  - `FC_DL_PkgMsFloorLifeCalc` 的 MSL1 以 1.0E6 h 代表「不受限」，非真实时限。

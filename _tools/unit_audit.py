@@ -46,7 +46,8 @@ IND_KW = ("water", "污水", "hvac", "空调", "食品", "包装", "packaging", 
           "boiler", "窑", "kiln", "混凝", "沉淀", "污泥", "加药", "dosing",
           "lithium", "paper", "造纸",
           "glass", "玻璃", "cement", "水泥",
-          "casting", "铸造", "foundry")
+          "casting", "铸造", "foundry",
+          "semiconductor", "半导体", "封测")
 
 
 def norm_key(x):
