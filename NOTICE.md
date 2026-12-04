@@ -336,3 +336,15 @@ FB_DL_RTMFBTimer —— 经去重比对确认均为既有 F_GETCOMPANY / F_GETTI
   CiA 301 V4.2.0、CiA 302、ISO 11898-1；DL/T 645-2007、JJG 596。
 - 落位：DL_Process 10 件（风电）、DL_MathData 20 件（CANopen 10 / DL-T645 10）。
 - 说明：本批无 imported-oss 件；全库仍为「自研 + 导入」混合库，对外不得称全部自研。
+
+## NOTICE · AUTHOR-R139（2026-12-04）
+- 本批 30 件均为道莅自研工位 clean-room 原创，许可证 MIT，`origin.mode=original-author`，
+  未使用任何上游代码，亦未复制任何开源实现。
+- 参考依据（仅引用公开标准与手册的方法与公式）：
+  IEC 61850-8-1:2011 / 61850-9-2:2011 / 61850-7-2:2010 / 61850-7-3，ISO/IEC 8825-1:2015（BER）；
+  《药品生产质量管理规范》（2010 修订）附录一，USP <905> / <1151>，PDA TR 29，
+  EMA/CHMP/CVMP/SWP/169430/2012，Ergun (1952)、Wen & Yu (1966)；
+  《铸造手册》第 1/4/5 卷，GB/T 9439、GB/T 1348、GB/T 2684，SAE J442/J443，Chvorinov 模数理论。
+- 落位：DL_MathData 10 件（IEC 61850）、DL_Process 20 件（制药 10 / 铸造 10）。
+- 说明：本批无 imported-oss 件；全库仍为「自研 + 导入」混合库，对外不得称全部自研。
+- 另注：同批次磁盘上存在 8 件未登记的 DNP3 文件，非本班产出、未纳入本批登记与计数。

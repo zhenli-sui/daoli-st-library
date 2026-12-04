@@ -34,7 +34,8 @@ REPO_PREFIX = re.compile(r"^(Osc|Axc|APLC|Fsc|Fcl|Rtn|Fct|Dcl|Tcg|Trs|Svst|Svs|P
 COMM_KW = ("modbus", "crc", "frame", "串口", "can", "报文", "协议", "json", "csv",
            "byteorder", "字节序", "checksum", "校验和", "socket", "tcp", "udp",
            "register map", "寄存器映射", "heartbeat", "心跳", "reconnect", "重连",
-           "j1939", "mstp", "bacnet", "apdu", "bvlc")
+           "j1939", "mstp", "bacnet", "apdu", "bvlc", "dnp3",
+           "61850", "mms", "goose", "iec61850")
 ALARM_KW = ("alarm", "报警", "诊断", "diagnos", "fault", "故障", "maintenance", "维护",
             "watchdog", "看门狗", "health", "健康", "runtime hour", "运行时长", "事件记录")
 SIM_KW = ("simulat", "仿真", "virtual", "虚拟", "model", "模型", "inject", "注入")
@@ -44,7 +45,8 @@ IND_KW = ("water", "污水", "hvac", "空调", "食品", "包装", "packaging", 
           "制药", "pharma", "农业", "agri", "produce", "brew", "发酵", "锅炉",
           "boiler", "窑", "kiln", "混凝", "沉淀", "污泥", "加药", "dosing",
           "lithium", "paper", "造纸",
-          "glass", "玻璃", "cement", "水泥")
+          "glass", "玻璃", "cement", "水泥",
+          "casting", "铸造", "foundry")
 
 
 def norm_key(x):
@@ -70,7 +72,8 @@ def bucket_of(x):
         return "B5"
     if any(k in name for k in ("modbus", "crc", "frame", "can_", "json", "csv", "checksum",
                                "serial", "tcp", "udp", "byteorder", "swapbyte",
-                               "mqtt", "j1939", "mstp", "bacnet", "apdu", "bvlc")):
+                               "mqtt", "j1939", "mstp", "bacnet", "apdu", "bvlc", "dnp3",
+           "61850", "mms", "goose", "iec61850")):
         return "B4"
     base = {
         "DL_Base": "B1", "DL_MathData": "B2",

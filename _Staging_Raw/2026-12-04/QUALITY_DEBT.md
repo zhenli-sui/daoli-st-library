@@ -112,3 +112,14 @@ R132 开局三仓探针（AixOCAT / nautilus / SRCI_CLIENT_PLC）主语言均为
   - FB_DL_MstpTokenStateMachine 的 T_no_token 只置标志，发 PFM 由 FB_DL_MstpPollForMasterSeq 承担。
 - 存量抽检欠账：catalog_gen --gate 20 对本班所在子库抽检 DL_MathData 11/20、DL_Device 7/20，
   失败件均为存量，需 MAINTAIN 班登记缺陷交 S6 定点修。
+
+## 第九节 · AUTHOR-R139（2026-12-04 09:2x）
+- 本班新增 30 件全部 ≥T2（溯源 + 参数说明 + 调用示例 + 扫描周期 + 环境说明），**新增欠账 0**。
+- 已知边界（登记备查，非欠账）：
+  - `FC_DL_Iec61850MmsReadRequestBuild` / `MmsWriteRequestBuild` 的域/项名各限 56 字节（内容长度须留单字节短式），
+    更长名称需改用长式长度扩展版；超出时返回 nErr=5 而非静默截断。
+  - `FC_DL_Iec61850UtcTimeEncode` 秒字段以 DINT 承载，上限 2038-01-19；之后需换 UDINT 版本。
+  - `FC_DL_Iec61850GooseHeaderBuild` 的 32 位序号以 DINT 正区间表示，超过 2147483647 需上层分段。
+  - `FC_DL_CastingSandMetalRatioCalc` 已撤（与既有 SandToMetalRatio 同义），勿再以别的名字重写。
+- 存量抽检：catalog_gen --gate 20 抽检 DL_MathData 16/20、DL_Process 18/20，失败件均非本班新增
+  （本班 30 件联合编译 30/30 全过），计入存量缺陷待 MAINTAIN 班定点修。

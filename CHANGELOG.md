@@ -1,3 +1,21 @@
+## v3.19.0 — 2026-12-04（AUTHOR-R139）
+- 新增 30 件独立语义（3,971 → 4,001），全部 clean-room/MIT：
+  - B4 IEC 61850 报文层 10（BER-TLV 头编解码：拒收不定长/前导 0/长式非最短；MMS Initiate（localDetail 补前导 0、
+    85 位服务位串）；Read 五层套标签；Write 的 bool/int/uint 最短编码；ObjectName 三 choice 出偏移长度；
+    GOOSE 头（Length 从 APPID 起算、stNum/sqNum）；SV ASDU（smpCnt 按每秒样本数回绕）；
+    GOOSE 2 倍退避封顶 T0；UtcTime 的 2^-24 秒分数与品质字节）
+  - B7 制药·口服固体制剂 10（制粒粘合剂配比／流化床干燥终点（双条件+冷却段）／Ergun 最小流化速度／
+    总混均匀度 n−1 标准差／包衣增重（分母片芯）／喷雾热平衡／压片剔废延时（整圈进位+扣阀响应）／
+    除尘吸风实测风量比对／清洁验证 MACO 三判据／干法制粒带密度与滚压比）
+  - B7 铸造·熔炼与造型 10（收得率反算配料／CE 与共晶度 Sc／液相线与过热度窗口／球化剂先脱硫再加残余镁／
+    孕育剂随流给料／型砂灼失补充／旧砂回用率／抛丸循环与泊松未击中／冒口模数反解（含端面项）／落砂前冷却时间（Bi 判据））
+- 过程事实：① 09:24 磁盘出现另一会话写入的 8 件 DNP3（未登记、口径不同），本班主动撤掉自写 4 件 DNP3 让位，
+  不登记不计入；② 归桶回归暴露既有 `FC_DL_SandToMetalRatioCalc` 与自写砂铁比同义，已撤；
+  ③ `FC_DL_GreenSandCompactabilityCalc` 既有同名已登记，改用冒口模数件补位。
+- 口径：unit_audit 归桶词补 61850/mms/goose（B4，零位移）与 casting/铸造/foundry（B7，10 件 B6→B7 位移，总数不变）。
+- 自审修 5 处：MMS Initiate 内容长度与 nGap 取值、TLV 长度字节 nGap+1、invokeID>127 升 2 字节、
+  除尘 bAdequate 自证、滚压比无来源系数 0.01、流化床保持判据用常量 TRUE。
+
 ## v3.18.0 — 2026-12-04（AUTHOR-R138）
 - 新增 30 件独立语义（3,941 → 3,971），全部 clean-room/MIT：
   - B4 J1939 车载与非道路网络 10（29 位标识符拆/组／SPN 位域提取（2^k 加权）／TP.CM 解析／
