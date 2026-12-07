@@ -46,7 +46,7 @@ T2+ 占比 100%（本班新增件）
 3. **VibTrendRulDiag**：RUL 728 h 实际**未**进入 720 h 预警窗（差 8 h），原文写"已进入"，已改。
 4. **JsonStringDecode**：示例实测解码 7 字节，原写 10 字节，已改。
 
-## 归桶经验（新增两条）
+## 归桶经验
 - `bucket_of` 的 B4 判定**只看件名**，B5 在 B4 之前：件名带 Diag 的协议件会落 B5，
   带 Json 的必须不含 alarm/fault/diag/health/maint 才稳落 B4。
 - B7 判定用 name+tags，**tags 里的中文行业词有效**（冷链件靠 "冷链仓储" 命中「仓储」），
@@ -55,4 +55,7 @@ T2+ 占比 100%（本班新增件）
 ## 遗留
 - T0 仍 1,146（连续 12 班未降）→ R151 后插 1 班 MAINTAIN（_r143_meta.py 可复用）。
 - B5 仍最薄 160/800（20%）；B7 缺 1,856、B4 缺 712 为最大两个池。
-- gh_api_push.py 上两轮 401（blob 上传 Unauthorized），本轮先验 .gh_token 再推。
+- 推送：gh_api_push.py 第三次 401（批量 blob 上传），但令牌本身有效（/user 200、单 blob POST 201）。
+  改用自写 _r150_push.py 串行单 blob 定点推送：74 blob + 1 tree + 1 commit，**main c6a770a → fddecab 成功**，
+  远端已核验 4 件抽样 200。gh_api_push.py 的批量路径判为不可用，下轮起弃用。
+- 远端 main 残留 440 条 `C:/Library/...` 绝对路径垃圾 blob（早期 API 缺陷，内容与相对路径件重复），清理需重建远端树，留待人工裁决。
