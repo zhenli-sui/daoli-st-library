@@ -1,0 +1,144 @@
+(*==============================================================================
+ * 组件名称 (Component)  : FB_DL_AxcYAHOOWEATHERDESCGE
+ * 类型 (Type)           : FB
+ * 溯源 (Origin)         : 开源导入 · https://github.com/RWTH-EBC/AixOCAT ｜ 原 POU YAHOO_WEATHER_DESC_GE ｜ License MIT
+ *                         来源文件：OSCAT/OSCAT/OSCAT/oscat_network/POUs/WEATHER/YAHOO_WEATHER_DESC_GE.TcPOU
+ * 装配说明 (Assembly)   : TwinCAT POU 的声明段 + 实现体 + 所需 DUT(1 个) 合并为单文件
+ * 适配范围 (Scope)      : 仅做命名规范化与 DUT 内联；过滤掉 TwinCAT 专有构造
+ *                         （IMPLEMENTS/EXTENDS/PROPERTY/METHOD/ACTION/PROGRAM）
+ * 版本 (Version)        : 1.0.0 ｜ 轮次 (Round) : IMPORT-tcpou
+ * 免责 (Notice)         : 版权归上游作者，按 MIT 条款使用
+ *============================================================================*)
+TYPE YAHOO_WEATHER_DATA :
+STRUCT
+	TIMETOLIVE : INT;							(* TIME TO LIVE: HOW LONG IN MINUTES THIS FEED SHOULD BE CACHED         *)
+	LOCATION_CITY : STRING(40);   				(* THE LOCATION OF THIS FORECAST: CITY: CITY NAME  *)
+	LOCATION_REGION : STRING(20);  				(* THE LOCATION OF THIS FORECAST: REGION: STATE, TERRITORY, OR REGION, IF GIVEN *)
+	LOCATION_COUNTRY : STRING(20);			(* THE LOCATION OF THIS FORECAST: COUNTRY: TWO-CHARACTER COUNTRY CODE *)
+	UNIT_TEMPERATURE : STRING(1);				(* TEMPERATURE: DEGREE UNITS, F FOR FAHRENHEIT OR C FOR CELSIUS *)
+	UNIT_DISTANCE : STRING(2);					(* DISTANCE: UNITS FOR DISTANCE, MI FOR MILES OR KM FOR KILOMETERS *)
+	UNIT_PRESSURE : STRING(2);					(* PRESSURE: UNITS OF BAROMETRIC PRESSURE, IN FOR POUNDS PER SQUARE INCH OR MB FOR MILLIBARS *)
+	UNIT_SPEED : STRING(4);						(* SPEED: UNITS OF SPEED, MPH FOR MILES PER HOUR OR KPH FOR KILOMETERS PER HOUR *)
+	WIND_CHILL : INT;							(* FORECAST INFORMATION ABOUT WIND CHILL IN DEGREES *)
+	WIND_DIRECTION : INT;						(* FORECAST INFORMATION ABOUT WIND DIRECTION, IN DEGREES *)
+	WIND_SPEED : REAL;							(* FORECAST INFORMATION ABOUT WIND SPEED, IN THE UNITS (MPH OR KPH)*)
+	ATMOSPHERE_HUMIDITY : INT;				(* FORECAST INFORMATION ABOUT CURRENT ATMOSPHERIC HUMIDITY: HUMIDITY, IN PERCENT  *)
+	ATMOSPHERE_PRESSURE : INT;				(* FORECAST INFORMATION ABOUT CURRENT ATMOSPHERIC PRESSURE: BAROMETRIC PRESSURE, IN THE UNITS (IN OR MB) *)
+	ATMOSPHERE_VISIBILITY : REAL;				(* FORECAST INFORMATION ABOUT CURRENT ATMOSPHERIC VISIBILITY, IN THE UNITS (MI OR KM) *)
+	ATMOSPHERE_RISING : INT;					(* FORECAST INFORMATION ABOUT RISING: STATE OF THE BAROMETRIC PRESSURE: STEADY (0), RISING (1), OR FALLING (2). (INTEGER: 0, 1, 2) *)
+	ASTRONOMY_SUNRISE : STRING(10);			(* SUNRISE: TODAY'S SUNRISE TIME. THE TIME IS A STRING IN A LOCAL TIME FORMAT OF "H:MM AM/PM" *)
+	ASTRONOMY_SUNSET : STRING(10);			(* SUNSET: TODAY'S SUNSET TIME. THE TIME IS A STRING IN A LOCAL TIME FORMAT OF "H:MM AM/PM", *)
+	GEO_LATITUDE : REAL;						(* THE LATITUDE OF THE LOCATION *)
+	GEO_LONGITUDE : REAL;						(* THE LONGITUDE OF THE LOCATION *)
+	CUR_CONDITIONS_TEMP : INT;				(* THE CURRENT WEATHER CONDITIONS: TEMP: THE CURRENT TEMPERATURE, IN THE UNITS (F OR C) *)
+	CUR_CONDITIONS_TEXT : STRING(40);			(* THE CURRENT WEATHER CONDITIONS: TEXT: A TEXTUAL DESCRIPTION OF CONDITIONS *)
+	CUR_CONDITIONS_CODE : INT;				(* THE CURRENT WEATHER CONDITIONS: CODE: THE CONDITION CODE FOR THIS FORECAST *)
+	CUR_CONDITIONS_ICON : INT;					(* THE CURRENT WEATHER CONDITIONS: ICON: THE CONDITION ICON FOR THIS FORECAST *)
+	FORCAST_TODAY_LOW_TEMP : INT;			(* THE FORCAST TODAY WEATHER CONDITIONS: THE FORECASTED LOW TEMPERATURE FOR THIS DAY IN THE UNITS (F OR C) *)
+	FORCAST_TODAY_HIGH_TEMP : INT;			(* THE FORCAST TODAY WEATHER CONDITIONS: THE FORECASTED HIGH TEMPERATURE FOR THIS DAY IN THE UNITS (F OR C) *)
+	FORCAST_TODAY_TEXT : STRING(40);			(* THE FORCAST TODAY WEATHER CONDITIONS: TEXT: A TEXTUAL DESCRIPTION OF CONDITIONS *)
+	FORCAST_TODAY_CODE : INT;				(* THE CURRENT WEATHER CONDITIONS: CODE: THE CONDITION CODE FOR THIS FORECAST *)
+	FORCAST_TODAY_ICON : INT;					(* THE CURRENT WEATHER CONDITIONS: ICON: THE CONDITION ICON FOR THIS FORECAST *)
+	FORCAST_TOMORROW_LOW_TEMP : INT; 		(* THE FORCAST TOMORROW WEATHER CONDITIONS: THE FORECASTED LOW TEMPERATURE FOR THIS DAY IN THE UNITS (F OR C) *)
+	FORCAST_TOMORROW_HIGH_TEMP : INT;		(* THE FORCAST TOMORROW WEATHER CONDITIONS: THE FORECASTED HIGH TEMPERATURE FOR THIS DAY IN THE UNITS (F OR C) *)
+	FORCAST_TOMORROW_TEXT : STRING(40);	(* THE FORCAST TOMORROW WEATHER CONDITIONS: TEXT: A TEXTUAL DESCRIPTION OF CONDITIONS *)
+	FORCAST_TOMORROW_CODE : INT;			(* THE CURRENT WEATHER CONDITIONS: CODE: THE CONDITION CODE FOR THIS FORECAST *)
+	FORCAST_TOMORROW_ICON : INT;			(* THE CURRENT WEATHER CONDITIONS: ICON: THE CONDITION ICON FOR THIS FORECAST *)
+
+END_STRUCT
+END_TYPE
+
+FUNCTION_BLOCK YAHOO_WEATHER_DESC_GE
+VAR_IN_OUT
+	YW : YAHOO_WEATHER_DATA;
+END_VAR
+VAR_INPUT
+	ACTIVATE : BOOL;
+END_VAR
+VAR
+	act_last : BOOL;
+	x : INT;
+	y : INT;
+	str : STRING(40);
+END_VAR
+
+(*
+
+version 1.0		04. may. 2011
+programmer 		ks
+tested by			ks
+
+YAHOO_WEATHER_DESC_GE ändert die englischen Wetterbeschreibungstexte auf deutsche Texte um
+*)
+IF ACTIVATE AND act_last = FALSE THEN
+	FOR y := 1 TO 4 DO
+		CASE y OF
+		1:	x := YW.CUR_CONDITIONS_CODE;
+		2 :	YW.CUR_CONDITIONS_TEXT := str;
+			x := YW.FORCAST_TODAY_CODE;
+		3 :	YW.FORCAST_TODAY_TEXT := str;
+			x := YW.FORCAST_TOMORROW_CODE;
+		4 :	YW.FORCAST_TOMORROW_TEXT := str;
+		END_CASE;
+
+		CASE x OF
+		00:	str := 'Wirbelsturm';
+		01:	str := 'Tropensturm';
+		02:	str := 'Wirbelsturm';
+		03:	str := 'starkes Gewitter ';
+		04:	str := 'Gewitter';
+		05:	str := 'Schneeregen';
+		06:	str := 'Schneeregen';
+		07:	str := 'Schneeregen';
+		08:	str := 'gefrierender Nieselregen';
+		09:	str := 'Nieselregen';
+		10:	str := 'gefrierender Regen';
+		11:	str := 'Regenfälle';
+		12:	str := 'Regenfälle';
+		13:	str := 'Schneegestöber';
+		14:	str := 'leichte Schneefälle';
+		15:	str := 'Schneetreiben';
+		16:	str := 'Schnee';
+		17:	str := 'Hagel';
+		18:	str := 'Schneeregen';
+		19:	str := 'Staub';
+		20:	str := 'nebelig';
+		21:	str := 'Dunst';
+		22:	str := 'rauchig';
+		23:	str := 'stürmisch';
+		24:	str := 'windig';
+		25:	str := 'kalt';
+		26:	str := 'bewölkt';
+		27:	str := 'meist bewölkt';
+		28:	str := 'meist bewölkt';
+		29:	str := 'teilweise bewölkt';
+		30:	str := 'teilweise bewölkt';
+		31:	str := 'klar';
+		32:	str := 'sonnig';
+		33:	str := 'heiter';
+		34:	str := 'heiter';
+		35:	str := 'Regen und Hagel';
+		36:	str := 'heiß';
+		37:	str := 'örtliche Gewitter';
+		38:	str := 'vereinzelte Gewitter';
+		39:	str := 'vereinzelte Gewitter';
+		40:	str := 'vereinzelte Regenfälle';
+		41:	str := 'schwere Schneefälle';
+		42:	str := 'vereinzelte Schneefälle';
+		43:	str := 'schwere Schneefälle';
+		44:	str := 'teilweise bewölkt';
+		45:	str := 'gewittrige Regenfälle';
+		46:	str := 'Schneefälle';
+		47:	str := 'örtliche gewittrige Regenfälle';
+		ELSE
+			str := 'nicht verfügbar';
+		END_CASE;
+	END_FOR;
+END_IF;
+act_last := ACTIVATE;
+
+(* revision history
+ks	04. may. 2011	rev 1.0
+	original version
+*)
+END_FUNCTION_BLOCK

@@ -1,0 +1,31 @@
+(*==============================================================================
+ * 组件名称 (Component)  : FC_DL_boscDAYOFDATE
+ * 类型 (Type)           : FC
+ * 溯源 (Origin)         : 开源导入 · https://github.com/tkucic/brOscatLib ｜ 原 POU DAY_OF_DATE ｜ License MIT
+ *                         来源文件：oscatBasic/DAY_OF_DATE.st
+ * 装配说明 (Assembly)   : 声明段 + 实现体 + 所需 DUT(0) 合并为单文件
+ * 适配范围 (Scope)      : 仅做命名规范化与 DUT 内联；剔除 TwinCAT 专有构造
+ * 版本 (Version)        : 1.0.0 ｜ 轮次 (Round) : IMPORT-bosc
+ * 免责 (Notice)         : 版权归上游作者，按 MIT 条款使用
+ *============================================================================*)
+FUNCTION DAY_OF_DATE
+    (*http://www.oscat.de/images/OSCATBasic/oscat_basic333_en.pdf#page=116*)
+    DAY_OF_DATE := UDINT_TO_DINT(DATE_TO_UDINT(IDATE) / 86400);
+
+
+    (* revision history
+    hm		16.9.2007		rev 1.0
+    	original version
+
+    hm		1. okt 2007		rev 1.1
+    	added step7 compatibility
+
+    hm		22. mar. 2008	rev 1.2
+    	changed output from int to Dint because the total date range is 49710 days
+
+    hm		7. apr. 2008	rev 1.3
+    	deleted unused step7 code
+
+    *)
+
+END_FUNCTION
