@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
- "version": "v3.33.0",
- "total_components": 5115,
- "last_updated": "2026-12-07T14:16:07+08:00",
+ "version": "v3.34.0",
+ "total_components": 5155,
+ "last_updated": "2026-12-08T03:05:30",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -140305,15 +140305,855 @@
    "description": "对中公差按 1800/rpm 折算，平行/角度双判",
    "catalog": "generated-r152",
    "case": "generated-r152"
+  },
+  {
+   "name": "FB_DL_SimValveStictionInject",
+   "category": "DL_Device",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Device\\FB_DL_SimValveStictionInject.st",
+   "function_tags": [
+    "SimValveStictionInject",
+    "阀门与执行机构诊断"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107",
+    "license": "MIT",
+    "ref_tag": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107"
+   },
+   "theme": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_ActuatorAirLeakDiag",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ActuatorAirLeakDiag.st",
+   "function_tags": [
+    "ActuatorAirLeakDiag",
+    "执行机构诊断"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-6 / Namur NE107 / NE43 / ISO 13849-1",
+    "license": "MIT",
+    "ref_tag": "执行机构诊断·气路泄漏-定位器零漂-线圈健康",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-6 / Namur NE107 / NE43 / ISO 13849-1"
+   },
+   "theme": "执行机构诊断·气路泄漏-定位器零漂-线圈健康",
+   "bucket_hint": "B5"
+  },
+  {
+   "name": "FC_DL_PositionerZeroDriftDiag",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PositionerZeroDriftDiag.st",
+   "function_tags": [
+    "PositionerZeroDriftDiag",
+    "定位器诊断"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-6-1 / Namur NE107",
+    "license": "MIT",
+    "ref_tag": "定位器诊断·零漂与行程线性",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-6-1 / Namur NE107"
+   },
+   "theme": "定位器诊断·零漂与行程线性",
+   "bucket_hint": "B5"
+  },
+  {
+   "name": "FC_DL_SimActuatorTravelModel",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimActuatorTravelModel.st",
+   "function_tags": [
+    "SimActuatorTravelModel",
+    "执行机构诊断"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-6 / Namur NE107 / NE43 / ISO 13849-1",
+    "license": "MIT",
+    "ref_tag": "执行机构诊断·气路泄漏-定位器零漂-线圈健康",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-6 / Namur NE107 / NE43 / ISO 13849-1"
+   },
+   "theme": "执行机构诊断·气路泄漏-定位器零漂-线圈健康",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_SimAnalogDriftInject",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimAnalogDriftInject.st",
+   "function_tags": [
+    "SimAnalogDriftInject",
+    "通信与产线仿真"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）",
+    "license": "MIT",
+    "ref_tag": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+    "provenance_short": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）"
+   },
+   "theme": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_SimEncoderQuadratureGen",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimEncoderQuadratureGen.st",
+   "function_tags": [
+    "SimEncoderQuadratureGen",
+    "通信与产线仿真"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）",
+    "license": "MIT",
+    "ref_tag": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+    "provenance_short": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）"
+   },
+   "theme": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_SimLinkDropWindow",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimLinkDropWindow.st",
+   "function_tags": [
+    "SimLinkDropWindow",
+    "通信与产线仿真"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）",
+    "license": "MIT",
+    "ref_tag": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+    "provenance_short": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）"
+   },
+   "theme": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_SimPeerLatencyJitter",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimPeerLatencyJitter.st",
+   "function_tags": [
+    "SimPeerLatencyJitter",
+    "通信与产线仿真"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）",
+    "license": "MIT",
+    "ref_tag": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+    "provenance_short": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）"
+   },
+   "theme": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_SimSensorFaultScan",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimSensorFaultScan.st",
+   "function_tags": [
+    "SimSensorFaultScan",
+    "传感器故障扫描仿真"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 61508-2 诊断覆盖率 / Namur NE43 信号越界",
+    "license": "MIT",
+    "ref_tag": "传感器故障扫描仿真·漂移-断线-卡死注入",
+    "provenance_short": "道莅自研 · 依据 IEC 61508-2 诊断覆盖率 / Namur NE43 信号越界"
+   },
+   "theme": "传感器故障扫描仿真·漂移-断线-卡死注入",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_SolenoidCoilHealthDiag",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SolenoidCoilHealthDiag.st",
+   "function_tags": [
+    "SolenoidCoilHealthDiag",
+    "电磁阀线圈健康诊断"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-4 / IEEE 1588 无关；依据 ISO 13849-1 失效模式",
+    "license": "MIT",
+    "ref_tag": "电磁阀线圈健康诊断·吸合电流与温升",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-4 / IEEE 1588 无关；依据 ISO 13849-1 失效模式"
+   },
+   "theme": "电磁阀线圈健康诊断·吸合电流与温升",
+   "bucket_hint": "B5"
+  },
+  {
+   "name": "FC_DL_ValveCycleLifeDiag",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ValveCycleLifeDiag.st",
+   "function_tags": [
+    "ValveCycleLifeDiag",
+    "阀门与执行机构诊断"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107",
+    "license": "MIT",
+    "ref_tag": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107"
+   },
+   "theme": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+   "bucket_hint": "B5"
+  },
+  {
+   "name": "FC_DL_ValveDeadbandDiag",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ValveDeadbandDiag.st",
+   "function_tags": [
+    "ValveDeadbandDiag",
+    "阀门与执行机构诊断"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107",
+    "license": "MIT",
+    "ref_tag": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107"
+   },
+   "theme": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+   "bucket_hint": "B5"
+  },
+  {
+   "name": "FC_DL_ValveHysteresisDiag",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ValveHysteresisDiag.st",
+   "function_tags": [
+    "ValveHysteresisDiag",
+    "阀门与执行机构诊断"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107",
+    "license": "MIT",
+    "ref_tag": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107"
+   },
+   "theme": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+   "bucket_hint": "B5"
+  },
+  {
+   "name": "FC_DL_ValveResponseTimeDiag",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ValveResponseTimeDiag.st",
+   "function_tags": [
+    "ValveResponseTimeDiag",
+    "阀门与执行机构诊断"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107",
+    "license": "MIT",
+    "ref_tag": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107"
+   },
+   "theme": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+   "bucket_hint": "B5"
+  },
+  {
+   "name": "FC_DL_ValveSeatLeakDiag",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ValveSeatLeakDiag.st",
+   "function_tags": [
+    "ValveSeatLeakDiag",
+    "阀门与执行机构诊断"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107",
+    "license": "MIT",
+    "ref_tag": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107"
+   },
+   "theme": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+   "bucket_hint": "B5"
+  },
+  {
+   "name": "FC_DL_ValveStictionDiag",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ValveStictionDiag.st",
+   "function_tags": [
+    "ValveStictionDiag",
+    "阀门与执行机构诊断"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107",
+    "license": "MIT",
+    "ref_tag": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107"
+   },
+   "theme": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+   "bucket_hint": "B5"
+  },
+  {
+   "name": "FC_DL_ValveTravelDeviationDiag",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ValveTravelDeviationDiag.st",
+   "function_tags": [
+    "ValveTravelDeviationDiag",
+    "阀门与执行机构诊断"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107",
+    "license": "MIT",
+    "ref_tag": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+    "provenance_short": "道莅自研 · 依据 IEC 60534-2-1 / ISA-75.01 / EN 60534 / ISO 10816 / Namur NE107"
+   },
+   "theme": "阀门与执行机构诊断·行程-粘滞-回差-死区-泄漏-寿命",
+   "bucket_hint": "B5"
+  },
+  {
+   "name": "FC_DL_Iso8601TimeFrameParse",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_Iso8601TimeFrameParse.st",
+   "function_tags": [
+    "Iso8601TimeFrameParse",
+    "iso 8601 时间帧解析"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 ISO 8601:2019 / RFC 3339",
+    "license": "MIT",
+    "ref_tag": "ISO 8601 时间帧解析",
+    "provenance_short": "道莅自研 · 依据 ISO 8601:2019 / RFC 3339"
+   },
+   "theme": "ISO 8601 时间帧解析",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_NtpTimestampFrameEncode",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_NtpTimestampFrameEncode.st",
+   "function_tags": [
+    "NtpTimestampFrameEncode",
+    "ntpv4 报文时戳帧编码"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 RFC 5905（NTPv4 报文与 64 位时戳）",
+    "license": "MIT",
+    "ref_tag": "NTPv4 报文时戳帧编码",
+    "provenance_short": "道莅自研 · 依据 RFC 5905（NTPv4 报文与 64 位时戳）"
+   },
+   "theme": "NTPv4 报文时戳帧编码",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_PtpOffsetDelayFrameCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_PtpOffsetDelayFrameCalc.st",
+   "function_tags": [
+    "PtpOffsetDelayFrameCalc",
+    "ieee 1588 ptpv2 同步帧偏移与延迟"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEEE 1588-2019（PTPv2 报文、offset/delay 计算）",
+    "license": "MIT",
+    "ref_tag": "IEEE 1588 PTPv2 同步帧偏移与延迟",
+    "provenance_short": "道莅自研 · 依据 IEEE 1588-2019（PTPv2 报文、offset/delay 计算）"
+   },
+   "theme": "IEEE 1588 PTPv2 同步帧偏移与延迟",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_PtpSyncFrameDecode",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_PtpSyncFrameDecode.st",
+   "function_tags": [
+    "PtpSyncFrameDecode",
+    "ieee 1588 ptpv2 同步帧偏移与延迟"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEEE 1588-2019（PTPv2 报文、offset/delay 计算）",
+    "license": "MIT",
+    "ref_tag": "IEEE 1588 PTPv2 同步帧偏移与延迟",
+    "provenance_short": "道莅自研 · 依据 IEEE 1588-2019（PTPv2 报文、offset/delay 计算）"
+   },
+   "theme": "IEEE 1588 PTPv2 同步帧偏移与延迟",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_SnmpBerLengthFrameEncode",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_SnmpBerLengthFrameEncode.st",
+   "function_tags": [
+    "SnmpBerLengthFrameEncode",
+    "snmp ber/asn.1 帧编解码"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 ITU-T X.690（BER/DER）/ RFC 2578（SMIv2 OID）",
+    "license": "MIT",
+    "ref_tag": "SNMP BER/ASN.1 帧编解码",
+    "provenance_short": "道莅自研 · 依据 ITU-T X.690（BER/DER）/ RFC 2578（SMIv2 OID）"
+   },
+   "theme": "SNMP BER/ASN.1 帧编解码",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_SnmpBerTlvFrameScan",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_SnmpBerTlvFrameScan.st",
+   "function_tags": [
+    "SnmpBerTlvFrameScan",
+    "snmp ber/asn.1 帧编解码"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 ITU-T X.690（BER/DER）/ RFC 2578（SMIv2 OID）",
+    "license": "MIT",
+    "ref_tag": "SNMP BER/ASN.1 帧编解码",
+    "provenance_short": "道莅自研 · 依据 ITU-T X.690（BER/DER）/ RFC 2578（SMIv2 OID）"
+   },
+   "theme": "SNMP BER/ASN.1 帧编解码",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_SnmpOidFrameEncode",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_SnmpOidFrameEncode.st",
+   "function_tags": [
+    "SnmpOidFrameEncode",
+    "snmp ber/asn.1 帧编解码"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 ITU-T X.690（BER/DER）/ RFC 2578（SMIv2 OID）",
+    "license": "MIT",
+    "ref_tag": "SNMP BER/ASN.1 帧编解码",
+    "provenance_short": "道莅自研 · 依据 ITU-T X.690（BER/DER）/ RFC 2578（SMIv2 OID）"
+   },
+   "theme": "SNMP BER/ASN.1 帧编解码",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_TimeWrapFrameDiff",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_TimeWrapFrameDiff.st",
+   "function_tags": [
+    "TimeWrapFrameDiff",
+    "时间回绕差分与超时判定"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 61131-3 TIME/DINT 语义 / RFC 5905 回绕处理",
+    "license": "MIT",
+    "ref_tag": "时间回绕差分与超时判定",
+    "provenance_short": "道莅自研 · 依据 IEC 61131-3 TIME/DINT 语义 / RFC 5905 回绕处理"
+   },
+   "theme": "时间回绕差分与超时判定",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_TzOffsetFrameApply",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_TzOffsetFrameApply.st",
+   "function_tags": [
+    "TzOffsetFrameApply",
+    "时区偏移施加与夏令时判定"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IANA tzdata / ISO 8601 时区表示",
+    "license": "MIT",
+    "ref_tag": "时区偏移施加与夏令时判定",
+    "provenance_short": "道莅自研 · 依据 IANA tzdata / ISO 8601 时区表示"
+   },
+   "theme": "时区偏移施加与夏令时判定",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FC_DL_UnixTimeFrameToBcd",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_UnixTimeFrameToBcd.st",
+   "function_tags": [
+    "UnixTimeFrameToBcd",
+    "unix 秒与 bcd 时间码互转"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEEE 1003.1（Epoch）/ IEC 61131-3 BCD 语义",
+    "license": "MIT",
+    "ref_tag": "Unix 秒与 BCD 时间码互转",
+    "provenance_short": "道莅自研 · 依据 IEEE 1003.1（Epoch）/ IEC 61131-3 BCD 语义"
+   },
+   "theme": "Unix 秒与 BCD 时间码互转",
+   "bucket_hint": "B4"
+  },
+  {
+   "name": "FB_DL_SimLineStoppageInject",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SimLineStoppageInject.st",
+   "function_tags": [
+    "SimLineStoppageInject",
+    "通信与产线仿真"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）",
+    "license": "MIT",
+    "ref_tag": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+    "provenance_short": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）"
+   },
+   "theme": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_CeramicBallMillGrindEnergy",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CeramicBallMillGrindEnergy.st",
+   "function_tags": [
+    "CeramicBallMillGrindEnergy",
+    "陶瓷砖"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006",
+    "license": "MIT",
+    "ref_tag": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+    "provenance_short": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006"
+   },
+   "theme": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_CeramicGlazeSlurryDensity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CeramicGlazeSlurryDensity.st",
+   "function_tags": [
+    "CeramicGlazeSlurryDensity",
+    "陶瓷砖"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006",
+    "license": "MIT",
+    "ref_tag": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+    "provenance_short": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006"
+   },
+   "theme": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_CeramicKilnFiringCurveCheck",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CeramicKilnFiringCurveCheck.st",
+   "function_tags": [
+    "CeramicKilnFiringCurveCheck",
+    "陶瓷砖"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006",
+    "license": "MIT",
+    "ref_tag": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+    "provenance_short": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006"
+   },
+   "theme": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_CeramicKilnHeatBalance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CeramicKilnHeatBalance.st",
+   "function_tags": [
+    "CeramicKilnHeatBalance",
+    "陶瓷砖"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006",
+    "license": "MIT",
+    "ref_tag": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+    "provenance_short": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006"
+   },
+   "theme": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_CeramicKilnO2ExcessAir",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CeramicKilnO2ExcessAir.st",
+   "function_tags": [
+    "CeramicKilnO2ExcessAir",
+    "陶瓷砖"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006",
+    "license": "MIT",
+    "ref_tag": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+    "provenance_short": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006"
+   },
+   "theme": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_CeramicPolishingHeadWear",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CeramicPolishingHeadWear.st",
+   "function_tags": [
+    "CeramicPolishingHeadWear",
+    "陶瓷砖"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006",
+    "license": "MIT",
+    "ref_tag": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+    "provenance_short": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006"
+   },
+   "theme": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_CeramicPressCycleOutput",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CeramicPressCycleOutput.st",
+   "function_tags": [
+    "CeramicPressCycleOutput",
+    "陶瓷砖"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006",
+    "license": "MIT",
+    "ref_tag": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+    "provenance_short": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006"
+   },
+   "theme": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_CeramicShrinkageCompensation",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CeramicShrinkageCompensation.st",
+   "function_tags": [
+    "CeramicShrinkageCompensation",
+    "陶瓷砖"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006",
+    "license": "MIT",
+    "ref_tag": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+    "provenance_short": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006"
+   },
+   "theme": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_CeramicSprayDryerHeatDemand",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CeramicSprayDryerHeatDemand.st",
+   "function_tags": [
+    "CeramicSprayDryerHeatDemand",
+    "陶瓷砖"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006",
+    "license": "MIT",
+    "ref_tag": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+    "provenance_short": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006"
+   },
+   "theme": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_CeramicTileFlatnessGrade",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CeramicTileFlatnessGrade.st",
+   "function_tags": [
+    "CeramicTileFlatnessGrade",
+    "陶瓷砖"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006",
+    "license": "MIT",
+    "ref_tag": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+    "provenance_short": "道莅自研 · 依据 GB/T 4100 / GB/T 3810 / JC/T 465 / GB 50546 / ISO 13006"
+   },
+   "theme": "陶瓷砖·球磨-喷雾干燥-压制成型-窑炉-抛光",
+   "bucket_hint": "B7"
+  },
+  {
+   "name": "FC_DL_SimBatchCycleDriver",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SimBatchCycleDriver.st",
+   "function_tags": [
+    "SimBatchCycleDriver",
+    "通信与产线仿真"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）",
+    "license": "MIT",
+    "ref_tag": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+    "provenance_short": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）"
+   },
+   "theme": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+   "bucket_hint": "B8"
+  },
+  {
+   "name": "FC_DL_SimThermalFirstOrderPlant",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SimThermalFirstOrderPlant.st",
+   "function_tags": [
+    "SimThermalFirstOrderPlant",
+    "通信与产线仿真"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T03:05:30",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）",
+    "license": "MIT",
+    "ref_tag": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+    "provenance_short": "道莅自研 · 依据 IEC 61131-3 仿真模型惯例 / OPC UA 伴生规范（虚拟产线）"
+   },
+   "theme": "通信与产线仿真·传感器-执行器-断链-产线节拍",
+   "bucket_hint": "B8"
   }
  ],
  "counts": {
-  "DL_Algo": 388,
   "DL_Base": 1247,
-  "DL_Device": 1117,
-  "DL_MathData": 823,
+  "DL_MathData": 833,
+  "DL_Algo": 388,
+  "DL_Device": 1134,
   "DL_Motion": 275,
-  "DL_Process": 1265
+  "DL_Process": 1278
  },
  "provenance": {
   "version": 1,
@@ -140323,5 +141163,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.33.0",
- "total": 3954
+ "total": 5155
 }

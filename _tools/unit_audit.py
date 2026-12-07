@@ -47,7 +47,8 @@ IND_KW = ("water", "污水", "hvac", "空调", "食品", "包装", "packaging", 
           "lithium", "paper", "造纸",
           "glass", "玻璃", "cement", "水泥",
           "casting", "铸造", "foundry",
-          "semiconductor", "半导体", "封测")
+          "semiconductor", "半导体", "封测", "ceramic", "陶瓷", "玻璃深加工",
+          "钢铁", "冶金", "steel", "注塑", "plastic")
 
 
 def norm_key(x):
@@ -67,7 +68,7 @@ def bucket_of(x):
     name = str(x.get("name", "")).lower()
     tags = " ".join(str(t) for t in (x.get("function_tags") or []) if not isinstance(t, dict)).lower()
     strong = name + " " + tags
-    if any(k in strong for k in SIM_KW):
+    if any(k in strong for k in SIM_KW) or re.search(r"(^|_)sim", name):
         return "B8"
     if any(k in name for k in ("alarm", "fault", "diag", "watchdog", "health", "maint")):
         return "B5"
