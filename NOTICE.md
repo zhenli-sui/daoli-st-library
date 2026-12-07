@@ -423,3 +423,19 @@ FB_DL_RTMFBTimer —— 经去重比对确认均为既有 F_GETCOMPANY / F_GETTI
   B5 报警治理 ×10 —— ISA-18.2-2016、IEC 62682、EEMUA 191、NAMUR NA 102、GB/T 21109、
   IEC 61508-1 表 A.1、ISO 14224、ISO 55000、MIL-STD-2165。
   以上均只取公开标准条文与常数，未复制任何第三方实现代码（clean-room）。
+
+【AUTHOR-R149（2026-12-07）新增 40 件自研件 · 出处标准】
+  B7 造纸 ×10 —— TAPPI TIP 0416、TAPPI T 205/T 411、GB/T 451.2、Valmet/Voith 纸机湿部与压榨操作手册；
+  B7 锂电 ×10 —— GB/T 31485、GB/T 31486、极片涂布/辊压/卷绕工艺规范、先导/赢合设备手册；
+  B6 机器人上下料 ×10 —— ISO 10218-1/-2、ISO/TS 15066、ISO 9283、VDI 2860、FANUC/ABB 上下料章节；
+  B5 报警诊断 ×10 —— ISA-18.2-2016、IEC 62682、EEMUA 191、IEC 61508、ISO 55000。
+  以上为道莅自研 clean-room 实现，仅取公开标准条文与常数，未复制任何第三方实现代码。
+
+## AUTHOR-R150（2026-12-07）
+本批 40 件全部为 **道莅自研（clean-room）**，不含上游 OSS 代码，许可证 MIT。
+依据标准已在每件文件头「溯源 (Origin)」逐件列明：
+- 铸造 10 件：GB/T 2684、JB/T 9221、GB/T 5611、ASM Handbook Vol.15、中频炉厂家手册；
+- 冷链 10 件：ASHRAE Handbook Refrigeration、GB 50072、IARW 指南、ISO 22005、IEC 60068-2-38；
+- 诊断 10 件：ISO 10816-3、ISO 13373-1、ISO 281:2007、ISO 4406、SKF 手册、Randall & Antoni 综述；
+- JSON 10 件：RFC 8259、RFC 3629、ECMA-404。
+对外表述：本批为自研件，不得称为"全部自研库"的一部分；导入件另见各文件头 origin.mode=imported-oss。
