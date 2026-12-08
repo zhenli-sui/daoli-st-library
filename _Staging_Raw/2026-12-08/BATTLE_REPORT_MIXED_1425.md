@@ -16,8 +16,8 @@ T2+ 占比 100%（本班新增件；导入件记 T1 不计入 T2）
 - 逐仓归因：OOP（TcOpen/tco/FisoThemes/nautilus 等）**cand 全 0 或全废**；SRCI 49 候选 self=0 clo=0；
   aixocat 249 候选 69 s 仍 clo=0（E048 缺 OSCAT 全局常量）。与 R161 结论一致：**86 仓池可移植件已耗尽**。
 - 补仓尝试 `st_repo_queue --next 6 --max-kb 2000` → 取回 6 仓全是文档/配置仓
-  （TwinCAT-LibraryCategories 2KB、.config 4KB、st-mode 12KB、awesome-structured-text 21KB、oscat-docs 26KB、iOSCategories 26KB），
-  **零 ST 源**。根因：队列无"最小 ST 文件数 + 非 OOP"过滤，按体积取仓必然取到这类。
+  （TwinCAT-LibraryCategories 2KB、.config 4KB、st-mode 12KB、awesome-structured-text 21KB、oscat-docs 26KB、iOSCategories 26KB），**零 ST 源**。
+- 根因：队列无"最小 ST 文件数 + 非 OOP"过滤，按体积取仓必然取到这类；**不修则 A 段永远 0**。
 - 结论：**v4 的 600/日 不可能由 A 段承担**。建议导入线改周批，且先补筛选器（见欠账）。
 
 ## 三、B 段自研：三包 48 件，逐件闸门
@@ -56,7 +56,5 @@ T2+ 占比 100%（本班新增件；导入件记 T1 不计入 T2）
 ## 五、收尾与欠账
 - AUTHOR_LOG 已追加；飞书群 oc_b6dc…5526 已发（bot）；锁已释放；Git 走 REST 定点推。
 - **欠账 1（最高）**：48 件 T3 运行测试待 MAINTAIN 班补（测试状态一律"待执行"，不写"通过"）。
-- **欠账 2**：`st_repo_queue` 缺 ST 文件数过滤，导致补仓无效——不修则 A 段永远 0。
-- **欠账 3**：960 件历史未登记文件（bosc/import 遗留）仍待分诊；registry 有 1 处重名条目。
-- **口径提醒**：B7 归桶要求名称或 tags 命中行业词表，轨道交通/海水淡化/空分/氯碱等不在词表内，
-  只能落 B6。若要扩这些域，需先扩 `IND_KW`，否则做了也不算 B7。
+- **欠账 2+3**：`st_repo_queue` 缺 ST 文件数过滤（不修则 A 段永远 0）；960 件历史未登记文件（bosc 遗留）待分诊，registry 有 1 处重名条目。
+- **口径提醒**：B7 归桶要求名称或 tags 命中行业词表；轨道交通/海水淡化/空分/氯碱不在词表内只能落 B6，扩域须先扩 `IND_KW`。
