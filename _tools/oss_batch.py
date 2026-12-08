@@ -83,9 +83,13 @@ def parse_tcpou(p):
         decl = (d.text or "") if d is not None else ""
         if not name or not decl.strip():
             return None
-        if not re.search(r"(?is)^\s*TYPE\s+\w+\s*:", decl.strip()):
-            decl = "TYPE %s :\n%s\nEND_TYPE" % (name, decl.strip())
-        return ("TYPE", name, decl.strip())
+        # 判定"是否已自带 TYPE 头"必须先剥掉前置注释行（/// 或 (* *) 或 //），
+        # 否则 `^\s*TYPE` 会因注释开头而失配 → 二次包裹 → 头部 E007（2026-12-08 事故）
+        body = decl.strip()
+        probe = re.sub(r"(?m)^\s*(?://.*|\(\*.*?\*\)|\*.*)$", "", body)
+        if not re.search(r"(?is)\bTYPE\s+\w+\s*:", probe):
+            body = "TYPE %s :\n%s\nEND_TYPE" % (name, body)
+        return ("TYPE", name, body)
     name = (pou.get("Name") or "").strip()
     d = pou.find("Declaration")
     decl = (d.text or "") if d is not None else ""
