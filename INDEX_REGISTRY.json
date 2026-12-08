@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.31.0",
- "total_components": 5266,
- "last_updated": "2026-12-08T08:13:39+08:00",
+ "total_components": 5431,
+ "last_updated": "2026-12-08T11:15:00+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -145085,14 +145085,4645 @@
    "description": "确认/非确认服务码归属集合与报警事件族判别",
    "catalog": "generated-r157",
    "case": "generated-r157"
+  },
+  {
+   "name": "FC_DL_SrciBytesToRCSupportedFunctions",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciBytesToRCSupportedFunctions.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 687,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "BYTESTORCSUPPORTEDFUNCTIONS",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU BYTESTORCSUPPORTEDFUNCTIONS",
+   "_key": "BYTESTORCSUPPORTEDFUNCTIONS",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciByteToAxisExternalUsed",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciByteToAxisExternalUsed.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 82,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "BYTETOAXISEXTERNALUSED",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU BYTETOAXISEXTERNALUSED",
+   "_key": "BYTETOAXISEXTERNALUSED",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciByteToAxisJointUsed",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciByteToAxisJointUsed.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 82,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "BYTETOAXISJOINTUSED",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU BYTETOAXISJOINTUSED",
+   "_key": "BYTETOAXISJOINTUSED",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciByteToFragmentAction",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciByteToFragmentAction.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 67,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "BYTETOFRAGMENTACTION",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU BYTETOFRAGMENTACTION",
+   "_key": "BYTETOFRAGMENTACTION",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciByteToVersion",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciByteToVersion.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 67,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "BYTETOVERSION",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU BYTETOVERSION",
+   "_key": "BYTETOVERSION",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciDwordToRaStatusWord",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciDwordToRaStatusWord.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 209,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "DWORDTORASTATUSWORD",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU DWORDTORASTATUSWORD",
+   "_key": "DWORDTORASTATUSWORD",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciFragmentActionToByte",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciFragmentActionToByte.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 67,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FRAGMENTACTIONTOBYTE",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU FRAGMENTACTIONTOBYTE",
+   "_key": "FRAGMENTACTIONTOBYTE",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciPlcOptionalCyclicToUint",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciPlcOptionalCyclicToUint.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 100,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "PLCOPTIONALCYCLICTOUINT",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU PLCOPTIONALCYCLICTOUINT",
+   "_key": "PLCOPTIONALCYCLICTOUINT",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciRobOptionalCyclicToUint",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciRobOptionalCyclicToUint.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 103,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ROBOPTIONALCYCLICTOUINT",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU ROBOPTIONALCYCLICTOUINT",
+   "_key": "ROBOPTIONALCYCLICTOUINT",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciVersionToByte",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciVersionToByte.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 67,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "VERSIONTOBYTE",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU VERSIONTOBYTE",
+   "_key": "VERSIONTOBYTE",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciJOGCONTROLTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciJOGCONTROLTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 313,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "JOG_CONTROL_TO_STRING",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU JOG_CONTROL_TO_STRING",
+   "_key": "JOG_CONTROL_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciMESSAGETYPETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciMESSAGETYPETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 99,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "MESSAGE_TYPE_TO_STRING",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU MESSAGE_TYPE_TO_STRING",
+   "_key": "MESSAGE_TYPE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciABORTINGMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciABORTINGMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ABORTING_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU ABORTING_MODE_TO_STRING",
+   "_key": "ABORTING_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciAREATYPETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciAREATYPETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "AREA_TYPE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU AREA_TYPE_TO_STRING",
+   "_key": "AREA_TYPE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciARMCONFIGELBOWTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciARMCONFIGELBOWTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ARM_CONFIG_ELBOW_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU ARM_CONFIG_ELBOW_TO_STRING",
+   "_key": "ARM_CONFIG_ELBOW_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciARMCONFIGSHOULDERTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciARMCONFIGSHOULDERTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ARM_CONFIG_SHOULDER_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU ARM_CONFIG_SHOULDER_TO_STRING",
+   "_key": "ARM_CONFIG_SHOULDER_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciARMCONFIGWRISTTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciARMCONFIGWRISTTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ARM_CONFIG_WRIST_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU ARM_CONFIG_WRIST_TO_STRING",
+   "_key": "ARM_CONFIG_WRIST_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciBLENDINGMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciBLENDINGMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 70,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "BLENDING_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU BLENDING_MODE_TO_STRING",
+   "_key": "BLENDING_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciCIRCMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciCIRCMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "CIRC_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU CIRC_MODE_TO_STRING",
+   "_key": "CIRC_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciCIRCPLANETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciCIRCPLANETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "CIRC_PLANE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU CIRC_PLANE_TO_STRING",
+   "_key": "CIRC_PLANE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciCMDMESSAGESTATETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciCMDMESSAGESTATETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 79,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "CMD_MESSAGE_STATE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU CMD_MESSAGE_STATE_TO_STRING",
+   "_key": "CMD_MESSAGE_STATE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciCMDTYPETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciCMDTYPETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 520,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "CMD_TYPE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU CMD_TYPE_TO_STRING",
+   "_key": "CMD_TYPE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciCOLLISIONREACTIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciCOLLISIONREACTIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "COLLISION_REACTION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU COLLISION_REACTION_MODE_TO_STRING",
+   "_key": "COLLISION_REACTION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciCONNECTIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciCONNECTIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "CONNECTION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU CONNECTION_MODE_TO_STRING",
+   "_key": "CONNECTION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciCONVEYORTYPETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciCONVEYORTYPETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "CONVEYOR_TYPE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU CONVEYOR_TYPE_TO_STRING",
+   "_key": "CONVEYOR_TYPE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciDATAENABLESYNCTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciDATAENABLESYNCTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 94,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "DATA_ENABLE_SYNC_TO_STRING",
+    "deps": [
+     "BYTE_TO_STRING_BIN"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU DATA_ENABLE_SYNC_TO_STRING",
+   "_key": "DATA_ENABLE_SYNC_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciDATAINSYNCTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciDATAINSYNCTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 73,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "DATA_IN_SYNC_TO_STRING",
+    "deps": [
+     "BYTE_TO_STRING_BIN"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU DATA_IN_SYNC_TO_STRING",
+   "_key": "DATA_IN_SYNC_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciDATATYPETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciDATATYPETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 88,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "DATA_TYPE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU DATA_TYPE_TO_STRING",
+   "_key": "DATA_TYPE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciDEFINITIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciDEFINITIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "DEFINITION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU DEFINITION_MODE_TO_STRING",
+   "_key": "DEFINITION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciDETECTIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciDETECTIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "DETECTION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU DETECTION_MODE_TO_STRING",
+   "_key": "DETECTION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciERRORREACTIONTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciERRORREACTIONTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ERROR_REACTION_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU ERROR_REACTION_TO_STRING",
+   "_key": "ERROR_REACTION_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciERRORTRIGGERMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciERRORTRIGGERMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 79,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ERROR_TRIGGER_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU ERROR_TRIGGER_MODE_TO_STRING",
+   "_key": "ERROR_TRIGGER_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciEXECUTIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciEXECUTIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 73,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "EXECUTION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU EXECUTION_MODE_TO_STRING",
+   "_key": "EXECUTION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciEXTERNALAXESFLAGSTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciEXTERNALAXESFLAGSTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 75,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "EXTERNAL_AXES_FLAGS_TO_STRING",
+    "deps": [
+     "BYTE_TO_STRING_BIN"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU EXTERNAL_AXES_FLAGS_TO_STRING",
+   "_key": "EXTERNAL_AXES_FLAGS_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciFRAMECALCULATIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciFRAMECALCULATIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FRAME_CALCULATION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU FRAME_CALCULATION_MODE_TO_STRING",
+   "_key": "FRAME_CALCULATION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciINTERPOLATIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciINTERPOLATIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "INTERPOLATION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU INTERPOLATION_MODE_TO_STRING",
+   "_key": "INTERPOLATION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciJOGMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciJOGMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "JOG_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU JOG_MODE_TO_STRING",
+   "_key": "JOG_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciLIMITMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciLIMITMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LIMIT_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU LIMIT_MODE_TO_STRING",
+   "_key": "LIMIT_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciLOADMEASUREMENTMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciLOADMEASUREMENTMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LOAD_MEASUREMENT_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU LOAD_MEASUREMENT_MODE_TO_STRING",
+   "_key": "LOAD_MEASUREMENT_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciLOADMEASUREMENTSTEPSTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciLOADMEASUREMENTSTEPSTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 73,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LOAD_MEASUREMENT_STEPS_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU LOAD_MEASUREMENT_STEPS_TO_STRING",
+   "_key": "LOAD_MEASUREMENT_STEPS_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciLOGONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciLOGONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LOGON_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU LOGON_MODE_TO_STRING",
+   "_key": "LOGON_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciMEASUREINGUNITMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciMEASUREINGUNITMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "MEASUREING_UNIT_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU MEASUREING_UNIT_MODE_TO_STRING",
+   "_key": "MEASUREING_UNIT_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciMEASURINGIOMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciMEASURINGIOMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 72,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "MEASURING_IO_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU MEASURING_IO_MODE_TO_STRING",
+   "_key": "MEASURING_IO_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciMEASURINGUNITMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciMEASURINGUNITMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "MEASURING_UNIT_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU MEASURING_UNIT_MODE_TO_STRING",
+   "_key": "MEASURING_UNIT_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciMESSAGELEVELTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciMESSAGELEVELTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "MESSAGE_LEVEL_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU MESSAGE_LEVEL_TO_STRING",
+   "_key": "MESSAGE_LEVEL_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciOPERATIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciOPERATIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 93,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "OPERATION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU OPERATION_MODE_TO_STRING",
+   "_key": "OPERATION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciORIMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciORIMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ORI_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU ORI_MODE_TO_STRING",
+   "_key": "ORI_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciPATHCHOICETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciPATHCHOICETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:01+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "PATH_CHOICE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU PATH_CHOICE_TO_STRING",
+   "_key": "PATH_CHOICE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciSEVERITYTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciSEVERITYTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 86,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SEVERITY_TO_STRING",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU SEVERITY_TO_STRING",
+   "_key": "SEVERITY_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciPROCESSINGMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciPROCESSINGMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 79,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "PROCESSING_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU PROCESSING_MODE_TO_STRING",
+   "_key": "PROCESSING_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciREFERENCEELEMENTTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciREFERENCEELEMENTTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 70,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "REFERENCE_ELEMENT_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU REFERENCE_ELEMENT_TO_STRING",
+   "_key": "REFERENCE_ELEMENT_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciRESISTANTFORCEMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciRESISTANTFORCEMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "RESISTANT_FORCE_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU RESISTANT_FORCE_MODE_TO_STRING",
+   "_key": "RESISTANT_FORCE_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciRETURNMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciRETURNMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "RETURN_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU RETURN_MODE_TO_STRING",
+   "_key": "RETURN_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciROBOTAXESFLAGSTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciROBOTAXESFLAGSTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 75,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ROBOT_AXES_FLAGS_TO_STRING",
+    "deps": [
+     "BYTE_TO_STRING_BIN"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU ROBOT_AXES_FLAGS_TO_STRING",
+   "_key": "ROBOT_AXES_FLAGS_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciSENSORCONNECTIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciSENSORCONNECTIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 66,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SENSOR_CONNECTION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU SENSOR_CONNECTION_MODE_TO_STRING",
+   "_key": "SENSOR_CONNECTION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciSEQUENCEFLAGTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciSEQUENCEFLAGTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SEQUENCE_FLAG_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU SEQUENCE_FLAG_TO_STRING",
+   "_key": "SEQUENCE_FLAG_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciSINGULARITYAVOIDANCEMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciSINGULARITYAVOIDANCEMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 63,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SINGULARITY_AVOIDANCE_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU SINGULARITY_AVOIDANCE_MODE_TO_STRING",
+   "_key": "SINGULARITY_AVOIDANCE_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciSPLINEMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciSPLINEMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SPLINE_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU SPLINE_MODE_TO_STRING",
+   "_key": "SPLINE_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciSTEPMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciSTEPMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "STEP_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU STEP_MODE_TO_STRING",
+   "_key": "STEP_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciSTOPMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciSTOPMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 63,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "STOP_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU STOP_MODE_TO_STRING",
+   "_key": "STOP_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciSYNCINMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciSYNCINMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SYNC_IN_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU SYNC_IN_MODE_TO_STRING",
+   "_key": "SYNC_IN_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciSYNCMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciSYNCMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SYNC_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU SYNC_MODE_TO_STRING",
+   "_key": "SYNC_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciSYNCREACTIONTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciSYNCREACTIONTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 69,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SYNC_REACTION_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU SYNC_REACTION_TO_STRING",
+   "_key": "SYNC_REACTION_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciSYNCTIMETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciSYNCTIMETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SYNC_TIME_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU SYNC_TIME_TO_STRING",
+   "_key": "SYNC_TIME_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciTHRESHOLDMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciTHRESHOLDMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "THRESHOLD_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU THRESHOLD_MODE_TO_STRING",
+   "_key": "THRESHOLD_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciTOOLCALCULATIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciTOOLCALCULATIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 70,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TOOL_CALCULATION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU TOOL_CALCULATION_MODE_TO_STRING",
+   "_key": "TOOL_CALCULATION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciTRAJECTORYMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciTRAJECTORYMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TRAJECTORY_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU TRAJECTORY_MODE_TO_STRING",
+   "_key": "TRAJECTORY_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciTRANSFORMMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciTRANSFORMMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 72,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TRANSFORM_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU TRANSFORM_MODE_TO_STRING",
+   "_key": "TRANSFORM_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciTRIGGERCONDITIONTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciTRIGGERCONDITIONTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 82,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TRIGGER_CONDITION_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU TRIGGER_CONDITION_TO_STRING",
+   "_key": "TRIGGER_CONDITION_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciTRIGGERMODEIOTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciTRIGGERMODEIOTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 172,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TRIGGER_MODE_IO_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU TRIGGER_MODE_IO_TO_STRING",
+   "_key": "TRIGGER_MODE_IO_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciTRIGGERMODELIMITTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciTRIGGERMODELIMITTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TRIGGER_MODE_LIMIT_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU TRIGGER_MODE_LIMIT_TO_STRING",
+   "_key": "TRIGGER_MODE_LIMIT_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciTRIGGERMODEMEASUREMENTTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciTRIGGERMODEMEASUREMENTTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TRIGGER_MODE_MEASUREMENT_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU TRIGGER_MODE_MEASUREMENT_TO_STRING",
+   "_key": "TRIGGER_MODE_MEASUREMENT_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciTRIGGERREACTIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciTRIGGERREACTIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TRIGGER_REACTION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU TRIGGER_REACTION_MODE_TO_STRING",
+   "_key": "TRIGGER_REACTION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciTURNMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciTURNMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TURN_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU TURN_MODE_TO_STRING",
+   "_key": "TURN_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciUNITLIMITAXISTOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciUNITLIMITAXISTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "UNIT_LIMIT_AXIS_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU UNIT_LIMIT_AXIS_TO_STRING",
+   "_key": "UNIT_LIMIT_AXIS_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_SrciWORKAREAREACTIONMODETOSTRING",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciWORKAREAREACTIONMODETOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 68,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:25:41+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "WORK_AREA_REACTION_MODE_TO_STRING",
+    "deps": [
+     "STRREPLACE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU WORK_AREA_REACTION_MODE_TO_STRING",
+   "_key": "WORK_AREA_REACTION_MODE_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FBRampPump",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FBRampPump.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FB_RAMPPUMP",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FB_RAMPPUMP",
+   "_key": "FB_RAMPPUMP",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FBPumpWiloIF",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FBPumpWiloIF.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 31,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FB_PUMPWILOIF",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FB_PUMPWILOIF",
+   "_key": "FB_PUMPWILOIF",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2BUFFERTOSTRING",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2BUFFERTOSTRING.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 77,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "BUFFER_TO_STRING",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU BUFFER_TO_STRING",
+   "_key": "BUFFER_TO_STRING",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2PARSET",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2PARSET.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 109,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "PARSET",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU PARSET",
+   "_key": "PARSET",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2SIGNAL",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2SIGNAL.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SIGNAL",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU SIGNAL",
+   "_key": "SIGNAL",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2TUNE",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2TUNE.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 115,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TUNE",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU TUNE",
+   "_key": "TUNE",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2TUNE2",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2TUNE2.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 128,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TUNE2",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU TUNE2",
+   "_key": "TUNE2",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FTDERIV",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FTDERIV.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 72,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FT_DERIV",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FT_DERIV",
+   "_key": "FT_DERIV",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FTPIWL",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FTPIWL.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 107,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FT_PIWL",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FT_PIWL",
+   "_key": "FT_PIWL",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FTPT1",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FTPT1.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 84,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FT_PT1",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FT_PT1",
+   "_key": "FT_PT1",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FTTN16",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FTTN16.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FT_TN16",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FT_TN16",
+   "_key": "FT_TN16",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FTTN64",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FTTN64.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FT_TN64",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FT_TN64",
+   "_key": "FT_TN64",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FTTN8",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FTTN8.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FT_TN8",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FT_TN8",
+   "_key": "FT_TN8",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2INTEGRATE",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2INTEGRATE.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "INTEGRATE",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU INTEGRATE",
+   "_key": "INTEGRATE",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2CYCLETIME",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2CYCLETIME.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 74,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "CYCLE_TIME",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU CYCLE_TIME",
+   "_key": "CYCLE_TIME",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2DTSIMU",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2DTSIMU.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 67,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "DT_SIMU",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU DT_SIMU",
+   "_key": "DT_SIMU",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2MD",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2MD.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 80,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "M_D",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU M_D",
+   "_key": "M_D",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2MT",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2MT.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 72,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "M_T",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU M_T",
+   "_key": "M_T",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2MTX",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2MTX.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 116,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "M_TX",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU M_TX",
+   "_key": "M_TX",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2ONTIME",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2ONTIME.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 105,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ONTIME",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU ONTIME",
+   "_key": "ONTIME",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2TCMS",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2TCMS.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TC_MS",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU TC_MS",
+   "_key": "TC_MS",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2TCS",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2TCS.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TC_S",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU TC_S",
+   "_key": "TC_S",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2TCUS",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2TCUS.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TC_US",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU TC_US",
+   "_key": "TC_US",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2GENPULSE",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2GENPULSE.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 68,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "GEN_PULSE",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU GEN_PULSE",
+   "_key": "GEN_PULSE",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2GENPW2",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2GENPW2.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 98,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "GEN_PW2",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU GEN_PW2",
+   "_key": "GEN_PW2",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2RMPW",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2RMPW.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 91,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "RMP_W",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU RMP_W",
+   "_key": "RMP_W",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2RMPW",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2RMPW.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 70,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "_RMP_W",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU _RMP_W",
+   "_key": "_RMP_W",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FILTERDW",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FILTERDW.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FILTER_DW",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FILTER_DW",
+   "_key": "FILTER_DW",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FILTERI",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FILTERI.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FILTER_I",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FILTER_I",
+   "_key": "FILTER_I",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FILTERW",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FILTERW.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FILTER_W",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FILTER_W",
+   "_key": "FILTER_W",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2SH1",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2SH1.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SH_1",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU SH_1",
+   "_key": "SH_1",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2LISTCLEAN",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2LISTCLEAN.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 66,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LIST_CLEAN",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU LIST_CLEAN",
+   "_key": "LIST_CLEAN",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2LISTGET",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2LISTGET.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 68,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LIST_GET",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU LIST_GET",
+   "_key": "LIST_GET",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2LISTLEN",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2LISTLEN.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LIST_LEN",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU LIST_LEN",
+   "_key": "LIST_LEN",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2LISTNEXT",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2LISTNEXT.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 78,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LIST_NEXT",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU LIST_NEXT",
+   "_key": "LIST_NEXT",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2LISTRETRIEVE",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2LISTRETRIEVE.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 77,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LIST_RETRIEVE",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU LIST_RETRIEVE",
+   "_key": "LIST_RETRIEVE",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2LISTRETRIEVELAST",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2LISTRETRIEVELAST.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LIST_RETRIEVE_LAST",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU LIST_RETRIEVE_LAST",
+   "_key": "LIST_RETRIEVE_LAST",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2CLKPRG",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2CLKPRG.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "CLK_PRG",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU CLK_PRG",
+   "_key": "CLK_PRG",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2CLKPULSE",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2CLKPULSE.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "CLK_PULSE",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU CLK_PULSE",
+   "_key": "CLK_PULSE",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2CYCLE4",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2CYCLE4.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 84,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "CYCLE_4",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU CYCLE_4",
+   "_key": "CYCLE_4",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2GENSQ",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2GENSQ.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "GEN_SQ",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU GEN_SQ",
+   "_key": "GEN_SQ",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2SCHEDULER",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2SCHEDULER.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 88,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SCHEDULER",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU SCHEDULER",
+   "_key": "SCHEDULER",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2SEQUENCE4",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2SEQUENCE4.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 183,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SEQUENCE_4",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU SEQUENCE_4",
+   "_key": "SEQUENCE_4",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2SEQUENCE8",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2SEQUENCE8.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 264,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SEQUENCE_8",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU SEQUENCE_8",
+   "_key": "SEQUENCE_8",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2TMAX",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2TMAX.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TMAX",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU TMAX",
+   "_key": "TMAX",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2TOF1",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2TOF1.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TOF_1",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU TOF_1",
+   "_key": "TOF_1",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2TP1",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2TP1.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TP_1",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU TP_1",
+   "_key": "TP_1",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2TP1D",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2TP1D.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 69,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TP_1D",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU TP_1D",
+   "_key": "TP_1D",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2TPX",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2TPX.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TP_X",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU TP_X",
+   "_key": "TP_X",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FTRMP",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FTRMP.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 90,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FT_RMP",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FT_RMP",
+   "_key": "FT_RMP",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2ESRMONB8",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2ESRMONB8.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 150,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ESR_MON_B8",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU ESR_MON_B8",
+   "_key": "ESR_MON_B8",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2DWORDTOSTRB",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2DWORDTOSTRB.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "DWORD_TO_STRB",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU DWORD_TO_STRB",
+   "_key": "DWORD_TO_STRB",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2RTCMS",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2RTCMS.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 72,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "RTC_MS",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU RTC_MS",
+   "_key": "RTC_MS",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2SDTTOTOD",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2SDTTOTOD.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SDT_TO_TOD",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU SDT_TO_TOD",
+   "_key": "SDT_TO_TOD",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2ACTUATORCOIL",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2ACTUATORCOIL.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 74,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ACTUATOR_COIL",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU ACTUATOR_COIL",
+   "_key": "ACTUATOR_COIL",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2PULSELENGTH",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2PULSELENGTH.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 77,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "PULSE_LENGTH",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU PULSE_LENGTH",
+   "_key": "PULSE_LENGTH",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2PULSET",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2PULSET.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "PULSE_T",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU PULSE_T",
+   "_key": "PULSE_T",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2SWITCHI",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2SWITCHI.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 81,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SWITCH_I",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU SWITCH_I",
+   "_key": "SWITCH_I",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2BLINDSET",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2BLINDSET.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 94,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "BLIND_SET",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU BLIND_SET",
+   "_key": "BLIND_SET",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2IRTRANSRCV11",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2IRTRANSRCV11.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "IRTRANS_RCV_1_1",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU IRTRANS_RCV_1_1",
+   "_key": "IRTRANS_RCV_1_1",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2IRTRANSRCV41",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2IRTRANSRCV41.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "IRTRANS_RCV_4_1",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU IRTRANS_RCV_4_1",
+   "_key": "IRTRANS_RCV_4_1",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2IRTRANSRCV81",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2IRTRANSRCV81.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 69,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "IRTRANS_RCV_8_1",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU IRTRANS_RCV_8_1",
+   "_key": "IRTRANS_RCV_8_1",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2ELEMENTGET",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2ELEMENTGET.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "ELEMENT_GET",
+    "deps": []
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU ELEMENT_GET",
+   "_key": "ELEMENT_GET",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2LISTADD",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2LISTADD.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LIST_ADD",
+    "deps": [
+     "CHR_TO_STRING"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU LIST_ADD",
+   "_key": "LIST_ADD",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2LISTINSERT",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2LISTINSERT.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 78,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LIST_INSERT",
+    "deps": [
+     "CHR_TO_STRING"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU LIST_INSERT",
+   "_key": "LIST_INSERT",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2LAMBERTW",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2LAMBERTW.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "LAMBERT_W",
+    "deps": [
+     "REAL_TO_DW"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU LAMBERT_W",
+   "_key": "LAMBERT_W",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2TOUML",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2TOUML.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T08:26:19+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "TO_UML",
+    "deps": [
+     "CHR_TO_STRING"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU TO_UML",
+   "_key": "TO_UML",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_MineBeltDriftSwitchSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MineBeltDriftSwitchSeq.st",
+   "function_tags": [
+    "矿山",
+    "带式输送机",
+    "跑偏保护",
+    "分级停机",
+    "锁存"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "矿山"
+   },
+   "_key": "MINEBELTDRIFTSWITCHSEQ",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_MineRoofPressureTrend",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MineRoofPressureTrend.st",
+   "function_tags": [
+    "矿山",
+    "顶板来压",
+    "液压支架",
+    "压力趋势",
+    "预警"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "矿山"
+   },
+   "_key": "MINEROOFPRESSURETREND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MineBlastingFumeClearTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MineBlastingFumeClearTime.st",
+   "function_tags": [
+    "矿山",
+    "爆破",
+    "炮烟稀释",
+    "换气次数"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "矿山"
+   },
+   "_key": "MINEBLASTINGFUMECLEARTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MineSpontaneousCombIndex",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MineSpontaneousCombIndex.st",
+   "function_tags": [
+    "矿山",
+    "煤自燃",
+    "标志气体",
+    "CO比值",
+    "防灭火"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "矿山"
+   },
+   "_key": "MINESPONTANEOUSCOMBINDEX",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_MineGasDrainageConcentration",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MineGasDrainageConcentration.st",
+   "function_tags": [
+    "矿山",
+    "瓦斯抽采",
+    "浓度联锁",
+    "停抽"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "矿山"
+   },
+   "_key": "MINEGASDRAINAGECONCENTRATION",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_MineAuxFanOverrideSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MineAuxFanOverrideSeq.st",
+   "function_tags": [
+    "矿山",
+    "局部通风",
+    "双机切换",
+    "无风窗口"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "矿山"
+   },
+   "_key": "MINEAUXFANOVERRIDESEQ",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_MineHoistRopeTensionDiff",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MineHoistRopeTensionDiff.st",
+   "function_tags": [
+    "矿山",
+    "多绳提升",
+    "张力平衡",
+    "钢丝绳"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "矿山"
+   },
+   "_key": "MINEHOISTROPETENSIONDIFF",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_MineRefugeChamberAirSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MineRefugeChamberAirSeq.st",
+   "function_tags": [
+    "矿山",
+    "避难硐室",
+    "正压",
+    "供氧"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "矿山"
+   },
+   "_key": "MINEREFUGECHAMBERAIRSEQ",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MineAirflowBranchAlloc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MineAirflowBranchAlloc.st",
+   "function_tags": [
+    "矿山",
+    "分支风量",
+    "按需分风",
+    "欠风"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "矿山"
+   },
+   "_key": "MINEAIRFLOWBRANCHALLOC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MineDustSuppressionWaterCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MineDustSuppressionWaterCalc.st",
+   "function_tags": [
+    "矿山",
+    "降尘",
+    "喷雾",
+    "用水量"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "矿山"
+   },
+   "_key": "MINEDUSTSUPPRESSIONWATERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MbusFrameVarDecode",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_MbusFrameVarDecode.st",
+   "function_tags": [
+    "M-Bus",
+    "EN13757",
+    "frame",
+    "checksum",
+    "仪表总线"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "M-Bus"
+   },
+   "_key": "MBUSFRAMEVARDECODE",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_MbusMultiFrameReassemble",
+   "category": "DL_Comm",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Comm\\FB_DL_MbusMultiFrameReassemble.st",
+   "function_tags": [
+    "M-Bus",
+    "多帧",
+    "FCB",
+    "frame",
+    "重组"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "M-Bus"
+   },
+   "_key": "MBUSMULTIFRAMEREASSEMBLE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MbusVifFieldFrameEncode",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_MbusVifFieldFrameEncode.st",
+   "function_tags": [
+    "M-Bus",
+    "DIF",
+    "VIF",
+    "frame",
+    "编码"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "M-Bus"
+   },
+   "_key": "MBUSVIFFIELDFRAMEENCODE",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_MbusSlaveCollisionFrameSeq",
+   "category": "DL_Comm",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Comm\\FB_DL_MbusSlaveCollisionFrameSeq.st",
+   "function_tags": [
+    "M-Bus",
+    "抄表巡检",
+    "地址冲突",
+    "frame"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "M-Bus"
+   },
+   "_key": "MBUSSLAVECOLLISIONFRAMESEQ",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_KnxShortFrameCodec",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_KnxShortFrameCodec.st",
+   "function_tags": [
+    "KNX",
+    "短帧",
+    "偶校验",
+    "frame",
+    "楼宇"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "KNX"
+   },
+   "_key": "KNXSHORTFRAMECODEC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_KnxDptTimeFrameEncode",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_KnxDptTimeFrameEncode.st",
+   "function_tags": [
+    "KNX",
+    "DPT",
+    "时间报文",
+    "frame"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "KNX"
+   },
+   "_key": "KNXDPTTIMEFRAMEENCODE",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_KnxGroupAddrFrameFilter",
+   "category": "DL_Comm",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Comm\\FB_DL_KnxGroupAddrFrameFilter.st",
+   "function_tags": [
+    "KNX",
+    "组地址",
+    "过滤",
+    "frame"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "KNX"
+   },
+   "_key": "KNXGROUPADDRFRAMEFILTER",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_KnxBusAccessFrameArbitrate",
+   "category": "DL_Comm",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Comm\\FB_DL_KnxBusAccessFrameArbitrate.st",
+   "function_tags": [
+    "KNX",
+    "CSMA",
+    "优先级",
+    "退避",
+    "frame"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "KNX"
+   },
+   "_key": "KNXBUSACCESSFRAMEARBITRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PowerlinkSocFrameBuild",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_PowerlinkSocFrameBuild.st",
+   "function_tags": [
+    "POWERLINK",
+    "SoC",
+    "frame",
+    "实时以太网"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "POWERLINK"
+   },
+   "_key": "POWERLINKSOCFRAMEBUILD",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_PowerlinkNodeScanFrameSeq",
+   "category": "DL_Comm",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Comm\\FB_DL_PowerlinkNodeScanFrameSeq.st",
+   "function_tags": [
+    "POWERLINK",
+    "节点识别",
+    "扫描",
+    "frame"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "POWERLINK"
+   },
+   "_key": "POWERLINKNODESCANFRAMESEQ",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_PowerlinkCycleJitterFrameMonitor",
+   "category": "DL_Comm",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Comm\\FB_DL_PowerlinkCycleJitterFrameMonitor.st",
+   "function_tags": [
+    "POWERLINK",
+    "抖动",
+    "等时周期",
+    "frame"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "POWERLINK"
+   },
+   "_key": "POWERLINKCYCLEJITTERFRAMEMONITOR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PowerlinkPrcFrameSeqCheck",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_PowerlinkPrcFrameSeqCheck.st",
+   "function_tags": [
+    "POWERLINK",
+    "PRq",
+    "PRes",
+    "frame",
+    "序列校验"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:15:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/AUTHOR-R158/行业族+协议帧层）",
+    "license": "MIT",
+    "ref_tag": "POWERLINK"
+   },
+   "_key": "POWERLINKPRCFRAMESEQCHECK",
+   "_t": "T2"
   }
  ],
  "counts": {
-  "DL_Base": 1247,
+  "DL_Base": 1314,
   "DL_MathData": 853,
   "DL_Algo": 388,
   "DL_Device": 1155,
-  "DL_Motion": 275,
+  "DL_Motion": 351,
   "DL_Process": 1348
  },
  "provenance": {
