@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.0",
- "total_components": 5621,
- "last_updated": "2026-12-08T15:10:09+08:00",
+ "total_components": 5641,
+ "last_updated": "2026-12-08T23:50:00+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -154052,16 +154052,457 @@
    },
    "_key": "MECHATROLINKFRAMECMDDECODE",
    "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SemiconductorDieAttachForceCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SemiconductorDieAttachForceCtrl.st",
+   "function_tags": [
+    "die-attach",
+    "bond-force",
+    "semiconductor",
+    "packaging"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "SEMICONDUCTORDIEATTACHFORCECTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SemiconductorWireBondLoopCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SemiconductorWireBondLoopCtrl.st",
+   "function_tags": [
+    "wire-bond",
+    "loop-height",
+    "semiconductor",
+    "packaging"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "SEMICONDUCTORWIREBONDLOOPCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SemiconductorMoldCureTempRamp",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SemiconductorMoldCureTempRamp.st",
+   "function_tags": [
+    "mold-cure",
+    "temperature-profile",
+    "semiconductor",
+    "packaging"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "SEMICONDUCTORMOLDCURETEMPRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SemiconductorLeadTrimFormSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SemiconductorLeadTrimFormSeq.st",
+   "function_tags": [
+    "lead-trim",
+    "sequence-control",
+    "semiconductor",
+    "packaging"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "SEMICONDUCTORLEADTRIMFORMSEQ",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SemiconductorPlasmaCleanEndpoint",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SemiconductorPlasmaCleanEndpoint.st",
+   "function_tags": [
+    "plasma-clean",
+    "endpoint-detection",
+    "semiconductor",
+    "front-end"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "SEMICONDUCTORPLASMACLEANENDPOINT",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SemiconductorChuckVacGuard",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SemiconductorChuckVacGuard.st",
+   "function_tags": [
+    "chuck-vacuum",
+    "wafer-risk",
+    "semiconductor",
+    "front-end"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "SEMICONDUCTORCHUCKVACGUARD",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SemiconductorPickPlaceNozzleVac",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SemiconductorPickPlaceNozzleVac.st",
+   "function_tags": [
+    "pick-place",
+    "nozzle-vacuum",
+    "semiconductor",
+    "packaging"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "SEMICONDUCTORPICKPLACENOZZLEVAC",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SemiconductorReflowZoneProfile",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SemiconductorReflowZoneProfile.st",
+   "function_tags": [
+    "reflow",
+    "zone-profile",
+    "semiconductor",
+    "packaging"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "SEMICONDUCTORREFLOWZONEPROFILE",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SemiconductorDicingBladeWear",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SemiconductorDicingBladeWear.st",
+   "function_tags": [
+    "dicing",
+    "blade-wear",
+    "semiconductor",
+    "front-end"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "SEMICONDUCTORDICINGBLADEWEAR",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SemiconductorTraySlotMap",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SemiconductorTraySlotMap.st",
+   "function_tags": [
+    "tray",
+    "slot-mapping",
+    "semiconductor",
+    "packaging"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "SEMICONDUCTORTRAYSLOTMAP",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_BrewMashTempStepCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BrewMashTempStepCtrl.st",
+   "function_tags": [
+    "mashing",
+    "temperature-steps",
+    "brewing",
+    "process"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "BREWMASHTEMPSTEPCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_BrewLauterFlowCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BrewLauterFlowCtrl.st",
+   "function_tags": [
+    "lautering",
+    "flow-control",
+    "brewing",
+    "process"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "BREWLAUTERFLOWCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_BrewKettleBoilEvapCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BrewKettleBoilEvapCtrl.st",
+   "function_tags": [
+    "boiling",
+    "evaporation",
+    "brewing",
+    "process"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "BREWKETTLEBOILEVAPCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_BrewLageringColdCrashCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BrewLageringColdCrashCtrl.st",
+   "function_tags": [
+    "lagering",
+    "cold-crash",
+    "brewing",
+    "process"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "BREWLAGERINGCOLDCRASHCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_BrewYeastPitchRateCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BrewYeastPitchRateCtrl.st",
+   "function_tags": [
+    "yeast-pitch",
+    "dosing",
+    "brewing",
+    "process"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "BREWYEASTPITCHRATECTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_BrewBrightTankCarbCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BrewBrightTankCarbCtrl.st",
+   "function_tags": [
+    "carbonation",
+    "bright-tank",
+    "brewing",
+    "process"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "BREWBRIGHTTANKCARBCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_BrewGrainMillGapCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BrewGrainMillGapCtrl.st",
+   "function_tags": [
+    "grain-mill",
+    "roller-gap",
+    "brewing",
+    "equipment"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "BREWGRAINMILLGAPCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_BrewCipCycleSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BrewCipCycleSeq.st",
+   "function_tags": [
+    "cip",
+    "cleaning-sequence",
+    "brewing",
+    "unit"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "BREWCIPCYCLESEQ",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_BrewHopAddSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BrewHopAddSeq.st",
+   "function_tags": [
+    "hop-addition",
+    "time-axis",
+    "brewing",
+    "unit"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "BREWHOPADDSEQ",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_BrewKrausenLevelGuard",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_BrewKrausenLevelGuard.st",
+   "function_tags": [
+    "krausen",
+    "foam-level",
+    "brewing",
+    "equipment"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T23:50:00+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅原创（自研线/行业族/路线图）",
+    "license": "MIT",
+    "ref_tag": "R164-B7"
+   },
+   "_key": "BREWKRAUSENLEVELGUARD",
+   "_t": "T2"
   }
  ],
  "counts": {
   "DL_Base": 1318,
   "DL_MathData": 853,
-  "DL_Algo": 388,
+  "DL_Algo": 435,
   "DL_Device": 1157,
   "DL_Motion": 352,
-  "DL_Process": 1378,
-  "DL_Comm": 22
+  "DL_Process": 1457,
+  "DL_Comm": 69,
+  "total": 5641
  },
  "provenance": {
   "version": 1,
@@ -154071,5 +154512,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 5621
+ "total": 5641
 }
