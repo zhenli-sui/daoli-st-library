@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
- "version": "v3.31.0",
- "total_components": 5431,
- "last_updated": "2026-12-08T11:15:00+08:00",
+ "version": "v3.35.0",
+ "total_components": 5467,
+ "last_updated": "2026-12-08T11:12:21+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -149716,15 +149716,946 @@
    },
    "_key": "POWERLINKPRCFRAMESEQCHECK",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SrciCombineHalfSints",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SrciCombineHalfSints.st",
+   "function_tags": [
+    "import-v2",
+    "oss/thorstenbrach__srci_client_plc",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T11:05:12+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/ThorstenBrach/SRCI_CLIENT_PLC",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "COMBINEHALFSINTS",
+    "deps": [
+     "TURN_TO_SIGN_MAGNITUDE"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Srci）：上游 POU COMBINEHALFSINTS",
+   "_key": "COMBINEHALFSINTS",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_TcoCoordinatesAreEqual",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_TcoCoordinatesAreEqual.st",
+   "function_tags": [
+    "import-v2",
+    "oss/tco",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T11:05:35+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/tco",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "COORDINATESAREEQUAL",
+    "deps": [
+     "ISNEARLYEQUAL"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Tco）：上游 POU COORDINATESAREEQUAL",
+   "_key": "COORDINATESAREEQUAL",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2FTProfile",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2FTProfile.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 167,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T11:05:47+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FT_PROFILE",
+    "deps": [
+     "MULTIME"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU FT_PROFILE",
+   "_key": "FT_PROFILE",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Axc2CLICK",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Axc2CLICK.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 95,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T11:05:47+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "CLICK",
+    "deps": [
+     "SW_RECONFIG"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU CLICK",
+   "_key": "CLICK",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2MD5TOSTRH1",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2MD5TOSTRH1.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T11:05:47+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "MD5_TO_STRH_1",
+    "deps": [
+     "MD5_TO_STRH"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU MD5_TO_STRH_1",
+   "_key": "MD5_TO_STRH_1",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Axc2SHA1TOSTRH1",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Axc2SHA1TOSTRH1.st",
+   "function_tags": [
+    "import-v2",
+    "oss/aixocat",
+    "mit",
+    "closure"
+   ],
+   "complexity": "C3",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-08T11:05:47+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/aixocat/aixocat",
+    "license": "MIT",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "SHA1_TO_STRH_1",
+    "deps": [
+     "SHA1_TO_STRH"
+    ]
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Axc2）：上游 POU SHA1_TO_STRH_1",
+   "_key": "SHA1_TO_STRH_1",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_MarineDeckCraneHeaveCompSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MarineDeckCraneHeaveCompSeq.st",
+   "function_tags": [
+    "MarineDeckCraneHeaveCompSeq",
+    "甲板机械/推进/稳性/水尺计重"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460"
+   },
+   "theme": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重（道莅自研 R159）",
+   "_key": "MARINEDECKCRANEHEAVECOMPSEQ",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_MarineDeckHatchCoverSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MarineDeckHatchCoverSeq.st",
+   "function_tags": [
+    "MarineDeckHatchCoverSeq",
+    "甲板机械/推进/稳性/水尺计重"
+   ],
+   "complexity": 7,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460"
+   },
+   "theme": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重（道莅自研 R159）",
+   "_key": "MARINEDECKHATCHCOVERSEQ",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_MarineHullStrainMonitorSeq",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MarineHullStrainMonitorSeq.st",
+   "function_tags": [
+    "MarineHullStrainMonitorSeq",
+    "甲板机械/推进/稳性/水尺计重"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460"
+   },
+   "theme": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重（道莅自研 R159）",
+   "_key": "MARINEHULLSTRAINMONITORSEQ",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MarineDeckWinchRenderCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MarineDeckWinchRenderCalc.st",
+   "function_tags": [
+    "MarineDeckWinchRenderCalc",
+    "甲板机械/推进/稳性/水尺计重"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460"
+   },
+   "theme": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重（道莅自研 R159）",
+   "_key": "MARINEDECKWINCHRENDERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MarineDraftSurveyDisplacementCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MarineDraftSurveyDisplacementCalc.st",
+   "function_tags": [
+    "MarineDraftSurveyDisplacementCalc",
+    "甲板机械/推进/稳性/水尺计重"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460"
+   },
+   "theme": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重（道莅自研 R159）",
+   "_key": "MARINEDRAFTSURVEYDISPLACEMENTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MarineFuelOilViscosityTempCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MarineFuelOilViscosityTempCalc.st",
+   "function_tags": [
+    "MarineFuelOilViscosityTempCalc",
+    "甲板机械/推进/稳性/水尺计重"
+   ],
+   "complexity": 6,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460"
+   },
+   "theme": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重（道莅自研 R159）",
+   "_key": "MARINEFUELOILVISCOSITYTEMPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MarineHullPlateWeldGapCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MarineHullPlateWeldGapCalc.st",
+   "function_tags": [
+    "MarineHullPlateWeldGapCalc",
+    "甲板机械/推进/稳性/水尺计重"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460"
+   },
+   "theme": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重（道莅自研 R159）",
+   "_key": "MARINEHULLPLATEWELDGAPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MarinePropellerSlipCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MarinePropellerSlipCalc.st",
+   "function_tags": [
+    "MarinePropellerSlipCalc",
+    "甲板机械/推进/稳性/水尺计重"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460"
+   },
+   "theme": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重（道莅自研 R159）",
+   "_key": "MARINEPROPELLERSLIPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MarinePropulsionShaftPowerCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MarinePropulsionShaftPowerCalc.st",
+   "function_tags": [
+    "MarinePropulsionShaftPowerCalc",
+    "甲板机械/推进/稳性/水尺计重"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460"
+   },
+   "theme": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重（道莅自研 R159）",
+   "_key": "MARINEPROPULSIONSHAFTPOWERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MarineStabilityGmCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MarineStabilityGmCalc.st",
+   "function_tags": [
+    "MarineStabilityGmCalc",
+    "甲板机械/推进/稳性/水尺计重"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 CCS 钢质海船入级规范、IMO SOLAS II-1、MARPOL 附则 VI、ISO 7460"
+   },
+   "theme": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·船舶·甲板机械/推进/稳性/水尺计重（道莅自研 R159）",
+   "_key": "MARINESTABILITYGMCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SemiconductorArgonPurgeFlowCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SemiconductorArgonPurgeFlowCalc.st",
+   "function_tags": [
+    "SemiconductorArgonPurgeFlowCalc",
+    "扩散/拉晶/cmp/几何"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程"
+   },
+   "theme": "B7 行业应用·半导体·扩散/拉晶/CMP/几何",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·半导体·扩散/拉晶/CMP/几何（道莅自研 R159）",
+   "_key": "SEMICONDUCTORARGONPURGEFLOWCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SemiconductorBoatLoadSlotCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SemiconductorBoatLoadSlotCalc.st",
+   "function_tags": [
+    "SemiconductorBoatLoadSlotCalc",
+    "扩散/拉晶/cmp/几何"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程"
+   },
+   "theme": "B7 行业应用·半导体·扩散/拉晶/CMP/几何",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·半导体·扩散/拉晶/CMP/几何（道莅自研 R159）",
+   "_key": "SEMICONDUCTORBOATLOADSLOTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SemiconductorCmpRemovalRateCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SemiconductorCmpRemovalRateCalc.st",
+   "function_tags": [
+    "SemiconductorCmpRemovalRateCalc",
+    "扩散/拉晶/cmp/几何"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程"
+   },
+   "theme": "B7 行业应用·半导体·扩散/拉晶/CMP/几何",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·半导体·扩散/拉晶/CMP/几何（道莅自研 R159）",
+   "_key": "SEMICONDUCTORCMPREMOVALRATECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SemiconductorCrucibleRemainCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SemiconductorCrucibleRemainCalc.st",
+   "function_tags": [
+    "SemiconductorCrucibleRemainCalc",
+    "扩散/拉晶/cmp/几何"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程"
+   },
+   "theme": "B7 行业应用·半导体·扩散/拉晶/CMP/几何",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·半导体·扩散/拉晶/CMP/几何（道莅自研 R159）",
+   "_key": "SEMICONDUCTORCRUCIBLEREMAINCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SemiconductorCrystalPullRateCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SemiconductorCrystalPullRateCalc.st",
+   "function_tags": [
+    "SemiconductorCrystalPullRateCalc",
+    "扩散/拉晶/cmp/几何"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程"
+   },
+   "theme": "B7 行业应用·半导体·扩散/拉晶/CMP/几何",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·半导体·扩散/拉晶/CMP/几何（道莅自研 R159）",
+   "_key": "SEMICONDUCTORCRYSTALPULLRATECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SemiconductorFurnaceZoneBalanceCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SemiconductorFurnaceZoneBalanceCalc.st",
+   "function_tags": [
+    "SemiconductorFurnaceZoneBalanceCalc",
+    "扩散/拉晶/cmp/几何"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程"
+   },
+   "theme": "B7 行业应用·半导体·扩散/拉晶/CMP/几何",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·半导体·扩散/拉晶/CMP/几何（道莅自研 R159）",
+   "_key": "SEMICONDUCTORFURNACEZONEBALANCECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SemiconductorGasMfcRatioCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SemiconductorGasMfcRatioCalc.st",
+   "function_tags": [
+    "SemiconductorGasMfcRatioCalc",
+    "扩散/拉晶/cmp/几何"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程"
+   },
+   "theme": "B7 行业应用·半导体·扩散/拉晶/CMP/几何",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·半导体·扩散/拉晶/CMP/几何（道莅自研 R159）",
+   "_key": "SEMICONDUCTORGASMFCRATIOCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SemiconductorMeltLevelCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SemiconductorMeltLevelCalc.st",
+   "function_tags": [
+    "SemiconductorMeltLevelCalc",
+    "扩散/拉晶/cmp/几何"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程"
+   },
+   "theme": "B7 行业应用·半导体·扩散/拉晶/CMP/几何",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·半导体·扩散/拉晶/CMP/几何（道莅自研 R159）",
+   "_key": "SEMICONDUCTORMELTLEVELCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SemiconductorOxideThicknessCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SemiconductorOxideThicknessCalc.st",
+   "function_tags": [
+    "SemiconductorOxideThicknessCalc",
+    "扩散/拉晶/cmp/几何"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程"
+   },
+   "theme": "B7 行业应用·半导体·扩散/拉晶/CMP/几何",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·半导体·扩散/拉晶/CMP/几何（道莅自研 R159）",
+   "_key": "SEMICONDUCTOROXIDETHICKNESSCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SemiconductorWaferBowCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SemiconductorWaferBowCalc.st",
+   "function_tags": [
+    "SemiconductorWaferBowCalc",
+    "扩散/拉晶/cmp/几何"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 SEMI S2/S8、SEMI M1、Deal-Grove 氧化动力学、Preston 抛光方程"
+   },
+   "theme": "B7 行业应用·半导体·扩散/拉晶/CMP/几何",
+   "bucket_hint": "B7",
+   "round": "AUTHOR-R159",
+   "description": "B7 行业应用·半导体·扩散/拉晶/CMP/几何（道莅自研 R159）",
+   "_key": "SEMICONDUCTORWAFERBOWCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoapObserveSeqFrameCheck",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_CoapObserveSeqFrameCheck.st",
+   "function_tags": [
+    "CoapObserveSeqFrameCheck",
+    "选项/observe"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 RFC 7252 / RFC 7641",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 RFC 7252 / RFC 7641"
+   },
+   "theme": "B4 通信·CoAP·选项/Observe",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R159",
+   "description": "B4 通信·CoAP·选项/Observe（道莅自研 R159）",
+   "_key": "COAPOBSERVESEQFRAMECHECK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoapOptionDeltaFrameEncode",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_CoapOptionDeltaFrameEncode.st",
+   "function_tags": [
+    "CoapOptionDeltaFrameEncode",
+    "选项/observe"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 RFC 7252 / RFC 7641",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 RFC 7252 / RFC 7641"
+   },
+   "theme": "B4 通信·CoAP·选项/Observe",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R159",
+   "description": "B4 通信·CoAP·选项/Observe（道莅自研 R159）",
+   "_key": "COAPOPTIONDELTAFRAMEENCODE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EndatPositionFrameLenCalc",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_EndatPositionFrameLenCalc.st",
+   "function_tags": [
+    "EndatPositionFrameLenCalc",
+    "位置帧"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 EnDat 2.2 接口手册",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 EnDat 2.2 接口手册"
+   },
+   "theme": "B4 通信·EnDat 2.2·位置帧",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R159",
+   "description": "B4 通信·EnDat 2.2·位置帧（道莅自研 R159）",
+   "_key": "ENDATPOSITIONFRAMELENCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EthercatAlStateFrameClassify",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_EthercatAlStateFrameClassify.st",
+   "function_tags": [
+    "EthercatAlStateFrameClassify",
+    "esm/dc/sm/coe"
+   ],
+   "complexity": 5,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 ETG.1000 EtherCAT 规范",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 ETG.1000 EtherCAT 规范"
+   },
+   "theme": "B4 通信·EtherCAT·ESM/DC/SM/CoE",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R159",
+   "description": "B4 通信·EtherCAT·ESM/DC/SM/CoE（道莅自研 R159）",
+   "_key": "ETHERCATALSTATEFRAMECLASSIFY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EthercatCoeSegFrameReassemble",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_EthercatCoeSegFrameReassemble.st",
+   "function_tags": [
+    "EthercatCoeSegFrameReassemble",
+    "esm/dc/sm/coe"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 ETG.1000 EtherCAT 规范",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 ETG.1000 EtherCAT 规范"
+   },
+   "theme": "B4 通信·EtherCAT·ESM/DC/SM/CoE",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R159",
+   "description": "B4 通信·EtherCAT·ESM/DC/SM/CoE（道莅自研 R159）",
+   "_key": "ETHERCATCOESEGFRAMEREASSEMBLE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EthercatDistClockOffsetFrameCalc",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_EthercatDistClockOffsetFrameCalc.st",
+   "function_tags": [
+    "EthercatDistClockOffsetFrameCalc",
+    "esm/dc/sm/coe"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 ETG.1000 EtherCAT 规范",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 ETG.1000 EtherCAT 规范"
+   },
+   "theme": "B4 通信·EtherCAT·ESM/DC/SM/CoE",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R159",
+   "description": "B4 通信·EtherCAT·ESM/DC/SM/CoE（道莅自研 R159）",
+   "_key": "ETHERCATDISTCLOCKOFFSETFRAMECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EthercatSmTimeoutFrameCheck",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_EthercatSmTimeoutFrameCheck.st",
+   "function_tags": [
+    "EthercatSmTimeoutFrameCheck",
+    "esm/dc/sm/coe"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 ETG.1000 EtherCAT 规范",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 ETG.1000 EtherCAT 规范"
+   },
+   "theme": "B4 通信·EtherCAT·ESM/DC/SM/CoE",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R159",
+   "description": "B4 通信·EtherCAT·ESM/DC/SM/CoE（道莅自研 R159）",
+   "_key": "ETHERCATSMTIMEOUTFRAMECHECK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LorawanJoinAcceptFrameDecode",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_LorawanJoinAcceptFrameDecode.st",
+   "function_tags": [
+    "LorawanJoinAcceptFrameDecode",
+    "入网帧"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 LoRaWAN 1.0.3 规范",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 LoRaWAN 1.0.3 规范"
+   },
+   "theme": "B4 通信·LoRaWAN·入网帧",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R159",
+   "description": "B4 通信·LoRaWAN·入网帧（道莅自研 R159）",
+   "_key": "LORAWANJOINACCEPTFRAMEDECODE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ProfinetDcpSetFrameEncode",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_ProfinetDcpSetFrameEncode.st",
+   "function_tags": [
+    "ProfinetDcpSetFrameEncode",
+    "dcp/iops"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 IEC 61158/61784 PROFINET",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 IEC 61158/61784 PROFINET"
+   },
+   "theme": "B4 通信·PROFINET·DCP/IOPS",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R159",
+   "description": "B4 通信·PROFINET·DCP/IOPS（道莅自研 R159）",
+   "_key": "PROFINETDCPSETFRAMEENCODE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ProfinetIopsFrameStateCheck",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_ProfinetIopsFrameStateCheck.st",
+   "function_tags": [
+    "ProfinetIopsFrameStateCheck",
+    "dcp/iops"
+   ],
+   "complexity": 4,
+   "registered_at": "2026-12-08T11:12:21+08:00",
+   "origin": {
+    "mode": "internal",
+    "source": "道莅自研 · clean-room · 依据 IEC 61158/61784 PROFINET",
+    "license": "MIT",
+    "ref_tag": "AUTHOR-R159",
+    "provenance_short": "道莅自研 · clean-room · 依据 IEC 61158/61784 PROFINET"
+   },
+   "theme": "B4 通信·PROFINET·DCP/IOPS",
+   "bucket_hint": "B4",
+   "round": "AUTHOR-R159",
+   "description": "B4 通信·PROFINET·DCP/IOPS（道莅自研 R159）",
+   "_key": "PROFINETIOPSFRAMESTATECHECK",
+   "_t": "T2"
   }
  ],
  "counts": {
-  "DL_Base": 1314,
+  "DL_Base": 1318,
   "DL_MathData": 853,
   "DL_Algo": 388,
-  "DL_Device": 1155,
-  "DL_Motion": 351,
-  "DL_Process": 1348
+  "DL_Device": 1156,
+  "DL_Motion": 352,
+  "DL_Process": 1378,
+  "DL_Comm": 22
  },
  "provenance": {
   "version": 1,
@@ -149734,5 +150665,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 5196
+ "total": 5467
 }

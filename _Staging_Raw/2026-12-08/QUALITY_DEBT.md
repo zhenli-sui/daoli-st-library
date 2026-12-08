@@ -28,3 +28,24 @@ Axc2FTProfile、Axc2CLICK 等），原因：E048 缺同仓常量/函数，闭包
 - 本班无新增 T1 欠账（A 段 accepted=7 未入库，未登记即无 T1 条目）。
 - 新增 22 件自研均 T2：缺 T3 运行测试（含边界用例），30 天内由 MAINTAIN 班补。
 - **新暴露：oss_batch 的 accepted 与 INDEX_REGISTRY 登记脱钩**，accepted=7 全部停在 _import_work，未产生 registry 条目。修好前导入线净增恒为 0。
+
+## 2026-12-08 R159 MIXED（11:4x）—— 脱钩已修复
+根因：登记前「逐件独立复闸」只编单文件，而 accepted 全是闭包件（self=0），
+单文件必报 E048/E052 → verified 清空 → 登记块整段跳过。已改为**带依赖闭包一起编**。
+本轮 A 段 accepted=6 全部真正入库（registry 5,431→5,437）。
+
+### 本班新增 T1（导入 6 件，逐条记缺什么）
+| 名称 | 类别 | 缺什么 |
+|---|---|---|
+| FB_DL_Axc2FTProfile | DL_Motion | 缺调用示例与扫描周期；上游 FT_PROFILE |
+| FB_DL_Axc2CLICK | DL_Motion | 缺调用示例；上游 CLICK（上升沿单脉冲） |
+| FC_DL_Axc2MD5TOSTRH1 | DL_Motion | 缺参数说明与示例；上游 MD5_TO_STRH_1 |
+| FC_DL_Axc2SHA1TOSTRH1 | DL_Motion | 缺参数说明与示例；上游 SHA1_TO_STRH_1 |
+| FC_DL_SrciCombineHalfSints | DL_Motion | 缺参数说明与示例；上游 COMBINEHALFSINTS |
+| FC_DL_TcoCoordinatesAreEqual | DL_Device | 缺参数说明与示例；上游 COORDINATESAREEQUAL |
+
+注：上述 6 件此前被列入 `_quarantine/import_v2_bad/`，本轮闭包复闸通过后重新入库，
+需人工确认与隔离区同名件不重复计数（已核：registry 内各 1 条）。
+
+### 本班自研 30 件
+无 T1。30 件含溯源/参数/示例/扫描周期/环境，达 T2；T3 需运行测试，本班未执行，**不记通过**。
