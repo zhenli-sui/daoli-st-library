@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.0",
- "total_components": 6550,
- "last_updated": "2026-12-09T09:43:50+08:00",
+ "total_components": 6749,
+ "last_updated": "2026-12-09T10:23:50+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -184549,16 +184549,1207 @@
    "description": "数组切片合法性与越界校验；负参数一律判非法。调用方在访问数组前应先过此件。",
    "test_status": "待执行",
    "generator": "_r170_g5b"
+  },
+  {
+   "name": "FB_DL_Osc2FLOWCONTROL4",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Osc2FLOWCONTROL4.st",
+   "function_tags": [
+    "import-v2",
+    "oss/eclipse-oscat__oscat-libs-archive",
+    "oscat-custom",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 136,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:12:38+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/eclipse-oscat/oscat-libs-archive",
+    "license": "OSCAT-Custom",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "FLOW_CONTROL_4",
+    "deps": [],
+    "missing_deps": ""
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Osc2）：上游 POU FLOW_CONTROL_4",
+   "_key": "FLOW_CONTROL_4",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Osc2STRINGTOTOD",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Osc2STRINGTOTOD.st",
+   "function_tags": [
+    "import-v2",
+    "oss/eclipse-oscat__oscat-libs-archive",
+    "oscat-custom",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 73,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:12:38+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/eclipse-oscat/oscat-libs-archive",
+    "license": "OSCAT-Custom",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "STRING_TO_TOD",
+    "deps": [],
+    "missing_deps": ""
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Osc2）：上游 POU STRING_TO_TOD",
+   "_key": "STRING_TO_TOD",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Osc2INSERT80",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Osc2INSERT80.st",
+   "function_tags": [
+    "import-v2",
+    "oss/eclipse-oscat__oscat-libs-archive",
+    "oscat-custom",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:12:38+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/eclipse-oscat/oscat-libs-archive",
+    "license": "OSCAT-Custom",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "_INSERT80",
+    "deps": [],
+    "missing_deps": ""
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Osc2）：上游 POU _INSERT80",
+   "_key": "_INSERT80",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Osc2REALTODINT",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Osc2REALTODINT.st",
+   "function_tags": [
+    "import-v2",
+    "oss/eclipse-oscat__oscat-libs-archive",
+    "oscat-custom",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 36,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:12:38+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/eclipse-oscat/oscat-libs-archive",
+    "license": "OSCAT-Custom",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "_REAL_TO_DINT",
+    "deps": [],
+    "missing_deps": ""
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Osc2）：上游 POU _REAL_TO_DINT",
+   "_key": "_REAL_TO_DINT",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Osc2REALTODWORD",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Osc2REALTODWORD.st",
+   "function_tags": [
+    "import-v2",
+    "oss/eclipse-oscat__oscat-libs-archive",
+    "oscat-custom",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 33,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:12:38+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/eclipse-oscat/oscat-libs-archive",
+    "license": "OSCAT-Custom",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "_REAL_TO_DWORD",
+    "deps": [],
+    "missing_deps": ""
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Osc2）：上游 POU _REAL_TO_DWORD",
+   "_key": "_REAL_TO_DWORD",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_Osc2REALTOUDINT",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_Osc2REALTOUDINT.st",
+   "function_tags": [
+    "import-v2",
+    "oss/eclipse-oscat__oscat-libs-archive",
+    "oscat-custom",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 33,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:12:38+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/eclipse-oscat/oscat-libs-archive",
+    "license": "OSCAT-Custom",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "_REAL_TO_UDINT",
+    "deps": [],
+    "missing_deps": ""
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Osc2）：上游 POU _REAL_TO_UDINT",
+   "_key": "_REAL_TO_UDINT",
+   "_t": "T1"
+  },
+  {
+   "name": "FB_DL_Osc2BLINDNIGHT",
+   "category": "DL_Base",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Base\\FB_DL_Osc2BLINDNIGHT.st",
+   "function_tags": [
+    "import-v2",
+    "oss/eclipse-oscat__oscat-libs-archive",
+    "oscat-custom",
+    "self-contained"
+   ],
+   "complexity": "C3",
+   "lines": 90,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:12:38+08:00",
+   "origin": {
+    "mode": "imported-oss",
+    "source": "https://github.com/eclipse-oscat/oscat-libs-archive",
+    "license": "OSCAT-Custom",
+    "ref_tag": "IMPORT-v2",
+    "upstream_name": "BLIND_NIGHT",
+    "deps": [],
+    "missing_deps": ""
+   },
+   "round": "IMPORT-v2",
+   "description": "开源导入（Osc2）：上游 POU BLIND_NIGHT",
+   "_key": "BLIND_NIGHT",
+   "_t": "T1"
+  },
+  {
+   "name": "FC_DL_ReelDiameterCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ReelDiameterCalc.st",
+   "function_tags": [
+    "winding",
+    "reel-diameter",
+    "converting",
+    "web-handling"
+   ],
+   "complexity": "C4",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：ReelDiameterCalc（算法取自公开原理，独立实现）",
+   "_key": "REELDIAMETERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TaperTensionCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TaperTensionCalc.st",
+   "function_tags": [
+    "winding",
+    "taper-tension",
+    "converting",
+    "web-handling"
+   ],
+   "complexity": "C4",
+   "lines": 46,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：TaperTensionCalc（算法取自公开原理，独立实现）",
+   "_key": "TAPERTENSIONCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SurfaceWinderCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SurfaceWinderCtrl.st",
+   "function_tags": [
+    "winding",
+    "surface-winder",
+    "converting",
+    "tension"
+   ],
+   "complexity": "C4",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：SurfaceWinderCtrl（算法取自公开原理，独立实现）",
+   "_key": "SURFACEWINDERCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_CenterWinderCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_CenterWinderCtrl.st",
+   "function_tags": [
+    "winding",
+    "center-winder",
+    "converting",
+    "tension"
+   ],
+   "complexity": "C4",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：CenterWinderCtrl（算法取自公开原理，独立实现）",
+   "_key": "CENTERWINDERCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WinderInertiaComp",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WinderInertiaComp.st",
+   "function_tags": [
+    "winding",
+    "inertia-compensation",
+    "feedforward",
+    "converting"
+   ],
+   "complexity": "C4",
+   "lines": 37,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：WinderInertiaComp（算法取自公开原理，独立实现）",
+   "_key": "WINDERINERTIACOMP",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_DancerPositionCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_DancerPositionCtrl.st",
+   "function_tags": [
+    "winding",
+    "dancer",
+    "converting",
+    "tension-loop"
+   ],
+   "complexity": "C4",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：DancerPositionCtrl（算法取自公开原理，独立实现）",
+   "_key": "DANCERPOSITIONCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_TraverseWindCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_TraverseWindCtrl.st",
+   "function_tags": [
+    "winding",
+    "traverse",
+    "converting",
+    "web-handling"
+   ],
+   "complexity": "C4",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：TraverseWindCtrl（算法取自公开原理，独立实现）",
+   "_key": "TRAVERSEWINDCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_TensionLoopPI",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_TensionLoopPI.st",
+   "function_tags": [
+    "tension",
+    "pi-control",
+    "anti-windup",
+    "converting"
+   ],
+   "complexity": "C4",
+   "lines": 72,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：TensionLoopPI（算法取自公开原理，独立实现）",
+   "_key": "TENSIONLOOPPI",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InjectSpeedProfile",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_InjectSpeedProfile.st",
+   "function_tags": [
+    "plastics",
+    "injection-molding",
+    "speed-profile",
+    "process"
+   ],
+   "complexity": "C4",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：InjectSpeedProfile（算法取自公开原理，独立实现）",
+   "_key": "INJECTSPEEDPROFILE",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_HoldPressureSwitch",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_HoldPressureSwitch.st",
+   "function_tags": [
+    "plastics",
+    "injection-molding",
+    "hold-pressure",
+    "process"
+   ],
+   "complexity": "C4",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：HoldPressureSwitch（算法取自公开原理，独立实现）",
+   "_key": "HOLDPRESSURESWITCH",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_PlastBackPressure",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_PlastBackPressure.st",
+   "function_tags": [
+    "plastics",
+    "plastication",
+    "back-pressure",
+    "process"
+   ],
+   "complexity": "C4",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：PlastBackPressure（算法取自公开原理，独立实现）",
+   "_key": "PLASTBACKPRESSURE",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_MoldProtection",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_MoldProtection.st",
+   "function_tags": [
+    "plastics",
+    "injection-molding",
+    "mold-protection",
+    "safety"
+   ],
+   "complexity": "C4",
+   "lines": 63,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：MoldProtection（算法取自公开原理，独立实现）",
+   "_key": "MOLDPROTECTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_Pid2TempAntiOvershoot",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_Pid2TempAntiOvershoot.st",
+   "function_tags": [
+    "temperature",
+    "2pid",
+    "anti-overshoot",
+    "plastics"
+   ],
+   "complexity": "C4",
+   "lines": 89,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：Pid2TempAntiOvershoot（算法取自公开原理，独立实现）",
+   "_key": "PID2TEMPANTIOVERSHOOT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MultiZoneSyncRamp",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MultiZoneSyncRamp.st",
+   "function_tags": [
+    "temperature",
+    "multi-zone",
+    "ramp",
+    "plastics"
+   ],
+   "complexity": "C4",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：MultiZoneSyncRamp（算法取自公开原理，独立实现）",
+   "_key": "MULTIZONESYNCRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ClampForceProfile",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ClampForceProfile.st",
+   "function_tags": [
+    "plastics",
+    "injection-molding",
+    "clamp-force",
+    "process"
+   ],
+   "complexity": "C4",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：ClampForceProfile（算法取自公开原理，独立实现）",
+   "_key": "CLAMPFORCEPROFILE",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_PitchAngleCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_PitchAngleCtrl.st",
+   "function_tags": [
+    "wind-power",
+    "pitch-control",
+    "rate-limit",
+    "process"
+   ],
+   "complexity": "C4",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：PitchAngleCtrl（算法取自公开原理，独立实现）",
+   "_key": "PITCHANGLECTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_YawAlignCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_YawAlignCtrl.st",
+   "function_tags": [
+    "wind-power",
+    "yaw-control",
+    "wind-alignment",
+    "process"
+   ],
+   "complexity": "C4",
+   "lines": 66,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：YawAlignCtrl（算法取自公开原理，独立实现）",
+   "_key": "YAWALIGNCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_WindSpeedFilter",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_WindSpeedFilter.st",
+   "function_tags": [
+    "wind-power",
+    "signal-filter",
+    "wind-speed",
+    "process"
+   ],
+   "complexity": "C4",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：WindSpeedFilter（算法取自公开原理，独立实现）",
+   "_key": "WINDSPEEDFILTER",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_SafetyChainMon",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_SafetyChainMon.st",
+   "function_tags": [
+    "wind-power",
+    "safety-chain",
+    "first-out",
+    "interlock"
+   ],
+   "complexity": "C4",
+   "lines": 74,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：SafetyChainMon（算法取自公开原理，独立实现）",
+   "_key": "SAFETYCHAINMON",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_AgcActivePower",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_AgcActivePower.st",
+   "function_tags": [
+    "wind-power",
+    "agc",
+    "active-power",
+    "grid"
+   ],
+   "complexity": "C4",
+   "lines": 68,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：AgcActivePower（算法取自公开原理，独立实现）",
+   "_key": "AGCACTIVEPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_AvcReactivePower",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_AvcReactivePower.st",
+   "function_tags": [
+    "wind-power",
+    "avc",
+    "reactive-power",
+    "grid"
+   ],
+   "complexity": "C4",
+   "lines": 70,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：AvcReactivePower（算法取自公开原理，独立实现）",
+   "_key": "AVCREACTIVEPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_FreqResponseDroop",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_FreqResponseDroop.st",
+   "function_tags": [
+    "wind-power",
+    "frequency-response",
+    "droop",
+    "grid"
+   ],
+   "complexity": "C4",
+   "lines": 88,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：FreqResponseDroop（算法取自公开原理，独立实现）",
+   "_key": "FREQRESPONSEDROOP",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_LvrtRideThrough",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_LvrtRideThrough.st",
+   "function_tags": [
+    "wind-power",
+    "lvrt",
+    "grid",
+    "protection"
+   ],
+   "complexity": "C4",
+   "lines": 69,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：LvrtRideThrough（算法取自公开原理，独立实现）",
+   "_key": "LVRTRIDETHROUGH",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_CraneSkewCtrl",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_CraneSkewCtrl.st",
+   "function_tags": [
+    "crane",
+    "skew-control",
+    "motion-control",
+    "hoisting"
+   ],
+   "complexity": "C4",
+   "lines": 63,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：CraneSkewCtrl（算法取自公开原理，独立实现）",
+   "_key": "CRANESKEWCTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AntiCollisionBrakeDist",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_AntiCollisionBrakeDist.st",
+   "function_tags": [
+    "crane",
+    "anti-collision",
+    "braking-distance",
+    "safety"
+   ],
+   "complexity": "C4",
+   "lines": 42,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：AntiCollisionBrakeDist（算法取自公开原理，独立实现）",
+   "_key": "ANTICOLLISIONBRAKEDIST",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_DeltaForwardKin",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_DeltaForwardKin.st",
+   "function_tags": [
+    "robotics",
+    "delta",
+    "forward-kinematics",
+    "motion-control"
+   ],
+   "complexity": "C4",
+   "lines": 172,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：DeltaForwardKin（算法取自公开原理，独立实现）",
+   "_key": "DELTAFORWARDKIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_DeltaInverseKin",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_DeltaInverseKin.st",
+   "function_tags": [
+    "robotics",
+    "delta",
+    "inverse-kinematics",
+    "motion-control"
+   ],
+   "complexity": "C4",
+   "lines": 131,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：DeltaInverseKin（算法取自公开原理，独立实现）",
+   "_key": "DELTAINVERSEKIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_ScaraForwardKin",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_ScaraForwardKin.st",
+   "function_tags": [
+    "robotics",
+    "scara",
+    "forward-kinematics",
+    "motion-control"
+   ],
+   "complexity": "C4",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：ScaraForwardKin（算法取自公开原理，独立实现）",
+   "_key": "SCARAFORWARDKIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_ScaraInverseKin",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_ScaraInverseKin.st",
+   "function_tags": [
+    "robotics",
+    "scara",
+    "inverse-kinematics",
+    "motion-control"
+   ],
+   "complexity": "C4",
+   "lines": 72,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：ScaraInverseKin（算法取自公开原理，独立实现）",
+   "_key": "SCARAINVERSEKIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_ConveyorTracking",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_ConveyorTracking.st",
+   "function_tags": [
+    "robotics",
+    "conveyor-tracking",
+    "motion-control",
+    "sync"
+   ],
+   "complexity": "C4",
+   "lines": 78,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：ConveyorTracking（算法取自公开原理，独立实现）",
+   "_key": "CONVEYORTRACKING",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_AiAlarmFilter",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_AiAlarmFilter.st",
+   "function_tags": [
+    "process",
+    "analog-alarm",
+    "hysteresis",
+    "delay"
+   ],
+   "complexity": "C4",
+   "lines": 80,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：AiAlarmFilter（算法取自公开原理，独立实现）",
+   "_key": "AIALARMFILTER",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_PumpValveCtrl",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_PumpValveCtrl.st",
+   "function_tags": [
+    "process",
+    "pump",
+    "valve",
+    "interlock"
+   ],
+   "complexity": "C4",
+   "lines": 77,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：PumpValveCtrl（算法取自公开原理，独立实现）",
+   "_key": "PUMPVALVECTRL",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_PumpAntiJam",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_PumpAntiJam.st",
+   "function_tags": [
+    "process",
+    "pump",
+    "anti-jam",
+    "maintenance"
+   ],
+   "complexity": "C4",
+   "lines": 71,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：PumpAntiJam（算法取自公开原理，独立实现）",
+   "_key": "PUMPANTIJAM",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_PackTagsInterface",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_PackTagsInterface.st",
+   "function_tags": [
+    "packaging",
+    "packml",
+    "packtags",
+    "isa-88"
+   ],
+   "complexity": "C4",
+   "lines": 115,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：PackTagsInterface（算法取自公开原理，独立实现）",
+   "_key": "PACKTAGSINTERFACE",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_EmptyBagDetect",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_EmptyBagDetect.st",
+   "function_tags": [
+    "packaging",
+    "checkweigher",
+    "empty-bag",
+    "quality"
+   ],
+   "complexity": "C4",
+   "lines": 77,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：EmptyBagDetect（算法取自公开原理，独立实现）",
+   "_key": "EMPTYBAGDETECT",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_RecipeStepMgr",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_RecipeStepMgr.st",
+   "function_tags": [
+    "process",
+    "recipe",
+    "batch",
+    "sequencer"
+   ],
+   "complexity": "C4",
+   "lines": 104,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：RecipeStepMgr（算法取自公开原理，独立实现）",
+   "_key": "RECIPESTEPMGR",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_AuditTrailEntry",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_AuditTrailEntry.st",
+   "function_tags": [
+    "compliance",
+    "audit-trail",
+    "21cfr",
+    "electronic-signature"
+   ],
+   "complexity": "C4",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：AuditTrailEntry（算法取自公开原理，独立实现）",
+   "_key": "AUDITTRAILENTRY",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_DaylightHarvest",
+   "category": "DL_Process",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Process\\FB_DL_DaylightHarvest.st",
+   "function_tags": [
+    "hvac",
+    "lighting",
+    "daylight-harvesting",
+    "building"
+   ],
+   "complexity": "C4",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-09T10:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（厂商行业库语义域，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R171-VENDORLIB"
+   },
+   "round": "R171-VENDORLIB",
+   "description": "行业库语义域自研件：DaylightHarvest（算法取自公开原理，独立实现）",
+   "_key": "DAYLIGHTHARVEST",
+   "_t": "T2"
   }
  ],
  "counts": {
-  "DL_Base": 1616,
-  "DL_MathData": 949,
-  "DL_Algo": 555,
+  "DL_Base": 1623,
+  "DL_MathData": 983,
+  "DL_Algo": 562,
   "DL_Device": 1166,
-  "DL_Motion": 463,
-  "DL_Process": 1591,
-  "DL_Comm": 171,
+  "DL_Motion": 470,
+  "DL_Process": 1705,
+  "DL_Comm": 201,
   "DL_Diag": 39
  },
  "provenance": {
