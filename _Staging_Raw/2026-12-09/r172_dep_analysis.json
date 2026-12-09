@@ -1,0 +1,569 @@
+{
+ "per_file": {
+  "FB_DL_Osc2ARRAYSDV.st": {
+   "types": [
+    "oscat_pt_ARRAY"
+   ],
+   "decl": [
+    "FB_ARRAY_VAR",
+    "FB_DL_OSC2ARRAYSDV",
+    "PT",
+    "SIZE"
+   ]
+  },
+  "FB_DL_Osc2ARRAYSHUFFLE.st": {
+   "types": [
+    "oscat_pt_ARRAY"
+   ],
+   "decl": [
+    "FB_DL_OSC2ARRAYSHUFFLE",
+    "I",
+    "POS",
+    "PT",
+    "RDM2",
+    "SIZE",
+    "STOP",
+    "TEMP"
+   ]
+  },
+  "FB_DL_Osc2BUFFERINSERTNW.st": {
+   "types": [
+    "oscat_NW_BUF_LONG"
+   ],
+   "decl": [
+    "END",
+    "I",
+    "I2",
+    "LX",
+    "POS",
+    "PT",
+    "SIZE",
+    "STR",
+    "_BUFFER_INSERT",
+    "_STRING_TO_BUFFER"
+   ]
+  },
+  "FB_DL_Osc2BUFFERSEARCHNW.st": {
+   "types": [
+    "oscat_NW_BUF_LONG",
+    "oscat_STRING250"
+   ],
+   "decl": [
+    "BUFFER_SEARCH",
+    "CHAR",
+    "CHX",
+    "END",
+    "I",
+    "IGN",
+    "K",
+    "K2",
+    "LX",
+    "POS",
+    "PT",
+    "SIZE",
+    "STR"
+   ]
+  },
+  "FB_DL_Osc2BUFFERTOSTRINGNW.st": {
+   "types": [
+    "oscat_NW_BUF_LONG",
+    "oscat_STRING250"
+   ],
+   "decl": [
+    "BUFFER_TO_STRING",
+    "BUF_TO_STRING",
+    "I",
+    "PT",
+    "SIZE",
+    "SIZE2",
+    "STA",
+    "START",
+    "STOP",
+    "STP"
+   ]
+  },
+  "FB_DL_Osc2BUFFERUPPERCASENW.st": {
+   "types": [
+    "oscat_NW_BUF_LONG"
+   ],
+   "decl": [
+    "POS",
+    "PT",
+    "SIZE",
+    "SIZE2",
+    "_BUFFER_UPPERCASE"
+   ]
+  },
+  "FB_DL_Osc2CLKN.st": {
+   "types": [],
+   "decl": [
+    "CLK",
+    "EDGE",
+    "N",
+    "Q",
+    "T_PLC_MS"
+   ]
+  },
+  "FB_DL_Osc2CODE250.st": {
+   "types": [
+    "oscat_STRING250"
+   ],
+   "decl": [
+    "CODE",
+    "POS",
+    "STR"
+   ]
+  },
+  "FB_DL_Osc2CSVPARSERBUF.st": {
+   "types": [
+    "oscat_NETWORK_BUFFER",
+    "oscat_STRING250",
+    "oscat_arb_0_249"
+   ],
+   "decl": [
+    "BUFFER_TO_STRING",
+    "C",
+    "EOF",
+    "I",
+    "OFFSET",
+    "PT",
+    "RESULT",
+    "RUN",
+    "SEP",
+    "SIZE",
+    "STATE",
+    "STEP",
+    "VALUE",
+    "V_ADD",
+    "V_BUF",
+    "V_IDX",
+    "WATCHDOG",
+    "X"
+   ]
+  },
+  "FB_DL_Osc2CSVPARSERFILE.st": {
+   "types": [
+    "oscat_FILE_SERVER_DATA",
+    "oscat_NETWORK_BUFFER",
+    "oscat_STRING250",
+    "oscat_arb_0_249"
+   ],
+   "decl": [
+    "BUFFER_TO_STRING",
+    "C",
+    "E",
+    "EOF",
+    "FB",
+    "FILENAME",
+    "FSD",
+    "I",
+    "MODE",
+    "OFFSET",
+    "PT",
+    "RESULT",
+    "RUN",
+    "SEP",
+    "STATE",
+    "STEP",
+    "VALUE",
+    "V_ADD",
+    "V_BUF",
+    "V_IDX",
+    "WATCHDOG",
+    "X"
+   ]
+  },
+  "FB_DL_Osc2CTRLPWM.st": {
+   "types": [],
+   "decl": [
+    "CI",
+    "F",
+    "MANUAL",
+    "MAN_IN",
+    "PW",
+    "Q"
+   ]
+  },
+  "FB_DL_Osc2DLOGBOOL.st": {
+   "types": [
+    "oscat_DLOG_DATA",
+    "oscat_STRING40"
+   ],
+   "decl": [
+    "COLUMN",
+    "DELTA",
+    "ID",
+    "LAST_DELTA",
+    "OFF",
+    "ON",
+    "STATE",
+    "STATE_LAST",
+    "UCB",
+    "X"
+   ]
+  },
+  "FB_DL_Osc2DLOGREAL.st": {
+   "types": [
+    "oscat_DLOG_DATA",
+    "oscat_STRING1",
+    "oscat_STRING40"
+   ],
+   "decl": [
+    "COLUMN",
+    "D",
+    "DELTA",
+    "DELTA_LAST",
+    "ID",
+    "N",
+    "REAL_TO_STRF",
+    "UCB",
+    "VALUE",
+    "VALUE_LAST",
+    "X"
+   ]
+  },
+  "FB_DL_Osc2FINDCHAR.st": {
+   "types": [],
+   "decl": [
+    "EXT_ASCII",
+    "FB_DL_OSC2FINDCHAR",
+    "I",
+    "POS",
+    "STOP",
+    "STR",
+    "X"
+   ]
+  },
+  "FB_DL_Osc2GENSIN.st": {
+   "types": [],
+   "decl": [
+    "AM",
+    "DL",
+    "INIT",
+    "LAST",
+    "OS",
+    "OUT",
+    "PT",
+    "Q",
+    "TEMP",
+    "TX",
+    "T_PLC_MS"
+   ]
+  },
+  "FB_DL_Osc2INSERT250.st": {
+   "types": [
+    "oscat_STRING250"
+   ],
+   "decl": [
+    "IN1",
+    "IN2",
+    "P",
+    "SIZE",
+    "_INSERT"
+   ]
+  },
+  "FB_DL_Osc2IRTRANSSND4.st": {
+   "types": [
+    "oscat_IP_C",
+    "oscat_NETWORK_BUFFER"
+   ],
+   "decl": [
+    "CODE",
+    "D",
+    "DEV_CODE",
+    "I",
+    "I2",
+    "IN_0",
+    "IN_1",
+    "IN_2",
+    "IN_3",
+    "IP_C",
+    "K",
+    "KEY",
+    "KEY_CODE_0",
+    "KEY_CODE_1",
+    "KEY_CODE_2",
+    "KEY_CODE_3",
+    "LK",
+    "SIZE",
+    "SKEY",
+    "STR",
+    "S_BUF",
+    "T",
+    "T_REPEAT"
+   ]
+  },
+  "FB_DL_Osc2ISIP4.st": {
+   "types": [],
+   "decl": [
+    "COUNT_CHAR",
+    "FB_DL_OSC2ISIP4",
+    "STR"
+   ]
+  },
+  "FB_DL_Osc2MD5STREAM.st": {
+   "types": [
+    "oscat_aB0_15",
+    "oscat_aB0_63",
+    "oscat_aDW0_15",
+    "oscat_aDW0_3"
+   ],
+   "decl": [
+    "A",
+    "B",
+    "BLOCK",
+    "BUF",
+    "C",
+    "D",
+    "END",
+    "HASH",
+    "MD5",
+    "MODE",
+    "N",
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "PAD_1",
+    "POS",
+    "SIZE",
+    "X"
+   ]
+  },
+  "FB_DL_Osc2SETUPCHARNAMES.st": {
+   "types": [
+    "oscat_CHARNAMES"
+   ],
+   "decl": [
+    "CHARNAMES",
+    "INIT"
+   ]
+  },
+  "FB_DL_Osc2SETUPDIRS.st": {
+   "types": [
+    "oscat_DIRS"
+   ],
+   "decl": [
+    "DIRS",
+    "INIT"
+   ]
+  },
+  "FB_DL_Osc2SETUPHOLIDAYAT.st": {
+   "types": [
+    "oscat_HOLIDAY_DATA_0_29"
+   ],
+   "decl": [
+    "HD",
+    "INIT"
+   ]
+  },
+  "FB_DL_Osc2SETUPHOLIDAYDE.st": {
+   "types": [
+    "oscat_HOLIDAY_DATA_0_29"
+   ],
+   "decl": [
+    "HD",
+    "INIT"
+   ]
+  },
+  "FB_DL_Osc2SETUPHOLIDAYFR.st": {
+   "types": [
+    "oscat_HOLIDAY_DATA_0_29"
+   ],
+   "decl": [
+    "HD",
+    "INIT"
+   ]
+  },
+  "FB_DL_Osc2SETUPLOCATION.st": {
+   "types": [
+    "oscat_LOCATION"
+   ],
+   "decl": [
+    "INIT",
+    "LOCATION"
+   ]
+  },
+  "FB_DL_Osc2SETUPMONTHS.st": {
+   "types": [
+    "oscat_MONTHS"
+   ],
+   "decl": [
+    "INIT",
+    "MONTHS"
+   ]
+  },
+  "FB_DL_Osc2SETUPMONTHS3.st": {
+   "types": [
+    "oscat_MONTHS3"
+   ],
+   "decl": [
+    "INIT",
+    "MONTHS3"
+   ]
+  },
+  "FB_DL_Osc2SETUPWEEKDAYS.st": {
+   "types": [
+    "oscat_WEEKDAYS"
+   ],
+   "decl": [
+    "INIT",
+    "WEEKDAYS"
+   ]
+  },
+  "FB_DL_Osc2SETUPWEEKDAYS2.st": {
+   "types": [
+    "oscat_WEEKDAYS2"
+   ],
+   "decl": [
+    "INIT",
+    "WEEKDAYS2"
+   ]
+  },
+  "FB_DL_Osc2STRINGTOBUFFERNW.st": {
+   "types": [
+    "oscat_NW_BUF_LONG",
+    "oscat_STRING250"
+   ],
+   "decl": [
+    "END",
+    "I",
+    "POS",
+    "PT",
+    "SIZE",
+    "STR",
+    "X",
+    "_STRING_TO_BUFFER"
+   ]
+  },
+  "FC_DL_Osc2EASTER.st": {
+   "types": [],
+   "decl": [
+    "B",
+    "C",
+    "ODAY",
+    "YEAR"
+   ]
+  },
+  "FC_DL_Osc2SETDATE.st": {
+   "types": [],
+   "decl": [
+    "COUNT",
+    "DAY",
+    "MONTH",
+    "YEAR"
+   ]
+  },
+  "FC_DL_PackFPackMLStateNamefn.st": {
+   "types": [],
+   "decl": [
+    "ESTATE"
+   ]
+  }
+ },
+ "need_types": {
+  "oscat_pt_ARRAY": 2,
+  "oscat_NW_BUF_LONG": 5,
+  "oscat_STRING250": 7,
+  "oscat_NETWORK_BUFFER": 3,
+  "oscat_arb_0_249": 2,
+  "oscat_FILE_SERVER_DATA": 1,
+  "oscat_DLOG_DATA": 2,
+  "oscat_STRING40": 2,
+  "oscat_STRING1": 1,
+  "oscat_IP_C": 1,
+  "oscat_aB0_15": 1,
+  "oscat_aB0_63": 1,
+  "oscat_aDW0_15": 1,
+  "oscat_aDW0_3": 1,
+  "oscat_CHARNAMES": 1,
+  "oscat_DIRS": 1,
+  "oscat_HOLIDAY_DATA_0_29": 3,
+  "oscat_LOCATION": 1,
+  "oscat_MONTHS": 1,
+  "oscat_MONTHS3": 1,
+  "oscat_WEEKDAYS": 1,
+  "oscat_WEEKDAYS2": 1
+ },
+ "missing_symbols": {
+  "oscat_pt_ARRAY": 2,
+  "GET_CHAR": 4,
+  "oscat_STRING250": 4,
+  "DC": 1,
+  "F": 1,
+  "SETUP_EXTENDED_ASCII": 1,
+  "oscat_CHARNAMES": 1,
+  "oscat_DIRS": 1,
+  "DAY": 3,
+  "MONTH": 3,
+  "NAME": 3,
+  "USE": 3,
+  "oscat_HOLIDAY_DATA_0_29": 3,
+  "DEFAULT": 1,
+  "LANGUAGE": 1,
+  "LMAX": 1,
+  "oscat_LOCATION": 1,
+  "oscat_MONTHS": 1,
+  "oscat_MONTHS3": 1,
+  "oscat_WEEKDAYS": 1,
+  "oscat_WEEKDAYS2": 1,
+  "SHL_WORD": 1,
+  "SHR_DWORD": 2,
+  "_INT_TO_UDINT": 1,
+  "LIMIT_INT": 2,
+  "high": 1,
+  "last": 1,
+  "low": 1,
+  "oscat_NW_BUF_LONG": 5,
+  "BUFFER": 3,
+  "BUF_CNT": 1,
+  "BUF_FORMAT": 1,
+  "BUF_OFFS": 1,
+  "BUF_TO_STRING": 1,
+  "REQ": 1,
+  "PT": 1,
+  "SIZE": 1,
+  "START": 1,
+  "STOP": 1,
+  "_BYTE_TO_INT": 1,
+  "oscat_NETWORK_BUFFER": 1,
+  "DATA": 3,
+  "ERROR": 1,
+  "FB_DL_Osc2FILEBLOCK": 1,
+  "FILENAME": 1,
+  "FILE_SIZE": 1,
+  "FSD": 1,
+  "MODE": 1,
+  "ADD_COM": 2,
+  "ADD_DATA_REQ": 2,
+  "D_HEAD": 2,
+  "D_MODE": 2,
+  "D_STRING": 2,
+  "FB_DL_Osc2UNICIRCULARBUFFER": 2,
+  "ID_MAX": 2,
+  "C_MODE": 1,
+  "C_STATE": 1,
+  "MAILBOX": 1,
+  "POS": 1,
+  "STR": 2,
+  "oscat_IP_C": 1,
+  "CHR": 1,
+  "ROR_DWORD": 1,
+  "SHL_DWORD": 1,
+  "oscat_aB0_15": 1,
+  "oscat_aB0_63": 1,
+  "oscat_aDW0_15": 1,
+  "pos": 1,
+  "pt": 1,
+  "size": 1,
+  "str": 1,
+  "Aborted": 1,
+  "Aborting": 1,
+  "Clearing": 1,
+  "Complete": 1,
+  "Completing": 1,
+  "E_PackMLState": 1,
+  "Execute": 1,
+  "Held": 1
+ }
+}
