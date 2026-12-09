@@ -180552,6 +180552,4003 @@
    "round": "R169-CLIBS",
    "description": "C 标准库对照件（KW = MW * 1000）：功率兆瓦 MW 转千瓦 kW。",
    "_t": "T2"
+  },
+  {
+   "name": "FC_LinearSensorCalib",
+   "file_path": "C:\\Library\\DL_MathData\\FC_LinearSensorCalib.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "两点标定传感器换算；两点原始值重合时返回 eng0（防除零）。钳位按 eng0<=eng1 假定。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_ThreePointCalibReal",
+   "file_path": "C:\\Library\\DL_MathData\\FC_ThreePointCalibReal.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "三点分段线性标定换算；要求 X0<X1<X2，区间外取端点值（不外推）。段内两点重合返回上界工程量。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_SquareRootFlowCalc",
+   "file_path": "C:\\Library\\DL_MathData\\FC_SquareRootFlowCalc.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "差压开方流量计算；小信号区按 rMinDpClamp 钳位，避免开方把噪声放大成虚假流量。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_Ma4_20ToPct",
+   "file_path": "C:\\Library\\DL_MathData\\FC_Ma4_20ToPct.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "4..20 mA 电流环转 0..100% 百分比；低于 4 mA 得负值（断线诊断用），bClamp 可钳回 0。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_PctToMa4_20",
+   "file_path": "C:\\Library\\DL_MathData\\FC_PctToMa4_20.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "0..100% 百分比转 4..20 mA 输出；bClamp 防止输出越过电流环上下限。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_AdcCountsToVolt",
+   "file_path": "C:\\Library\\DL_MathData\\FC_AdcCountsToVolt.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "ADC 计数值转电压；满量程计数值非正时返回 0.0（防除零）。不做越界钳位，保留超量程指示。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_VoltToAdcCounts",
+   "file_path": "C:\\Library\\DL_MathData\\FC_VoltToAdcCounts.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "电压转 ADC 计数值（四舍五入）；参考电压为 0 或满量程非正时返回 0。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_TempPt100ResToC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_TempPt100ResToC.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "PT100 阻值近似换算摄氏温度；负温区用二次拟合，正温区用 0.385 Ω/℃ 线性。阻值超出 -200~850 ℃ 对应范围时钳位到端点。精度为工程近似，高精度场合请用查表件。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_VolumetricFlowStd",
+   "file_path": "C:\\Library\\DL_MathData\\FC_VolumetricFlowStd.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "工况体积流量折算标况流量（理想气体状态方程）；温度须为绝对温度 K。压力或温度为 0 返回 0.0。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_AirDensityIdeal",
+   "file_path": "C:\\Library\\DL_MathData\\FC_AirDensityIdeal.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "理想气体空气密度计算（kg/m³）；压力取绝对压力 kPa，温度取摄氏度内部转 K。绝对零度附近返回 0.0。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_PumpAffinityFlow",
+   "file_path": "C:\\Library\\DL_MathData\\FC_PumpAffinityFlow.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "泵/风机相似定律流量换算（n 的 1 次方）；基准转速为 0 返回基准值。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_PumpAffinityHead",
+   "file_path": "C:\\Library\\DL_MathData\\FC_PumpAffinityHead.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "泵/风机相似定律扬程/压头换算（n 的 2 次方）；基准转速为 0 返回基准值。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_PumpAffinityPower",
+   "file_path": "C:\\Library\\DL_MathData\\FC_PumpAffinityPower.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "泵/风机相似定律功率换算（n 的 3 次方）；基准转速为 0 返回基准值。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_HzToRpm",
+   "file_path": "C:\\Library\\DL_MathData\\FC_HzToRpm.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "交流电机同步转速计算；极对数非正返回 0.0。注意极对数不是极数（4 极电机 p=2）。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_RpmToHz",
+   "file_path": "C:\\Library\\DL_MathData\\FC_RpmToHz.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "转速与极对数换算同步频率；极对数为 0 时结果为 0.0（数学一致，不额外报错）。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_SlipPctCalc",
+   "file_path": "C:\\Library\\DL_MathData\\FC_SlipPctCalc.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "异步电机转差率计算（%）；同步转速为 0 返回 0.0。负值表示转子超同步（发电工况）。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_TorqueFromPowerRpm",
+   "file_path": "C:\\Library\\DL_MathData\\FC_TorqueFromPowerRpm.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "由功率与转速计算轴扭矩（N·m）；转速为 0 返回 0.0（堵转扭矩不可由此式求得）。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_PowerKwFromTorqueRpm",
+   "file_path": "C:\\Library\\DL_MathData\\FC_PowerKwFromTorqueRpm.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "由扭矩与转速计算机械功率（kW）；零转速得 0.0。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_ThreePhasePowerKw",
+   "file_path": "C:\\Library\\DL_MathData\\FC_ThreePhasePowerKw.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "三相有功功率估算（kW）；线电压线电流制式，功率因数由调用方给定（不内算）。",
+   "test_status": "待执行",
+   "generator": "_r170_g1"
+  },
+  {
+   "name": "FC_SwapDwordABCD_BADC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_SwapDwordABCD_BADC.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "32 位字节内交换（ABCD→BADC）；适用于字节序错一位的现场报文纠正。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_WordsToDword_ABCD",
+   "file_path": "C:\\Library\\DL_Comm\\FC_WordsToDword_ABCD.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "两 WORD 按 ABCD（高字在前）拼接 DWORD；寄存器首字为高字的标准大端顺序。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_WordsToDword_CDAB",
+   "file_path": "C:\\Library\\DL_Comm\\FC_WordsToDword_CDAB.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "两 WORD 按 CDAB（字交换）拼接 DWORD；Modbus 32 位量最常见的错字序。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_DwordToWords_ABCD",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DwordToWords_ABCD.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "DWORD 拆分为 ABCD 两 WORD；恒返回 TRUE（无失败分支），供调用方链式判断。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_WordsToReal_ABCD",
+   "file_path": "C:\\Library\\DL_Comm\\FC_WordsToReal_ABCD.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "两 WORD 按 IEEE 754 ABCD 组合为 REAL（真位模式解码，非数值转换）；指数全 1（NaN/Inf）返回 0.0，非规格化数按 e=-126 处理。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_WordsToReal_CDAB",
+   "file_path": "C:\\Library\\DL_Comm\\FC_WordsToReal_CDAB.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "两 WORD 按 IEEE 754 CDAB（字交换）组合为 REAL；Modbus 浮点最常见错序的纠正件。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_RealToWords_ABCD",
+   "file_path": "C:\\Library\\DL_Comm\\FC_RealToWords_ABCD.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "REAL 按 IEEE 754 真位模式编码并拆为 ABCD 两 WORD；超规格化范围（溢出/下溢）编码为全 0 并返回 FALSE。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_RealToWords_CDAB",
+   "file_path": "C:\\Library\\DL_Comm\\FC_RealToWords_CDAB.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "REAL 按 IEEE 754 真位模式编码并拆为 CDAB 两 WORD；溢出/下溢时全 0 且返回 FALSE。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_PackIntToBytesBE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_PackIntToBytesBE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "INT 大端写入 2 字节；偏移越界返回 FALSE 且不改动缓冲。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_PackIntToBytesLE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_PackIntToBytesLE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "INT 小端写入 2 字节；偏移越界返回 FALSE 且不改动缓冲。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_UnpackIntFromBytesBE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_UnpackIntFromBytesBE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "从 2 字节大端读取 INT；偏移越界时 bOk=FALSE 且返回 0。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_UnpackIntFromBytesLE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_UnpackIntFromBytesLE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "从 2 字节小端读取 INT；偏移越界时 bOk=FALSE 且返回 0。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_PackDintToBytesBE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_PackDintToBytesBE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "DINT 大端写入 4 字节；偏移越界返回 FALSE 且不改动缓冲。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_PackDintToBytesLE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_PackDintToBytesLE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "DINT 小端写入 4 字节；偏移越界返回 FALSE 且不改动缓冲。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_UnpackDintFromBytesBE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_UnpackDintFromBytesBE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "从 4 字节大端读取 DINT；偏移越界时 bOk=FALSE 且返回 0。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_UnpackDintFromBytesLE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_UnpackDintFromBytesLE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "从 4 字节小端读取 DINT；偏移越界时 bOk=FALSE 且返回 0。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_PackRealToBytesBE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_PackRealToBytesBE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "REAL 按 IEEE 754 真位模式大端写入 4 字节；偏移越界返回 FALSE。溢出/下溢编码为全 0。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_PackRealToBytesLE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_PackRealToBytesLE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "REAL 按 IEEE 754 真位模式小端写入 4 字节；偏移越界返回 FALSE。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_UnpackRealFromBytesBE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_UnpackRealFromBytesBE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "从 4 字节大端按 IEEE 754 真位模式读取 REAL；偏移越界 bOk=FALSE 返回 0.0。NaN/Inf 返回 0.0。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_UnpackRealFromBytesLE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_UnpackRealFromBytesLE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "从 4 字节小端按 IEEE 754 真位模式读取 REAL；偏移越界 bOk=FALSE 返回 0.0。",
+   "test_status": "待执行",
+   "generator": "_r170_g2a"
+  },
+  {
+   "name": "FC_PackBoolsToWord",
+   "file_path": "C:\\Library\\DL_Comm\\FC_PackBoolsToWord.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "16 路布尔打包为 WORD；bit0 对应 b0。用于状态字/控制字组帧。",
+   "test_status": "待执行",
+   "generator": "_r170_g2b"
+  },
+  {
+   "name": "FC_UnpackWordToBoolArr",
+   "file_path": "C:\\Library\\DL_Comm\\FC_UnpackWordToBoolArr.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "WORD 拆解为 16 元素布尔数组；恒返回 TRUE（无失败分支）。",
+   "test_status": "待执行",
+   "generator": "_r170_g2b"
+  },
+  {
+   "name": "FC_PackBoolArrToWord",
+   "file_path": "C:\\Library\\DL_Comm\\FC_PackBoolArrToWord.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "布尔数组打包为 WORD；iCount 越界返回全 0（防数组越界读）。",
+   "test_status": "待执行",
+   "generator": "_r170_g2b"
+  },
+  {
+   "name": "FC_PackBoolArrToDword",
+   "file_path": "C:\\Library\\DL_Comm\\FC_PackBoolArrToDword.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "布尔数组打包为 DWORD（32 路）；iCount 越界返回全 0。",
+   "test_status": "待执行",
+   "generator": "_r170_g2b"
+  },
+  {
+   "name": "FC_UnpackDwordToBoolArr",
+   "file_path": "C:\\Library\\DL_Comm\\FC_UnpackDwordToBoolArr.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "DWORD 拆解为 32 元素布尔数组；恒返回 TRUE。",
+   "test_status": "待执行",
+   "generator": "_r170_g2b"
+  },
+  {
+   "name": "FC_ByteArrayToWordArrayBE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_ByteArrayToWordArrayBE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "字节数组大端转 WORD 数组；返回实际写入 WORD 数。奇数个字节时末尾单字节被丢弃。长度或容量越界返回 0 且不写输出。",
+   "test_status": "待执行",
+   "generator": "_r170_g2b"
+  },
+  {
+   "name": "FC_WordArrayToByteArrayBE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_WordArrayToByteArrayBE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "WORD 数组大端转字节数组；返回实际写入字节数。长度或容量越界返回 0 且不写输出。",
+   "test_status": "待执行",
+   "generator": "_r170_g2b"
+  },
+  {
+   "name": "FC_ByteArrayToWordArrayLE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_ByteArrayToWordArrayLE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "字节数组小端转 WORD 数组；返回实际写入 WORD 数。奇数个字节时末尾单字节被丢弃。长度或容量越界返回 0 且不写输出。",
+   "test_status": "待执行",
+   "generator": "_r170_g2b"
+  },
+  {
+   "name": "FC_WordArrayToByteArrayLE",
+   "file_path": "C:\\Library\\DL_Comm\\FC_WordArrayToByteArrayLE.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "WORD 数组小端转字节数组；返回实际写入字节数。长度或容量越界返回 0 且不写输出。",
+   "test_status": "待执行",
+   "generator": "_r170_g2b"
+  },
+  {
+   "name": "FC_FrameVerifyCrc16Modbus",
+   "file_path": "C:\\Library\\DL_Comm\\FC_FrameVerifyCrc16Modbus.st",
+   "category": "DL_Comm",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "通信",
+    "报文",
+    "组帧",
+    "字节序",
+    "校验"
+   ],
+   "description": "校验帧尾 2 字节 Modbus CRC16；帧长含 CRC。长度不足 3 或超 256 返回 FALSE。Modbus RTU 约定 CRC 低字节在前。",
+   "test_status": "待执行",
+   "generator": "_r170_g2b"
+  },
+  {
+   "name": "FC_LowPassFirstOrderStep",
+   "file_path": "C:\\Library\\DL_MathData\\FC_LowPassFirstOrderStep.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "一阶低通滤波单步计算；时间常数或采样周期非正时直通（返回输入），避免除零产生 NaN。调用方须自持上周期输出。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_DerivativeFilterStep",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DerivativeFilterStep.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "带滤波的一阶微分单步计算；件内回写 rPrevIn 与 rPrevOut。采样周期或滤波时间常数非正时输出 0.0（不更新历史则噪声会被放大）。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_RateLimitFilterStep",
+   "file_path": "C:\\Library\\DL_MathData\\FC_RateLimitFilterStep.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "非对称升降速率限幅滤波单步计算；上升与下降速率独立设定，用于防止阀门/变频器指令突变。采样周期非正时直通。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_SlewRampStep",
+   "file_path": "C:\\Library\\DL_MathData\\FC_SlewRampStep.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "斜坡发生器单步计算（加速度制式）；到达目标即停，不会超调。加速度与减速度可分别设定。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_SpikeRejectStep",
+   "file_path": "C:\\Library\\DL_MathData\\FC_SpikeRejectStep.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "毛刺/野值剔除单步计算；连续拒绝达上限后强制接受新值，避免真实工况阶跃被永久判定为野值。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_DebounceBoolStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_DebounceBoolStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "布尔信号消抖单步计算；件内回写稳定输出与计时。扫描周期与消抖时间须为同一 TIME 量纲。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_Median3Real",
+   "file_path": "C:\\Library\\DL_MathData\\FC_Median3Real.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "3 点快速中值滤波；三次比较交换，无需排序数组，无分支嵌套。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_Median5Real",
+   "file_path": "C:\\Library\\DL_MathData\\FC_Median5Real.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "5 点快速中值滤波；固定 9 次比较交换网络，无循环无数组，扫描周期确定。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_Kalman1DStep",
+   "file_path": "C:\\Library\\DL_MathData\\FC_Kalman1DStep.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "标量一维卡尔曼滤波单步更新；件内回写估计值与误差协方差。分母趋零时保持原估计（防除零）。Q/R 由调用方按工况整定。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_ScrubNanInfReal",
+   "file_path": "C:\\Library\\DL_Process\\FC_ScrubNanInfReal.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "清洗 REAL 非正常数/无穷大；NaN 判定用自比较不等（ST 唯一可行方式），超类型上限视为溢出。异常时返回替代值。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_ScrubNanInfLreal",
+   "file_path": "C:\\Library\\DL_Process\\FC_ScrubNanInfLreal.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "清洗 LREAL 非正常数/无穷大；NaN 判定用自比较不等（ST 唯一可行方式），超类型上限视为溢出。异常时返回替代值。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_SymHysteresisBool",
+   "file_path": "C:\\Library\\DL_Process\\FC_SymHysteresisBool.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "对称迟滞比较器（施密特触发器）；调用方须自持上周期状态（无状态 FUNCTION 存不了历史）。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_AsymHysteresisBool",
+   "file_path": "C:\\Library\\DL_Process\\FC_AsymHysteresisBool.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "非对称迟滞比较器；置位与复位阈值独立设定。调用方须自持上周期状态。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_WindowLatchBool",
+   "file_path": "C:\\Library\\DL_Process\\FC_WindowLatchBool.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "区间状态保持判断；边界处用开/闭区间差分避免在阈值上反复抖动。调用方须自持上周期状态。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_OverThresholdCountStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_OverThresholdCountStep.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "连续超阈值计数触发；件内回写计数。回落即清零，不做迟滞。计数封顶在 iNeedCount，不会无限增长。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_UnderThresholdCountStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_UnderThresholdCountStep.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "连续低阈值计数触发；件内回写计数。回升即清零。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_StuckValueDetectStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_StuckValueDetectStep.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "传感器数值卡死/冻结检测单步；件内回写上周期值与计数。计数封顶 32767 防 INT 溢出。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_MajorityVote3Bool",
+   "file_path": "C:\\Library\\DL_Process\\FC_MajorityVote3Bool.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "三取二（2oo3）布尔表决；纯组合逻辑，无状态。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_MedianVote3Real",
+   "file_path": "C:\\Library\\DL_Process\\FC_MedianVote3Real.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "三冗余模拟量中值表决；单路偏离时中值不受影响，是最简容错方式。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_AvgClosestTwoOf3Real",
+   "file_path": "C:\\Library\\DL_Process\\FC_AvgClosestTwoOf3Real.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "三路取最接近两路均值并报分歧；bDisagree 表示 A 与 B、C 都拉开距离，即 A 为离群通道。分歧判据为几何条件，非阈值制式。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_DutyCycleStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_DutyCycleStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "软件 PWM 占空比单步输出；件内回写 tick 计数。周期非正或未使能时输出恒 FALSE 且计数归零。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_BlinkStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_BlinkStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "闪烁脉冲单步输出；件内回写相位。未使能时相位归零且输出 FALSE。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_MinOnHoldStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_MinOnHoldStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "最小保持接通时间扩展；件内回写剩余时间。输入为真期间保持时间持续重置，用于接触器/阀门防频繁动作。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_MinOffHoldStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_MinOffHoldStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "最小保持断开时间扩展；件内回写剩余时间。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_RetriggerableTimerStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_RetriggerableTimerStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "可重触发单稳态定时单步；件内回写剩余时间。触发期间持续重置，用于脉冲展宽与信号保持。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_WatchdogPulseStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_WatchdogPulseStep.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "看门狗超时检测单步；件内回写累计时间。超时后仍持续累加（不封顶），便于诊断停机时长。",
+   "test_status": "待执行",
+   "generator": "_r170_g3a"
+  },
+  {
+   "name": "FC_AddTimeClamped",
+   "file_path": "C:\\Library\\DL_MathData\\FC_AddTimeClamped.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "防溢出钳位时间加法；任一操作数为负返回 T#0ms，和超上限钳位。TIME 在多数平台以 ms 存 DINT，约 24.8 天是硬上限。",
+   "test_status": "待执行",
+   "generator": "_r170_g3b"
+  },
+  {
+   "name": "FC_SubTimeClamped",
+   "file_path": "C:\\Library\\DL_MathData\\FC_SubTimeClamped.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "下限钳位时间减法；被减数不大于减数返回 T#0ms，绝不产生负时间。",
+   "test_status": "待执行",
+   "generator": "_r170_g3b"
+  },
+  {
+   "name": "FC_RemainingTimeSafe",
+   "file_path": "C:\\Library\\DL_MathData\\FC_RemainingTimeSafe.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "安全计算剩余时间；超时返回 T#0ms 而非负值，负输入同样归零。",
+   "test_status": "待执行",
+   "generator": "_r170_g3b"
+  },
+  {
+   "name": "FC_HmsToSecDint",
+   "file_path": "C:\\Library\\DL_MathData\\FC_HmsToSecDint.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "时分秒转总秒数；不校验分秒越界（允许 90 分钟这类进位输入）。",
+   "test_status": "待执行",
+   "generator": "_r170_g3b"
+  },
+  {
+   "name": "FC_SecToHms",
+   "file_path": "C:\\Library\\DL_MathData\\FC_SecToHms.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "总秒数拆分为时、分、秒；负输入返回 FALSE 且输出全 0。小时数超 INT 上限（约 596 小时）会溢出，调用方注意量程。",
+   "test_status": "待执行",
+   "generator": "_r170_g3b"
+  },
+  {
+   "name": "FC_SelectByIndexReal",
+   "file_path": "C:\\Library\\DL_MathData\\FC_SelectByIndexReal.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "安全索引查表取浮点值；索引越界返回替代值，绝不越界读数组。",
+   "test_status": "待执行",
+   "generator": "_r170_g3b"
+  },
+  {
+   "name": "FC_SelectByIndexDint",
+   "file_path": "C:\\Library\\DL_MathData\\FC_SelectByIndexDint.st",
+   "category": "DL_MathData",
+   "bucket": "B2",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "数学",
+    "工程计算",
+    "信号处理",
+    "标定",
+    "换算"
+   ],
+   "description": "安全索引查表取双整型值；索引越界返回替代值，绝不越界读数组。",
+   "test_status": "待执行",
+   "generator": "_r170_g3b"
+  },
+  {
+   "name": "FC_SelectByIndexBool",
+   "file_path": "C:\\Library\\DL_Process\\FC_SelectByIndexBool.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "安全索引查表取布尔值；索引越界返回替代值，绝不越界读数组。",
+   "test_status": "待执行",
+   "generator": "_r170_g3b"
+  },
+  {
+   "name": "FC_ExactlyOneTrue4",
+   "file_path": "C:\\Library\\DL_Process\\FC_ExactlyOneTrue4.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "四路互斥恰有一路为真；全假（无选择）与多真（冲突）都返回 FALSE。",
+   "test_status": "待执行",
+   "generator": "_r170_g3b"
+  },
+  {
+   "name": "FC_CountTrue8",
+   "file_path": "C:\\Library\\DL_Process\\FC_CountTrue8.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "统计八路布尔真值个数；固定 8 次循环，无越界风险。",
+   "test_status": "待执行",
+   "generator": "_r170_g3b"
+  },
+  {
+   "name": "FC_AllTrueArr",
+   "file_path": "C:\\Library\\DL_Process\\FC_AllTrueArr.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "判断数组前 iLen 项是否全真；长度越界返回 FALSE（拒绝不确定结果）。iLen=0 时返回 TRUE（空集全真）。",
+   "test_status": "待执行",
+   "generator": "_r170_g3b"
+  },
+  {
+   "name": "FC_PidErrorCalc",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidErrorCalc.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "计算 PID 偏差（正/反作用）；反作用用于加热/冷却这类 PV 升高需减小输出的工况。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidPositionalStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidPositionalStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "位置式 PID 单步计算；件内回写积分项、上周期偏差与微分项。微分项带一阶滤波（rDerivFilterAlpha），抑制高频噪声。积分时间或微分时间为 0 表示禁用对应项。输出限幅但积分项不抗饱和，需配合 FC_PidAntiWindupBackCalc 使用。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidVelocityDeltaStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidVelocityDeltaStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "增量式 PID 单步输出增量；件内滑动更新三级偏差历史。输出是增量，由调用方累加到执行机构，天然无积分饱和问题。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidAntiWindupBackCalc",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidAntiWindupBackCalc.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "反计算抗积分饱和修正；返回修正后的积分项。未饱和时修正量为 0，不影响正常积分。Kb 越大退饱和越快。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidConditionalIntegrate",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidConditionalIntegrate.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "条件积分（防饱和累加）；仅当输出已饱和且偏差仍在加剧饱和时冻结积分，偏差反向时立即恢复——比纯限幅更早退出饱和。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidDeadzoneClearErr",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidDeadzoneClearErr.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "偏差死区归零；死区内不动作，消除稳态附近的执行机构抖动。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidGainScheduleLinear",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidGainScheduleLinear.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "线性增益调度；两点重合返回 G1，区间外取端点增益（不外推）。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidBumplessTransferStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidBumplessTransferStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "手/自动无扰切换偏置计算；切自动瞬间把手动与自动的差锁存为偏置，使输出连续不跳变。切回手动时偏置清零。件内回写模式与偏置。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_FeedforwardStaticGain",
+   "file_path": "C:\\Library\\DL_Process\\FC_FeedforwardStaticGain.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "静态前馈量计算；纯比例前馈，用于补偿已知扰动。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_FeedforwardDynamicStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_FeedforwardDynamicStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "速度+加速度动态前馈计算；件内回写上周期设定值与速度。用于运动控制轨迹跟踪，显著降低跟随误差。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_CascadeOuterSpCalc",
+   "file_path": "C:\\Library\\DL_Process\\FC_CascadeOuterSpCalc.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "串级外环输出限幅作内环设定；防止外环异常时把内环设定推到危险区。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_RatioControlCalc",
+   "file_path": "C:\\Library\\DL_Process\\FC_RatioControlCalc.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "比值控制从流设定计算；trim 用于在线微调比值（可由外环或操作员给出）。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_SplitRangeLowValve",
+   "file_path": "C:\\Library\\DL_Process\\FC_SplitRangeLowValve.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "分程控制低段映射；指令在低段区间内线性开阀，区间外全关/全开。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_SplitRangeHighValve",
+   "file_path": "C:\\Library\\DL_Process\\FC_SplitRangeHighValve.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "分程控制高段映射；与低段件配合实现一指令驱动两阀的分程调节。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_BangBangCtrlStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_BangBangCtrlStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "带迟滞开关量控制；调用方须自持上周期输出。迟滞防频繁启停。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidDerivativeOnPvStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidDerivativeOnPvStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "仅对 PV 求导的微分项计算；设定值阶跃不会引起微分冲击，是工业 PID 的推荐做法。件内回写上周期 PV 与微分输出。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidSetpointRampStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidSetpointRampStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "设定值斜坡跟踪器；件内回写当前设定值。避免设定值阶跃引起执行机构冲击。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidFreezeCheck",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidFreezeCheck.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "PID 冻结/挂起条件判断；返回 TRUE 时调用方应停止积分累加并保持输出。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidWithinBand",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidWithinBand.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "偏差进入容差带判断；纯组合逻辑，配合 FC_PidSettledCheck 做稳态判定。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidSettledCheck",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidSettledCheck.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "持续处于容差带达标判断；件内回写累计时间。一旦偏差出带立即清零重计，不做衰减。采样周期由 REAL 秒转 TIME 毫秒累加。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidOutputDeltaLimit",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidOutputDeltaLimit.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "输出单步变化限幅；限制执行机构单周期动作幅度，防机械冲击。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidFeedforwardCombine",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidFeedforwardCombine.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "PID 与前馈叠加并限幅；前馈与反馈合成后统一限幅。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidMultiLoopSelectMax",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidMultiLoopSelectMax.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "双回路高选输出；用于两路调节器取大值驱动同一执行机构。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidMultiLoopSelectMin",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidMultiLoopSelectMin.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "双回路低选输出；用于两路调节器取小值驱动同一执行机构。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_PidOverrideSwitch",
+   "file_path": "C:\\Library\\DL_Process\\FC_PidOverrideSwitch.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "保护超驰输出切换；超驰优先级高于常规调节，用于安全联锁接管。",
+   "test_status": "待执行",
+   "generator": "_r170_g4"
+  },
+  {
+   "name": "FC_RisingEdgeStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_RisingEdgeStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "上升沿检测单步；件内回写上周期电平。单周期脉冲。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_FallingEdgeStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_FallingEdgeStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "下降沿检测单步；件内回写上周期电平。单周期脉冲。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_SrLatchStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_SrLatchStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "复位优先 SR 锁存器单步；安全联锁推荐用此件（复位优先保证故障不被置位掩盖）。件内回写状态。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_RsLatchStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_RsLatchStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "置位优先 RS 锁存器单步；用于报警锁存（置位优先保证报警不被复位掩盖）。件内回写状态。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_DFlipFlopStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_DFlipFlopStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "D 触发器单步；件内回写上周期时钟与输出。复位优先于时钟采样。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_TFlipFlopStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_TFlipFlopStep.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "T 触发器单步；件内回写上周期时钟与输出。用于单按钮启停这类交替逻辑。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_StateNextOnCond",
+   "file_path": "C:\\Library\\DL_Process\\FC_StateNextOnCond.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "条件成立切换状态；纯函数，状态由调用方变量持有。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_StateNextOnTimeout",
+   "file_path": "C:\\Library\\DL_Process\\FC_StateNextOnTimeout.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "超时切换状态；用于步序超时保护。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_StateNextOnError",
+   "file_path": "C:\\Library\\DL_Process\\FC_StateNextOnError.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "故障切入故障状态；任何状态下故障都立即生效，优先级最高。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_StateResetToIdle",
+   "file_path": "C:\\Library\\DL_Process\\FC_StateResetToIdle.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "无故障复位回空闲态；故障未清除时复位命令无效，防止带故障强行回空闲造成危险。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_StateEntryEdge",
+   "file_path": "C:\\Library\\DL_Process\\FC_StateEntryEdge.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "进入状态边沿检测；件内回写上周期状态。调用方须把 iPrevState 初始化为与初始状态不同的值，否则首周期不触发。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_StateExitEdge",
+   "file_path": "C:\\Library\\DL_Process\\FC_StateExitEdge.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "离开状态边沿检测；与进入边沿同周期触发（状态跳变二者同时成立），调用方应按场景择一使用，或用 FC_StateEntryEdge 后再取 prev 值判断。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_StateStepAdvance",
+   "file_path": "C:\\Library\\DL_Process\\FC_StateStepAdvance.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "顺序步序推进计算；中止优先于完成，保证异常时可靠退出步序。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_ModeChangeAllowed",
+   "file_path": "C:\\Library\\DL_Process\\FC_ModeChangeAllowed.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "判断当前状态是否允许切模式；约定状态 0 为空闲态。运行中禁止切模式，避免动作中途改变行为。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_ModeSelectSafe",
+   "file_path": "C:\\Library\\DL_Process\\FC_ModeSelectSafe.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "安全模式切换选择；不允许切换时强制落到回退模式，不会停留在未知中间模式。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_AlarmSetBitDword",
+   "file_path": "C:\\Library\\DL_Process\\FC_AlarmSetBitDword.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "置位/清零 32 位报警字；索引越界返回原值（不破坏报警字）。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_AlarmAnyActiveDword",
+   "file_path": "C:\\Library\\DL_Process\\FC_AlarmAnyActiveDword.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "判断是否存在任一激活报警；单次比较，无需遍历。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_AlarmCountActiveDword",
+   "file_path": "C:\\Library\\DL_Process\\FC_AlarmCountActiveDword.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "统计激活报警数量；固定 32 次循环，扫描周期确定。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_AlarmFirstActiveIdxDword",
+   "file_path": "C:\\Library\\DL_Process\\FC_AlarmFirstActiveIdxDword.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "获取首个激活报警位索引（低位优先）；无激活报警返回 -1。找到即 EXIT，不遍历全字。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_AlarmClearMaskedDword",
+   "file_path": "C:\\Library\\DL_Process\\FC_AlarmClearMaskedDword.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "按掩码清除可复位报警；掩码为 1 的位被清零，不可复位报警由调用方不置入掩码来保护。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_InterlockCheckAll",
+   "file_path": "C:\\Library\\DL_Process\\FC_InterlockCheckAll.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "批量互锁条件与检查；数量越界返回 FALSE（安全侧：拒绝放行）。iCount=0 返回 TRUE。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_PermissiveStartCheck",
+   "file_path": "C:\\Library\\DL_Process\\FC_PermissiveStartCheck.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "启动许可综合判定；五项条件全真才放行，纯组合逻辑无状态。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_StepTimerUpdate",
+   "file_path": "C:\\Library\\DL_Process\\FC_StepTimerUpdate.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "当前步驻留时间累计；件内回写上周期步序与累计时间。换步即清零。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_StepTimeoutAlarm",
+   "file_path": "C:\\Library\\DL_Process\\FC_StepTimeoutAlarm.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "单步超时报警判断；未使能时恒 FALSE（用于维护模式屏蔽报警）。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_CycleCounterStep",
+   "file_path": "C:\\Library\\DL_Process\\FC_CycleCounterStep.st",
+   "category": "DL_Process",
+   "bucket": "B6",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "生产周期计数累加；件内回写计数。计数封顶在 DINT 上限不翻转，复位优先于累加。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_YieldRatePct",
+   "file_path": "C:\\Library\\DL_Process\\FC_YieldRatePct.st",
+   "category": "DL_Process",
+   "bucket": "B6",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "良率百分比计算；总数为 0 返回 0.0（防除零）。良品数超总数不额外校验。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_HandshakeAck",
+   "file_path": "C:\\Library\\DL_Process\\FC_HandshakeAck.st",
+   "category": "DL_Process",
+   "bucket": "B4",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "请求/完成/报错握手清请求；bClrReq 供请求方清请求，返回值表示握手仍在进行中。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_CommandEdgeLatch",
+   "file_path": "C:\\Library\\DL_Process\\FC_CommandEdgeLatch.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "使能下命令上升沿锁存；件内回写边沿历史与锁存。失能时锁存与边沿历史同时清零，重新使能不会误触发。",
+   "test_status": "待执行",
+   "generator": "_r170_g5a"
+  },
+  {
+   "name": "FC_QueuePushDint",
+   "file_path": "C:\\Library\\DL_Algo\\FC_QueuePushDint.st",
+   "category": "DL_Algo",
+   "bucket": "B1",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "基础",
+    "数据结构",
+    "容器",
+    "算法"
+   ],
+   "description": "定长 FIFO 入队；件内回写写指针与元素数。容量非法或队满返回 FALSE 且不改动队列（满队不入丢弃数据）。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_QueuePopDint",
+   "file_path": "C:\\Library\\DL_Algo\\FC_QueuePopDint.st",
+   "category": "DL_Algo",
+   "bucket": "B1",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "基础",
+    "数据结构",
+    "容器",
+    "算法"
+   ],
+   "description": "定长 FIFO 出队；件内回写读指针与元素数。空队返回 FALSE 且 diOut=0。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_QueueIsEmpty",
+   "file_path": "C:\\Library\\DL_Algo\\FC_QueueIsEmpty.st",
+   "category": "DL_Algo",
+   "bucket": "B1",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "基础",
+    "数据结构",
+    "容器",
+    "算法"
+   ],
+   "description": "判断队列为空；负计数同样判空（防指针异常导致误判非空）。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_QueueIsFull",
+   "file_path": "C:\\Library\\DL_Algo\\FC_QueueIsFull.st",
+   "category": "DL_Algo",
+   "bucket": "B1",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "基础",
+    "数据结构",
+    "容器",
+    "算法"
+   ],
+   "description": "判断队列为满；容量非正时恒 FALSE（非法容量不算满）。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_StackPushDint",
+   "file_path": "C:\\Library\\DL_Algo\\FC_StackPushDint.st",
+   "category": "DL_Algo",
+   "bucket": "B1",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "基础",
+    "数据结构",
+    "容器",
+    "算法"
+   ],
+   "description": "定长 LIFO 压栈；件内回写栈顶。满栈或指针异常返回 FALSE 且不入栈。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_StackPopDint",
+   "file_path": "C:\\Library\\DL_Algo\\FC_StackPopDint.st",
+   "category": "DL_Algo",
+   "bucket": "B1",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "基础",
+    "数据结构",
+    "容器",
+    "算法"
+   ],
+   "description": "定长 LIFO 弹栈；件内回写栈顶。空栈返回 FALSE 且 diOut=0。栈容量由调用方初始化 iTop 时保证，本件不校验上界。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_PrioritySelect4",
+   "file_path": "C:\\Library\\DL_Process\\FC_PrioritySelect4.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "四请求优先级仲裁；数值越小优先级越高，优先级相同时取序号小者。无请求返回调用方指定的 ID。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_RoundRobinNextIdx",
+   "file_path": "C:\\Library\\DL_Process\\FC_RoundRobinNextIdx.st",
+   "category": "DL_Process",
+   "bucket": "B3",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "轮询通道选择；件内回写上次选中通道。公平轮转避免低序号通道饿死。无请求返回 -1，长度越界返回 -1。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_DualChannelDisagree",
+   "file_path": "C:\\Library\\DL_Process\\FC_DualChannelDisagree.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "双通道不一致检测；用于安全输入回路的交叉校验。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_EstopLatchCheck",
+   "file_path": "C:\\Library\\DL_Process\\FC_EstopLatchCheck.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "急停锁存与手动复位判断；件内回写锁存。复位边沿在回路未恢复时无效，杜绝带故障强行复位。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_FaultCodePack",
+   "file_path": "C:\\Library\\DL_Process\\FC_FaultCodePack.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "打包故障类别与故障码；类别占高 16 位，编号占低 16 位。位运算走 DWORD 中转（RuSTy 的 SHL/SHR 只接 ANY_BIT，不接 UDINT）。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_FaultCodeGetCat",
+   "file_path": "C:\\Library\\DL_Process\\FC_FaultCodeGetCat.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "提取故障类别（高 16 位）；位运算走 DWORD 中转。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_FaultCodeGetNum",
+   "file_path": "C:\\Library\\DL_Process\\FC_FaultCodeGetNum.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "提取故障编号（低 16 位）。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_ParamBoundsCheckReal",
+   "file_path": "C:\\Library\\DL_Process\\FC_ParamBoundsCheckReal.st",
+   "category": "DL_Process",
+   "bucket": "B5",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "控制",
+    "闭环",
+    "状态机",
+    "互锁",
+    "报警"
+   ],
+   "description": "浮点工艺参数范围校验；上下限配置颠倒时返回 FALSE，把配置错误也当作非法处理而非静默通过。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
+  },
+  {
+   "name": "FC_IsValidSlice",
+   "file_path": "C:\\Library\\DL_Algo\\FC_IsValidSlice.st",
+   "category": "DL_Algo",
+   "bucket": "B1",
+   "_t": "FUNCTION",
+   "l2_status": "T2",
+   "round": "R170-PLCFIELD",
+   "registered_at": "2026-12-09T10:00:25",
+   "origin": {
+    "source": "daoli-self-authored",
+    "license": "MIT",
+    "ref": "R170-PLCFIELD",
+    "note": "面向工控 PLC 现场场景 240 条清单，独立实现；clean-room"
+   },
+   "function_tags": [
+    "基础",
+    "数据结构",
+    "容器",
+    "算法"
+   ],
+   "description": "数组切片合法性与越界校验；负参数一律判非法。调用方在访问数组前应先过此件。",
+   "test_status": "待执行",
+   "generator": "_r170_g5b"
   }
  ],
  "counts": {
