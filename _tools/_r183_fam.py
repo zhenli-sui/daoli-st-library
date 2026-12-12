@@ -931,7 +931,7 @@ c35 = F(
         RETURN;                                 // 参数非法返回
     END_IF;
     rU := rR / rR0 - 1.0;                       // 归一化电阻增量
-    rDisc := rA * rA - 4.0 * rB * rU;           // 判别式
+    rDisc := rA * rA + 4.0 * rB * rU;           // 判别式（B<0，常数项为 -u，故取加号）
     IF rDisc < 0.0 THEN                         // 无实根（开路/短路）
         RETURN;                                 // 判仪表故障
     END_IF;
@@ -939,7 +939,7 @@ c35 = F(
     bOk := TRUE;                                // 有效
     {F} := rT;                                  // 返回主值
 """,
-    "0.0 if (rR0<=0.0 or rR<=0.0 or rA<=0.0 or rB>=0.0) else ((-rA+(rA*rA-4.0*rB*(rR/rR0-1.0))**0.5)/(2.0*rB) if (rA*rA-4.0*rB*(rR/rR0-1.0))>=0.0 else 0.0)",
+    "0.0 if (rR0<=0.0 or rR<=0.0 or rA<=0.0 or rB>=0.0) else ((-rA+(rA*rA+4.0*rB*(rR/rR0-1.0))**0.5)/(2.0*rB) if (rA*rA+4.0*rB*(rR/rR0-1.0))>=0.0 else 0.0)",
     locs=[("rU", "REAL", "归一化增量"), ("rDisc", "REAL", "判别式")],
 )
 

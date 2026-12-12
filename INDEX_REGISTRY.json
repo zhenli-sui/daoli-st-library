@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.0",
- "total_components": 8081,
- "last_updated": "2026-12-13T03:05:17+08:00",
+ "total_components": 8101,
+ "last_updated": "2026-12-13T04:04:58+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -219761,6 +219761,506 @@
    "description": "R185-MIXED-D1 件：FC_DL_BumplessSwitchBiasCalc（控制、无扰切换）",
    "_key": "FCDLBUMPLESSSWITCHBIASCALC",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BuriedPipeSoilThermalResistCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BuriedPipeSoilThermalResistCalc.st",
+   "function_tags": [
+    "地源热泵",
+    "埋地管",
+    "土壤热阻"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_BuriedPipeSoilThermalResistCalc（地源热泵、埋地管）",
+   "_key": "FCDLBURIEDPIPESOILTHERMALRESISTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DuplexPistonPumpFlowCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DuplexPistonPumpFlowCalc.st",
+   "function_tags": [
+    "泵站",
+    "往复泵",
+    "排量"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_DuplexPistonPumpFlowCalc（泵站、往复泵）",
+   "_key": "FCDLDUPLEXPISTONPUMPFLOWCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FermenterCoolRateConstantCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FermenterCoolRateConstantCalc.st",
+   "function_tags": [
+    "发酵",
+    "降温",
+    "速率常数"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_FermenterCoolRateConstantCalc（发酵、降温）",
+   "_key": "FCDLFERMENTERCOOLRATECONSTANTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AirjetLoomWeaveOutputCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AirjetLoomWeaveOutputCalc.st",
+   "function_tags": [
+    "纺织",
+    "织造",
+    "台时产量"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_AirjetLoomWeaveOutputCalc（纺织、织造）",
+   "_key": "FCDLAIRJETLOOMWEAVEOUTPUTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ClosedTankDpLevelCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ClosedTankDpLevelCalc.st",
+   "function_tags": [
+    "化工",
+    "储罐",
+    "差压液位"
+   ],
+   "complexity": "C1",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_ClosedTankDpLevelCalc（化工、储罐）",
+   "_key": "FCDLCLOSEDTANKDPLEVELCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ApronFeederCapacityCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ApronFeederCapacityCalc.st",
+   "function_tags": [
+    "矿山",
+    "给料机",
+    "产能"
+   ],
+   "complexity": "C1",
+   "lines": 41,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_ApronFeederCapacityCalc（矿山、给料机）",
+   "_key": "FCDLAPRONFEEDERCAPACITYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_Pt100CvdTempInverseCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_Pt100CvdTempInverseCalc.st",
+   "function_tags": [
+    "仪表",
+    "铂电阻",
+    "温度换算"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_Pt100CvdTempInverseCalc（仪表、铂电阻）",
+   "_key": "FCDLPT100CVDTEMPINVERSECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CstrResidenceTimeCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CstrResidenceTimeCalc.st",
+   "function_tags": [
+    "化工",
+    "反应器",
+    "停留时间"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_CstrResidenceTimeCalc（化工、反应器）",
+   "_key": "FCDLCSTRRESIDENCETIMECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ThermalOilHeaterDutyCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ThermalOilHeaterDutyCalc.st",
+   "function_tags": [
+    "化工",
+    "导热油",
+    "换热"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_ThermalOilHeaterDutyCalc（化工、导热油）",
+   "_key": "FCDLTHERMALOILHEATERDUTYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MineFilterAreaSizingCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MineFilterAreaSizingCalc.st",
+   "function_tags": [
+    "矿山",
+    "除尘",
+    "滤袋"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_MineFilterAreaSizingCalc（矿山、除尘）",
+   "_key": "FCDLMINEFILTERAREASIZINGCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DdgsDryerEvapWaterCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DdgsDryerEvapWaterCalc.st",
+   "function_tags": [
+    "饲料",
+    "干燥",
+    "蒸发量"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_DdgsDryerEvapWaterCalc（饲料、干燥）",
+   "_key": "FCDLDDGSDRYEREVAPWATERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PumpNpshaMarginCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PumpNpshaMarginCalc.st",
+   "function_tags": [
+    "泵站",
+    "汽蚀",
+    "余量"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_PumpNpshaMarginCalc（泵站、汽蚀）",
+   "_key": "FCDLPUMPNPSHAMARGINCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ReactiveCompensationKvarCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ReactiveCompensationKvarCalc.st",
+   "function_tags": [
+    "配电",
+    "无功补偿",
+    "功率因数"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_ReactiveCompensationKvarCalc（配电、无功补偿）",
+   "_key": "FCDLREACTIVECOMPENSATIONKVARCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CompressorPolytropicEffCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CompressorPolytropicEffCalc.st",
+   "function_tags": [
+    "压缩机",
+    "多变效率",
+    "性能"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_CompressorPolytropicEffCalc（压缩机、多变效率）",
+   "_key": "FCDLCOMPRESSORPOLYTROPICEFFCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AlarmSeverityEscalCalc",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_AlarmSeverityEscalCalc.st",
+   "function_tags": [
+    "报警",
+    "严重度",
+    "ISA18.2"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_AlarmSeverityEscalCalc（报警、严重度）",
+   "_key": "FCDLALARMSEVERITYESCALCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ValveBacklashRatioCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ValveBacklashRatioCalc.st",
+   "function_tags": [
+    "调节阀",
+    "回差",
+    "检修"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_ValveBacklashRatioCalc（调节阀、回差）",
+   "_key": "FCDLVALVEBACKLASHRATIOCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LocalResistanceLossCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_LocalResistanceLossCalc.st",
+   "function_tags": [
+    "通风",
+    "风管",
+    "阻力"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_LocalResistanceLossCalc（通风、风管）",
+   "_key": "FCDLLOCALRESISTANCELOSSCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GearboxOutputPowerCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_GearboxOutputPowerCalc.st",
+   "function_tags": [
+    "传动",
+    "减速机",
+    "功率"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_GearboxOutputPowerCalc（传动、减速机）",
+   "_key": "FCDLGEARBOXOUTPUTPOWERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BufferTankHeatPowerCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BufferTankHeatPowerCalc.st",
+   "function_tags": [
+    "供热",
+    "蓄热",
+    "水箱"
+   ],
+   "complexity": "C1",
+   "lines": 42,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_BufferTankHeatPowerCalc（供热、蓄热）",
+   "_key": "FCDLBUFFERTANKHEATPOWERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AirCompressorUnloadRatioCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AirCompressorUnloadRatioCalc.st",
+   "function_tags": [
+    "空压",
+    "加卸载",
+    "占空比"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T04:04:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R186-MIXED-B1"
+   },
+   "round": "R186-MIXED-B1",
+   "description": "R186-MIXED-B1 件：FC_DL_AirCompressorUnloadRatioCalc（空压、加卸载）",
+   "_key": "FCDLAIRCOMPRESSORUNLOADRATIOCALC",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -219782,5 +220282,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8081
+ "total": 8101
 }
