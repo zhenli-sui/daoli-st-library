@@ -1,0 +1,989 @@
+[
+ {
+  "name": "FC_DL_WineFermentCoolLoadCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_WineFermentCoolLoadCalc.st",
+  "tags": [
+   "葡萄酒",
+   "酒精发酵",
+   "冷负荷",
+   "醪液"
+  ],
+  "acc": "代入 rMust_kg=20000、rCp_kJkgK=3.9、rDrop_K=6、rHours=24 → 5.416667（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-WINE-COOL-01"
+ },
+ {
+  "name": "FC_DL_WineFreeSo2MolecularCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_WineFreeSo2MolecularCalc.st",
+  "tags": [
+   "葡萄酒",
+   "brew",
+   "二氧化硫",
+   "pH"
+  ],
+  "acc": "代入 rPh=3.4、rFreeSo2_mgL=30 → 29.248205（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-WINE-SO2-01"
+ },
+ {
+  "name": "FC_DL_SoySauceBrineSalinityCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SoySauceBrineSalinityCalc.st",
+  "tags": [
+   "食品",
+   "酱油",
+   "盐水",
+   "波美度"
+  ],
+  "acc": "代入 rBe=18 → 20.247469（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SOY-BRINE-01"
+ },
+ {
+  "name": "FC_DL_SoySauceKojiMoistureCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SoySauceKojiMoistureCalc.st",
+  "tags": [
+   "食品",
+   "酱油",
+   "制曲",
+   "含水率"
+  ],
+  "acc": "代入 rWet_kg=50、rDry_kg=25 → 50（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SOY-KOJI-01"
+ },
+ {
+  "name": "FC_DL_SoySauceAminoNitrogenYieldCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SoySauceAminoNitrogenYieldCalc.st",
+  "tags": [
+   "食品",
+   "酱油",
+   "氮得率",
+   "蛋白"
+  ],
+  "acc": "代入 rProduct_an_g=70000、rInput_tn_g=100000 → 70（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SOY-AN-01"
+ },
+ {
+  "name": "FC_DL_AmmoniaReformerSteamCarbonCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AmmoniaReformerSteamCarbonCalc.st",
+  "tags": [
+   "化工",
+   "合成氨",
+   "转化炉",
+   "水碳比"
+  ],
+  "acc": "代入 rSteam_kmolh=9000、rNg_nm3h=60000 → 3.3621（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-NH3-SC-01"
+ },
+ {
+  "name": "FC_DL_MethanolH2CoRatioCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MethanolH2CoRatioCalc.st",
+  "tags": [
+   "化工",
+   "甲醇",
+   "氢碳比",
+   "合成气"
+  ],
+  "acc": "代入 rH2=72、rCo=12、rCo2=8 → 3.2（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-MEOH-HC-01"
+ },
+ {
+  "name": "FC_DL_MethanolColumnRefluxRatioCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MethanolColumnRefluxRatioCalc.st",
+  "tags": [
+   "化工",
+   "甲醇",
+   "精馏",
+   "回流比"
+  ],
+  "acc": "代入 rReflux_kgh=8000、rDistill_kgh=5000 → 1.6（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-MEOH-RR-01"
+ },
+ {
+  "name": "FC_DL_CoatingPigmentVolumeConcCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CoatingPigmentVolumeConcCalc.st",
+  "tags": [
+   "涂料",
+   "颜料体积浓度",
+   "配方"
+  ],
+  "acc": "代入 rPig_vol=35、rBind_vol=65 → 35（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-COAT-PVC-01"
+ },
+ {
+  "name": "FC_DL_CoatingDftFromWetFilmCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CoatingDftFromWetFilmCalc.st",
+  "tags": [
+   "涂料",
+   "涂装",
+   "膜厚",
+   "湿膜"
+  ],
+  "acc": "代入 rWft_um=200、rVs_pct=45 → 90（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-COAT-DFT-01"
+ },
+ {
+  "name": "FC_DL_AdhesiveSpreadRateCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AdhesiveSpreadRateCalc.st",
+  "tags": [
+   "胶粘剂",
+   "涂布量",
+   "复合"
+  ],
+  "acc": "代入 rGlue_g=24000、rArea_m2=800、rFaces=2 → 15（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-ADH-SPREAD-01"
+ },
+ {
+  "name": "FC_DL_AdhesiveOpenTimeChk",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AdhesiveOpenTimeChk.st",
+  "tags": [
+   "胶粘剂",
+   "晾置时间",
+   "开放时间"
+  ],
+  "acc": "代入 rOpen_s=120、rElapsed_s=30、rTemp_C=30、rTref_C=20 → 30（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-ADH-OPEN-01"
+ },
+ {
+  "name": "FC_DL_DetergentBuilderRatioCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DetergentBuilderRatioCalc.st",
+  "tags": [
+   "洗涤剂",
+   "助剂",
+   "洗衣粉",
+   "络合"
+  ],
+  "acc": "代入 rBuilder_kg=1800、rSurf_kg=1200 → 1.5（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DET-BLD-01"
+ },
+ {
+  "name": "FC_DL_DetergentActiveMatterCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DetergentActiveMatterCalc.st",
+  "tags": [
+   "洗涤剂",
+   "活性物",
+   "配方"
+  ],
+  "acc": "代入 rAes_kg=120、rAesAct_pct=70、rLas_kg=80、rLasAct_pct=96、rTotal_kg=1000 → 16.08（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DET-ACT-01"
+ },
+ {
+  "name": "FC_DL_CosmeticEmulsifierHlbCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CosmeticEmulsifierHlbCalc.st",
+  "tags": [
+   "化妆品",
+   "乳化",
+   "HLB",
+   "膏霜"
+  ],
+  "acc": "代入 rOilA_pct=60、rHlbA=11、rOilB_pct=40、rHlbB=7、rOilTotal_pct=20、rCoef=0.15 → 9.4（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-COS-HLB-01"
+ },
+ {
+  "name": "FC_DL_CosmeticOintmentYieldStressCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CosmeticOintmentYieldStressCalc.st",
+  "tags": [
+   "化妆品",
+   "膏体",
+   "流变",
+   "屈服应力"
+  ],
+  "acc": "代入 rK=40、rN=0.45 → 54（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-COS-TAU-01"
+ },
+ {
+  "name": "FC_DL_BiomassLhvFromMoistureCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BiomassLhvFromMoistureCalc.st",
+  "tags": [
+   "生物质",
+   "锅炉",
+   "热值",
+   "水分"
+  ],
+  "acc": "代入 rHhv_MJkg=19.5、rM_pct=35 → 11.81995（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-BIO-LHV-01"
+ },
+ {
+  "name": "FC_DL_FlywheelRundownTimeCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FlywheelRundownTimeCalc.st",
+  "tags": [
+   "储能",
+   "飞轮",
+   "惰走",
+   "真空"
+  ],
+  "acc": "代入 rJ_kgm2=120、rW1_rpm=24000、rW2_rpm=12000、rTloss_Nm=8 → 18849.6（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FLY-RUN-01"
+ },
+ {
+  "name": "FC_DL_WineTitratableAcidityCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_WineTitratableAcidityCalc.st",
+  "tags": [
+   "葡萄酒",
+   "滴定酸度",
+   "酒石酸"
+  ],
+  "acc": "代入 rVnaoh_mL=8.4、rN=0.1、rSample_mL=10 → 6.3（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-WINE-TA-01"
+ },
+ {
+  "name": "FC_DL_BlowMoldParisonStretchCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BlowMoldParisonStretchCalc.st",
+  "tags": [
+   "吹塑",
+   "拉伸比",
+   "HDPE",
+   "成型"
+  ],
+  "acc": "代入 rHeight_mm=500、rParisonL_mm=250、rDia_mm=120、rParisonD_mm=45 → 5.333333（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-BLOW-STRETCH-01"
+ },
+ {
+  "name": "FC_DL_BlowMoldCoolingTimeCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BlowMoldCoolingTimeCalc.st",
+  "tags": [
+   "吹塑",
+   "冷却",
+   "成型周期"
+  ],
+  "acc": "代入 rWall_mm=2、rAlpha_mm2s=0.09 → 35.555556（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-BLOW-COOL-01"
+ },
+ {
+  "name": "FC_DL_BiomassAshBaseAcidRatioCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BiomassAshBaseAcidRatioCalc.st",
+  "tags": [
+   "生物质",
+   "灰成分",
+   "结渣",
+   "锅炉"
+  ],
+  "acc": "代入 rCaO=22、rMgO=6、rK2O=8、rNa2O=2、rSiO2=28、rAl2O3=6、rTiO2=1 → 1.085714（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-BIO-BA-01"
+ },
+ {
+  "name": "FC_DL_FlywheelSelfDischargeCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FlywheelSelfDischargeCalc.st",
+  "tags": [
+   "储能",
+   "飞轮",
+   "自放电",
+   "真空"
+  ],
+  "acc": "代入 rW1_rpm=24000、rW2_rpm=22800、rHours=2 → 1.266028（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FLY-SD-01"
+ },
+ {
+  "name": "FC_DL_AnodizeDwellTimeCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AnodizeDwellTimeCalc.st",
+  "tags": [
+   "阳极氧化",
+   "氧化时间",
+   "槽温",
+   "硫酸"
+  ],
+  "acc": "代入 rThkTarget_um=15、rRate0_umpm=0.4、rTemp_C=21 → 36.057692（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-ANO-TIME-01"
+ },
+ {
+  "name": "FC_DL_AnodizeBathAlAccumCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AnodizeBathAlAccumCalc.st",
+  "tags": [
+   "阳极氧化",
+   "铝离子",
+   "槽液",
+   "硫酸"
+  ],
+  "acc": "代入 rAlDissolved_kg=3、rBath_L=6000、rMakeup_L=1500 → 0.4（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-ANO-AL-01"
+ },
+ {
+  "name": "FC_DL_WoodKilnHeatDemandCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_WoodKilnHeatDemandCalc.st",
+  "tags": [
+   "木材",
+   "热耗",
+   "蒸发",
+   "换热器"
+  ],
+  "acc": "代入 rWater_kg=1000、rExhaust_C=60 → 726.111111（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-WOOD-HEAT-01"
+ },
+ {
+  "name": "FC_DL_LeatherShrinkTempMarginChk",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LeatherShrinkTempMarginChk.st",
+  "tags": [
+   "制革",
+   "收缩温度",
+   "耐热",
+   "粒面"
+  ],
+  "acc": "代入 rTs_C=105、rTproc_C=85 → 20（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-LEA-TS-01"
+ },
+ {
+  "name": "FC_DL_DeviceNetExplicitFrameLenCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_DeviceNetExplicitFrameLenCalc.st",
+  "tags": [
+   "devicenet",
+   "frame",
+   "explicit"
+  ],
+  "acc": "代入 rPayload_byte=4、rPaths_byte=1 → 33（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DNET-EXP-01"
+ },
+ {
+  "name": "FC_DL_DeviceNetPollFrameBudgetCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_DeviceNetPollFrameBudgetCalc.st",
+  "tags": [
+   "devicenet",
+   "frame",
+   "polling",
+   "带宽"
+  ],
+  "acc": "代入 rStations=20、rFrame_us=350、rCycle_ms=20 → 35（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DNET-POLL-01"
+ },
+ {
+  "name": "FC_DL_ControlNetSlotFrameBudgetCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_ControlNetSlotFrameBudgetCalc.st",
+  "tags": [
+   "controlnet",
+   "frame",
+   "bandwidth",
+   "nut"
+  ],
+  "acc": "代入 rStations=12、rBits=800、rRate_Mbps=5、rNut_ms=10 → 1.92（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-CNET-SLOT-01"
+ },
+ {
+  "name": "FC_DL_EnipCipConnectionSizeCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_EnipCipConnectionSizeCalc.st",
+  "tags": [
+   "ethernetip",
+   "cip",
+   "connection",
+   "frame"
+  ],
+  "acc": "代入 rData_byte=32、rRunHeader=TRUE → 36（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-ENIP-CONN-01"
+ },
+ {
+  "name": "FC_DL_IccpTase2BlockFrameLenCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_IccpTase2BlockFrameLenCalc.st",
+  "tags": [
+   "iccp",
+   "tase2",
+   "frame",
+   "mms"
+  ],
+  "acc": "代入 rValues=250 → 1008（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-ICCP-BLK-01"
+ },
+ {
+  "name": "FC_DL_AfdxVirtualLinkFrameJitterCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_AfdxVirtualLinkFrameJitterCalc.st",
+  "tags": [
+   "afdx",
+   "jitter",
+   "frame",
+   "arinc664"
+  ],
+  "acc": "代入 rLmax_byte=800、rRate_Mbps=100、rBag_ms=2 → -1.936（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-AFDX-JIT-01"
+ },
+ {
+  "name": "FC_DL_Mil1553BlockFrameTimeCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_Mil1553BlockFrameTimeCalc.st",
+  "tags": [
+   "mil1553",
+   "block",
+   "frame",
+   "航电"
+  ],
+  "acc": "代入 rWords=32、rMsgs=10、rGap_us=4 → 7040（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-1553-BLK-01"
+ },
+ {
+  "name": "FC_DL_Rs232SerialCharTimeCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_Rs232SerialCharTimeCalc.st",
+  "tags": [
+   "rs232",
+   "serial",
+   "char",
+   "时序"
+  ],
+  "acc": "代入 rBaud=9600、rDataBits=8、rParity=1、rStopBits=1 → 1.145833（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-232-CHAR-01"
+ },
+ {
+  "name": "FC_DL_I2cSerialClockStretchChk",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_I2cSerialClockStretchChk.st",
+  "tags": [
+   "i2c",
+   "serial",
+   "clock",
+   "stretch"
+  ],
+  "acc": "代入 rFnom_kHz=400、rStretch_us=1 → 0.000999998（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-I2C-STR-01"
+ },
+ {
+  "name": "FC_DL_TacacsPacketFrameLenCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_TacacsPacketFrameLenCalc.st",
+  "tags": [
+   "tacacs",
+   "frame",
+   "aaa",
+   "审计"
+  ],
+  "acc": "代入 rBody_byte=48 → 60（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-TACACS-LEN-01"
+ },
+ {
+  "name": "FC_DL_LdapBerFrameLenCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_LdapBerFrameLenCalc.st",
+  "tags": [
+   "ldap",
+   "ber",
+   "frame",
+   "asn1"
+  ],
+  "acc": "代入 rContent_byte=300 → 304（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-LDAP-BER-01"
+ },
+ {
+  "name": "FC_DL_SaslChallengeFrameLenCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_SaslChallengeFrameLenCalc.st",
+  "tags": [
+   "sasl",
+   "frame",
+   "auth",
+   "challenge"
+  ],
+  "acc": "代入 rMechLen=5、rChallenge_byte=64 → 73（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SASL-LEN-01"
+ },
+ {
+  "name": "FC_DL_WebsocketFrameMaskCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_WebsocketFrameMaskCalc.st",
+  "tags": [
+   "websocket",
+   "frame",
+   "mask",
+   "掩码键"
+  ],
+  "acc": "代入 rPayload_byte=300、rFromClient=TRUE → 8（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-WS-HDR-01"
+ },
+ {
+  "name": "FC_DL_ProtobufVarintFrameLenCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_ProtobufVarintFrameLenCalc.st",
+  "tags": [
+   "protobuf",
+   "varint",
+   "frame",
+   "序列化"
+  ],
+  "acc": "代入 rValue=300000 → 3（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PB-VARINT-01"
+ },
+ {
+  "name": "FC_DL_CborHeadFrameLenCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_CborHeadFrameLenCalc.st",
+  "tags": [
+   "cbor",
+   "head",
+   "frame",
+   "序列化"
+  ],
+  "acc": "代入 rPayload_byte=600 → 3（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-CBOR-HDR-01"
+ },
+ {
+  "name": "FC_DL_BsonDocFrameLenCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_BsonDocFrameLenCalc.st",
+  "tags": [
+   "bson",
+   "doc",
+   "frame",
+   "mongodb"
+  ],
+  "acc": "代入 rElem_byte=120 → 125（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-BSON-DOC-01"
+ },
+ {
+  "name": "FC_DL_MsgpackExtFrameLenCalc",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_MsgpackExtFrameLenCalc.st",
+  "tags": [
+   "msgpack",
+   "ext",
+   "frame",
+   "序列化"
+  ],
+  "acc": "代入 rPayload_byte=9 → 3（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-MPK-EXT-01"
+ },
+ {
+  "name": "FC_DL_ChlorAlkaliCurrentEffCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ChlorAlkaliCurrentEffCalc.st",
+  "tags": [
+   "化工",
+   "氯碱",
+   "电解",
+   "电流效率"
+  ],
+  "acc": "代入 rCurrent_kA=100、rNaOH_kgh=134 → 89.812332（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-CLAL-EFF-01"
+ },
+ {
+  "name": "FC_DL_ChlorAlkaliBrineReturnCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ChlorAlkaliBrineReturnCalc.st",
+  "tags": [
+   "化工",
+   "氯碱",
+   "盐水",
+   "返卤"
+  ],
+  "acc": "代入 rReturn_m3h=30、rFeed_m3h=120 → 0.25（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-CLAL-BRINE-01"
+ },
+ {
+  "name": "FC_DL_YellowPhosphorusElectrodeRateCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_YellowPhosphorusElectrodeRateCalc.st",
+  "tags": [
+   "化工",
+   "黄磷",
+   "电炉",
+   "电极"
+  ],
+  "acc": "代入 rElectrode_kg=4000、rProduct_t=200 → 20（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-P4-ELEC-01"
+ },
+ {
+  "name": "FC_DL_CalciumCarbideGasYieldCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CalciumCarbideGasYieldCalc.st",
+  "tags": [
+   "化工",
+   "电石",
+   "发气量",
+   "乙炔"
+  ],
+  "acc": "代入 rGas_L=29500、rCarbide_kg=100 → 295（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-CAC2-GAS-01"
+ },
+ {
+  "name": "FC_DL_SiliconeCyclicsYieldCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SiliconeCyclicsYieldCalc.st",
+  "tags": [
+   "化工",
+   "有机硅",
+   "环体",
+   "收率"
+  ],
+  "acc": "代入 rD4_kg=3200、rD5_kg=800、rCrude_kg=10000 → 40（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SIL-CYC-01"
+ },
+ {
+  "name": "FC_DL_TiO2AcidDigestRateCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TiO2AcidDigestRateCalc.st",
+  "tags": [
+   "化工",
+   "钛白",
+   "酸解",
+   "收率"
+  ],
+  "acc": "代入 rSol_kg=9600、rTotal_kg=10000 → 96（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-TIO2-ACID-01"
+ },
+ {
+  "name": "FC_DL_CarbonBlackOilAbsorbCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CarbonBlackOilAbsorbCalc.st",
+  "tags": [
+   "化工",
+   "炭黑",
+   "吸油值",
+   "结构度"
+  ],
+  "acc": "代入 rOil_mL=12.5、rMass_g=10 → 125（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-CB-OAN-01"
+ },
+ {
+  "name": "FC_DL_DyeStrengthConversionCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DyeStrengthConversionCalc.st",
+  "tags": [
+   "染料",
+   "力份",
+   "色差",
+   "配方"
+  ],
+  "acc": "代入 rStd_g=0.98、rSample_g=1 → 98（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DYE-STR-01"
+ },
+ {
+  "name": "FC_DL_PesticideEmulsionStabilityCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PesticideEmulsionStabilityCalc.st",
+  "tags": [
+   "农药",
+   "乳液",
+   "稳定性",
+   "制剂"
+  ],
+  "acc": "代入 rSep_mL=1、rTotal_mL=100 → 99（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PEST-EMUL-01"
+ },
+ {
+  "name": "FC_DL_GelatinBloomStrengthCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GelatinBloomStrengthCalc.st",
+  "tags": [
+   "明胶",
+   "冻力",
+   "bloom",
+   "浓度"
+  ],
+  "acc": "代入 rBloom=240、rConc_pct=6 → 266.8（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-GEL-BLOOM-01"
+ },
+ {
+  "name": "FC_DL_CaneSugarMassecuiteBrixCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CaneSugarMassecuiteBrixCalc.st",
+  "tags": [
+   "食品",
+   "制糖",
+   "糖膏",
+   "锤度"
+  ],
+  "acc": "代入 rSolids_kg=93000、rMassecuite_kg=100000、rSucrose_kg=79000 → 93（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SUG-BRIX-01"
+ },
+ {
+  "name": "FC_DL_MsgGlutamateYieldCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MsgGlutamateYieldCalc.st",
+  "tags": [
+   "食品",
+   "味精",
+   "谷氨酸",
+   "收率"
+  ],
+  "acc": "代入 rGlu_kg=62000、rSugar_kg=100000 → 62（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-MSG-YIELD-01"
+ },
+ {
+  "name": "FC_DL_StarchLactateResidualCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_StarchLactateResidualCalc.st",
+  "tags": [
+   "食品",
+   "淀粉",
+   "乳酸",
+   "残酸"
+  ],
+  "acc": "代入 rLactic_gL=1.2、rSlurry_gL=1000 → 0.12（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-STARCH-LAC-01"
+ },
+ {
+  "name": "FC_DL_MilkHomogenIndexCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MilkHomogenIndexCalc.st",
+  "tags": [
+   "食品",
+   "乳品",
+   "均质",
+   "脂肪"
+  ],
+  "acc": "代入 rFatTop_pct=3.6、rFatBottom_pct=3.3、rFatTotal_pct=3.5 → 8.571429（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-MILK-HOM-01"
+ },
+ {
+  "name": "FC_DL_CannedFoodFValueCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CannedFoodFValueCalc.st",
+  "tags": [
+   "食品",
+   "罐头",
+   "杀菌",
+   "F0"
+  ],
+  "acc": "代入 rT_C=121.1、rDt_min=12、rZ_C=10 → 12（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-CAN-F0-01"
+ },
+ {
+  "name": "FC_DL_AmmoniaLoopH2N2RatioCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AmmoniaLoopH2N2RatioCalc.st",
+  "tags": [
+   "化工",
+   "合成氨",
+   "氢氮比",
+   "循环气"
+  ],
+  "acc": "代入 rH2_pct=72、rN2_pct=24 → 3（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-NH3-HN-01"
+ },
+ {
+  "name": "FC_DL_UreaMeltConcentrationCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_UreaMeltConcentrationCalc.st",
+  "tags": [
+   "化工",
+   "尿素",
+   "熔融",
+   "造粒"
+  ],
+  "acc": "代入 rUrea_kg=99500、rWater_kg=500 → 99.5（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-UREA-MELT-01"
+ },
+ {
+  "name": "FC_DL_SimThermalLagModelCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SimThermalLagModelCalc.st",
+  "tags": [
+   "sim",
+   "model",
+   "热滞后",
+   "一阶惯性"
+  ],
+  "acc": "代入 rU=80、rY0=20、rTau_s=60、rDt_s=10 → 29.211097（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SIM-THERM-01"
+ },
+ {
+  "name": "FC_DL_SimEncoderNoiseModelCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SimEncoderNoiseModelCalc.st",
+  "tags": [
+   "sim",
+   "model",
+   "编码器",
+   "量化"
+  ],
+  "acc": "代入 rBits=17、rNoiseFactor=1 → 0.001373（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SIM-ENC-01"
+ },
+ {
+  "name": "FC_DL_SimLoadTorqueProfileCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SimLoadTorqueProfileCalc.st",
+  "tags": [
+   "sim",
+   "model",
+   "负载",
+   "转矩"
+  ],
+  "acc": "代入 rTconst_Nm=20、rTquad_Nm=180、rN_rpm=1200、rN0_rpm=1480 → 138.334551（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SIM-LOAD-01"
+ },
+ {
+  "name": "FC_DL_SimDeadTimeTransportCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SimDeadTimeTransportCalc.st",
+  "tags": [
+   "sim",
+   "model",
+   "纯滞后",
+   "延迟"
+  ],
+  "acc": "代入 rTd_s=45、rDt_s=2、rFlow_m3h=360 → 4.5（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SIM-DEAD-01"
+ },
+ {
+  "name": "FC_DL_SimSensorDriftModelCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SimSensorDriftModelCalc.st",
+  "tags": [
+   "sim",
+   "model",
+   "漂移",
+   "校准"
+  ],
+  "acc": "代入 rDriftRate_pcth=0.2、rHours=12000、rSpan=100 → 2.4（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SIM-DRIFT-01"
+ },
+ {
+  "name": "FC_DL_SimConveyorSurgeModelCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SimConveyorSurgeModelCalc.st",
+  "tags": [
+   "sim",
+   "model",
+   "涌料",
+   "缓冲仓"
+  ],
+  "acc": "代入 rStock0_t=50、rInFlow_th=120、rOutFlow_th=100、rDt_h=1、rCap_t=200 → 70（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SIM-SURGE-01"
+ },
+ {
+  "name": "FC_DL_RollerConveyorLineRateCalc",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RollerConveyorLineRateCalc.st",
+  "tags": [
+   "conveyor",
+   "roller",
+   "line",
+   "线速"
+  ],
+  "acc": "代入 rDia_mm=80、rRpm=60 → 15.079645（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-CONV-SPEED-01"
+ },
+ {
+  "name": "FC_DL_ScrewFeederCapacityCalc",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ScrewFeederCapacityCalc.st",
+  "tags": [
+   "feeder",
+   "screw",
+   "capacity",
+   "给料"
+  ],
+  "acc": "代入 rD_m=0.3、rDshaft_m=0.08、rPitch_m=0.25、rRpm=60、rPsi=0.35、rRho_tm3=0.8 → 16.50264（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SCR-CAP-01"
+ },
+ {
+  "name": "FC_DL_PneumaticConveyingAirRatioCalc",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PneumaticConveyingAirRatioCalc.st",
+  "tags": [
+   "pneumatic",
+   "conveying",
+   "air",
+   "气力输送"
+  ],
+  "acc": "代入 rAir_kgmin=180、rSolid_kgmin=120 → 1.5（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PNEU-RATIO-01"
+ },
+ {
+  "name": "FC_DL_VibratingScreenCapacityCalc",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_VibratingScreenCapacityCalc.st",
+  "tags": [
+   "screen",
+   "vibrating",
+   "capacity",
+   "筛分"
+  ],
+  "acc": "代入 rArea_m2=4、rQ0_tm2h=25、rK1=0.9、rK2=0.85 → 76.5（脚本回代 R181.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-SCRN-CAP-01"
+ }
+]
