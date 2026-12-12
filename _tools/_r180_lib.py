@@ -13,6 +13,7 @@ import math
 import os
 
 LIB = r"C:\Library"
+VDATE = "2026-12-12"
 PLATFORM = ("CODESYS 3.5+ / TwinCAT 3 / 汇川 InoProShop / 施耐德 Machine Expert；"
             "仅依赖 IEC 61131-3 标准函数，零厂商私有库")
 
@@ -79,8 +80,8 @@ def emit(it, rnd="R180", cls="B1", seq=0):
 
     A("(*" + "=" * 78)
     A(" * 组件名称 (Component)  : %s ｜ 子库 : %s ｜ 类型 : %s" % (name, cat, it["kind"]))
-    A(" * 当前版本 (Version)    : 1.0.0 ｜ 修订历史 : 2026-12-12 v1.0.0 首版入库（%s·%s 序号 %03d）"
-      % (rnd, cls, seq))
+    A((" * 当前版本 (Version)    : 1.0.0 ｜ 修订历史 : " + VDATE +
+       " v1.0.0 首版入库（%s·%s 序号 %03d）") % (rnd, cls, seq))
     A(" * 兼容性   (Platform)   : " + PLATFORM)
     A(" * 溯源     (Origin)     : " + ORIGIN[it["origin"]].format(sid=it["sid"] or ("VS-" + name), src=it["src"]))
     dl = it["desc"] if isinstance(it["desc"], (list, tuple)) else [it["desc"]]
