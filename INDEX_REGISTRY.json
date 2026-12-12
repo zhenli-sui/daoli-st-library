@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.0",
- "total_components": 8141,
- "last_updated": "2026-12-13T06:08:58+08:00",
+ "total_components": 8161,
+ "last_updated": "2026-12-13T07:06:02+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -221261,6 +221261,526 @@
    "description": "R188-MIXED-D 件：FC_DL_FilterAttenPhaseTradeoffCalc（低通滤波、衰减比）",
    "_key": "FCDLFILTERATTENPHASETRADEOFFCALC",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MethanolLoopInertPurgeCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MethanolLoopInertPurgeCalc.st",
+   "function_tags": [
+    "甲醇",
+    "合成回路",
+    "惰性气",
+    "化工"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_MethanolLoopInertPurgeCalc（甲醇、合成回路）",
+   "_key": "FCDLMETHANOLLOOPINERTPURGECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HydroTurbineSpecificSpeedCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_HydroTurbineSpecificSpeedCalc.st",
+   "function_tags": [
+    "比转速",
+    "转速系数",
+    "水头",
+    "混流式"
+   ],
+   "complexity": "C1",
+   "lines": 38,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_HydroTurbineSpecificSpeedCalc（比转速、转速系数）",
+   "_key": "FCDLHYDROTURBINESPECIFICSPEEDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BiomassGasifierErCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BiomassGasifierErCalc.st",
+   "function_tags": [
+    "生物质",
+    "气化",
+    "当量比",
+    "能源"
+   ],
+   "complexity": "C1",
+   "lines": 42,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_BiomassGasifierErCalc（生物质、气化）",
+   "_key": "FCDLBIOMASSGASIFIERERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LandfillGasCh4YieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LandfillGasCh4YieldCalc.st",
+   "function_tags": [
+    "产甲烷潜力",
+    "一阶衰减",
+    "landgem",
+    "固废"
+   ],
+   "complexity": "C1",
+   "lines": 42,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_LandfillGasCh4YieldCalc（产甲烷潜力、一阶衰减）",
+   "_key": "FCDLLANDFILLGASCH4YIELDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MicrogridStorageCapacityCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MicrogridStorageCapacityCalc.st",
+   "function_tags": [
+    "微网",
+    "储能",
+    "容量配置",
+    "电力"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_MicrogridStorageCapacityCalc（微网、储能）",
+   "_key": "FCDLMICROGRIDSTORAGECAPACITYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PcbEtchFactorCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PcbEtchFactorCalc.st",
+   "function_tags": [
+    "PCB",
+    "蚀刻",
+    "线路板",
+    "电子"
+   ],
+   "complexity": "C1",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_PcbEtchFactorCalc（PCB、蚀刻）",
+   "_key": "FCDLPCBETCHFACTORCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_QuenchCoolingRateChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_QuenchCoolingRateChk.st",
+   "function_tags": [
+    "冷却速率",
+    "淬透性",
+    "临界冷速",
+    "金相"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_QuenchCoolingRateChk（冷却速率、淬透性）",
+   "_key": "FCDLQUENCHCOOLINGRATECHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LaminateAxialModulusCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LaminateAxialModulusCalc.st",
+   "function_tags": [
+    "复合材料",
+    "层合板",
+    "模量",
+    "铺层"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_LaminateAxialModulusCalc（复合材料、层合板）",
+   "_key": "FCDLLAMINATEAXIALMODULUSCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DistillationMinRefluxCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DistillationMinRefluxCalc.st",
+   "function_tags": [
+    "精馏",
+    "最小回流比",
+    "相对挥发度",
+    "分离"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_DistillationMinRefluxCalc（精馏、最小回流比）",
+   "_key": "FCDLDISTILLATIONMINREFLUXCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SorterThroughputCapacityCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SorterThroughputCapacityCalc.st",
+   "function_tags": [
+    "分拣",
+    "物流",
+    "产能",
+    "输送"
+   ],
+   "complexity": "C1",
+   "lines": 41,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_SorterThroughputCapacityCalc（分拣、物流）",
+   "_key": "FCDLSORTERTHROUGHPUTCAPACITYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PwrPrimaryLoopThermalPower",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PwrPrimaryLoopThermalPower.st",
+   "function_tags": [
+    "热功率",
+    "冷却剂",
+    "定压比热",
+    "压水堆"
+   ],
+   "complexity": "C1",
+   "lines": 42,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_PwrPrimaryLoopThermalPower（热功率、冷却剂）",
+   "_key": "FCDLPWRPRIMARYLOOPTHERMALPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CokeOvenGasLhvCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CokeOvenGasLhvCalc.st",
+   "function_tags": [
+    "焦化",
+    "焦炉煤气",
+    "热值",
+    "化工"
+   ],
+   "complexity": "C1",
+   "lines": 41,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_CokeOvenGasLhvCalc（焦化、焦炉煤气）",
+   "_key": "FCDLCOKEOVENGASLHVCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PelletIndurationCarbonRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PelletIndurationCarbonRatio.st",
+   "function_tags": [
+    "配碳比",
+    "固定碳",
+    "单位热耗",
+    "碳热值"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_PelletIndurationCarbonRatio（配碳比、固定碳）",
+   "_key": "FCDLPELLETINDURATIONCARBONRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RollingForceBlandFordCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RollingForceBlandFordCalc.st",
+   "function_tags": [
+    "轧制",
+    "轧机",
+    "轧制力",
+    "钢铁"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-C"
+   },
+   "round": "R189-MIXED-C",
+   "description": "R189-MIXED-C 件：FC_DL_RollingForceBlandFordCalc（轧制、轧机）",
+   "_key": "FCDLROLLINGFORCEBLANDFORDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_IntegralSeparationBandChk",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_IntegralSeparationBandChk.st",
+   "function_tags": [
+    "积分分离",
+    "分离带",
+    "冻结积分",
+    "防饱和"
+   ],
+   "complexity": "C1",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-D"
+   },
+   "round": "R189-MIXED-D",
+   "description": "R189-MIXED-D 件：FC_DL_IntegralSeparationBandChk（积分分离、分离带）",
+   "_key": "FCDLINTEGRALSEPARATIONBANDCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ValveRangeabilityFlowChk",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ValveRangeabilityFlowChk.st",
+   "function_tags": [
+    "可调比",
+    "等百分比",
+    "流量特性",
+    "选型"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-D"
+   },
+   "round": "R189-MIXED-D",
+   "description": "R189-MIXED-D 件：FC_DL_ValveRangeabilityFlowChk（可调比、等百分比）",
+   "_key": "FCDLVALVERANGEABILITYFLOWCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LoopOscillationPeriodDetect",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_LoopOscillationPeriodDetect.st",
+   "function_tags": [
+    "振荡",
+    "周期",
+    "识别",
+    "控制"
+   ],
+   "complexity": "C1",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-D"
+   },
+   "round": "R189-MIXED-D",
+   "description": "R189-MIXED-D 件：FC_DL_LoopOscillationPeriodDetect（振荡、周期）",
+   "_key": "FCDLLOOPOSCILLATIONPERIODDETECT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ZohReconstructionErrorCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ZohReconstructionErrorCalc.st",
+   "function_tags": [
+    "零阶保持",
+    "采样",
+    "重构误差",
+    "信号"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-D"
+   },
+   "round": "R189-MIXED-D",
+   "description": "R189-MIXED-D 件：FC_DL_ZohReconstructionErrorCalc（零阶保持、采样）",
+   "_key": "FCDLZOHRECONSTRUCTIONERRORCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScalarKalmanGainUpdate",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ScalarKalmanGainUpdate.st",
+   "function_tags": [
+    "卡尔曼",
+    "增益",
+    "滤波",
+    "估计"
+   ],
+   "complexity": "C1",
+   "lines": 43,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-D"
+   },
+   "round": "R189-MIXED-D",
+   "description": "R189-MIXED-D 件：FC_DL_ScalarKalmanGainUpdate（卡尔曼、增益）",
+   "_key": "FCDLSCALARKALMANGAINUPDATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CascadeLoopTimeSeparationChk",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_CascadeLoopTimeSeparationChk.st",
+   "function_tags": [
+    "串级",
+    "时间分离",
+    "整定",
+    "副回路"
+   ],
+   "complexity": "C1",
+   "lines": 46,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T07:06:02+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R189-MIXED-D"
+   },
+   "round": "R189-MIXED-D",
+   "description": "R189-MIXED-D 件：FC_DL_CascadeLoopTimeSeparationChk（串级、时间分离）",
+   "_key": "FCDLCASCADELOOPTIMESEPARATIONCHK",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -221282,5 +221802,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8141
+ "total": 8161
 }
