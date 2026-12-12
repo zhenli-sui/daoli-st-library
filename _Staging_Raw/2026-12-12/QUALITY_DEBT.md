@@ -54,3 +54,11 @@
 
 - `catalog_gen.py --only DL_Comm` / `--only DL_Diag` 仍返回 0 份，B4/B5 编目持续缺失。
 
+## R179 欠账（2026-12-12 21:48）
+
+- **100 件 T3 待补**：场景 77 + C2ST 1 + AUTHOR 22，全部 T2（七要素 test 项未执行）。期限 ≤2027-01-11。
+- **2 件原件丢失**：FC_DL_ColdChainMktCalc、FC_DL_GlassTemperQuenchPressureCalc 被同名新件覆盖，且不在 git（未提交），旧内容不可恢复；新件语义等价、已过闸，但"原件"无法比对。
+- **A 路径 0 件**：101 个可编译 OSS 纯函数全部为 B1/B2 通用工具（库内已有），硬采会造成虚增，按铁律不采。
+- **B 路径仅 1 件**：22 条 ready 全落已覆盖域；2 条台账标记失真（SCurve7Eval / Mdh6PosJacobian 实为已落地），需回写台账状态。
+- **`catalog_gen` 不认 DL_Comm / DL_Diag**（第三轮），B4/B5 无编目。
+- **归桶基线需重置**：IND_KW 由 74 词扩到 168 词，历史件被重分类，下一轮须重出一份全库基线再算增量。

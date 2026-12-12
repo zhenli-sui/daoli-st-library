@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.0",
- "total_components": 7061,
- "last_updated": "2026-12-12T21:14:57+08:00",
+ "total_components": 7161,
+ "last_updated": "2026-12-12T21:46:53+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -194500,6 +194500,2506 @@
    "description": "零覆盖域自研件：DiagSensorDriftDualChk（按公开原理与行业惯例独立实现，数值已脚本回代）",
    "_key": "DIAGSENSORDRIFTDUALCHK",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CDUOverheadRefluxCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CDUOverheadRefluxCalc.st",
+   "function_tags": [
+    "常减压",
+    "回流比",
+    "crude-distillation"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_CDUOverheadRefluxCalc（常减压、回流比）",
+   "_key": "FCDLCDUOVERHEADREFLUXCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FCCCatOilRatioCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FCCCatOilRatioCalc.st",
+   "function_tags": [
+    "催化裂化",
+    "fcc",
+    "剂油比"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_FCCCatOilRatioCalc（催化裂化、fcc）",
+   "_key": "FCDLFCCCATOILRATIOCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HydrogenRecyclePurityChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_HydrogenRecyclePurityChk.st",
+   "function_tags": [
+    "加氢",
+    "循环氢",
+    "h2-purity"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_HydrogenRecyclePurityChk（加氢、循环氢）",
+   "_key": "FCDLHYDROGENRECYCLEPURITYCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DelayCokeDrumLevelCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DelayCokeDrumLevelCalc.st",
+   "function_tags": [
+    "延迟焦化",
+    "生焦",
+    "coke-drum"
+   ],
+   "complexity": "C2",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_DelayCokeDrumLevelCalc（延迟焦化、生焦）",
+   "_key": "FCDLDELAYCOKEDRUMLEVELCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ClausAirDemandRatioCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ClausAirDemandRatioCalc.st",
+   "function_tags": [
+    "硫回收",
+    "claus",
+    "配风"
+   ],
+   "complexity": "C2",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_ClausAirDemandRatioCalc（硫回收、claus）",
+   "_key": "FCDLCLAUSAIRDEMANDRATIOCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BoilerDrum3ElemFeedCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BoilerDrum3ElemFeedCalc.st",
+   "function_tags": [
+    "锅炉",
+    "三冲量",
+    "汽包水位"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_BoilerDrum3ElemFeedCalc（锅炉、三冲量）",
+   "_key": "FCDLBOILERDRUM3ELEMFEEDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CondenserTerminalDiffCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CondenserTerminalDiffCalc.st",
+   "function_tags": [
+    "凝汽器",
+    "端差",
+    "condenser"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_CondenserTerminalDiffCalc（凝汽器、端差）",
+   "_key": "FCDLCONDENSERTERMINALDIFFCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StatorWindingThermalLimitCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_StatorWindingThermalLimitCalc.st",
+   "function_tags": [
+    "发电机",
+    "反时限",
+    "thermal"
+   ],
+   "complexity": "C1",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_StatorWindingThermalLimitCalc（发电机、反时限）",
+   "_key": "FCDLSTATORWINDINGTHERMALLIMITCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PrimaryFreqDroopChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PrimaryFreqDroopChk.st",
+   "function_tags": [
+    "一次调频",
+    "不等率",
+    "droop"
+   ],
+   "complexity": "C2",
+   "lines": 63,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_PrimaryFreqDroopChk（一次调频、不等率）",
+   "_key": "FCDLPRIMARYFREQDROOPCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BlackStartBusVoltChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BlackStartBusVoltChk.st",
+   "function_tags": [
+    "黑启动",
+    "母线电压",
+    "black-start"
+   ],
+   "complexity": "C2",
+   "lines": 66,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_BlackStartBusVoltChk（黑启动、母线电压）",
+   "_key": "FCDLBLACKSTARTBUSVOLTCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TransformerHotSpotCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TransformerHotSpotCalc.st",
+   "function_tags": [
+    "变压器",
+    "热点温度",
+    "hotspot"
+   ],
+   "complexity": "C2",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_TransformerHotSpotCalc（变压器、热点温度）",
+   "_key": "FCDLTRANSFORMERHOTSPOTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BusbarDiffRestraintCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BusbarDiffRestraintCalc.st",
+   "function_tags": [
+    "母差",
+    "制动比",
+    "busbar"
+   ],
+   "complexity": "C2",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_BusbarDiffRestraintCalc（母差、制动比）",
+   "_key": "FCDLBUSBARDIFFRESTRAINTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DistanceZoneImpedanceChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DistanceZoneImpedanceChk.st",
+   "function_tags": [
+    "距离保护",
+    "多边形",
+    "impedance"
+   ],
+   "complexity": "C2",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_DistanceZoneImpedanceChk（距离保护、多边形）",
+   "_key": "FCDLDISTANCEZONEIMPEDANCECHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_UFLSStageTripChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_UFLSStageTripChk.st",
+   "function_tags": [
+    "低频减载",
+    "轮次",
+    "ufls"
+   ],
+   "complexity": "C2",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_UFLSStageTripChk（低频减载、轮次）",
+   "_key": "FCDLUFLSSTAGETRIPCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CableAmpacityCorrCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CableAmpacityCorrCalc.st",
+   "function_tags": [
+    "电缆",
+    "载流量",
+    "correction"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_CableAmpacityCorrCalc（电缆、载流量）",
+   "_key": "FCDLCABLEAMPACITYCORRCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BlastFurnaceGasUtilCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BlastFurnaceGasUtilCalc.st",
+   "function_tags": [
+    "高炉",
+    "煤气利用率",
+    "blast-furnace"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_BlastFurnaceGasUtilCalc（高炉、煤气利用率）",
+   "_key": "FCDLBLASTFURNACEGASUTILCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ConverterEndpointCVCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ConverterEndpointCVCalc.st",
+   "function_tags": [
+    "转炉",
+    "终点碳温",
+    "bof"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_ConverterEndpointCVCalc（转炉、终点碳温）",
+   "_key": "FCDLCONVERTERENDPOINTCVCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ContinuousCastSecWaterCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ContinuousCastSecWaterCalc.st",
+   "function_tags": [
+    "连铸",
+    "二冷",
+    "specific-water"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_ContinuousCastSecWaterCalc（连铸、二冷）",
+   "_key": "FCDLCONTINUOUSCASTSECWATERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ReheatFurnaceDischargeTempCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ReheatFurnaceDischargeTempCalc.st",
+   "function_tags": [
+    "加热炉",
+    "出炉温度",
+    "reheat"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_ReheatFurnaceDischargeTempCalc（加热炉、出炉温度）",
+   "_key": "FCDLREHEATFURNACEDISCHARGETEMPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RollingForceEst",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RollingForceEst.st",
+   "function_tags": [
+    "轧制力",
+    "变形抗力",
+    "rolling"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_RollingForceEst（轧制力、变形抗力）",
+   "_key": "FCDLROLLINGFORCEEST",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BallMillCirculatingLoadCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BallMillCirculatingLoadCalc.st",
+   "function_tags": [
+    "球磨机",
+    "循环负荷",
+    "ball-mill"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_BallMillCirculatingLoadCalc（球磨机、循环负荷）",
+   "_key": "FCDLBALLMILLCIRCULATINGLOADCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ThickenerUnderflowDensityCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ThickenerUnderflowDensityCalc.st",
+   "function_tags": [
+    "浓密机",
+    "底流浓度",
+    "thickener"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_ThickenerUnderflowDensityCalc（浓密机、底流浓度）",
+   "_key": "FCDLTHICKENERUNDERFLOWDENSITYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TailingsBeachLengthChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TailingsBeachLengthChk.st",
+   "function_tags": [
+    "尾矿库",
+    "干滩长度",
+    "tailings"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_TailingsBeachLengthChk（尾矿库、干滩长度）",
+   "_key": "FCDLTAILINGSBEACHLENGTHCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VrmSeparatorSpeedCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_VrmSeparatorSpeedCalc.st",
+   "function_tags": [
+    "立磨",
+    "选粉机",
+    "vrm"
+   ],
+   "complexity": "C2",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_VrmSeparatorSpeedCalc（立磨、选粉机）",
+   "_key": "FCDLVRMSEPARATORSPEEDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ClinkerCoolerAirCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ClinkerCoolerAirCalc.st",
+   "function_tags": [
+    "篦冷机",
+    "冷却风量",
+    "clinker"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_ClinkerCoolerAirCalc（篦冷机、冷却风量）",
+   "_key": "FCDLCLINKERCOOLERAIRCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SiloGrainTempRiseChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SiloGrainTempRiseChk.st",
+   "function_tags": [
+    "粮仓",
+    "温升",
+    "grain"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_SiloGrainTempRiseChk（粮仓、温升）",
+   "_key": "FCDLSILOGRAINTEMPRISECHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PumpStationOptimalSpeedCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PumpStationOptimalSpeedCalc.st",
+   "function_tags": [
+    "泵站",
+    "调速",
+    "affinity-law"
+   ],
+   "complexity": "C2",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_PumpStationOptimalSpeedCalc（泵站、调速）",
+   "_key": "FCDLPUMPSTATIONOPTIMALSPEEDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoagulantDoseJarTestCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CoagulantDoseJarTestCalc.st",
+   "function_tags": [
+    "混凝",
+    "投加量",
+    "jar-test"
+   ],
+   "complexity": "C2",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_CoagulantDoseJarTestCalc（混凝、投加量）",
+   "_key": "FCDLCOAGULANTDOSEJARTESTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FilterBackwashIntensityCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FilterBackwashIntensityCalc.st",
+   "function_tags": [
+    "滤池",
+    "反冲洗",
+    "backwash"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_FilterBackwashIntensityCalc（滤池、反冲洗）",
+   "_key": "FCDLFILTERBACKWASHINTENSITYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SludgeCakeMoistureCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SludgeCakeMoistureCalc.st",
+   "function_tags": [
+    "污泥",
+    "含水率",
+    "dewatering"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_SludgeCakeMoistureCalc（污泥、含水率）",
+   "_key": "FCDLSLUDGECAKEMOISTURECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PipeHazenWilliamsCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PipeHazenWilliamsCalc.st",
+   "function_tags": [
+    "管网",
+    "摩阻",
+    "hazen-williams"
+   ],
+   "complexity": "C1",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_PipeHazenWilliamsCalc（管网、摩阻）",
+   "_key": "FCDLPIPEHAZENWILLIAMSCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChlorineDecayCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ChlorineDecayCalc.st",
+   "function_tags": [
+    "余氯",
+    "衰减",
+    "chlorine"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_ChlorineDecayCalc（余氯、衰减）",
+   "_key": "FCDLCHLORINEDECAYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MembraneFluxTmpChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MembraneFluxTmpChk.st",
+   "function_tags": [
+    "膜通量",
+    "跨膜压差",
+    "mbr"
+   ],
+   "complexity": "C2",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_MembraneFluxTmpChk（膜通量、跨膜压差）",
+   "_key": "FCDLMEMBRANEFLUXTMPCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChillerCopCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ChillerCopCalc.st",
+   "function_tags": [
+    "冷水机组",
+    "cop",
+    "chiller"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_ChillerCopCalc（冷水机组、cop）",
+   "_key": "FCDLCHILLERCOPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoolingTowerApproachCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CoolingTowerApproachCalc.st",
+   "function_tags": [
+    "冷却塔",
+    "逼近度",
+    "approach"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_CoolingTowerApproachCalc（冷却塔、逼近度）",
+   "_key": "FCDLCOOLINGTOWERAPPROACHCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AhuReheatDemandCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AhuReheatDemandCalc.st",
+   "function_tags": [
+    "空调箱",
+    "再热",
+    "ahu"
+   ],
+   "complexity": "C1",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_AhuReheatDemandCalc（空调箱、再热）",
+   "_key": "FCDLAHUREHEATDEMANDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CleanroomAchChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CleanroomAchChk.st",
+   "function_tags": [
+    "洁净室",
+    "换气次数",
+    "cleanroom"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_CleanroomAchChk（洁净室、换气次数）",
+   "_key": "FCDLCLEANROOMACHCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HeatExchStationCurveCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_HeatExchStationCurveCalc.st",
+   "function_tags": [
+    "换热站",
+    "气候补偿",
+    "curve"
+   ],
+   "complexity": "C1",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_HeatExchStationCurveCalc（换热站、气候补偿）",
+   "_key": "FCDLHEATEXCHSTATIONCURVECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PasteurizationPUCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PasteurizationPUCalc.st",
+   "function_tags": [
+    "巴氏杀菌",
+    "pu值",
+    "pasteurization"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_PasteurizationPUCalc（巴氏杀菌、pu值）",
+   "_key": "FCDLPASTEURIZATIONPUCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SterilizerF0Calc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SterilizerF0Calc.st",
+   "function_tags": [
+    "灭菌",
+    "f0值",
+    "sterilize"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_SterilizerF0Calc（灭菌、f0值）",
+   "_key": "FCDLSTERILIZERF0CALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FermenterKlaEst",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FermenterKlaEst.st",
+   "function_tags": [
+    "发酵",
+    "kla",
+    "oxygen-transfer"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_FermenterKlaEst（发酵、kla）",
+   "_key": "FCDLFERMENTERKLAEST",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CentrifugeSepFactorCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CentrifugeSepFactorCalc.st",
+   "function_tags": [
+    "离心",
+    "分离因数",
+    "centrifuge"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_CentrifugeSepFactorCalc（离心、分离因数）",
+   "_key": "FCDLCENTRIFUGESEPFACTORCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SprayDryOutletMoistCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SprayDryOutletMoistCalc.st",
+   "function_tags": [
+    "喷雾干燥",
+    "含水率",
+    "spray-dry"
+   ],
+   "complexity": "C2",
+   "lines": 63,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_SprayDryOutletMoistCalc（喷雾干燥、含水率）",
+   "_key": "FCDLSPRAYDRYOUTLETMOISTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TabletHardnessPressCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TabletHardnessPressCalc.st",
+   "function_tags": [
+    "压片",
+    "硬度",
+    "tablet"
+   ],
+   "complexity": "C2",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_TabletHardnessPressCalc（压片、硬度）",
+   "_key": "FCDLTABLETHARDNESSPRESSCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LyophilSublimationEndChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LyophilSublimationEndChk.st",
+   "function_tags": [
+    "冻干",
+    "升华终点",
+    "lyophilize"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_LyophilSublimationEndChk（冻干、升华终点）",
+   "_key": "FCDLLYOPHILSUBLIMATIONENDCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BrewDiacetylRestChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BrewDiacetylRestChk.st",
+   "function_tags": [
+    "啤酒",
+    "双乙酰",
+    "diacetyl"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_BrewDiacetylRestChk（啤酒、双乙酰）",
+   "_key": "FCDLBREWDIACETYLRESTCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_UhtHoldingTubeCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_UhtHoldingTubeCalc.st",
+   "function_tags": [
+    "uht",
+    "保温管",
+    "holding-tube"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_UhtHoldingTubeCalc（uht、保温管）",
+   "_key": "FCDLUHTHOLDINGTUBECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AsrsStackerCapacityCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_AsrsStackerCapacityCalc.st",
+   "function_tags": [
+    "立体库",
+    "堆垛机",
+    "asrs"
+   ],
+   "complexity": "C1",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_AsrsStackerCapacityCalc（立体库、堆垛机）",
+   "_key": "FCDLASRSSTACKERCAPACITYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AgvBatterySwapChk",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_AgvBatterySwapChk.st",
+   "function_tags": [
+    "agv",
+    "续航",
+    "battery"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_AgvBatterySwapChk（agv、续航）",
+   "_key": "FCDLAGVBATTERYSWAPCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CrossbeltSorterBalanceCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CrossbeltSorterBalanceCalc.st",
+   "function_tags": [
+    "交叉带",
+    "分拣",
+    "sorter"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_CrossbeltSorterBalanceCalc（交叉带、分拣）",
+   "_key": "FCDLCROSSBELTSORTERBALANCECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_QuayCraneCycleCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_QuayCraneCycleCalc.st",
+   "function_tags": [
+    "岸桥",
+    "循环时间",
+    "quay-crane"
+   ],
+   "complexity": "C2",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_QuayCraneCycleCalc（岸桥、循环时间）",
+   "_key": "FCDLQUAYCRANECYCLECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ReeferCoolDemandCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ReeferCoolDemandCalc.st",
+   "function_tags": [
+    "冷藏箱",
+    "冷量",
+    "reefer"
+   ],
+   "complexity": "C1",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_ReeferCoolDemandCalc（冷藏箱、冷量）",
+   "_key": "FCDLREEFERCOOLDEMANDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PalletPatternUtilCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PalletPatternUtilCalc.st",
+   "function_tags": [
+    "码垛",
+    "利用率",
+    "pallet"
+   ],
+   "complexity": "C2",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_PalletPatternUtilCalc（码垛、利用率）",
+   "_key": "FCDLPALLETPATTERNUTILCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ShrinkFilmTensionCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ShrinkFilmTensionCalc.st",
+   "function_tags": [
+    "缠膜",
+    "张力",
+    "shrink-film"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_ShrinkFilmTensionCalc（缠膜、张力）",
+   "_key": "FCDLSHRINKFILMTENSIONCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CartonCompressionChk",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CartonCompressionChk.st",
+   "function_tags": [
+    "纸箱",
+    "抗压",
+    "mccee"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_CartonCompressionChk（纸箱、抗压）",
+   "_key": "FCDLCARTONCOMPRESSIONCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LabelerRegisterChk",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LabelerRegisterChk.st",
+   "function_tags": [
+    "贴标",
+    "套准",
+    "labeler"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_LabelerRegisterChk（贴标、套准）",
+   "_key": "FCDLLABELERREGISTERCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FillerLevelConsistChk",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_FillerLevelConsistChk.st",
+   "function_tags": [
+    "灌装",
+    "cpk",
+    "filler"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_FillerLevelConsistChk（灌装、cpk）",
+   "_key": "FCDLFILLERLEVELCONSISTCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CapperTorqueCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CapperTorqueCalc.st",
+   "function_tags": [
+    "旋盖",
+    "扭矩",
+    "capper"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_CapperTorqueCalc（旋盖、扭矩）",
+   "_key": "FCDLCAPPERTORQUECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ElevatorRopeSlipChk",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_ElevatorRopeSlipChk.st",
+   "function_tags": [
+    "电梯",
+    "曳引滑移",
+    "rope-slip"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_ElevatorRopeSlipChk（电梯、曳引滑移）",
+   "_key": "FCDLELEVATORROPESLIPCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EscalatorHandrailSyncChk",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_EscalatorHandrailSyncChk.st",
+   "function_tags": [
+    "扶梯",
+    "扶手带",
+    "handrail"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_EscalatorHandrailSyncChk（扶梯、扶手带）",
+   "_key": "FCDLESCALATORHANDRAILSYNCCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PsdTrainDwellInterlockChk",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_PsdTrainDwellInterlockChk.st",
+   "function_tags": [
+    "站台门",
+    "联锁",
+    "psd"
+   ],
+   "complexity": "C2",
+   "lines": 71,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_PsdTrainDwellInterlockChk（站台门、联锁）",
+   "_key": "FCDLPSDTRAINDWELLINTERLOCKCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PointMachineCurrentProfileChk",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_PointMachineCurrentProfileChk.st",
+   "function_tags": [
+    "道岔",
+    "转辙机",
+    "current-profile"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_PointMachineCurrentProfileChk（道岔、转辙机）",
+   "_key": "FCDLPOINTMACHINECURRENTPROFILECHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RailBucklingTempChk",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_RailBucklingTempChk.st",
+   "function_tags": [
+    "胀轨",
+    "轨温",
+    "buckling"
+   ],
+   "complexity": "C1",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_RailBucklingTempChk（胀轨、轨温）",
+   "_key": "FCDLRAILBUCKLINGTEMPCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_JetBridgeDockHeightCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_JetBridgeDockHeightCalc.st",
+   "function_tags": [
+    "廊桥",
+    "对接",
+    "jet-bridge"
+   ],
+   "complexity": "C2",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_JetBridgeDockHeightCalc（廊桥、对接）",
+   "_key": "FCDLJETBRIDGEDOCKHEIGHTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PaperDryerSteamCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PaperDryerSteamCalc.st",
+   "function_tags": [
+    "造纸",
+    "烘缸",
+    "dryer"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_PaperDryerSteamCalc（造纸、烘缸）",
+   "_key": "FCDLPAPERDRYERSTEAMCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HeadboxSliceOpeningCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_HeadboxSliceOpeningCalc.st",
+   "function_tags": [
+    "流浆箱",
+    "唇口",
+    "headbox"
+   ],
+   "complexity": "C1",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_HeadboxSliceOpeningCalc（流浆箱、唇口）",
+   "_key": "FCDLHEADBOXSLICEOPENINGCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PrintRegisterDevCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PrintRegisterDevCalc.st",
+   "function_tags": [
+    "印刷",
+    "套印",
+    "register"
+   ],
+   "complexity": "C1",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_PrintRegisterDevCalc（印刷、套印）",
+   "_key": "FCDLPRINTREGISTERDEVCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StenterOverfeedCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_StenterOverfeedCalc.st",
+   "function_tags": [
+    "定型机",
+    "超喂",
+    "stenter"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_StenterOverfeedCalc（定型机、超喂）",
+   "_key": "FCDLSTENTEROVERFEEDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RingSpindleEndBreakChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RingSpindleEndBreakChk.st",
+   "function_tags": [
+    "细纱",
+    "断头",
+    "ring-spindle"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_RingSpindleEndBreakChk（细纱、断头）",
+   "_key": "FCDLRINGSPINDLEENDBREAKCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RollerKilnFiringCycleCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RollerKilnFiringCycleCalc.st",
+   "function_tags": [
+    "辊道窑",
+    "烧成周期",
+    "roller-kiln"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_RollerKilnFiringCycleCalc（辊道窑、烧成周期）",
+   "_key": "FCDLROLLERKILNFIRINGCYCLECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CastableWaterRatioChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CastableWaterRatioChk.st",
+   "function_tags": [
+    "耐火",
+    "浇注料",
+    "castable"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_CastableWaterRatioChk（耐火、浇注料）",
+   "_key": "FCDLCASTABLEWATERRATIOCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GreenhouseDegreeDayCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GreenhouseDegreeDayCalc.st",
+   "function_tags": [
+    "温室",
+    "积温",
+    "degree-day"
+   ],
+   "complexity": "C1",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_GreenhouseDegreeDayCalc（温室、积温）",
+   "_key": "FCDLGREENHOUSEDEGREEDAYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DripIrrigationUniformityCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DripIrrigationUniformityCalc.st",
+   "function_tags": [
+    "滴灌",
+    "均匀度",
+    "uniformity"
+   ],
+   "complexity": "C1",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_DripIrrigationUniformityCalc（滴灌、均匀度）",
+   "_key": "FCDLDRIPIRRIGATIONUNIFORMITYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SiloVentilationDewPointChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SiloVentilationDewPointChk.st",
+   "function_tags": [
+    "粮仓",
+    "露点",
+    "ventilation"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_SiloVentilationDewPointChk（粮仓、露点）",
+   "_key": "FCDLSILOVENTILATIONDEWPOINTCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AmmoniaLiquidLevelChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AmmoniaLiquidLevelChk.st",
+   "function_tags": [
+    "氨制冷",
+    "液位",
+    "ammonia"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_AmmoniaLiquidLevelChk（氨制冷、液位）",
+   "_key": "FCDLAMMONIALIQUIDLEVELCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AirCompressorSpecificPowerCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AirCompressorSpecificPowerCalc.st",
+   "function_tags": [
+    "空压",
+    "比功率",
+    "specific-power"
+   ],
+   "complexity": "C2",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_AirCompressorSpecificPowerCalc（空压、比功率）",
+   "_key": "FCDLAIRCOMPRESSORSPECIFICPOWERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BaghousePulseIntervalCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BaghousePulseIntervalCalc.st",
+   "function_tags": [
+    "布袋除尘",
+    "脉冲清灰",
+    "baghouse"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R179-SCEN"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-SCEN 件：FC_DL_BaghousePulseIntervalCalc（布袋除尘、脉冲清灰）",
+   "_key": "FCDLBAGHOUSEPULSEINTERVALCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FB_DL_MotionProfile",
+   "category": "DL_Motion",
+   "type": "FB",
+   "file_path": "C:\\Library\\DL_Motion\\FB_DL_MotionProfile.st",
+   "function_tags": [
+    "运动规划",
+    "梯形速度",
+    "c2st"
+   ],
+   "complexity": "C3",
+   "lines": 196,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-cport",
+    "source": "github WRidder/MotionProfileGenerator",
+    "license": "MIT",
+    "ref_tag": "R179-C2ST"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-C2ST 件：FB_DL_MotionProfile（运动规划、梯形速度）",
+   "_key": "FBDLMOTIONPROFILE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PidBumplessTransferCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_PidBumplessTransferCalc.st",
+   "function_tags": [
+    "pid",
+    "无扰切换",
+    "抗饱和"
+   ],
+   "complexity": "C3",
+   "lines": 96,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_PidBumplessTransferCalc（pid、无扰切换）",
+   "_key": "FCDLPIDBUMPLESSTRANSFERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SmithPredictorCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_SmithPredictorCalc.st",
+   "function_tags": [
+    "smith预估",
+    "纯滞后",
+    "补偿"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_SmithPredictorCalc（smith预估、纯滞后）",
+   "_key": "FCDLSMITHPREDICTORCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AsymRateLimiterCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_AsymRateLimiterCalc.st",
+   "function_tags": [
+    "速率限制",
+    "非对称",
+    "ramp"
+   ],
+   "complexity": "C2",
+   "lines": 63,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_AsymRateLimiterCalc（速率限制、非对称）",
+   "_key": "FCDLASYMRATELIMITERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ValveStictionIndexCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ValveStictionIndexCalc.st",
+   "function_tags": [
+    "阀门粘滞",
+    "stiction",
+    "诊断"
+   ],
+   "complexity": "C2",
+   "lines": 66,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_ValveStictionIndexCalc（阀门粘滞、stiction）",
+   "_key": "FCDLVALVESTICTIONINDEXCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LoopOscillationIndexCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_LoopOscillationIndexCalc.st",
+   "function_tags": [
+    "振荡检测",
+    "过零率",
+    "oscillation"
+   ],
+   "complexity": "C2",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_LoopOscillationIndexCalc（振荡检测、过零率）",
+   "_key": "FCDLLOOPOSCILLATIONINDEXCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CrossCorrDelayCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_CrossCorrDelayCalc.st",
+   "function_tags": [
+    "互相关",
+    "滞后估计",
+    "delay"
+   ],
+   "complexity": "C2",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_CrossCorrDelayCalc（互相关、滞后估计）",
+   "_key": "FCDLCROSSCORRDELAYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SilPfdAvgCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_SilPfdAvgCalc.st",
+   "function_tags": [
+    "功能安全",
+    "sil",
+    "pfd"
+   ],
+   "complexity": "C2",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_SilPfdAvgCalc（功能安全、sil）",
+   "_key": "FCDLSILPFDAVGCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ProofTestIntervalCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ProofTestIntervalCalc.st",
+   "function_tags": [
+    "功能安全",
+    "验证测试",
+    "proof-test"
+   ],
+   "complexity": "C2",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_ProofTestIntervalCalc（功能安全、验证测试）",
+   "_key": "FCDLPROOFTESTINTERVALCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AlarmFloodSuppressCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_AlarmFloodSuppressCalc.st",
+   "function_tags": [
+    "报警管理",
+    "泛滥抑制",
+    "eemua191"
+   ],
+   "complexity": "C2",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_AlarmFloodSuppressCalc（报警管理、泛滥抑制）",
+   "_key": "FCDLALARMFLOODSUPPRESSCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BatchPhaseTransitionChk",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_BatchPhaseTransitionChk.st",
+   "function_tags": [
+    "isa88",
+    "批处理",
+    "相转移"
+   ],
+   "complexity": "C2",
+   "lines": 68,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_BatchPhaseTransitionChk（isa88、批处理）",
+   "_key": "FCDLBATCHPHASETRANSITIONCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RecipeParamVerifyCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_RecipeParamVerifyCalc.st",
+   "function_tags": [
+    "配方",
+    "参数校验",
+    "recipe"
+   ],
+   "complexity": "C2",
+   "lines": 70,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_RecipeParamVerifyCalc（配方、参数校验）",
+   "_key": "FCDLRECIPEPARAMVERIFYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RingBufferIndexCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_RingBufferIndexCalc.st",
+   "function_tags": [
+    "环形缓冲",
+    "索引",
+    "ring-buffer"
+   ],
+   "complexity": "C2",
+   "lines": 63,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_RingBufferIndexCalc（环形缓冲、索引）",
+   "_key": "FCDLRINGBUFFERINDEXCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MovingMedianFilterCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_MovingMedianFilterCalc.st",
+   "function_tags": [
+    "中值滤波",
+    "尖峰",
+    "median"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_MovingMedianFilterCalc（中值滤波、尖峰）",
+   "_key": "FCDLMOVINGMEDIANFILTERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AdaptiveEmaWeightCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_AdaptiveEmaWeightCalc.st",
+   "function_tags": [
+    "指数平滑",
+    "自适应",
+    "ema"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_AdaptiveEmaWeightCalc（指数平滑、自适应）",
+   "_key": "FCDLADAPTIVEEMAWEIGHTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HaarDenoiseStepCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_HaarDenoiseStepCalc.st",
+   "function_tags": [
+    "小波",
+    "去噪",
+    "haar"
+   ],
+   "complexity": "C2",
+   "lines": 67,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_HaarDenoiseStepCalc（小波、去噪）",
+   "_key": "FCDLHAARDENOISESTEPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_QuadratureDecodeCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_QuadratureDecodeCalc.st",
+   "function_tags": [
+    "编码器",
+    "正交解码",
+    "quadrature"
+   ],
+   "complexity": "C2",
+   "lines": 75,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_QuadratureDecodeCalc（编码器、正交解码）",
+   "_key": "FCDLQUADRATUREDECODECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BacklashCompCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_BacklashCompCalc.st",
+   "function_tags": [
+    "反向间隙",
+    "补偿",
+    "backlash"
+   ],
+   "complexity": "C2",
+   "lines": 79,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:45:33+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_BacklashCompCalc（反向间隙、补偿）",
+   "_key": "FCDLBACKLASHCOMPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SteamTrapFailDiagCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_SteamTrapFailDiagCalc.st",
+   "function_tags": [
+    "疏水阀",
+    "故障诊断",
+    "steam-trap"
+   ],
+   "complexity": "C2",
+   "lines": 66,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:46:53+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_SteamTrapFailDiagCalc（疏水阀、故障诊断）",
+   "_key": "FCDLSTEAMTRAPFAILDIAGCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PumpNpshMarginChk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PumpNpshMarginChk.st",
+   "function_tags": [
+    "泵",
+    "汽蚀余量",
+    "npsh"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:46:53+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_PumpNpshMarginChk（泵、汽蚀余量）",
+   "_key": "FCDLPUMPNPSHMARGINCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CompressorSurgeMarginCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CompressorSurgeMarginCalc.st",
+   "function_tags": [
+    "压缩机",
+    "喘振裕度",
+    "surge"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:46:53+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_CompressorSurgeMarginCalc（压缩机、喘振裕度）",
+   "_key": "FCDLCOMPRESSORSURGEMARGINCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EjectorStageVacuumCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EjectorStageVacuumCalc.st",
+   "function_tags": [
+    "喷射器",
+    "真空",
+    "ejector"
+   ],
+   "complexity": "C2",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:46:53+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_EjectorStageVacuumCalc（喷射器、真空）",
+   "_key": "FCDLEJECTORSTAGEVACUUMCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CrystallizerSupersatCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CrystallizerSupersatCalc.st",
+   "function_tags": [
+    "结晶",
+    "过饱和度",
+    "supersaturation"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-12T21:46:53+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R179-AUTHOR"
+   },
+   "round": "R179-MIXED",
+   "description": "R179 R179-AUTHOR 件：FC_DL_CrystallizerSupersatCalc（结晶、过饱和度）",
+   "_key": "FCDLCRYSTALLIZERSUPERSATCALC",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -194521,5 +197021,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 6981
+ "total": 7161
 }
