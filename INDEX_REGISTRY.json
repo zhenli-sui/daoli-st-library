@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.0",
- "total_components": 8101,
- "last_updated": "2026-12-13T04:04:58+08:00",
+ "total_components": 8121,
+ "last_updated": "2026-12-13T05:05:55+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -220261,6 +220261,506 @@
    "description": "R186-MIXED-B1 件：FC_DL_AirCompressorUnloadRatioCalc（空压、加卸载）",
    "_key": "FCDLAIRCOMPRESSORUNLOADRATIOCALC",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChillerCondenserPumpPowerCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ChillerCondenserPumpPowerCalc.st",
+   "function_tags": [
+    "冷却水泵",
+    "轴功率",
+    "暖通"
+   ],
+   "complexity": "C1",
+   "lines": 41,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_ChillerCondenserPumpPowerCalc（冷却水泵、轴功率）",
+   "_key": "FCDLCHILLERCONDENSERPUMPPOWERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_NgTransmissionSegmentDropCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_NgTransmissionSegmentDropCalc.st",
+   "function_tags": [
+    "燃气",
+    "管段",
+    "沿程压降"
+   ],
+   "complexity": "C1",
+   "lines": 42,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_NgTransmissionSegmentDropCalc（燃气、管段）",
+   "_key": "FCDLNGTRANSMISSIONSEGMENTDROPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TwoStreamBlendConcCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TwoStreamBlendConcCalc.st",
+   "function_tags": [
+    "配液槽",
+    "体积配比",
+    "浓度核算"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_TwoStreamBlendConcCalc（配液槽、体积配比）",
+   "_key": "FCDLTWOSTREAMBLENDCONCCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AirSourceHeatpumpCopCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AirSourceHeatpumpCopCalc.st",
+   "function_tags": [
+    "热泵",
+    "COP",
+    "能效"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_AirSourceHeatpumpCopCalc（热泵、COP）",
+   "_key": "FCDLAIRSOURCEHEATPUMPCOPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DesuperheatValveCvCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DesuperheatValveCvCalc.st",
+   "function_tags": [
+    "调节阀",
+    "流量系数",
+    "减温水"
+   ],
+   "complexity": "C1",
+   "lines": 40,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_DesuperheatValveCvCalc（调节阀、流量系数）",
+   "_key": "FCDLDESUPERHEATVALVECVCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VfdMotorRatedTorqueCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_VfdMotorRatedTorqueCalc.st",
+   "function_tags": [
+    "电机",
+    "额定转矩",
+    "变频"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_VfdMotorRatedTorqueCalc（电机、额定转矩）",
+   "_key": "FCDLVFDMOTORRATEDTORQUECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OilTransformerTempLoadPctCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_OilTransformerTempLoadPctCalc.st",
+   "function_tags": [
+    "变压器",
+    "负载率",
+    "温升修正"
+   ],
+   "complexity": "C1",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_OilTransformerTempLoadPctCalc（变压器、负载率）",
+   "_key": "FCDLOILTRANSFORMERTEMPLOADPCTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AgitatorReynoldsCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AgitatorReynoldsCalc.st",
+   "function_tags": [
+    "搅拌",
+    "雷诺数",
+    "流型"
+   ],
+   "complexity": "C1",
+   "lines": 41,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_AgitatorReynoldsCalc（搅拌、雷诺数）",
+   "_key": "FCDLAGITATORREYNOLDSCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TankVocEmissionRateCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TankVocEmissionRateCalc.st",
+   "function_tags": [
+    "储罐",
+    "无组织排放",
+    "VOC"
+   ],
+   "complexity": "C1",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_TankVocEmissionRateCalc（储罐、无组织排放）",
+   "_key": "FCDLTANKVOCEMISSIONRATECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GrainSiloLateralPressureCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GrainSiloLateralPressureCalc.st",
+   "function_tags": [
+    "筒仓",
+    "侧压力",
+    "粮食"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_GrainSiloLateralPressureCalc（筒仓、侧压力）",
+   "_key": "FCDLGRAINSILOLATERALPRESSURECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HvIncomerLoadCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_HvIncomerLoadCalc.st",
+   "function_tags": [
+    "进线",
+    "视在功率",
+    "功率因数"
+   ],
+   "complexity": "C1",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_HvIncomerLoadCalc（进线、视在功率）",
+   "_key": "FCDLHVINCOMERLOADCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChilledWaterBranchPipeDiaCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ChilledWaterBranchPipeDiaCalc.st",
+   "function_tags": [
+    "冷冻水",
+    "管径选型",
+    "暖通"
+   ],
+   "complexity": "C1",
+   "lines": 39,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_ChilledWaterBranchPipeDiaCalc（冷冻水、管径选型）",
+   "_key": "FCDLCHILLEDWATERBRANCHPIPEDIACALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BaghouseCleaningIntervalCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BaghouseCleaningIntervalCalc.st",
+   "function_tags": [
+    "布袋除尘",
+    "清灰周期",
+    "积灰"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_BaghouseCleaningIntervalCalc（布袋除尘、清灰周期）",
+   "_key": "FCDLBAGHOUSECLEANINGINTERVALCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CondensateFlashSteamCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CondensateFlashSteamCalc.st",
+   "function_tags": [
+    "凝结水",
+    "闪蒸",
+    "余热回收"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:54+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-C"
+   },
+   "round": "R187-MIXED-C",
+   "description": "R187-MIXED-C 件：FC_DL_CondensateFlashSteamCalc（凝结水、闪蒸）",
+   "_key": "FCDLCONDENSATEFLASHSTEAMCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SifOneooTwoPfdCalc",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_SifOneooTwoPfdCalc.st",
+   "function_tags": [
+    "安全仪表",
+    "1oo2结构",
+    "共因失效"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:55+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-D"
+   },
+   "round": "R187-MIXED-D",
+   "description": "R187-MIXED-D 件：FC_DL_SifOneooTwoPfdCalc（安全仪表、1oo2结构）",
+   "_key": "FCDLSIFONEOOTWOPFDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TransformerInrushHarmonicBlockCalc",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_TransformerInrushHarmonicBlockCalc.st",
+   "function_tags": [
+    "励磁涌流",
+    "二次谐波",
+    "差动保护"
+   ],
+   "complexity": "C1",
+   "lines": 46,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:55+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-D"
+   },
+   "round": "R187-MIXED-D",
+   "description": "R187-MIXED-D 件：FC_DL_TransformerInrushHarmonicBlockCalc（励磁涌流、二次谐波）",
+   "_key": "FCDLTRANSFORMERINRUSHHARMONICBLOCKCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BushingTanDeltaCalc",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_BushingTanDeltaCalc.st",
+   "function_tags": [
+    "套管",
+    "介质损耗",
+    "状态检修"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:55+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-D"
+   },
+   "round": "R187-MIXED-D",
+   "description": "R187-MIXED-D 件：FC_DL_BushingTanDeltaCalc（套管、介质损耗）",
+   "_key": "FCDLBUSHINGTANDELTACALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ProtectionGradingGapCalc",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_ProtectionGradingGapCalc.st",
+   "function_tags": [
+    "保护配合",
+    "级差",
+    "选择性"
+   ],
+   "complexity": "C1",
+   "lines": 43,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:55+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-D"
+   },
+   "round": "R187-MIXED-D",
+   "description": "R187-MIXED-D 件：FC_DL_ProtectionGradingGapCalc（保护配合、级差）",
+   "_key": "FCDLPROTECTIONGRADINGGAPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TransmitterZeroDriftCalc",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_TransmitterZeroDriftCalc.st",
+   "function_tags": [
+    "变送器",
+    "零点漂移",
+    "校准"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:55+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-D"
+   },
+   "round": "R187-MIXED-D",
+   "description": "R187-MIXED-D 件：FC_DL_TransmitterZeroDriftCalc（变送器、零点漂移）",
+   "_key": "FCDLTRANSMITTERZERODRIFTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PipeErosionVelocityChk",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_PipeErosionVelocityChk.st",
+   "function_tags": [
+    "管道",
+    "冲蚀",
+    "临界流速"
+   ],
+   "complexity": "C1",
+   "lines": 43,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T05:05:55+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R187-MIXED-D"
+   },
+   "round": "R187-MIXED-D",
+   "description": "R187-MIXED-D 件：FC_DL_PipeErosionVelocityChk（管道、冲蚀）",
+   "_key": "FCDLPIPEEROSIONVELOCITYCHK",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -220282,5 +220782,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8101
+ "total": 8121
 }
