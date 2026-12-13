@@ -1,240 +1,520 @@
 [
  {
-  "name": "FC_DL_ReactionCurveParams",
-  "cat": "DL_Control",
-  "path": "C:\\Library\\DL_Control\\FC_DL_ReactionCurveParams.st",
+  "name": "PR_KilnShellTemperatureScan",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_KilnShellTemperatureScan.st",
   "tags": [
-   "反应曲线",
-   "增益",
-   "时间常数"
+   "回转窑",
+   "筒体温度",
+   "扫描"
   ],
-  "acc": "代入 rDuPct=10、rDyPct=32、rT1S=20、rT2S=48 → 3.2（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_ReactionCurveParams",
-  "fam": "_r212_s5"
+  "acc": "代入 rTmaxC=380、rTavgC=290、rRefC=300、rShellMm=60 → 80（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_KilnShellTemperatureScan",
+  "fam": "_r214_s5"
  },
  {
-  "name": "FC_DL_DerivativeFilterTime",
-  "cat": "DL_Control",
-  "path": "C:\\Library\\DL_Control\\FC_DL_DerivativeFilterTime.st",
+  "name": "PR_PreheaterStagePressureDrop",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_PreheaterStagePressureDrop.st",
   "tags": [
-   "微分",
-   "滤波时间",
-   "噪声"
+   "预热器",
+   "级压差",
+   "水泥"
   ],
-  "acc": "代入 rTdS=8、rFilterFactor=0.1、rNoisePct=0.5 → 5（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_DerivativeFilterTime",
-  "fam": "_r212_s5"
+  "acc": "代入 rPinKpa=-3.5、rPoutKpa=-5.2、rGasNm3h=180000、rAreaM2=6.5 → 1.7（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_PreheaterStagePressureDrop",
+  "fam": "_r214_s5"
  },
  {
-  "name": "FC_DL_SampleToDeadTimeRatio",
-  "cat": "DL_Control",
-  "path": "C:\\Library\\DL_Control\\FC_DL_SampleToDeadTimeRatio.st",
+  "name": "PR_ClinkerCoolingAirBalance",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ClinkerCoolingAirBalance.st",
   "tags": [
-   "采样周期",
-   "滞后",
-   "比值"
-  ],
-  "acc": "代入 rSampleS=0.5、rDeadS=2、rTauS=10 → 0.25（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_SampleToDeadTimeRatio",
-  "fam": "_r212_s5"
- },
- {
-  "name": "FC_DL_LoopNonlinearityIndex",
-  "cat": "DL_Control",
-  "path": "C:\\Library\\DL_Control\\FC_DL_LoopNonlinearityIndex.st",
-  "tags": [
-   "回路",
-   "非线性",
-   "指数"
-  ],
-  "acc": "代入 rGainLow=2、rGainMid=2.8、rGainHigh=3.6 → 57.142857（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_LoopNonlinearityIndex",
-  "fam": "_r212_s5"
- },
- {
-  "name": "FC_DL_SetpointCrossCount",
-  "cat": "DL_Control",
-  "path": "C:\\Library\\DL_Control\\FC_DL_SetpointCrossCount.st",
-  "tags": [
-   "设定值",
-   "穿越",
-   "次数"
-  ],
-  "acc": "代入 rCrossCount=14、rWindowMin=30、rTolBandPct=1 → 28（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_SetpointCrossCount",
-  "fam": "_r212_s5"
- },
- {
-  "name": "FC_DL_ControlEffortIndex",
-  "cat": "DL_Control",
-  "path": "C:\\Library\\DL_Control\\FC_DL_ControlEffortIndex.st",
-  "tags": [
-   "控制作用",
-   "幅度",
-   "指数"
-  ],
-  "acc": "代入 rOutChangePct=45、rWindowMin=10、rOutRangePct=100、rLimitPerMin=5 → 4.5（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_ControlEffortIndex",
-  "fam": "_r212_s5"
- },
- {
-  "name": "FC_DL_RobustnessGainMargin",
-  "cat": "DL_Control",
-  "path": "C:\\Library\\DL_Control\\FC_DL_RobustnessGainMargin.st",
-  "tags": [
-   "鲁棒",
-   "增益裕度",
-   "模型"
-  ],
-  "acc": "代入 rModelGainErrPct=15、rLoopGain=2、rGainMarginDb=6 → 4.786043（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_RobustnessGainMargin",
-  "fam": "_r212_s5"
- },
- {
-  "name": "FC_DL_RatioStationBalance",
-  "cat": "DL_Control",
-  "path": "C:\\Library\\DL_Control\\FC_DL_RatioStationBalance.st",
-  "tags": [
-   "比值",
-   "配比",
+   "熟料",
+   "冷却风",
    "平衡"
   ],
-  "acc": "代入 rFlowAM3H=120、rFlowBM3H=50、rRatioSet=0.4、rTolPct=2 → 0.416667（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_RatioStationBalance",
-  "fam": "_r212_s5"
+  "acc": "代入 rClinkerTph=220、rAirNm3h=440000、rSpecNm3kg=1.9、rRecupPct=72 → 105.263158（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_ClinkerCoolingAirBalance",
+  "fam": "_r214_s5"
  },
  {
-  "name": "FC_DL_FeedforwardLeadLag",
-  "cat": "DL_Control",
-  "path": "C:\\Library\\DL_Control\\FC_DL_FeedforwardLeadLag.st",
+  "name": "PR_GlassForehearthTemperature",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_GlassForehearthTemperature.st",
   "tags": [
-   "前馈",
-   "超前滞后",
-   "动态"
+   "玻璃",
+   "供料道",
+   "温度"
   ],
-  "acc": "代入 rLeadS=12、rLagS=30、rGain=0.8 → 1.12（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_FeedforwardLeadLag",
-  "fam": "_r212_s5"
+  "acc": "代入 rT1C=1152、rT2C=1149、rT3C=1146、rSetC=1150 → 6（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_GlassForehearthTemperature",
+  "fam": "_r214_s5"
  },
  {
-  "name": "FC_DL_BearingWearTrend",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_BearingWearTrend.st",
+  "name": "PR_GlassBatchMoistureTarget",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_GlassBatchMoistureTarget.st",
   "tags": [
-   "轴承",
-   "磨损",
-   "趋势"
+   "玻璃",
+   "配合料",
+   "水分"
   ],
-  "acc": "代入 rVib1MmS=2.4、rVib2MmS=3.1、rDays=90、rAlarmMmS=4.5 → 180（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_BearingWearTrend",
-  "fam": "_r212_s5"
+  "acc": "代入 rSandTph=60、rMoistPct=2、rTargetPct=4 → 1225（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_GlassBatchMoistureTarget",
+  "fam": "_r214_s5"
  },
  {
-  "name": "FC_DL_LubricantServiceLife",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_LubricantServiceLife.st",
+  "name": "PR_TinBathOxygenIngress",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_TinBathOxygenIngress.st",
   "tags": [
-   "润滑",
-   "寿命",
-   "更换"
+   "锡槽",
+   "氧侵入",
+   "玻璃"
   ],
-  "acc": "代入 rBaseLifeH=8000、rTempC=85、rTempRefC=70、rContamFactor=1.3 → 5200（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_LubricantServiceLife",
-  "fam": "_r212_s5"
+  "acc": "代入 rO2Ppm=3.5、rLimitPpm=5、rN2Nm3h=1200、rLeakPct=60 → 1.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_TinBathOxygenIngress",
+  "fam": "_r214_s5"
  },
  {
-  "name": "FC_DL_BatteryBackupRuntime",
-  "cat": "DL_Electric",
-  "path": "C:\\Library\\DL_Electric\\FC_DL_BatteryBackupRuntime.st",
+  "name": "PR_BlastFurnaceBurdenDistribution",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_BlastFurnaceBurdenDistribution.st",
   "tags": [
-   "后备电池",
-   "续航",
-   "放电"
+   "高炉",
+   "布料",
+   "矿焦比"
   ],
-  "acc": "代入 rBattAh=7、rLoadA=0.8、rDerate=0.8、rNeedH=4 → 7（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_BatteryBackupRuntime",
-  "fam": "_r212_s5"
+  "acc": "代入 rOreKg=48000、rCokeKg=9000、rBatchCount=6、rTargetRatio=5.2 → 2.564103（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_BlastFurnaceBurdenDistribution",
+  "fam": "_r214_s5"
  },
  {
-  "name": "FC_DL_UpsLoadFactor",
-  "cat": "DL_Electric",
-  "path": "C:\\Library\\DL_Electric\\FC_DL_UpsLoadFactor.st",
+  "name": "PR_ConverterTappingTemperature",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ConverterTappingTemperature.st",
   "tags": [
-   "UPS",
-   "负载率",
-   "容量"
+   "转炉",
+   "出钢温度",
+   "冶炼"
   ],
-  "acc": "代入 rLoadKw=12.5、rRatingKva=20、rPf=0.9 → 69.444444（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_UpsLoadFactor",
-  "fam": "_r212_s5"
+  "acc": "代入 rHotMetalC=1340、rScrapPct=8、rBlowMin=16、rTargetC=1680 → 1644（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_ConverterTappingTemperature",
+  "fam": "_r214_s5"
  },
  {
-  "name": "FC_DL_ValveCycleToService",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_ValveCycleToService.st",
+  "name": "PR_PicklingLineRinseWater",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_PicklingLineRinseWater.st",
   "tags": [
-   "阀门",
-   "动作次数",
-   "维修"
+   "酸洗",
+   "漂洗水",
+   "钢铁"
   ],
-  "acc": "代入 rCycleTotal=180000、rCyclesPerDay=420、rRatedCycle=250000 → 72（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_ValveCycleToService",
-  "fam": "_r212_s5"
+  "acc": "代入 rStripTph=120、rWidthMm=1250、rSpeedMmin=180、rRinseLm2=2.2 → 0.2475（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_PicklingLineRinseWater",
+  "fam": "_r214_s5"
  },
  {
-  "name": "FC_DL_CouplingWearLimit",
-  "cat": "DL_Motion",
-  "path": "C:\\Library\\DL_Motion\\FC_DL_CouplingWearLimit.st",
+  "name": "PR_ReboilerDutyMargin",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ReboilerDutyMargin.st",
   "tags": [
-   "联轴器",
-   "磨损",
+   "再沸器",
+   "热负荷",
    "余量"
   ],
-  "acc": "代入 rBacklashMeasDeg=1.8、rBacklashNewDeg=0.3、rBacklashMaxDeg=2.5 → 68.181818（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_CouplingWearLimit",
-  "fam": "_r212_s5"
+  "acc": "代入 rDutyKw=1800、rRatedKw=2200、rAreaM2=95、rUwmk=0.85 → 18.181818（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_ReboilerDutyMargin",
+  "fam": "_r214_s5"
  },
  {
-  "name": "FC_DL_CableAgingIndex",
-  "cat": "DL_Electric",
-  "path": "C:\\Library\\DL_Electric\\FC_DL_CableAgingIndex.st",
+  "name": "PR_HeatExchangerAreaMargin",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_HeatExchangerAreaMargin.st",
   "tags": [
-   "电缆",
-   "老化",
-   "指数"
+   "换热器",
+   "面积裕量",
+   "化工"
   ],
-  "acc": "代入 rIrNowMohm=260、rIrRefMohm=800、rAgeYear=12 → 2.222222（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_CableAgingIndex",
-  "fam": "_r212_s5"
+  "acc": "代入 rDutyKw=2500、rUwmk=0.65、rLmtdK=42、rAreaM2=105 → 14.66（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_HeatExchangerAreaMargin",
+  "fam": "_r214_s5"
  },
  {
-  "name": "FC_DL_ThermalCycleFatigue",
-  "cat": "DL_Electric",
-  "path": "C:\\Library\\DL_Electric\\FC_DL_ThermalCycleFatigue.st",
+  "name": "PR_AbsorptionColumnStageCount",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_AbsorptionColumnStageCount.st",
   "tags": [
-   "热循环",
-   "疲劳",
-   "寿命"
+   "吸收塔",
+   "理论级",
+   "化工"
   ],
-  "acc": "代入 rCycleCount=1800、rAllowCycle=5000、rDeltaTK=45、rRefDeltaTK=40 → 45.5625（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_ThermalCycleFatigue",
-  "fam": "_r212_s5"
+  "acc": "代入 rYinPct=2、rYoutPct=0.1、rAbsFactor=1.25 → 12.480805（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_AbsorptionColumnStageCount",
+  "fam": "_r214_s5"
+ },
+ {
+  "name": "PR_CentrifugeCapacityLoad",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_CentrifugeCapacityLoad.st",
+  "tags": [
+   "离心机",
+   "处理量",
+   "负荷"
+  ],
+  "acc": "代入 rFeedM3h=18、rSolidsPct=12、rRatedM3h=20、rCakePct=42 → 90（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_CentrifugeCapacityLoad",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_FilterCakeMoistureTarget",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_FilterCakeMoistureTarget.st",
+  "tags": [
+   "过滤机",
+   "滤饼含水",
+   "化工"
+  ],
+  "acc": "代入 rWetKg=180、rDryKg=126、rTargetPct=32 → 30（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_FilterCakeMoistureTarget",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_ReactorCoolingWaterDeltaT",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ReactorCoolingWaterDeltaT.st",
+  "tags": [
+   "反应器",
+   "冷却水温差",
+   "化工"
+  ],
+  "acc": "代入 rHeatKw=900、rFlowM3h=70、rRho=997、rCp=4.18、rMaxDeltaK=12 → 11.106457（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_ReactorCoolingWaterDeltaT",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_StorageTankBreathingLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_StorageTankBreathingLoss.st",
+  "tags": [
+   "储罐",
+   "呼吸损耗",
+   "化工"
+  ],
+  "acc": "代入 rTankM3=2000、rTurnoverY=12、rVaporPct=0.4、rTempSwingK=12 → 0.16（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_StorageTankBreathingLoss",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_FlareLoadCheck",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_FlareLoadCheck.st",
+  "tags": [
+   "火炬",
+   "排放负荷",
+   "石化"
+  ],
+  "acc": "代入 rReliefKgh=18000、rCapacityKgh=25000、rLhvKjKg=46000 → 72（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_FlareLoadCheck",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_WastewaterCodLoad",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_WastewaterCodLoad.st",
+  "tags": [
+   "污水",
+   "COD 负荷",
+   "化工"
+  ],
+  "acc": "代入 rFlowM3d=3000、rCodMgL=450、rVolumeM3=1800、rLimitKgD=1500 → 1350（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_WastewaterCodLoad",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_PaperMachineWireRetention",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_PaperMachineWireRetention.st",
+  "tags": [
+   "造纸",
+   "留着率",
+   "网部"
+  ],
+  "acc": "代入 rHeadboxGsm=100、rBasisGsm=86、rAshPct=18、rFillerPct=24 → 86（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_PaperMachineWireRetention",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_HeadboxSliceFlow",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_HeadboxSliceFlow.st",
+  "tags": [
+   "流浆箱",
+   "唇口流量",
+   "造纸"
+  ],
+  "acc": "代入 rWidthMm=5000、rSliceMm=12、rSpeedMmin=900、rGsm=70 → 0.583333（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_HeadboxSliceFlow",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_CalenderLineLoadProfile",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_CalenderLineLoadProfile.st",
+  "tags": [
+   "压光机",
+   "线压",
+   "造纸"
+  ],
+  "acc": "代入 rNipKnM=80、rWidthMm=5000、rNips=2、rRatedKnM=120 → 66.666667（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_CalenderLineLoadProfile",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_StenterChainTension",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_StenterChainTension.st",
+  "tags": [
+   "定型机",
+   "链条张力",
+   "纺织"
+  ],
+  "acc": "代入 rChainLenM=6、rSagMm=25、rWeightKgM=8.5、rSpeedMmin=60 → 15.0093（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_StenterChainTension",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_BoilerFeedwaterDeaeration",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_BoilerFeedwaterDeaeration.st",
+  "tags": [
+   "锅炉",
+   "给水除氧",
+   "热力"
+  ],
+  "acc": "代入 rFlowTh=120、rO2InPpb=8000、rO2OutPpb=7、rSteamKgT=18 → 99.9125（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_BoilerFeedwaterDeaeration",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_SterilizerComeUpTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_SterilizerComeUpTime.st",
+  "tags": [
+   "杀菌",
+   "升温柔",
+   "食品"
+  ],
+  "acc": "代入 rVolL=3000、rHeatKw=180、rT1C=25、rT2C=121 → 111.466667（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_SterilizerComeUpTime",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_FillingValveFlowDeviation",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_FillingValveFlowDeviation.st",
+  "tags": [
+   "灌装",
+   "阀流量",
+   "偏差"
+  ],
+  "acc": "代入 rFillMl=500、rTimeS=0.8、rNominalMlS=620、rValves=24 → 0.806452（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_FillingValveFlowDeviation",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_TabletCoatingPanLoad",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_TabletCoatingPanLoad.st",
+  "tags": [
+   "包衣",
+   "糖衣锅",
+   "制药"
+  ],
+  "acc": "代入 rPanDiaMm=1000、rPanDepthMm=450、rBulkDensity=0.75、rFillPct=50、rTabletMg=500 → 132.53594（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_TabletCoatingPanLoad",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_CleanRoomDifferentialMap",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_CleanRoomDifferentialMap.st",
+  "tags": [
+   "洁净室",
+   "压差",
+   "制药"
+  ],
+  "acc": "代入 rRoomPa=45、rCorridorPa=25、rOutsidePa=5、rLimitPa=10 → 10（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_CleanRoomDifferentialMap",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_StackEmissionMargin",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_StackEmissionMargin.st",
+  "tags": [
+   "烟气",
+   "排放余量",
+   "电力"
+  ],
+  "acc": "代入 rMeasMgM3=28、rLimitMgM3=35、rO2RefPct=6、rO2MeasPct=8 → 7.692308（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_StackEmissionMargin",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_DosingPumpStrokeSetting",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_DosingPumpStrokeSetting.st",
+  "tags": [
+   "加药",
+   "泵行程",
+   "水处理"
+  ],
+  "acc": "代入 rDoseMgL=2.5、rFlowM3h=300、rConcPct=5、rPumpMlStroke=12、rStrokesMin=120 → 0.017361（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_DosingPumpStrokeSetting",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_MembraneFoulingIndex",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_MembraneFoulingIndex.st",
+  "tags": [
+   "膜",
+   "污染指数",
+   "水处理"
+  ],
+  "acc": "代入 rFluxNowLmh=42、rFluxInitLmh=55、rTmpC=28、rPressBar=4.5 → 23.636364（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_MembraneFoulingIndex",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "PR_ReservoirTurnoverRisk",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ReservoirTurnoverRisk.st",
+  "tags": [
+   "水库",
+   "翻库",
+   "水务"
+  ],
+  "acc": "代入 rSurfaceC=26、rBottomC=14、rDepthM=12、rWindMs=3.5 → 88.340081（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_ReservoirTurnoverRisk",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "DV_RollerTableSpeedMatch",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_RollerTableSpeedMatch.st",
+  "tags": [
+   "辊道",
+   "速度匹配",
+   "轧制"
+  ],
+  "acc": "代入 rMillSpeedMmin=450、rTableSpeedMmin=468、rLooperPct=3 → 1（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_RollerTableSpeedMatch",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "DV_CraneLoadMomentLimit",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_CraneLoadMomentLimit.st",
+  "tags": [
+   "起重机",
+   "起重力矩",
+   "限位"
+  ],
+  "acc": "代入 rLoadT=18、rRadiusM=12、rRatedMomentTm=280 → 77.142857（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_CraneLoadMomentLimit",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "DV_FanDamperAuthority",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_FanDamperAuthority.st",
+  "tags": [
+   "风机",
+   "挡板",
+   "调节裕度"
+  ],
+  "acc": "代入 rFlowMinM3h=6000、rFlowMaxM3h=40000、rFlowNeedM3h=33000 → 82.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_FanDamperAuthority",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "DV_PumpShaftPowerCheck",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_PumpShaftPowerCheck.st",
+  "tags": [
+   "水泵",
+   "轴功率",
+   "校核"
+  ],
+  "acc": "代入 rFlowM3h=500、rHeadM=32、rEffPct=76、rRatedKw=75 → 57.368421（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_PumpShaftPowerCheck",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "DV_DryerDewPointTarget",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_DryerDewPointTarget.st",
+  "tags": [
+   "干燥机",
+   "露点",
+   "设定"
+  ],
+  "acc": "代入 rProcessNm3h=3000、rRegenNm3h=450、rDewNowC=-52、rDewTargetC=-40 → 12（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_DryerDewPointTarget",
+  "fam": "_r214_s5b"
+ },
+ {
+  "name": "DV_CoolingTowerFanPower",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_CoolingTowerFanPower.st",
+  "tags": [
+   "冷却塔",
+   "风机功率",
+   "选型"
+  ],
+  "acc": "代入 rAirM3h=180000、rStaticPa=180、rEffPct=78 → 11.538462（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_CoolingTowerFanPower",
+  "fam": "_r214_s5b"
  }
 ]

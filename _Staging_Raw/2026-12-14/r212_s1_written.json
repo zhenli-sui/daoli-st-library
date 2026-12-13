@@ -1,282 +1,352 @@
 [
  {
-  "name": "FC_DL_LoopCheckPassRate",
+  "name": "FC_DL_LehrStressReliefRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LehrStressReliefRate.st",
+  "tags": [
+   "退火窑",
+   "应力松弛",
+   "玻璃"
+  ],
+  "acc": "代入 rTempC=560、rStrainPct=0.8、rHoldMin=45、rSpeedMh=12 → 98.093689（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LehrStressReliefRate",
+  "fam": "_r214_s1"
+ },
+ {
+  "name": "FC_DL_ClinkerFreeLimeLimit",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ClinkerFreeLimeLimit.st",
+  "tags": [
+   "熟料",
+   "游离石灰",
+   "水泥"
+  ],
+  "acc": "代入 rCaO=66、rC3S=60、rC2S=15、rC3A=8、rC4AF=10 → 2.419（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ClinkerFreeLimeLimit",
+  "fam": "_r214_s1"
+ },
+ {
+  "name": "FC_DL_RefractoryThermalShockCycles",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RefractoryThermalShockCycles.st",
+  "tags": [
+   "耐火",
+   "抗热震",
+   "循环"
+  ],
+  "acc": "代入 rEMpa=80000、rAlphaPerK=8e-06、rDeltaTK=25、rPoisson=0.2、rStrengthMpa=40、rMExp=8 → 256（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RefractoryThermalShockCycles",
+  "fam": "_r214_s1"
+ },
+ {
+  "name": "DV_MoldEmsStirringForce",
   "cat": "DL_Device",
-  "path": "C:\\Library\\DL_Device\\FC_DL_LoopCheckPassRate.st",
+  "path": "C:\\Library\\DL_Device\\DV_MoldEmsStirringForce.st",
   "tags": [
-   "回路检查",
-   "通过率",
-   "点对点"
+   "电磁搅拌",
+   "搅拌力",
+   "结晶器"
   ],
-  "acc": "代入 rTotalLoops=1200、rPassLoops=1150、rRetestLoops=60 → 95.833333（脚本回代 R212.py，非手写）",
+  "acc": "代入 rFluxT=0.3、rAreaM2=0.05、rVelMs=0.15 → 1790.493197（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_LoopCheckPassRate",
-  "fam": "_r212_s1"
+  "sid": "VS-DV_MoldEmsStirringForce",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_InterlockTestCoverage",
+  "name": "DV_AcidRegenRoasterDuty",
   "cat": "DL_Device",
-  "path": "C:\\Library\\DL_Device\\FC_DL_InterlockTestCoverage.st",
+  "path": "C:\\Library\\DL_Device\\DV_AcidRegenRoasterDuty.st",
   "tags": [
-   "联锁试验",
-   "覆盖率",
-   "旁路"
+   "酸再生",
+   "焙烧",
+   "氧化铁粉"
   ],
-  "acc": "代入 rInterlockCount=240、rTestedCount=228、rBypassedCount=12 → 90（脚本回代 R212.py，非手写）",
+  "acc": "代入 rAcidM3h=5、rWaterPct=80、rRho=1200、rTinC=25、rToutC=800、rEffPct=85 → 8629.254902（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_InterlockTestCoverage",
-  "fam": "_r212_s1"
+  "sid": "VS-DV_AcidRegenRoasterDuty",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_ThreePointCalPass",
+  "name": "DV_CasterBulgeDeflection",
   "cat": "DL_Device",
-  "path": "C:\\Library\\DL_Device\\FC_DL_ThreePointCalPass.st",
+  "path": "C:\\Library\\DL_Device\\DV_CasterBulgeDeflection.st",
   "tags": [
-   "三点校准",
-   "合格率",
-   "量程"
+   "连铸",
+   "鼓肚",
+   "辊距"
   ],
-  "acc": "代入 rPointCount=60、rPassPointCount=57、rMaxDevPct=0.4、rAllowDevPct=0.5 → 95（脚本回代 R212.py，非手写）",
+  "acc": "代入 rPressMpa=0.25、rSpanMm=1000、rWidthMm=1200、rThickMm=200、rEMpa=15000 → 0.325521（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_ThreePointCalPass",
-  "fam": "_r212_s1"
+  "sid": "VS-DV_CasterBulgeDeflection",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_ValveStrokeTestTime",
+  "name": "DV_AnodeBakeRingFurnaceLoad",
   "cat": "DL_Device",
-  "path": "C:\\Library\\DL_Device\\FC_DL_ValveStrokeTestTime.st",
+  "path": "C:\\Library\\DL_Device\\DV_AnodeBakeRingFurnaceLoad.st",
   "tags": [
-   "阀门行程试验",
-   "全行程时间",
-   "动作"
+   "阳极",
+   "焙烧",
+   "环式炉"
   ],
-  "acc": "代入 rStrokeMm=100、rSpeedMmS=5、rDeadS=1.5、rAllowS=30 → 8.5（脚本回代 R212.py，非手写）",
+  "acc": "代入 rChambers=24、rLoadT=30、rCycleH=26、rUtilPct=95 → 27.692308（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_ValveStrokeTestTime",
-  "fam": "_r212_s1"
+  "sid": "VS-DV_AnodeBakeRingFurnaceLoad",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_VfdLoadTestMargin",
-  "cat": "DL_Electric",
-  "path": "C:\\Library\\DL_Electric\\FC_DL_VfdLoadTestMargin.st",
-  "tags": [
-   "变频器",
-   "带载试验",
-   "裕度"
-  ],
-  "acc": "代入 rRatedKw=75、rLoadKw=60、rAmbientC=50、rRunH=4 → 80（脚本回代 R212.py，非手写）",
-  "origin": "scenario-synth",
-  "sid": "VS-FC_DL_VfdLoadTestMargin",
-  "fam": "_r212_s1"
- },
- {
-  "name": "FC_DL_NoLoadCurrentUnbalance",
-  "cat": "DL_Electric",
-  "path": "C:\\Library\\DL_Electric\\FC_DL_NoLoadCurrentUnbalance.st",
-  "tags": [
-   "空载电流",
-   "不平衡度",
-   "三相"
-  ],
-  "acc": "代入 rIaA=12、rIbA=12.4、rIcA=11.8 → 2.762431（脚本回代 R212.py，非手写）",
-  "origin": "scenario-synth",
-  "sid": "VS-FC_DL_NoLoadCurrentUnbalance",
-  "fam": "_r212_s1"
- },
- {
-  "name": "FC_DL_ThermalSteadyCriterion",
+  "name": "DV_DescalingNozzleImpact",
   "cat": "DL_Device",
-  "path": "C:\\Library\\DL_Device\\FC_DL_ThermalSteadyCriterion.st",
+  "path": "C:\\Library\\DL_Device\\DV_DescalingNozzleImpact.st",
   "tags": [
-   "温升稳定",
-   "判据",
-   "梯度"
+   "除鳞",
+   "打击力",
+   "高压水"
   ],
-  "acc": "代入 rT1C=78、rT2C=79、rDtMin=30、rRiseTotalK=60 → 2（脚本回代 R212.py，非手写）",
+  "acc": "代入 rFlowLmin=30、rPressBar=150、rNozzles=8、rDistMm=40 → 692.820323（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_ThermalSteadyCriterion",
-  "fam": "_r212_s1"
+  "sid": "VS-DV_DescalingNozzleImpact",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_PressureDecayLeakTest",
+  "name": "DV_IngotSoakTimeTarget",
   "cat": "DL_Device",
-  "path": "C:\\Library\\DL_Device\\FC_DL_PressureDecayLeakTest.st",
+  "path": "C:\\Library\\DL_Device\\DV_IngotSoakTimeTarget.st",
   "tags": [
-   "压力衰减",
-   "泄漏试验",
-   "保压"
+   "均热炉",
+   "钢锭",
+   "保温"
   ],
-  "acc": "代入 rP1Bar=6、rP2Bar=5.7、rHoldMin=10、rAllowBarMin=0.02 → 0.03（脚本回代 R212.py，非手写）",
+  "acc": "代入 rDiaMm=600、rTempC=1250、rKFactor=90 → 1322.724461（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_PressureDecayLeakTest",
-  "fam": "_r212_s1"
+  "sid": "VS-DV_IngotSoakTimeTarget",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_TightnessHoldTime",
+  "name": "DV_BilletSurfaceGrindDepth",
   "cat": "DL_Device",
-  "path": "C:\\Library\\DL_Device\\FC_DL_TightnessHoldTime.st",
+  "path": "C:\\Library\\DL_Device\\DV_BilletSurfaceGrindDepth.st",
   "tags": [
-   "气密性",
-   "保压时间",
-   "压降"
+   "方坯",
+   "修磨深度",
+   "表面缺陷"
   ],
-  "acc": "代入 rPressBar=6、rAllowDropBar=0.05、rLeakRateBarMin=0.005 → 10（脚本回代 R212.py，非手写）",
+  "acc": "代入 rDefectMm=2、rAngleDeg=30、rStockMm=6 → 2.424264（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_TightnessHoldTime",
-  "fam": "_r212_s1"
+  "sid": "VS-DV_BilletSurfaceGrindDepth",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_TestReproducibility",
-  "cat": "DL_MathData",
-  "path": "C:\\Library\\DL_MathData\\FC_DL_TestReproducibility.st",
+  "name": "PR_AbsorberKremserFactor",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_AbsorberKremserFactor.st",
   "tags": [
-   "再现性",
-   "实验室间",
-   "偏差"
+   "吸收",
+   "吸收因子",
+   "板数"
   ],
-  "acc": "代入 rLab1=50.2、rLab2=49.8、rLab3=50.5 → 1.395349（脚本回代 R212.py，非手写）",
+  "acc": "代入 rLmol=150、rVmol=100、rM=1.2、rStages=4 → 87.815326（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_TestReproducibility",
-  "fam": "_r212_s1"
+  "sid": "VS-PR_AbsorberKremserFactor",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_UncertaintyCombined",
-  "cat": "DL_MathData",
-  "path": "C:\\Library\\DL_MathData\\FC_DL_UncertaintyCombined.st",
+  "name": "PR_ReactorSpaceTimeYield",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ReactorSpaceTimeYield.st",
   "tags": [
-   "不确定度",
-   "合成",
-   "扩展"
+   "反应器",
+   "空时",
+   "收率"
   ],
-  "acc": "代入 rTypeA=0.02、rTypeB1=0.05、rTypeB2=0.03、rCoverageK=2、rMeasured=100 → 0.123288（脚本回代 R212.py，非手写）",
+  "acc": "代入 rFeedKgh=5000、rProductKgh=4200、rVolM3=12、rRhoKgM3=850 → 84（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_UncertaintyCombined",
-  "fam": "_r212_s1"
+  "sid": "VS-PR_ReactorSpaceTimeYield",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_CalibrationIntervalDrift",
-  "cat": "DL_MathData",
-  "path": "C:\\Library\\DL_MathData\\FC_DL_CalibrationIntervalDrift.st",
+  "name": "PR_AmineRegenDutyPerMol",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_AmineRegenDutyPerMol.st",
   "tags": [
-   "校准间隔",
-   "漂移",
-   "复校"
+   "胺液",
+   "再生",
+   "酸气"
   ],
-  "acc": "代入 rDriftPerY=0.02、rTolPct=0.5、rLastDriftPct=0.18、rIntervalY=2 → 36（脚本回代 R212.py，非手写）",
+  "acc": "代入 rRichLoad=0.48、rLeanLoad=0.02、rCircM3h=200、rConcPct=45、rRho=1020、rMw=119、rSteamTh=12 → 0.093671（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_CalibrationIntervalDrift",
-  "fam": "_r212_s1"
+  "sid": "VS-PR_AmineRegenDutyPerMol",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_AcceptanceSamplingPlan",
-  "cat": "DL_MathData",
-  "path": "C:\\Library\\DL_MathData\\FC_DL_AcceptanceSamplingPlan.st",
+  "name": "PR_ChlorineLiquefactionYield",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ChlorineLiquefactionYield.st",
   "tags": [
-   "抽样",
-   "接收质量限",
-   "判定"
+   "氯气",
+   "液化",
+   "尾气"
   ],
-  "acc": "代入 rLotSize=1000、rSampleSize=80、rAcceptNum=2、rDefectFound=1 → 1.25（脚本回代 R212.py，非手写）",
+  "acc": "代入 rFeedNm3h=1000、rCl2Pct=95、rTailNm3h=150、rTailPct=25 → 96.052632（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_AcceptanceSamplingPlan",
-  "fam": "_r212_s1"
+  "sid": "VS-PR_ChlorineLiquefactionYield",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_TestStandUtilization",
-  "cat": "DL_Device",
-  "path": "C:\\Library\\DL_Device\\FC_DL_TestStandUtilization.st",
+  "name": "PR_TitaniaHydrolysisRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_TitaniaHydrolysisRatio.st",
   "tags": [
-   "试验台",
-   "利用率",
-   "排程"
+   "钛白",
+   "水解",
+   "晶种"
   ],
-  "acc": "代入 rBusyH=300、rAvailH=400、rSetupH=60、rFailH=15 → 75（脚本回代 R212.py，非手写）",
+  "acc": "代入 rTiGpl=180、rVolM3=20、rProductKg=3200、rProductPct=98 → 87.111111（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_TestStandUtilization",
-  "fam": "_r212_s1"
+  "sid": "VS-PR_TitaniaHydrolysisRatio",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_FatigueCycleCount",
-  "cat": "DL_Device",
-  "path": "C:\\Library\\DL_Device\\FC_DL_FatigueCycleCount.st",
+  "name": "PR_PhosphoricAcidExtraction",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_PhosphoricAcidExtraction.st",
   "tags": [
-   "疲劳试验",
-   "循环数",
-   "载荷谱"
+   "磷酸",
+   "萃取",
+   "分配比"
   ],
-  "acc": "代入 rCycles=120000、rTargetCycles=200000、rRunH=48 → 60（脚本回代 R212.py，非手写）",
+  "acc": "代入 rOrgGpl=120、rAqGpl=60、rFeedGpl=250、rRaffGpl=90 → 2（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_FatigueCycleCount",
-  "fam": "_r212_s1"
+  "sid": "VS-PR_PhosphoricAcidExtraction",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_BurstPressureMargin",
-  "cat": "DL_Device",
-  "path": "C:\\Library\\DL_Device\\FC_DL_BurstPressureMargin.st",
+  "name": "PR_GranulationMoistureWindow",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_GranulationMoistureWindow.st",
   "tags": [
-   "爆破压力",
-   "裕度",
-   "设计压力"
+   "造粒",
+   "水分",
+   "成球"
   ],
-  "acc": "代入 rBurstBar=60、rDesignBar=16、rTestBar=24 → 3.75（脚本回代 R212.py，非手写）",
+  "acc": "代入 rPowderTph=20、rMoistPct=0.5、rTargetPct=8、rWaterLh=1200、rBinderPct=1.2 → 1500（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_BurstPressureMargin",
-  "fam": "_r212_s1"
+  "sid": "VS-PR_GranulationMoistureWindow",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_InsulationAbsorptionRatio",
-  "cat": "DL_Electric",
-  "path": "C:\\Library\\DL_Electric\\FC_DL_InsulationAbsorptionRatio.st",
+  "name": "PR_AluminaPrecipitationYield",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_AluminaPrecipitationYield.st",
   "tags": [
-   "绝缘",
-   "吸收比",
-   "60秒"
+   "氧化铝",
+   "分解率",
+   "晶种"
   ],
-  "acc": "代入 rR60M=1200、rR15M=800、rTempC=35 → 1.5（脚本回代 R212.py，非手写）",
+  "acc": "代入 rFeedGpl=160、rSpentGpl=80、rSeedRatio=2、rTempC=55 → 50（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_InsulationAbsorptionRatio",
-  "fam": "_r212_s1"
+  "sid": "VS-PR_AluminaPrecipitationYield",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_ContactResistanceRise",
-  "cat": "DL_Electric",
-  "path": "C:\\Library\\DL_Electric\\FC_DL_ContactResistanceRise.st",
+  "name": "PR_PolysiliconReductionPower",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_PolysiliconReductionPower.st",
   "tags": [
-   "接触电阻",
-   "温升",
-   "触头"
+   "多晶硅",
+   "还原电耗",
+   "硅棒"
   ],
-  "acc": "代入 rR0Uohm=50、rR1Uohm=68、rRatedA=630 → 36（脚本回代 R212.py，非手写）",
+  "acc": "代入 rPowerKw=800、rProductKgh=12、rRunH=22、rLossPct=6 → 70.666667（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_ContactResistanceRise",
-  "fam": "_r212_s1"
+  "sid": "VS-PR_PolysiliconReductionPower",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_RelayPickupDropout",
-  "cat": "DL_Electric",
-  "path": "C:\\Library\\DL_Electric\\FC_DL_RelayPickupDropout.st",
+  "name": "PR_ElectrodePasteConsumption",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ElectrodePasteConsumption.st",
   "tags": [
-   "继电器",
-   "动作值",
-   "返回值"
+   "电极糊",
+   "消耗",
+   "电石"
   ],
-  "acc": "代入 rPickupV=170、rDropoutV=85、rRatedV=220、rCoilOhm=2000 → 0.5（脚本回代 R212.py，非手写）",
+  "acc": "代入 rFurnaceMw=30、rOutputTd=220、rPasteKgT=25、rBakeLossPct=8 → 5.94（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_RelayPickupDropout",
-  "fam": "_r212_s1"
+  "sid": "VS-PR_ElectrodePasteConsumption",
+  "fam": "_r214_s1"
  },
  {
-  "name": "FC_DL_EncoderPulseLossCheck",
-  "cat": "DL_Motion",
-  "path": "C:\\Library\\DL_Motion\\FC_DL_EncoderPulseLossCheck.st",
+  "name": "PR_PumpStationSpecificEnergy",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_PumpStationSpecificEnergy.st",
   "tags": [
-   "编码器",
-   "丢脉冲",
-   "计数"
+   "泵站",
+   "单位电耗",
+   "供水"
   ],
-  "acc": "代入 rTravelMm=1000、rResMm=0.01、rCountedPulses=99990 → 0.01（脚本回代 R212.py，非手写）",
+  "acc": "代入 rFlowM3h=800、rHeadM=45、rEffPct=78、rMotorKw=160 → 0.157212（脚本回代 R212.py，非手写）",
   "origin": "scenario-synth",
-  "sid": "VS-FC_DL_EncoderPulseLossCheck",
-  "fam": "_r212_s1"
+  "sid": "VS-PR_PumpStationSpecificEnergy",
+  "fam": "_r214_s1"
+ },
+ {
+  "name": "PR_LeachateRecirculationLoad",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_LeachateRecirculationLoad.st",
+  "tags": [
+   "渗滤液",
+   "回灌",
+   "负荷"
+  ],
+  "acc": "代入 rLeachM3d=120、rAreaM2=800、rAllowM3M2d=0.3 → 0.15（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_LeachateRecirculationLoad",
+  "fam": "_r214_s1"
+ },
+ {
+  "name": "PR_ScreenOpenAreaRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ScreenOpenAreaRatio.st",
+  "tags": [
+   "格栅",
+   "开孔率",
+   "过流"
+  ],
+  "acc": "代入 rBarMm=8、rClearMm=20、rBars=30 → 71.428571（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_ScreenOpenAreaRatio",
+  "fam": "_r214_s1"
+ },
+ {
+  "name": "PR_DissolvedAirFlotationLoad",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_DissolvedAirFlotationLoad.st",
+  "tags": [
+   "气浮",
+   "表面负荷",
+   "溶气"
+  ],
+  "acc": "代入 rFlowM3h=100、rAreaM2=25、rRecyclePct=30、rSolidsKgH=60 → 4（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_DissolvedAirFlotationLoad",
+  "fam": "_r214_s1"
+ },
+ {
+  "name": "PR_HeatPumpSeasonalCop",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_HeatPumpSeasonalCop.st",
+  "tags": [
+   "热泵",
+   "季节能效",
+   "制热"
+  ],
+  "acc": "代入 rHeatGj=420、rPowerGj=110、rAuxGj=8、rDefrostPct=6 → 3.345763（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_HeatPumpSeasonalCop",
+  "fam": "_r214_s1"
  }
 ]

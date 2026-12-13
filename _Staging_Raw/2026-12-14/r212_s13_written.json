@@ -1,0 +1,408 @@
+[
+ {
+  "name": "FC_DL_TurnoutSwitchTiming",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_TurnoutSwitchTiming.st",
+  "tags": [
+   "道岔",
+   "转辙时间",
+   "轨道"
+  ],
+  "acc": "代入 rTravelMm=160、rThrowTimeS=4、rLockDetectS=1 → 5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TurnoutSwitchTiming",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_AxleCountBalance",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_AxleCountBalance.st",
+  "tags": [
+   "计轴",
+   "平衡校验",
+   "轨道"
+  ],
+  "acc": "代入 rInCount=1200、rOutCount=1198 → 99.833333（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AxleCountBalance",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_SignalHeadwayMargin",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_SignalHeadwayMargin.st",
+  "tags": [
+   "信号",
+   "追踪间隔",
+   "轨道"
+  ],
+  "acc": "代入 rHeadwayS=120、rMinHeadwayS=90 → 25（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SignalHeadwayMargin",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_TrainDwellTimeMargin",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_TrainDwellTimeMargin.st",
+  "tags": [
+   "停站",
+   "时间裕度",
+   "轨道"
+  ],
+  "acc": "代入 rPlanDwellS=40、rActualDwellS=46、rAbsorbPct=50 → 6（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TrainDwellTimeMargin",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_DeadTimeCompensationGain",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_DeadTimeCompensationGain.st",
+  "tags": [
+   "纯滞后",
+   "补偿增益",
+   "Smith"
+  ],
+  "acc": "代入 rTauS=20、rDeadTimeS=8 → 0.714286（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DeadTimeCompensationGain",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_CascadeRatioStation",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_CascadeRatioStation.st",
+  "tags": [
+   "串级",
+   "比值站",
+   "控制"
+  ],
+  "acc": "代入 rMasterOutPct=60、rMasterSpan=100、rSlaveSpan=250 → 150（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CascadeRatioStation",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_SamplingAliasGuard",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_SamplingAliasGuard.st",
+  "tags": [
+   "采样",
+   "混叠防护",
+   "控制"
+  ],
+  "acc": "代入 rSignalHz=40、rSampleHz=100 → 20（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SamplingAliasGuard",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_PayloadMassMargin",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_PayloadMassMargin.st",
+  "tags": [
+   "载荷",
+   "质量裕度",
+   "航空"
+  ],
+  "acc": "代入 rPayloadKg=480、rLimitKg=600 → 80（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PayloadMassMargin",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_TruckLoadFillRate",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_TruckLoadFillRate.st",
+  "tags": [
+   "装车",
+   "满载率",
+   "物流"
+  ],
+  "acc": "代入 rLoadedKg=18000、rCapacityKg=25000、rVolumeFillPct=85 → 85（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TruckLoadFillRate",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_PalletTurnoverDays",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_PalletTurnoverDays.st",
+  "tags": [
+   "托盘",
+   "周转天数",
+   "物流"
+  ],
+  "acc": "代入 rStockPallets=1200、rOutPalletsPerDay=80、rCapPallets=1500 → 15（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PalletTurnoverDays",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_BitfieldGrayDecode",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_BitfieldGrayDecode.st",
+  "tags": [
+   "格雷码",
+   "解码",
+   "位域"
+  ],
+  "acc": "代入 rPrevCode=1023、rCurCode=1022、rCodeRange=4096 → 0.024414（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BitfieldGrayDecode",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_WordSwapEndianness",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_WordSwapEndianness.st",
+  "tags": [
+   "字节序",
+   "字交换",
+   "位域"
+  ],
+  "acc": "代入 rLowWord=4660、rHighWord=30000、rWordBits=32 → 1.96608e+09（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WordSwapEndianness",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_ScaledIntToReal",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_ScaledIntToReal.st",
+  "tags": [
+   "标定",
+   "整型转实数",
+   "位域"
+  ],
+  "acc": "代入 rRawInt=12000、rRawMin=4000、rRawMax=20000、rEngMin=0、rEngMax=100 → 50（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ScaledIntToReal",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_OnDelayTimerPreset",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_OnDelayTimerPreset.st",
+  "tags": [
+   "接通延时",
+   "定时器",
+   "时序"
+  ],
+  "acc": "代入 rPresetMs=500、rScanMs=10、rElapsedMs=200 → 50（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OnDelayTimerPreset",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_EdgeDetectPulseWidth",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_EdgeDetectPulseWidth.st",
+  "tags": [
+   "边沿",
+   "脉冲宽度",
+   "时序"
+  ],
+  "acc": "代入 rScanMs=10、rPulseEdges=1 → 10（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_EdgeDetectPulseWidth",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_TrainBrakeDistance",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_TrainBrakeDistance.st",
+  "tags": [
+   "列车",
+   "制动距离",
+   "轨道"
+  ],
+  "acc": "代入 rSpeedKph=80、rDecelMs2=1、rReactionS=1.5 → 280.246914（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TrainBrakeDistance",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_TractionMotorLoad",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_TractionMotorLoad.st",
+  "tags": [
+   "牵引电机",
+   "负荷率",
+   "轨道"
+  ],
+  "acc": "代入 rPowerKw=300、rRatedKw=400、rSpeedRpm=1800、rRatedRpm=2400 → 75（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TractionMotorLoad",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_CatenaryVoltageDrop",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_CatenaryVoltageDrop.st",
+  "tags": [
+   "接触网",
+   "电压降",
+   "轨道"
+  ],
+  "acc": "代入 rCurrentA=400、rResistOhmPerKm=0.18、rLenKm=10、rNomV=1500 → 720（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CatenaryVoltageDrop",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_BatteryCellBalanceCurrent",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_BatteryCellBalanceCurrent.st",
+  "tags": [
+   "电池",
+   "均衡电流",
+   "新能源"
+  ],
+  "acc": "代入 rDeltaV=0.05、rResistOhm=0.02、rCellAh=50 → 2.5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BatteryCellBalanceCurrent",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_ProtectionReachSetting",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_ProtectionReachSetting.st",
+  "tags": [
+   "继电保护",
+   "保护范围",
+   "电力"
+  ],
+  "acc": "代入 rZoneOhm=8、rLineOhmPerKm=0.4、rKm=15 → 75（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ProtectionReachSetting",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_PowerFactorCompensation",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_PowerFactorCompensation.st",
+  "tags": [
+   "功率因数",
+   "补偿容量",
+   "电力"
+  ],
+  "acc": "代入 rActiveKw=500、rPfOld=0.8、rPfNew=0.95 → 210.657947（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PowerFactorCompensation",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_NeutralGroundingResistance",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_NeutralGroundingResistance.st",
+  "tags": [
+   "中性点",
+   "接地电阻",
+   "电力"
+  ],
+  "acc": "代入 rVoltageV=3810、rFaultA=200、rAllowOhm=25 → 19.05（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_NeutralGroundingResistance",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_LightingPowerDensity",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_LightingPowerDensity.st",
+  "tags": [
+   "照明",
+   "功率密度",
+   "楼宇"
+  ],
+  "acc": "代入 rLumens=40000、rAreaM2=300、rEfficacyLmPerW=120 → 1.111111（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LightingPowerDensity",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_SimValveBonnetLeak",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SimValveBonnetLeak.st",
+  "tags": [
+   "仿真",
+   "阀盖泄漏",
+   "故障"
+  ],
+  "acc": "代入 rLeakPct=5、rFlowM3PerH=200、rUpstreamBar=16 → 10（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SimValveBonnetLeak",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_SimBoilerDrumLevelSwell",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SimBoilerDrumLevelSwell.st",
+  "tags": [
+   "仿真",
+   "汽包水位",
+   "膨胀"
+  ],
+  "acc": "代入 rSteamTPH=200、rLoadRisePctPerMin=3、rDrumRangeMm=300 → 40（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SimBoilerDrumLevelSwell",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_SimTransformerInrush",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SimTransformerInrush.st",
+  "tags": [
+   "仿真",
+   "变压器励磁涌流",
+   "暂态"
+  ],
+  "acc": "代入 rRatedKa=0.5、rInrushMult=8、rDecayS=0.3 → 4（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SimTransformerInrush",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_SimBeltSlippageTrace",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SimBeltSlippageTrace.st",
+  "tags": [
+   "仿真",
+   "皮带打滑",
+   "轨迹"
+  ],
+  "acc": "代入 rBeltSpeed=2.4、rPulleySpeed=2.5、rBeltLenM=100 → 4（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SimBeltSlippageTrace",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_SimFurnaceDoorOpenLoss",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SimFurnaceDoorOpenLoss.st",
+  "tags": [
+   "仿真",
+   "炉门开启热损",
+   "轨迹"
+  ],
+  "acc": "代入 rDoorAreaM2=2、rFurnaceC=1000、rAmbC=30、rOpenS=60 → 267.28561（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SimFurnaceDoorOpenLoss",
+  "fam": "_r214_s13"
+ },
+ {
+  "name": "FC_DL_SimSteamHeaderSag",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SimSteamHeaderSag.st",
+  "tags": [
+   "仿真",
+   "蒸汽母管压降",
+   "轨迹"
+  ],
+  "acc": "代入 rFlowTPH=100、rSpecVolM3PerKg=0.2、rDiaMm=300、rHeaderM=50 → 0.514765（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SimSteamHeaderSag",
+  "fam": "_r214_s13"
+ }
+]

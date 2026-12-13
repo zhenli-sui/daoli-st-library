@@ -1,142 +1,520 @@
 [
  {
-  "name": "FC_DL_BlowdownHeatLoss",
-  "cat": "DL_Process",
-  "path": "C:\\Library\\DL_Process\\FC_DL_BlowdownHeatLoss.st",
+  "name": "FC_DL_FrameSyncByteEscape",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_FrameSyncByteEscape.st",
   "tags": [
-   "排污",
-   "热损失",
-   "锅炉"
+   "帧",
+   "转义",
+   "同步"
   ],
-  "acc": "代入 rSteamKgH=10000、rTdsFeed=300、rTdsLimit=3000、rEnthalpyRatioPct=20 → 11.111111（脚本回代 R212.py，非手写）",
+  "acc": "代入 rFrameBytes=64、rEscapeCount=6、rBaudKbps=115.2 → 8.571429（脚本回代 R212.py，非手写）",
   "origin": "original-author",
-  "sid": "VS-FC_DL_BlowdownHeatLoss",
-  "fam": "_r212_s6"
+  "sid": "VS-FC_DL_FrameSyncByteEscape",
+  "fam": "_r214_s6"
  },
  {
-  "name": "FC_DL_ExcessAirRatio",
-  "cat": "DL_Process",
-  "path": "C:\\Library\\DL_Process\\FC_DL_ExcessAirRatio.st",
+  "name": "FC_DL_CrcTableLookupDepth",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_CrcTableLookupDepth.st",
   "tags": [
-   "过量空气系数",
-   "烟气",
-   "含氧量"
+   "CRC",
+   "查表",
+   "深度"
   ],
-  "acc": "代入 rO2Pct=4.5、rO2RefPct=3 → 1.272727（脚本回代 R212.py，非手写）",
+  "acc": "代入 rBytes=256、rLookupsPerByte=1、rNsPerLookup=8、rCycleMs=10 → 2.048（脚本回代 R212.py，非手写）",
   "origin": "original-author",
-  "sid": "VS-FC_DL_ExcessAirRatio",
-  "fam": "_r212_s6"
+  "sid": "VS-FC_DL_CrcTableLookupDepth",
+  "fam": "_r214_s6"
  },
  {
-  "name": "FC_DL_CombustionEfficiency",
-  "cat": "DL_Process",
-  "path": "C:\\Library\\DL_Process\\FC_DL_CombustionEfficiency.st",
+  "name": "FC_DL_SerialParityErrorRate",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_SerialParityErrorRate.st",
   "tags": [
-   "燃烧效率",
-   "排烟",
-   "热损"
+   "串口",
+   "奇偶错",
+   "误码"
   ],
-  "acc": "代入 rFlueTempC=180、rAmbientC=25、rO2Pct=4.5 → 92.405（脚本回代 R212.py，非手写）",
+  "acc": "代入 rFrameBits=88、rBerPpm=50 → 0.439044（脚本回代 R212.py，非手写）",
   "origin": "original-author",
-  "sid": "VS-FC_DL_CombustionEfficiency",
-  "fam": "_r212_s6"
+  "sid": "VS-FC_DL_SerialParityErrorRate",
+  "fam": "_r214_s6"
  },
  {
-  "name": "FC_DL_HeatRecoveryPct",
-  "cat": "DL_Process",
-  "path": "C:\\Library\\DL_Process\\FC_DL_HeatRecoveryPct.st",
+  "name": "FC_DL_ModbusCoilBurstGap",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_ModbusCoilBurstGap.st",
   "tags": [
-   "余热回收",
-   "回收率",
-   "换热"
+   "Modbus",
+   "线圈",
+   "突发"
   ],
-  "acc": "代入 rExhaustKw=1200、rRecoveredKw=420、rDemandKw=350 → 35（脚本回代 R212.py，非手写）",
+  "acc": "代入 rCycleMs=200、rCoils=128、rFrameBytes=24、rBaudKbps=19.2 → 2.5（脚本回代 R212.py，非手写）",
   "origin": "original-author",
-  "sid": "VS-FC_DL_HeatRecoveryPct",
-  "fam": "_r212_s6"
+  "sid": "VS-FC_DL_ModbusCoilBurstGap",
+  "fam": "_r214_s6"
  },
  {
-  "name": "FC_DL_AirReceiverCapacity",
-  "cat": "DL_Process",
-  "path": "C:\\Library\\DL_Process\\FC_DL_AirReceiverCapacity.st",
+  "name": "FC_DL_FrameLengthPrefixCheck",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_FrameLengthPrefixCheck.st",
   "tags": [
-   "储气罐",
-   "容量",
-   "缓冲"
+   "帧",
+   "长度前缀",
+   "校验"
   ],
-  "acc": "代入 rReceiverL=2000、rDemandNm3Min=6、rPressBar=7、rMinPressBar=5.5、rAtmBar=1 → 30（脚本回代 R212.py，非手写）",
+  "acc": "代入 rPrefixLen=2、rPayloadBytes=250、rBufBytes=256 → 4（脚本回代 R212.py，非手写）",
   "origin": "original-author",
-  "sid": "VS-FC_DL_AirReceiverCapacity",
-  "fam": "_r212_s6"
+  "sid": "VS-FC_DL_FrameLengthPrefixCheck",
+  "fam": "_r214_s6"
  },
  {
-  "name": "FC_DL_FanStaticPressure",
-  "cat": "DL_Process",
-  "path": "C:\\Library\\DL_Process\\FC_DL_FanStaticPressure.st",
+  "name": "FC_DL_ByteOrderNibbleMirror",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_ByteOrderNibbleMirror.st",
   "tags": [
-   "风机",
-   "静压",
-   "余量"
+   "字节序",
+   "半字节",
+   "镜像"
   ],
-  "acc": "代入 rFanPa=1200、rDuctPa=780、rFilterPa=250、rDamperPa=80 → 90（脚本回代 R212.py，非手写）",
+  "acc": "代入 rNibbleCount=8 → 2.32831e-08（脚本回代 R212.py，非手写）",
   "origin": "original-author",
-  "sid": "VS-FC_DL_FanStaticPressure",
-  "fam": "_r212_s6"
+  "sid": "VS-FC_DL_ByteOrderNibbleMirror",
+  "fam": "_r214_s6"
  },
  {
-  "name": "FC_DL_ValveAuthorityRatio",
-  "cat": "DL_Control",
-  "path": "C:\\Library\\DL_Control\\FC_DL_ValveAuthorityRatio.st",
+  "name": "FC_DL_UdpPortMultiplexIndex",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_UdpPortMultiplexIndex.st",
   "tags": [
-   "调节阀",
-   "权度",
-   "压降比"
+   "UDP",
+   "端口",
+   "复用"
   ],
-  "acc": "代入 rValveDropKpa=60、rSystemDropKpa=180 → 0.25（脚本回代 R212.py，非手写）",
+  "acc": "代入 rPorts=64、rPeers=8、rPacketsPerS=2000 → 10.9375（脚本回代 R212.py，非手写）",
   "origin": "original-author",
-  "sid": "VS-FC_DL_ValveAuthorityRatio",
-  "fam": "_r212_s6"
+  "sid": "VS-FC_DL_UdpPortMultiplexIndex",
+  "fam": "_r214_s6"
  },
  {
-  "name": "FC_DL_TankTurnoverRate",
-  "cat": "DL_Process",
-  "path": "C:\\Library\\DL_Process\\FC_DL_TankTurnoverRate.st",
+  "name": "FC_DL_TcpWindowScaleShift",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_TcpWindowScaleShift.st",
   "tags": [
-   "储罐",
-   "周转率",
-   "停留"
+   "TCP",
+   "窗口",
+   "缩放"
   ],
-  "acc": "代入 rTankM3=200、rThroughputM3H=15 → 13.333333（脚本回代 R212.py，非手写）",
+  "acc": "代入 rRttMs=20、rBandwidthMbps=100、rWindowKb=64 → 25.6（脚本回代 R212.py，非手写）",
   "origin": "original-author",
-  "sid": "VS-FC_DL_TankTurnoverRate",
-  "fam": "_r212_s6"
+  "sid": "VS-FC_DL_TcpWindowScaleShift",
+  "fam": "_r214_s6"
  },
  {
-  "name": "FC_DL_ReactorHeatRemovalMargin",
-  "cat": "DL_Process",
-  "path": "C:\\Library\\DL_Process\\FC_DL_ReactorHeatRemovalMargin.st",
+  "name": "FC_DL_ChecksumAccumulatorWrap",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_ChecksumAccumulatorWrap.st",
   "tags": [
-   "反应器",
-   "移热",
-   "裕度"
+   "校验和",
+   "累加",
+   "回绕"
   ],
-  "acc": "代入 rHeatGenKw=850、rCoolCapKw=1100、rCoolInC=30、rCoolOutC=38、rCpKjKgK=4.18 → 29.411765（脚本回代 R212.py，非手写）",
+  "acc": "代入 rBytes=1500、rAvgByte=128、rWidthBits=16 → 2.929688（脚本回代 R212.py，非手写）",
   "origin": "original-author",
-  "sid": "VS-FC_DL_ReactorHeatRemovalMargin",
-  "fam": "_r212_s6"
+  "sid": "VS-FC_DL_ChecksumAccumulatorWrap",
+  "fam": "_r214_s6"
  },
  {
-  "name": "FC_DL_AerationDemandKw",
-  "cat": "DL_Process",
-  "path": "C:\\Library\\DL_Process\\FC_DL_AerationDemandKw.st",
+  "name": "FC_DL_FramePriorityQueueDepth",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_FramePriorityQueueDepth.st",
   "tags": [
-   "曝气",
-   "需氧",
-   "功率"
+   "帧",
+   "优先级",
+   "队列"
   ],
-  "acc": "代入 rFlowM3D=20000、rBodInMgL=250、rBodOutMgL=20、rO2PerKgBod=1.1、rBlowerKwhPerKg=0.6 → 126.5（脚本回代 R212.py，非手写）",
+  "acc": "代入 rFramesPerS=5000、rHighPrioPct=20、rMaxWaitMs=5 → 5（脚本回代 R212.py，非手写）",
   "origin": "original-author",
-  "sid": "VS-FC_DL_AerationDemandKw",
-  "fam": "_r212_s6"
+  "sid": "VS-FC_DL_FramePriorityQueueDepth",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_SerialTimingGuardBand",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_SerialTimingGuardBand.st",
+  "tags": [
+   "串口",
+   "时序",
+   "保护带"
+  ],
+  "acc": "代入 rFrameUs=2222、rClkPpm=50、rGuardUs=2 → 2.1111（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SerialTimingGuardBand",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_CrcSeedResidualCheck",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_CrcSeedResidualCheck.st",
+  "tags": [
+   "CRC",
+   "初值",
+   "残余"
+  ],
+  "acc": "代入 rCrcBits=16、rFramesCheck=10000 → 99.998474（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CrcSeedResidualCheck",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_FrameBroadcastStormRate",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_FrameBroadcastStormRate.st",
+  "tags": [
+   "帧",
+   "广播",
+   "风暴"
+  ],
+  "acc": "代入 rBroadcastPerS=250、rTotalPerS=6000、rLinkMbps=100、rFrameBytes=120 → 4.166667（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FrameBroadcastStormRate",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_UdpChecksumOffloadGain",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_UdpChecksumOffloadGain.st",
+  "tags": [
+   "UDP",
+   "校验卸载",
+   "收益"
+  ],
+  "acc": "代入 rPacketsPerS=20000、rCpuUsPerPacket=12、rOffloadUsPerPacket=3 → 75（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_UdpChecksumOffloadGain",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_AlarmGroupIsolation",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_AlarmGroupIsolation.st",
+  "tags": [
+   "报警",
+   "分组",
+   "隔离"
+  ],
+  "acc": "代入 rTotalLinks=180、rCrossLinks=32、rGroups=9 → 82.222222（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AlarmGroupIsolation",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_FaultSignatureMatch",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_FaultSignatureMatch.st",
+  "tags": [
+   "故障",
+   "特征",
+   "匹配"
+  ],
+  "acc": "代入 rMatched=17、rRequired=20、rFalseHit=2 → 85（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FaultSignatureMatch",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_DiagWindowCoverage",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_DiagWindowCoverage.st",
+  "tags": [
+   "诊断",
+   "窗口",
+   "覆盖"
+  ],
+  "acc": "代入 rTestWindowS=8、rFaultDurationS=10、rSampleMs=20 → 80（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DiagWindowCoverage",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_MaintDoneRatio",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MaintDoneRatio.st",
+  "tags": [
+   "维护",
+   "完成率",
+   "工单"
+  ],
+  "acc": "代入 rDone=82、rPlanned=100、rOverdue=6 → 82（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MaintDoneRatio",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_WatchdogCascadeDelay",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_WatchdogCascadeDelay.st",
+  "tags": [
+   "看门狗",
+   "级联",
+   "延迟"
+  ],
+  "acc": "代入 rLevels=3、rTimeoutMs=1200、rOverheadMs=80 → 3840（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WatchdogCascadeDelay",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_FaultResetBudget",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_FaultResetBudget.st",
+  "tags": [
+   "故障",
+   "复位",
+   "预算"
+  ],
+  "acc": "代入 rWindowS=3600、rResetS=40、rMaxPerWindow=50 → 40（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FaultResetBudget",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_DiagAmbiguityGroupSize",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_DiagAmbiguityGroupSize.st",
+  "tags": [
+   "诊断",
+   "模糊组",
+   "规模"
+  ],
+  "acc": "代入 rFaults=200、rTests=30、rMatrixDensity=0.02 → 125（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DiagAmbiguityGroupSize",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_MaintSkillMatchIndex",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MaintSkillMatchIndex.st",
+  "tags": [
+   "维护",
+   "技能",
+   "匹配"
+  ],
+  "acc": "代入 rSkillReq=4、rSkillHave=3、rTasks=60、rCrew=5 → 75（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MaintSkillMatchIndex",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_FaultLatencyPercentile",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_FaultLatencyPercentile.st",
+  "tags": [
+   "故障",
+   "时延",
+   "分位"
+  ],
+  "acc": "代入 rMeanMs=380、rSigmaMs=90、rSamples=400、rLimitMs=600 → 528.05（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FaultLatencyPercentile",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_HealthWeibullShape",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_HealthWeibullShape.st",
+  "tags": [
+   "健康",
+   "威布尔",
+   "形状"
+  ],
+  "acc": "代入 rFailEarly=0.2、rFailLate=0.6、rTimeEarly=500、rTimeLate=1500 → 1.28573（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HealthWeibullShape",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_WatchdogRestartBudget",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_WatchdogRestartBudget.st",
+  "tags": [
+   "看门狗",
+   "重启",
+   "预算"
+  ],
+  "acc": "代入 rWindowS=3600、rRestartS=25、rMaxRestarts=30 → 79.166667（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WatchdogRestartBudget",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_DiagIsolationRate",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_DiagIsolationRate.st",
+  "tags": [
+   "诊断",
+   "隔离率",
+   "故障"
+  ],
+  "acc": "代入 rIsolated=45、rDetected=50、rTotal=60 → 90（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DiagIsolationRate",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_MaintDowntimeShare",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MaintDowntimeShare.st",
+  "tags": [
+   "维护",
+   "停机",
+   "占比"
+  ],
+  "acc": "代入 rMaintH=180、rTotalH=2160、rPlannedH=150、rUnplannedH=30 → 1.388889（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MaintDowntimeShare",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_MovingVarianceWindow",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_MovingVarianceWindow.st",
+  "tags": [
+   "滑动方差",
+   "窗口",
+   "统计"
+  ],
+  "acc": "代入 rSumSq=26600、rSum=500、rN=25 → 26.299556（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MovingVarianceWindow",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_RobustZScoreClip",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_RobustZScoreClip.st",
+  "tags": [
+   "稳健",
+   "Z 分数",
+   "截断"
+  ],
+  "acc": "代入 rValue=12.5、rMedian=10、rMad=1.2、rClip=3 → 1.405208（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RobustZScoreClip",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_DeadbandQuantizerStep",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_DeadbandQuantizerStep.st",
+  "tags": [
+   "死区",
+   "量化",
+   "步长"
+  ],
+  "acc": "代入 rRange=10、rBits=12、rDeadband=0.05 → 7.575078（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DeadbandQuantizerStep",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_GaussianKernelWidth",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_GaussianKernelWidth.st",
+  "tags": [
+   "高斯核",
+   "宽度",
+   "平滑"
+  ],
+  "acc": "代入 rSigma=2、rTrunc=3 → 13（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GaussianKernelWidth",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_PeakToPeakRatio",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_PeakToPeakRatio.st",
+  "tags": [
+   "峰峰值",
+   "比值",
+   "统计"
+  ],
+  "acc": "代入 rMax=5、rMin=-4.2、rRms=3.2 → 1.5625（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PeakToPeakRatio",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_SkewnessMomentEstimate",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_SkewnessMomentEstimate.st",
+  "tags": [
+   "偏度",
+   "矩估计",
+   "统计"
+  ],
+  "acc": "代入 rSum3=18900、rSum=500、rN=100、rStd=2 → 0.5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SkewnessMomentEstimate",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_KurtosisExcessValue",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_KurtosisExcessValue.st",
+  "tags": [
+   "峰度",
+   "超额",
+   "统计"
+  ],
+  "acc": "代入 rSum4=5120、rSum=500、rN=100、rStd=2 → 0.2（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_KurtosisExcessValue",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_ZeroCrossingRateCalc",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_ZeroCrossingRateCalc.st",
+  "tags": [
+   "过零率",
+   "频率",
+   "信号"
+  ],
+  "acc": "代入 rCrossCount=400、rWindowS=2、rSampleHz=1000 → 100（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ZeroCrossingRateCalc",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_SimConveyorStartSlip",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SimConveyorStartSlip.st",
+  "tags": [
+   "仿真",
+   "输送机",
+   "起动打滑"
+  ],
+  "acc": "代入 rBeltSpeedMs=2.45、rPulleySpeedMs=2.6、rSlipLimitPct=8、rAccelMs=3000 → 5.769231（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SimConveyorStartSlip",
+  "fam": "_r214_s6"
+ },
+ {
+  "name": "FC_DL_SimServoTrackingError",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SimServoTrackingError.st",
+  "tags": [
+   "仿真",
+   "伺服",
+   "跟踪误差"
+  ],
+  "acc": "代入 rCmdMms=1200、rActualMms=1180、rKvMms=30、rAccelMms2=4500 → 1.666667（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SimServoTrackingError",
+  "fam": "_r214_s6"
  }
 ]

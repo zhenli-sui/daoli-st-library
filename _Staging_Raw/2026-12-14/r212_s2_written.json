@@ -1,226 +1,352 @@
 [
  {
-  "name": "FC_DL_SensorDriftCompensation",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_SensorDriftCompensation.st",
+  "name": "PR_DuctStaticPressureReset",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_DuctStaticPressureReset.st",
   "tags": [
-   "传感器",
-   "漂移补偿",
-   "零点"
+   "风管",
+   "静压重置",
+   "变风量"
   ],
-  "acc": "代入 rRawCount=16000、rZeroCount=4000、rSpanCount=12000、rRefZero=3900 → 100（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_SensorDriftCompensation",
-  "fam": "_r212_s2"
+  "acc": "代入 rDesignPa=500、rFlowPct=60、rMinPa=150、rExponent=1.8 → 199.361942（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_DuctStaticPressureReset",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_RedundantVoteAgreement",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_RedundantVoteAgreement.st",
+  "name": "PR_ThermalStorageChargeEnergy",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ThermalStorageChargeEnergy.st",
   "tags": [
-   "冗余",
-   "表决一致",
-   "偏差"
+   "蓄冷",
+   "蓄热量",
+   "释冷"
   ],
-  "acc": "代入 rA=50.1、rB=49.9、rC=50.4、rTolPct=2 → 0.99734（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_RedundantVoteAgreement",
-  "fam": "_r212_s2"
+  "acc": "代入 rVolM3=200、rDeltaTK=6、rEffPct=92、rRho=1000、rCp=4.186 → 1283.706667（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_ThermalStorageChargeEnergy",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_LatentFaultProofInterval",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_LatentFaultProofInterval.st",
+  "name": "DV_SpindleThermalElongation",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_SpindleThermalElongation.st",
   "tags": [
-   "潜伏故障",
-   "检验周期",
-   "覆盖率"
+   "主轴",
+   "热伸长",
+   "机床"
   ],
-  "acc": "代入 rCoveragePct=90、rDemandRateY=0.05、rProofIntervalY=1、rPfdTarget=0.01 → 0.0025（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_LatentFaultProofInterval",
-  "fam": "_r212_s2"
+  "acc": "代入 rLenMm=400、rDeltaTK=25、rAlphaPerK=1.15e-05、rPreloadKn=4 → 115（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_SpindleThermalElongation",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_PartialStrokeCoverage",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_PartialStrokeCoverage.st",
+  "name": "DV_KienzleCuttingForce",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_KienzleCuttingForce.st",
   "tags": [
-   "部分行程",
-   "试验覆盖",
-   "阀"
+   "切削力",
+   "基氏",
+   "车削"
   ],
-  "acc": "代入 rPstRangePct=30、rPstFreqY=12、rFullProofY=5 → 12.2（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_PartialStrokeCoverage",
-  "fam": "_r212_s2"
+  "acc": "代入 rKc11=1800、rFeedMm=0.25、rDepthMm=2.5、rMc=0.26、rKappaDeg=75 → 1.627806（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_KienzleCuttingForce",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_BypassTimeLimit",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_BypassTimeLimit.st",
+  "name": "DV_BlisterFormingTemperature",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_BlisterFormingTemperature.st",
   "tags": [
-   "旁路",
-   "时限",
-   "解除"
+   "泡罩",
+   "成型温度",
+   "包装"
   ],
-  "acc": "代入 rBypassH=36、rLimitH=72、rBypassCount=5、rWindowDays=30 → 50（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_BypassTimeLimit",
-  "fam": "_r212_s2"
+  "acc": "代入 rFilmKgH=120、rCpKjKgk=1.1、rTinC=25、rTformC=160、rEffPct=70 → 7.071429（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_BlisterFormingTemperature",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_AlarmPriorityRanking",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_AlarmPriorityRanking.st",
+  "name": "DV_CartonerSpeedBalance",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_CartonerSpeedBalance.st",
   "tags": [
-   "报警优先级",
-   "排序",
-   "后果"
+   "装盒机",
+   "速度平衡",
+   "包装"
   ],
-  "acc": "代入 rConsequence=8、rLikelihood=7、rDetectability=4 → 224（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_AlarmPriorityRanking",
-  "fam": "_r212_s2"
+  "acc": "代入 rUpstreamPpm=180、rCartonerPpm=200、rEffPct=88、rBoxPerCase=12 → 111.111111（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_CartonerSpeedBalance",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_MaintenanceWindowUse",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_MaintenanceWindowUse.st",
+  "name": "DV_CaseGlueDosePerFlap",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_CaseGlueDosePerFlap.st",
   "tags": [
-   "检修窗口",
-   "利用率",
-   "计划"
+   "封箱",
+   "胶量",
+   "包装"
   ],
-  "acc": "代入 rWindowH=8、rPlannedH=6、rActualH=7、rOverrunH=1 → 87.5（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_MaintenanceWindowUse",
-  "fam": "_r212_s2"
+  "acc": "代入 rLenMm=300、rWidthMm=15、rGsm=120、rPasses=2、rBoxPerH=1200 → 1.08（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_CaseGlueDosePerFlap",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_MttrEstimate",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_MttrEstimate.st",
+  "name": "DV_LivestockVentilationRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_LivestockVentilationRate.st",
   "tags": [
-   "平均修复时间",
-   "MTTR",
-   "工时"
+   "畜舍",
+   "通风量",
+   "养殖"
   ],
-  "acc": "代入 rRepairCount=20、rTotalRepairH=60、rWaitH=18、rLogisticsH=6 → 3（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_MttrEstimate",
-  "fam": "_r212_s2"
+  "acc": "代入 rHeads=1200、rMinM3hHead=15、rMaxM3hHead=120、rTempC=22 → 18000（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_LivestockVentilationRate",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_FirstTimeFixRate",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_FirstTimeFixRate.st",
+  "name": "DV_FryerOilTurnoverRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_FryerOilTurnoverRate.st",
   "tags": [
-   "首次修复率",
-   "返修",
-   "工单"
+   "油炸",
+   "油脂",
+   "周转"
   ],
-  "acc": "代入 rWorkOrders=200、rFirstFix=176、rRevisit=18、rUnitCostK=1.5 → 88（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_FirstTimeFixRate",
-  "fam": "_r212_s2"
+  "acc": "代入 rOilKg=400、rMakeupKgH=6、rProductKgh=800、rOilPerKg=4 → 1.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_FryerOilTurnoverRate",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_FaultIsolationRate",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_FaultIsolationRate.st",
+  "name": "DV_SlaughterLineThroughput",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_SlaughterLineThroughput.st",
   "tags": [
-   "故障隔离率",
-   "定位",
-   "歧义组"
+   "屠宰",
+   "线速",
+   "产能"
   ],
-  "acc": "代入 rFaults=100、rToSingle=78、rToGroup=15 → 78（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_FaultIsolationRate",
-  "fam": "_r212_s2"
+  "acc": "代入 rLineSpeedHeadH=120、rShiftH=7.5、rEffPct=88 → 792（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_SlaughterLineThroughput",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_FalseIsolationRate",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_FalseIsolationRate.st",
+  "name": "DV_DryerSteamConsumption",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_DryerSteamConsumption.st",
   "tags": [
-   "误隔离",
-   "拆换",
-   "确诊"
+   "烘缸",
+   "汽耗",
+   "造纸"
   ],
-  "acc": "代入 rReplaced=50、rConfirmedBad=38、rUnitCostK=2 → 24（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_FalseIsolationRate",
-  "fam": "_r212_s2"
+  "acc": "代入 rBasisGsm=80、rWidthMm=3000、rSpeedMmin=800、rDryPct=45、rSteamPerKg=1.35 → 607.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_DryerSteamConsumption",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_PredictRemainingUseful",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_PredictRemainingUseful.st",
+  "name": "DV_TissueBasisWeight",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_TissueBasisWeight.st",
   "tags": [
-   "剩余可用时间",
-   "预测",
-   "退化"
+   "卫生纸",
+   "定量",
+   "造纸"
   ],
-  "acc": "代入 rHealthIdx=82、rThreshold=60、rDegradePerDay=0.15 → 146.666667（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_PredictRemainingUseful",
-  "fam": "_r212_s2"
+  "acc": "代入 rRollKg=250、rWidthM=2.8、rLengthM=8000、rMoistPct=7 → 10.379464（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_TissueBasisWeight",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_DegradationThresholdSet",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_DegradationThresholdSet.st",
+  "name": "DV_GravureDoctorBladeAngle",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_GravureDoctorBladeAngle.st",
   "tags": [
-   "退化",
-   "阈值",
-   "分位"
+   "凹印",
+   "刮刀",
+   "印刷"
   ],
-  "acc": "代入 rMean=50、rStd=2、rSigmaK=3、rSpecLimit=56 → 44（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_DegradationThresholdSet",
-  "fam": "_r212_s2"
+  "acc": "代入 rBaseGsm=4.5、rAngleDeg=55、rRefDeg=45、rCoef=0.03、rSpeedMmin=120、rWebM=1.2 → 4.635（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_GravureDoctorBladeAngle",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_HealthIndexWeighting",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_HealthIndexWeighting.st",
+  "name": "DV_WeldSpotNuggetDiameter",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_WeldSpotNuggetDiameter.st",
   "tags": [
-   "健康指数",
-   "权重",
-   "融合"
+   "点焊",
+   "熔核",
+   "车身"
   ],
-  "acc": "代入 rW1=0.5、rW2=0.3、rW3=0.2、rS1=80、rS2=90、rS3=70 → 81（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_HealthIndexWeighting",
-  "fam": "_r212_s2"
+  "acc": "代入 rCurrentKa=10、rResistanceUohm=100、rWeldMs=200、rThickMm=3、rMeltJg=1400、rRhoGcm3=7.85 → 8.788416（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_WeldSpotNuggetDiameter",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_OverhaulDecisionIndex",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_OverhaulDecisionIndex.st",
+  "name": "DV_EvBatteryCoolantFlow",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_EvBatteryCoolantFlow.st",
   "tags": [
-   "大修决策",
-   "成本",
-   "风险"
+   "电池",
+   "冷却液",
+   "热管理"
   ],
-  "acc": "代入 rOverhaulCostK=80、rFailureCostK=500、rFailProbPct=30、rRemainLifeY=2 → 1.875（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_OverhaulDecisionIndex",
-  "fam": "_r212_s2"
+  "acc": "代入 rHeatKw=8、rDeltaTK=5、rRho=1050、rCp=3.4 → 26.890756（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_EvBatteryCoolantFlow",
+  "fam": "_r214_s2"
  },
  {
-  "name": "FC_DL_ConditionMonitorCoverage",
-  "cat": "DL_Diag",
-  "path": "C:\\Library\\DL_Diag\\FC_DL_ConditionMonitorCoverage.st",
+  "name": "DV_PhotoresistSpinThickness",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_PhotoresistSpinThickness.st",
   "tags": [
-   "状态监测",
-   "覆盖",
-   "测点"
+   "光刻胶",
+   "旋涂",
+   "膜厚"
   ],
-  "acc": "代入 rTotalTags=3000、rMonitoredTags=2100、rCriticalTags=400、rMonCritical=380 → 95（脚本回代 R212.py，非手写）",
-  "origin": "original-author",
-  "sid": "VS-FC_DL_ConditionMonitorCoverage",
-  "fam": "_r212_s2"
+  "acc": "代入 rSpinRpm=3000、rViscCst=20、rSolidPct=30、rKFactor=8 → 3.577709（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_PhotoresistSpinThickness",
+  "fam": "_r214_s2"
+ },
+ {
+  "name": "DV_DieAttachVoidRatio",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_DieAttachVoidRatio.st",
+  "tags": [
+   "贴片",
+   "空洞率",
+   "封测"
+  ],
+  "acc": "代入 rVoidMm2=0.35、rDieMm2=9、rThickUm=25 → 3.888889（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_DieAttachVoidRatio",
+  "fam": "_r214_s2"
+ },
+ {
+  "name": "DV_ChipMounterPlacementCpk",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_ChipMounterPlacementCpk.st",
+  "tags": [
+   "贴装机",
+   "贴装精度",
+   "电子"
+  ],
+  "acc": "代入 rOffsetUm=8、rSigmaUm=12、rTolUm=50 → 1.166667（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_ChipMounterPlacementCpk",
+  "fam": "_r214_s2"
+ },
+ {
+  "name": "DV_WindPitchRateLimit",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_WindPitchRateLimit.st",
+  "tags": [
+   "风电",
+   "变桨",
+   "速率"
+  ],
+  "acc": "代入 rPowerMw=5.6、rRatedMw=5、rGainDeg=0.6、rTimeS=2、rRateMaxDegS=5 → 3.6（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_WindPitchRateLimit",
+  "fam": "_r214_s2"
+ },
+ {
+  "name": "DV_PvTrackerAngleGain",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_PvTrackerAngleGain.st",
+  "tags": [
+   "光伏",
+   "追日",
+   "增益"
+  ],
+  "acc": "代入 rLatDeg=30、rDeclDeg=-20、rHourDeg=0 → 64.278761（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_PvTrackerAngleGain",
+  "fam": "_r214_s2"
+ },
+ {
+  "name": "DV_BatterySocCoulombError",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_BatterySocCoulombError.st",
+  "tags": [
+   "电池",
+   "SOC",
+   "库仑"
+  ],
+  "acc": "代入 rCurrentA=100、rTimeS=1800、rCapAh=50、rEffPct=97、rDriftPct=2 → 97（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_BatterySocCoulombError",
+  "fam": "_r214_s2"
+ },
+ {
+  "name": "DV_FlowBatteryVoltageEff",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_FlowBatteryVoltageEff.st",
+  "tags": [
+   "液流电池",
+   "电压效率",
+   "储能"
+  ],
+  "acc": "代入 rVchgV=1.55、rVdisV=1.35、rCurrentA=80、rAreaCm2=600、rAsrOhmCm2=1.2 → 87.096774（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_FlowBatteryVoltageEff",
+  "fam": "_r214_s2"
+ },
+ {
+  "name": "DV_CspMirrorFieldEfficiency",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_CspMirrorFieldEfficiency.st",
+  "tags": [
+   "光热",
+   "镜场",
+   "效率"
+  ],
+  "acc": "代入 rReflectPct=93、rCosLossPct=8、rBlockPct=3、rCleanPct=98 → 81.333336（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_CspMirrorFieldEfficiency",
+  "fam": "_r214_s2"
+ },
+ {
+  "name": "DV_CaesStorageEnergy",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_CaesStorageEnergy.st",
+  "tags": [
+   "压缩空气",
+   "储能",
+   "释能"
+  ],
+  "acc": "代入 rVolM3=10000、rPHiBar=70、rPLoBar=45、rEffPct=72、rOutputMw=5 → 5000（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_CaesStorageEnergy",
+  "fam": "_r214_s2"
+ },
+ {
+  "name": "DV_FuelCellStoichRatio",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_FuelCellStoichRatio.st",
+  "tags": [
+   "燃料电池",
+   "化学计量比",
+   "氢气"
+  ],
+  "acc": "代入 rStackA=300、rCells=400、rH2SupplyLmin=1000 → 1.195743（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_FuelCellStoichRatio",
+  "fam": "_r214_s2"
  }
 ]

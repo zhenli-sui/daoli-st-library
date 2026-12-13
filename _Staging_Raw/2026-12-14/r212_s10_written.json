@@ -1,0 +1,450 @@
+[
+ {
+  "name": "PR_GlassAnnealingLehrLoad",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_GlassAnnealingLehrLoad.st",
+  "tags": [
+   "退火窑",
+   "装载率",
+   "玻璃"
+  ],
+  "acc": "代入 rLehrWidthM=4、rBeltSpeedMPerMin=6、rGlassThkMm=5、rCapTPD=600 → 432（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_GlassAnnealingLehrLoad",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_CeramicKilnFiringCurve",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_CeramicKilnFiringCurve.st",
+  "tags": [
+   "陶瓷窑",
+   "烧成曲线",
+   "陶瓷"
+  ],
+  "acc": "代入 rKilnLenM=60、rPushRateMPerMin=0.12、rFiringZoneM=25、rPeakC=1180、rAmbC=30 → 500（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_CeramicKilnFiringCurve",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_FloatGlassThicknessTolerance",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_FloatGlassThicknessTolerance.st",
+  "tags": [
+   "浮法玻璃",
+   "厚度公差",
+   "玻璃"
+  ],
+  "acc": "代入 rNomThkMm=5、rMeasThkMm=5.12、rTolPct=3 → 2.4（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_FloatGlassThicknessTolerance",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "DV_GlassMoldCoolingRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_GlassMoldCoolingRate.st",
+  "tags": [
+   "玻璃模具",
+   "冷却速率",
+   "玻璃"
+  ],
+  "acc": "代入 rInC=480、rOutC=320、rCycleS=12、rMoldKg=45 → 13.333333（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_GlassMoldCoolingRate",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "DV_CeramicPressCycleTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_CeramicPressCycleTime.st",
+  "tags": [
+   "压机",
+   "压制节拍",
+   "陶瓷"
+  ],
+  "acc": "代入 rFills=3、rPressS=8、rEjectS=6 → 120（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_CeramicPressCycleTime",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_RawMillThroughput",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_RawMillThroughput.st",
+  "tags": [
+   "生料磨",
+   "台时产量",
+   "水泥"
+  ],
+  "acc": "代入 rFeedTPH=200、rFinenessPct=12、rPowerKw=1800、rRatedTPH=240 → 9（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_RawMillThroughput",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_CementMillSeparatorEff",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_CementMillSeparatorEff.st",
+  "tags": [
+   "水泥磨",
+   "选粉效率",
+   "水泥"
+  ],
+  "acc": "代入 rFineTPH=90、rTotalTPH=150 → 60（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_CementMillSeparatorEff",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_KilnSpecificHeatConsumption",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_KilnSpecificHeatConsumption.st",
+  "tags": [
+   "回转窑",
+   "单位热耗",
+   "水泥"
+  ],
+  "acc": "代入 rCoalTPH=12、rLhvKjPerKg=25000、rClinkerTPH=100、rTargetKcal=760 → 716.53769（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_KilnSpecificHeatConsumption",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_ClinkerCoolerRecovery",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ClinkerCoolerRecovery.st",
+  "tags": [
+   "篦冷机",
+   "热回收率",
+   "水泥"
+  ],
+  "acc": "代入 rHotClinkerC=1350、rColdClinkerC=90、rClinkerTPH=100、rRecoveredKw=5000 → 18.083183（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_ClinkerCoolerRecovery",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "DV_CementPackingRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_CementPackingRate.st",
+  "tags": [
+   "包装机",
+   "包装能力",
+   "水泥"
+  ],
+  "acc": "代入 rBagsPerMin=20、rBagKg=50、rRunMin=420、rDownMin=60 → 60（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_CementPackingRate",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_SteelLadleTemperatureLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_SteelLadleTemperatureLoss.st",
+  "tags": [
+   "钢包",
+   "温降",
+   "冶金"
+  ],
+  "acc": "代入 rTapC=1650、rArriveC=1590、rTransitMin=25、rHoldMin=20 → 2.4（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_SteelLadleTemperatureLoss",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_ContinuousCasterSpeedLimit",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ContinuousCasterSpeedLimit.st",
+  "tags": [
+   "连铸",
+   "拉速上限",
+   "冶金"
+  ],
+  "acc": "代入 rThkMm=200、rWidthMm=1200、rSteelTPH=150 → 1.370614（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_ContinuousCasterSpeedLimit",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "DV_LadleTurretCycle",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_LadleTurretCycle.st",
+  "tags": [
+   "钢包回转台",
+   "周转周期",
+   "冶金"
+  ],
+  "acc": "代入 rLadles=2、rCycleMin=30、rShiftH=8 → 600（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_LadleTurretCycle",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_ReactorConversionYield",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ReactorConversionYield.st",
+  "tags": [
+   "反应器",
+   "转化收率",
+   "化工"
+  ],
+  "acc": "代入 rFeedKmol=120、rProductKmol=108 → 90（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_ReactorConversionYield",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_DryerMoistureRemovalDuty",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_DryerMoistureRemovalDuty.st",
+  "tags": [
+   "干燥器",
+   "除湿负荷",
+   "化工"
+  ],
+  "acc": "代入 rWetKgPerH=2000、rInMoistPct=30、rOutMoistPct=2、rRatedKgPerH=1000 → 600（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_DryerMoistureRemovalDuty",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_AbsorberStageEfficiency",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_AbsorberStageEfficiency.st",
+  "tags": [
+   "吸收塔",
+   "级效率",
+   "化工"
+  ],
+  "acc": "代入 rStages=5、rStageEffPct=70 → 99.757（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_AbsorberStageEfficiency",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_ExtractionSolventRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_ExtractionSolventRatio.st",
+  "tags": [
+   "萃取",
+   "溶剂比",
+   "化工"
+  ],
+  "acc": "代入 rSolventKgPerH=1200、rFeedKgPerH=800 → 1.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_ExtractionSolventRatio",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "DV_ReactorAgitatorTorque",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_ReactorAgitatorTorque.st",
+  "tags": [
+   "反应釜",
+   "搅拌扭矩",
+   "化工"
+  ],
+  "acc": "代入 rPowerKw=45、rSpeedRpm=120、rGearRatio=2.5、rDesignNm=12000 → 3581.25（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_ReactorAgitatorTorque",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_BleachChemicalCharge",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_BleachChemicalCharge.st",
+  "tags": [
+   "漂白",
+   "化学品用量",
+   "造纸"
+  ],
+  "acc": "代入 rPulpTPD=500、rDoseKgPerT=24、rConcPct=10 → 500（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_BleachChemicalCharge",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_PaperMachineSteamRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_PaperMachineSteamRate.st",
+  "tags": [
+   "纸机",
+   "吨纸汽耗",
+   "造纸"
+  ],
+  "acc": "代入 rSteamTPH=30、rPaperTPH=20、rCondReturnPct=85 → 1.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_PaperMachineSteamRate",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "DV_ReelDensityProfile",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_ReelDensityProfile.st",
+  "tags": [
+   "卷取",
+   "紧度分布",
+   "造纸"
+  ],
+  "acc": "代入 rGrammageGsm=120、rThkUm=150 → 800（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_ReelDensityProfile",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_BakingOvenZoneBalance",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_BakingOvenZoneBalance.st",
+  "tags": [
+   "烤炉",
+   "分区热平衡",
+   "食品"
+  ],
+  "acc": "代入 rZone1C=240、rZone2C=250、rZone3C=235 → 15（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_BakingOvenZoneBalance",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "DV_FillerNozzleWear",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_FillerNozzleWear.st",
+  "tags": [
+   "灌装阀",
+   "磨损量",
+   "食品"
+  ],
+  "acc": "代入 rNomMm=8、rMeasMm=7.94、rCycles=120000 → 60（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_FillerNozzleWear",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_FluidBedDryingTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_FluidBedDryingTime.st",
+  "tags": [
+   "流化床",
+   "干燥时间",
+   "制药"
+  ],
+  "acc": "代入 rBatchKg=400、rMoistInPct=8、rMoistOutPct=1、rEvapKgPerH=40 → 0.7（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_FluidBedDryingTime",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_GranulationBinderRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_GranulationBinderRatio.st",
+  "tags": [
+   "制粒",
+   "黏合剂比例",
+   "制药"
+  ],
+  "acc": "代入 rBinderKg=15、rPowderKg=300、rTargetPct=5 → 5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_GranulationBinderRatio",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "DV_AutoClaveCycleTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_AutoClaveCycleTime.st",
+  "tags": [
+   "灭菌柜",
+   "灭菌周期",
+   "制药"
+  ],
+  "acc": "代入 rHeatMin=25、rHoldMin=45、rCoolMin=30、rLoadMin=20 → 120（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_AutoClaveCycleTime",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_DyeBathExhaustion",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_DyeBathExhaustion.st",
+  "tags": [
+   "染浴",
+   "上染率",
+   "纺织"
+  ],
+  "acc": "代入 rInGPerL=40、rOutGPerL=4 → 90（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_DyeBathExhaustion",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_StenterHeatRecovery",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_StenterHeatRecovery.st",
+  "tags": [
+   "定型机",
+   "热回收率",
+   "纺织"
+  ],
+  "acc": "代入 rExhaustNm3PerH=20000、rExhaustC=160、rAmbC=20、rRecoverPct=60 → 606.666667（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_StenterHeatRecovery",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "DV_LoomWeftDensity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\DV_LoomWeftDensity.st",
+  "tags": [
+   "织机",
+   "纬密",
+   "纺织"
+  ],
+  "acc": "代入 rPickCount=480、rFabricWidthCm=160、rTargetPer10Cm=32 → 30（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-DV_LoomWeftDensity",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_BoilerEfficiencyLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_BoilerEfficiencyLoss.st",
+  "tags": [
+   "锅炉",
+   "效率损失",
+   "电力"
+  ],
+  "acc": "代入 rFuelTPH=10、rLhvKjPerKg=20000、rSteamTPH=64、rSteamKjPerKg=3300、rFeedKjPerKg=500 → 89.6（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_BoilerEfficiencyLoss",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_TurbineHeatRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_TurbineHeatRate.st",
+  "tags": [
+   "汽轮机",
+   "热耗率",
+   "电力"
+  ],
+  "acc": "代入 rSteamTPH=300、rEnthalpyDropKjPerKg=1350、rPowerMw=50 → 8100（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_TurbineHeatRate",
+  "fam": "_r214_s10"
+ },
+ {
+  "name": "PR_CondenserVacuumMargin",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\PR_CondenserVacuumMargin.st",
+  "tags": [
+   "凝汽器",
+   "真空裕度",
+   "电力"
+  ],
+  "acc": "代入 rSatPressKpa=8、rMeasPressKpa=9.2 → 1.2（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-PR_CondenserVacuumMargin",
+  "fam": "_r214_s10"
+ }
+]

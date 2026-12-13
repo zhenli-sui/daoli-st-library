@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.8",
- "total_components": 10367,
- "last_updated": "2026-12-14T06:32:13+08:00",
+ "total_components": 10667,
+ "last_updated": "2026-12-14T07:35:38+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -270701,21 +270701,6321 @@
    },
    "_key": "STEAMHEADERDRAINLOSS",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LehrStressReliefRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LehrStressReliefRate.st",
+   "function_tags": [
+    "退火窑",
+    "应力松弛",
+    "玻璃"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "LEHRSTRESSRELIEFRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ClinkerFreeLimeLimit",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ClinkerFreeLimeLimit.st",
+   "function_tags": [
+    "熟料",
+    "游离石灰",
+    "水泥"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CLINKERFREELIMELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RefractoryThermalShockCycles",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RefractoryThermalShockCycles.st",
+   "function_tags": [
+    "耐火",
+    "抗热震",
+    "循环"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "REFRACTORYTHERMALSHOCKCYCLES",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_MoldEmsStirringForce",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_MoldEmsStirringForce.st",
+   "function_tags": [
+    "电磁搅拌",
+    "搅拌力",
+    "结晶器"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_MOLDEMSSTIRRINGFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_AcidRegenRoasterDuty",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_AcidRegenRoasterDuty.st",
+   "function_tags": [
+    "酸再生",
+    "焙烧",
+    "氧化铁粉"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_ACIDREGENROASTERDUTY",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_CasterBulgeDeflection",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_CasterBulgeDeflection.st",
+   "function_tags": [
+    "连铸",
+    "鼓肚",
+    "辊距"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_CASTERBULGEDEFLECTION",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_AnodeBakeRingFurnaceLoad",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_AnodeBakeRingFurnaceLoad.st",
+   "function_tags": [
+    "阳极",
+    "焙烧",
+    "环式炉"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_ANODEBAKERINGFURNACELOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_DescalingNozzleImpact",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_DescalingNozzleImpact.st",
+   "function_tags": [
+    "除鳞",
+    "打击力",
+    "高压水"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_DESCALINGNOZZLEIMPACT",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_IngotSoakTimeTarget",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_IngotSoakTimeTarget.st",
+   "function_tags": [
+    "均热炉",
+    "钢锭",
+    "保温"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_INGOTSOAKTIMETARGET",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_BilletSurfaceGrindDepth",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_BilletSurfaceGrindDepth.st",
+   "function_tags": [
+    "方坯",
+    "修磨深度",
+    "表面缺陷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_BILLETSURFACEGRINDDEPTH",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_AbsorberKremserFactor",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_AbsorberKremserFactor.st",
+   "function_tags": [
+    "吸收",
+    "吸收因子",
+    "板数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_ABSORBERKREMSERFACTOR",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ReactorSpaceTimeYield",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ReactorSpaceTimeYield.st",
+   "function_tags": [
+    "反应器",
+    "空时",
+    "收率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_REACTORSPACETIMEYIELD",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_AmineRegenDutyPerMol",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_AmineRegenDutyPerMol.st",
+   "function_tags": [
+    "胺液",
+    "再生",
+    "酸气"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_AMINEREGENDUTYPERMOL",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ChlorineLiquefactionYield",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ChlorineLiquefactionYield.st",
+   "function_tags": [
+    "氯气",
+    "液化",
+    "尾气"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_CHLORINELIQUEFACTIONYIELD",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_TitaniaHydrolysisRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_TitaniaHydrolysisRatio.st",
+   "function_tags": [
+    "钛白",
+    "水解",
+    "晶种"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_TITANIAHYDROLYSISRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_PhosphoricAcidExtraction",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_PhosphoricAcidExtraction.st",
+   "function_tags": [
+    "磷酸",
+    "萃取",
+    "分配比"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_PHOSPHORICACIDEXTRACTION",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_GranulationMoistureWindow",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_GranulationMoistureWindow.st",
+   "function_tags": [
+    "造粒",
+    "水分",
+    "成球"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_GRANULATIONMOISTUREWINDOW",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_AluminaPrecipitationYield",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_AluminaPrecipitationYield.st",
+   "function_tags": [
+    "氧化铝",
+    "分解率",
+    "晶种"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_ALUMINAPRECIPITATIONYIELD",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_PolysiliconReductionPower",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_PolysiliconReductionPower.st",
+   "function_tags": [
+    "多晶硅",
+    "还原电耗",
+    "硅棒"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_POLYSILICONREDUCTIONPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ElectrodePasteConsumption",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ElectrodePasteConsumption.st",
+   "function_tags": [
+    "电极糊",
+    "消耗",
+    "电石"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_ELECTRODEPASTECONSUMPTION",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_PumpStationSpecificEnergy",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_PumpStationSpecificEnergy.st",
+   "function_tags": [
+    "泵站",
+    "单位电耗",
+    "供水"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_PUMPSTATIONSPECIFICENERGY",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_LeachateRecirculationLoad",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_LeachateRecirculationLoad.st",
+   "function_tags": [
+    "渗滤液",
+    "回灌",
+    "负荷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_LEACHATERECIRCULATIONLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ScreenOpenAreaRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ScreenOpenAreaRatio.st",
+   "function_tags": [
+    "格栅",
+    "开孔率",
+    "过流"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_SCREENOPENAREARATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_DissolvedAirFlotationLoad",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_DissolvedAirFlotationLoad.st",
+   "function_tags": [
+    "气浮",
+    "表面负荷",
+    "溶气"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_DISSOLVEDAIRFLOTATIONLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_HeatPumpSeasonalCop",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_HeatPumpSeasonalCop.st",
+   "function_tags": [
+    "热泵",
+    "季节能效",
+    "制热"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_HEATPUMPSEASONALCOP",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_DuctStaticPressureReset",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_DuctStaticPressureReset.st",
+   "function_tags": [
+    "风管",
+    "静压重置",
+    "变风量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_DUCTSTATICPRESSURERESET",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ThermalStorageChargeEnergy",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ThermalStorageChargeEnergy.st",
+   "function_tags": [
+    "蓄冷",
+    "蓄热量",
+    "释冷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_THERMALSTORAGECHARGEENERGY",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_SpindleThermalElongation",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_SpindleThermalElongation.st",
+   "function_tags": [
+    "主轴",
+    "热伸长",
+    "机床"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_SPINDLETHERMALELONGATION",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_KienzleCuttingForce",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_KienzleCuttingForce.st",
+   "function_tags": [
+    "切削力",
+    "基氏",
+    "车削"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_KIENZLECUTTINGFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_BlisterFormingTemperature",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_BlisterFormingTemperature.st",
+   "function_tags": [
+    "泡罩",
+    "成型温度",
+    "包装"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_BLISTERFORMINGTEMPERATURE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_CartonerSpeedBalance",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_CartonerSpeedBalance.st",
+   "function_tags": [
+    "装盒机",
+    "速度平衡",
+    "包装"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_CARTONERSPEEDBALANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_CaseGlueDosePerFlap",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_CaseGlueDosePerFlap.st",
+   "function_tags": [
+    "封箱",
+    "胶量",
+    "包装"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_CASEGLUEDOSEPERFLAP",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_LivestockVentilationRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_LivestockVentilationRate.st",
+   "function_tags": [
+    "畜舍",
+    "通风量",
+    "养殖"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_LIVESTOCKVENTILATIONRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_FryerOilTurnoverRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_FryerOilTurnoverRate.st",
+   "function_tags": [
+    "油炸",
+    "油脂",
+    "周转"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_FRYEROILTURNOVERRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_SlaughterLineThroughput",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_SlaughterLineThroughput.st",
+   "function_tags": [
+    "屠宰",
+    "线速",
+    "产能"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_SLAUGHTERLINETHROUGHPUT",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_DryerSteamConsumption",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_DryerSteamConsumption.st",
+   "function_tags": [
+    "烘缸",
+    "汽耗",
+    "造纸"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_DRYERSTEAMCONSUMPTION",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_TissueBasisWeight",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_TissueBasisWeight.st",
+   "function_tags": [
+    "卫生纸",
+    "定量",
+    "造纸"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_TISSUEBASISWEIGHT",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_GravureDoctorBladeAngle",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_GravureDoctorBladeAngle.st",
+   "function_tags": [
+    "凹印",
+    "刮刀",
+    "印刷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_GRAVUREDOCTORBLADEANGLE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_WeldSpotNuggetDiameter",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_WeldSpotNuggetDiameter.st",
+   "function_tags": [
+    "点焊",
+    "熔核",
+    "车身"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_WELDSPOTNUGGETDIAMETER",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_EvBatteryCoolantFlow",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_EvBatteryCoolantFlow.st",
+   "function_tags": [
+    "电池",
+    "冷却液",
+    "热管理"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_EVBATTERYCOOLANTFLOW",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_PhotoresistSpinThickness",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_PhotoresistSpinThickness.st",
+   "function_tags": [
+    "光刻胶",
+    "旋涂",
+    "膜厚"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_PHOTORESISTSPINTHICKNESS",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_DieAttachVoidRatio",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_DieAttachVoidRatio.st",
+   "function_tags": [
+    "贴片",
+    "空洞率",
+    "封测"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_DIEATTACHVOIDRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_ChipMounterPlacementCpk",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_ChipMounterPlacementCpk.st",
+   "function_tags": [
+    "贴装机",
+    "贴装精度",
+    "电子"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_CHIPMOUNTERPLACEMENTCPK",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_WindPitchRateLimit",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_WindPitchRateLimit.st",
+   "function_tags": [
+    "风电",
+    "变桨",
+    "速率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_WINDPITCHRATELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_PvTrackerAngleGain",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_PvTrackerAngleGain.st",
+   "function_tags": [
+    "光伏",
+    "追日",
+    "增益"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_PVTRACKERANGLEGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_BatterySocCoulombError",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_BatterySocCoulombError.st",
+   "function_tags": [
+    "电池",
+    "SOC",
+    "库仑"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_BATTERYSOCCOULOMBERROR",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_FlowBatteryVoltageEff",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_FlowBatteryVoltageEff.st",
+   "function_tags": [
+    "液流电池",
+    "电压效率",
+    "储能"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_FLOWBATTERYVOLTAGEEFF",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_CspMirrorFieldEfficiency",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_CspMirrorFieldEfficiency.st",
+   "function_tags": [
+    "光热",
+    "镜场",
+    "效率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_CSPMIRRORFIELDEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_CaesStorageEnergy",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_CaesStorageEnergy.st",
+   "function_tags": [
+    "压缩空气",
+    "储能",
+    "释能"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_CAESSTORAGEENERGY",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_FuelCellStoichRatio",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_FuelCellStoichRatio.st",
+   "function_tags": [
+    "燃料电池",
+    "化学计量比",
+    "氢气"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_FUELCELLSTOICHRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_StockyardReclaimRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_StockyardReclaimRate.st",
+   "function_tags": [
+    "堆场",
+    "取料",
+    "港口"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_STOCKYARDRECLAIMRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_ShipBallastPumpRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_ShipBallastPumpRate.st",
+   "function_tags": [
+    "船舶",
+    "压载",
+    "泵"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_SHIPBALLASTPUMPRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_MarineEngineSfoc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_MarineEngineSfoc.st",
+   "function_tags": [
+    "船舶",
+    "主机",
+    "油耗"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_MARINEENGINESFOC",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_GreenhouseTranspiration",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_GreenhouseTranspiration.st",
+   "function_tags": [
+    "温室",
+    "蒸腾",
+    "作物"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_GREENHOUSETRANSPIRATION",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_DripEmitterUniformity",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_DripEmitterUniformity.st",
+   "function_tags": [
+    "滴灌",
+    "灌水均匀度",
+    "农业"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_DRIPEMITTERUNIFORMITY",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_OrchardFrostProtection",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_OrchardFrostProtection.st",
+   "function_tags": [
+    "果园",
+    "防霜",
+    "农业"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_ORCHARDFROSTPROTECTION",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_TabletCompressionForce",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_TabletCompressionForce.st",
+   "function_tags": [
+    "压片",
+    "压制力",
+    "制药"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_TABLETCOMPRESSIONFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_HemodialysisKtV",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_HemodialysisKtV.st",
+   "function_tags": [
+    "透析",
+    "清除率",
+    "医疗"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_HEMODIALYSISKTV",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_IsolatorPressureCascade",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_IsolatorPressureCascade.st",
+   "function_tags": [
+    "隔离器",
+    "压差",
+    "制药"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_ISOLATORPRESSURECASCADE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_InjectionFillWeightCpk",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_InjectionFillWeightCpk.st",
+   "function_tags": [
+    "注射剂",
+    "装量",
+    "制药"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_INJECTIONFILLWEIGHTCPK",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_TabletFriabilityLimit",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_TabletFriabilityLimit.st",
+   "function_tags": [
+    "片剂",
+    "脆碎度",
+    "制药"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_TABLETFRIABILITYLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SaltCrystallizationPoint",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SaltCrystallizationPoint.st",
+   "function_tags": [
+    "盐硝分离",
+    "结晶点",
+    "制盐"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SALTCRYSTALLIZATIONPOINT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WasteAcidConcentrationDuty",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WasteAcidConcentrationDuty.st",
+   "function_tags": [
+    "废酸",
+    "浓缩",
+    "钛白"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "WASTEACIDCONCENTRATIONDUTY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CalciumCarbideGasRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CalciumCarbideGasRate.st",
+   "function_tags": [
+    "电石炉",
+    "炉气",
+    "发生量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CALCIUMCARBIDEGASRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SiliconMetalFurnaceLoad",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SiliconMetalFurnaceLoad.st",
+   "function_tags": [
+    "工业硅",
+    "矿热炉",
+    "负荷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SILICONMETALFURNACELOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FerroalloyPowerPerTon",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FerroalloyPowerPerTon.st",
+   "function_tags": [
+    "铁合金",
+    "吨电耗",
+    "冶炼"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FERROALLOYPOWERPERTON",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DiagResidualThresholdMargin",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_DiagResidualThresholdMargin.st",
+   "function_tags": [
+    "诊断",
+    "残差",
+    "阈值"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DIAGRESIDUALTHRESHOLDMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WatchdogKickLatencyCap",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_WatchdogKickLatencyCap.st",
+   "function_tags": [
+    "看门狗",
+    "喂狗",
+    "时延"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "WATCHDOGKICKLATENCYCAP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HealthIndexWeightedDecay",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_HealthIndexWeightedDecay.st",
+   "function_tags": [
+    "健康度",
+    "加权",
+    "衰减"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "HEALTHINDEXWEIGHTEDDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FaultCodePriorityWeight",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_FaultCodePriorityWeight.st",
+   "function_tags": [
+    "故障码",
+    "优先级",
+    "权重"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FAULTCODEPRIORITYWEIGHT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MaintBacklogClearance",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_MaintBacklogClearance.st",
+   "function_tags": [
+    "维护",
+    "积压",
+    "消缺"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MAINTBACKLOGCLEARANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FaultMaskingDuration",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_FaultMaskingDuration.st",
+   "function_tags": [
+    "故障",
+    "屏蔽",
+    "时长"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FAULTMASKINGDURATION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HealthBaselineDriftSigma",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_HealthBaselineDriftSigma.st",
+   "function_tags": [
+    "健康",
+    "基线",
+    "漂移"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "HEALTHBASELINEDRIFTSIGMA",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DiagFalsePositiveBudget",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_DiagFalsePositiveBudget.st",
+   "function_tags": [
+    "诊断",
+    "误报",
+    "预算"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DIAGFALSEPOSITIVEBUDGET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FaultRecoveryTimeBound",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_FaultRecoveryTimeBound.st",
+   "function_tags": [
+    "故障",
+    "恢复",
+    "时限"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FAULTRECOVERYTIMEBOUND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_Crc32ChunkAccumulator",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_Crc32ChunkAccumulator.st",
+   "function_tags": [
+    "CRC32",
+    "分块",
+    "校验"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CRC32CHUNKACCUMULATOR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FrameHeaderSyncWindow",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_FrameHeaderSyncWindow.st",
+   "function_tags": [
+    "帧头",
+    "同步",
+    "报文"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FRAMEHEADERSYNCWINDOW",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FrameGapJitterBudget",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_FrameGapJitterBudget.st",
+   "function_tags": [
+    "帧间隔",
+    "抖动",
+    "报表"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FRAMEGAPJITTERBUDGET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChecksumNibbleFold",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_ChecksumNibbleFold.st",
+   "function_tags": [
+    "校验和",
+    "半字节",
+    "折叠"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CHECKSUMNIBBLEFOLD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FrameRetransmitBackoff",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_FrameRetransmitBackoff.st",
+   "function_tags": [
+    "帧",
+    "重传",
+    "退避"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FRAMERETRANSMITBACKOFF",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ModbusRegisterScaleDrift",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_ModbusRegisterScaleDrift.st",
+   "function_tags": [
+    "Modbus",
+    "寄存器",
+    "缩放"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MODBUSREGISTERSCALEDRIFT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CrcResidualBurstLength",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_CrcResidualBurstLength.st",
+   "function_tags": [
+    "CRC",
+    "残余错误",
+    "突发"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CRCRESIDUALBURSTLENGTH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimValveStictionLoop",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SimValveStictionLoop.st",
+   "function_tags": [
+    "仿真",
+    "阀粘滞",
+    "极限环"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMVALVESTICTIONLOOP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimLevelEchoLoss",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SimLevelEchoLoss.st",
+   "function_tags": [
+    "仿真",
+    "液位",
+    "回波丢失"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMLEVELECHOLOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimFlowTransmitterDrift",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SimFlowTransmitterDrift.st",
+   "function_tags": [
+    "仿真",
+    "流量计",
+    "漂移"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMFLOWTRANSMITTERDRIFT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimGearBacklashTrace",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SimGearBacklashTrace.st",
+   "function_tags": [
+    "仿真",
+    "齿轮",
+    "回差"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMGEARBACKLASHTRACE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimHydraulicPressureRipple",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SimHydraulicPressureRipple.st",
+   "function_tags": [
+    "仿真",
+    "液压",
+    "压力脉动"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMHYDRAULICPRESSURERIPPLE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimAmbientTempRamp",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SimAmbientTempRamp.st",
+   "function_tags": [
+    "仿真",
+    "环境温度",
+    "斜坡"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMAMBIENTTEMPRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimBatchExotherm",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SimBatchExotherm.st",
+   "function_tags": [
+    "仿真",
+    "批次",
+    "放热"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMBATCHEXOTHERM",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimBearingWearVibration",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SimBearingWearVibration.st",
+   "function_tags": [
+    "仿真",
+    "轴承",
+    "磨损振动"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMBEARINGWEARVIBRATION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimPowerDipRideThrough",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SimPowerDipRideThrough.st",
+   "function_tags": [
+    "仿真",
+    "电压暂降",
+    "穿越"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMPOWERDIPRIDETHROUGH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimSensorSaturationClip",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SimSensorSaturationClip.st",
+   "function_tags": [
+    "仿真",
+    "传感器",
+    "饱和"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMSENSORSATURATIONCLIP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimGridFrequencySag",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_SimGridFrequencySag.st",
+   "function_tags": [
+    "仿真",
+    "电网",
+    "频率跌落"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMGRIDFREQUENCYSAG",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HampelOutlierSpan",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_HampelOutlierSpan.st",
+   "function_tags": [
+    "异常值",
+    "Hampel",
+    "窗口"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "HAMPELOUTLIERSPAN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TheilSenSlopeRobust",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_TheilSenSlopeRobust.st",
+   "function_tags": [
+    "稳健回归",
+    "斜率",
+    "中位数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "THEILSENSLOPEROBUST",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChebyshevNodeSpacing",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_ChebyshevNodeSpacing.st",
+   "function_tags": [
+    "切比雪夫",
+    "节点",
+    "插值"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CHEBYSHEVNODESPACING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StirlingApproxError",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_StirlingApproxError.st",
+   "function_tags": [
+    "阶乘",
+    "斯特林",
+    "误差"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "STIRLINGAPPROXERROR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimpsonErrorBound",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_SimpsonErrorBound.st",
+   "function_tags": [
+    "辛普森",
+    "误差限",
+    "积分"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMPSONERRORBOUND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_QuantileInterpolationBlend",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_QuantileInterpolationBlend.st",
+   "function_tags": [
+    "分位数",
+    "插值",
+    "混合"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "QUANTILEINTERPOLATIONBLEND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MedianAbsoluteDeviation",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_MedianAbsoluteDeviation.st",
+   "function_tags": [
+    "中位数",
+    "绝对偏差",
+    "尺度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:14:58+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MEDIANABSOLUTEDEVIATION",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_KilnShellTemperatureScan",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_KilnShellTemperatureScan.st",
+   "function_tags": [
+    "回转窑",
+    "筒体温度",
+    "扫描"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_KILNSHELLTEMPERATURESCAN",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_PreheaterStagePressureDrop",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_PreheaterStagePressureDrop.st",
+   "function_tags": [
+    "预热器",
+    "级压差",
+    "水泥"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_PREHEATERSTAGEPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ClinkerCoolingAirBalance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ClinkerCoolingAirBalance.st",
+   "function_tags": [
+    "熟料",
+    "冷却风",
+    "平衡"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_CLINKERCOOLINGAIRBALANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_GlassForehearthTemperature",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_GlassForehearthTemperature.st",
+   "function_tags": [
+    "玻璃",
+    "供料道",
+    "温度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_GLASSFOREHEARTHTEMPERATURE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_GlassBatchMoistureTarget",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_GlassBatchMoistureTarget.st",
+   "function_tags": [
+    "玻璃",
+    "配合料",
+    "水分"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_GLASSBATCHMOISTURETARGET",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_TinBathOxygenIngress",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_TinBathOxygenIngress.st",
+   "function_tags": [
+    "锡槽",
+    "氧侵入",
+    "玻璃"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_TINBATHOXYGENINGRESS",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_BlastFurnaceBurdenDistribution",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_BlastFurnaceBurdenDistribution.st",
+   "function_tags": [
+    "高炉",
+    "布料",
+    "矿焦比"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_BLASTFURNACEBURDENDISTRIBUTION",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ConverterTappingTemperature",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ConverterTappingTemperature.st",
+   "function_tags": [
+    "转炉",
+    "出钢温度",
+    "冶炼"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_CONVERTERTAPPINGTEMPERATURE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_PicklingLineRinseWater",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_PicklingLineRinseWater.st",
+   "function_tags": [
+    "酸洗",
+    "漂洗水",
+    "钢铁"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_PICKLINGLINERINSEWATER",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ReboilerDutyMargin",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ReboilerDutyMargin.st",
+   "function_tags": [
+    "再沸器",
+    "热负荷",
+    "余量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_REBOILERDUTYMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_HeatExchangerAreaMargin",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_HeatExchangerAreaMargin.st",
+   "function_tags": [
+    "换热器",
+    "面积裕量",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_HEATEXCHANGERAREAMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_AbsorptionColumnStageCount",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_AbsorptionColumnStageCount.st",
+   "function_tags": [
+    "吸收塔",
+    "理论级",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_ABSORPTIONCOLUMNSTAGECOUNT",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_CentrifugeCapacityLoad",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_CentrifugeCapacityLoad.st",
+   "function_tags": [
+    "离心机",
+    "处理量",
+    "负荷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_CENTRIFUGECAPACITYLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_FilterCakeMoistureTarget",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_FilterCakeMoistureTarget.st",
+   "function_tags": [
+    "过滤机",
+    "滤饼含水",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_FILTERCAKEMOISTURETARGET",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ReactorCoolingWaterDeltaT",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ReactorCoolingWaterDeltaT.st",
+   "function_tags": [
+    "反应器",
+    "冷却水温差",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_REACTORCOOLINGWATERDELTAT",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_StorageTankBreathingLoss",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_StorageTankBreathingLoss.st",
+   "function_tags": [
+    "储罐",
+    "呼吸损耗",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_STORAGETANKBREATHINGLOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_FlareLoadCheck",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_FlareLoadCheck.st",
+   "function_tags": [
+    "火炬",
+    "排放负荷",
+    "石化"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_FLARELOADCHECK",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_WastewaterCodLoad",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_WastewaterCodLoad.st",
+   "function_tags": [
+    "污水",
+    "COD 负荷",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_WASTEWATERCODLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_PaperMachineWireRetention",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_PaperMachineWireRetention.st",
+   "function_tags": [
+    "造纸",
+    "留着率",
+    "网部"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_PAPERMACHINEWIRERETENTION",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_HeadboxSliceFlow",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_HeadboxSliceFlow.st",
+   "function_tags": [
+    "流浆箱",
+    "唇口流量",
+    "造纸"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_HEADBOXSLICEFLOW",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_CalenderLineLoadProfile",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_CalenderLineLoadProfile.st",
+   "function_tags": [
+    "压光机",
+    "线压",
+    "造纸"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_CALENDERLINELOADPROFILE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_StenterChainTension",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_StenterChainTension.st",
+   "function_tags": [
+    "定型机",
+    "链条张力",
+    "纺织"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_STENTERCHAINTENSION",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_BoilerFeedwaterDeaeration",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_BoilerFeedwaterDeaeration.st",
+   "function_tags": [
+    "锅炉",
+    "给水除氧",
+    "热力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_BOILERFEEDWATERDEAERATION",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_SterilizerComeUpTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_SterilizerComeUpTime.st",
+   "function_tags": [
+    "杀菌",
+    "升温柔",
+    "食品"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_STERILIZERCOMEUPTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_FillingValveFlowDeviation",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_FillingValveFlowDeviation.st",
+   "function_tags": [
+    "灌装",
+    "阀流量",
+    "偏差"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_FILLINGVALVEFLOWDEVIATION",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_TabletCoatingPanLoad",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_TabletCoatingPanLoad.st",
+   "function_tags": [
+    "包衣",
+    "糖衣锅",
+    "制药"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_TABLETCOATINGPANLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_CleanRoomDifferentialMap",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_CleanRoomDifferentialMap.st",
+   "function_tags": [
+    "洁净室",
+    "压差",
+    "制药"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_CLEANROOMDIFFERENTIALMAP",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_StackEmissionMargin",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_StackEmissionMargin.st",
+   "function_tags": [
+    "烟气",
+    "排放余量",
+    "电力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_STACKEMISSIONMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_DosingPumpStrokeSetting",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_DosingPumpStrokeSetting.st",
+   "function_tags": [
+    "加药",
+    "泵行程",
+    "水处理"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_DOSINGPUMPSTROKESETTING",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_MembraneFoulingIndex",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_MembraneFoulingIndex.st",
+   "function_tags": [
+    "膜",
+    "污染指数",
+    "水处理"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_MEMBRANEFOULINGINDEX",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ReservoirTurnoverRisk",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ReservoirTurnoverRisk.st",
+   "function_tags": [
+    "水库",
+    "翻库",
+    "水务"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_RESERVOIRTURNOVERRISK",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_RollerTableSpeedMatch",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_RollerTableSpeedMatch.st",
+   "function_tags": [
+    "辊道",
+    "速度匹配",
+    "轧制"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_ROLLERTABLESPEEDMATCH",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_CraneLoadMomentLimit",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_CraneLoadMomentLimit.st",
+   "function_tags": [
+    "起重机",
+    "起重力矩",
+    "限位"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_CRANELOADMOMENTLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_FanDamperAuthority",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_FanDamperAuthority.st",
+   "function_tags": [
+    "风机",
+    "挡板",
+    "调节裕度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_FANDAMPERAUTHORITY",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_PumpShaftPowerCheck",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_PumpShaftPowerCheck.st",
+   "function_tags": [
+    "水泵",
+    "轴功率",
+    "校核"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_PUMPSHAFTPOWERCHECK",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_DryerDewPointTarget",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_DryerDewPointTarget.st",
+   "function_tags": [
+    "干燥机",
+    "露点",
+    "设定"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_DRYERDEWPOINTTARGET",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_CoolingTowerFanPower",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_CoolingTowerFanPower.st",
+   "function_tags": [
+    "冷却塔",
+    "风机功率",
+    "选型"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_COOLINGTOWERFANPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FrameSyncByteEscape",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_FrameSyncByteEscape.st",
+   "function_tags": [
+    "帧",
+    "转义",
+    "同步"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FRAMESYNCBYTEESCAPE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CrcTableLookupDepth",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_CrcTableLookupDepth.st",
+   "function_tags": [
+    "CRC",
+    "查表",
+    "深度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CRCTABLELOOKUPDEPTH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SerialParityErrorRate",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_SerialParityErrorRate.st",
+   "function_tags": [
+    "串口",
+    "奇偶错",
+    "误码"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SERIALPARITYERRORRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ModbusCoilBurstGap",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_ModbusCoilBurstGap.st",
+   "function_tags": [
+    "Modbus",
+    "线圈",
+    "突发"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MODBUSCOILBURSTGAP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FrameLengthPrefixCheck",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_FrameLengthPrefixCheck.st",
+   "function_tags": [
+    "帧",
+    "长度前缀",
+    "校验"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FRAMELENGTHPREFIXCHECK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ByteOrderNibbleMirror",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_ByteOrderNibbleMirror.st",
+   "function_tags": [
+    "字节序",
+    "半字节",
+    "镜像"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "BYTEORDERNIBBLEMIRROR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_UdpPortMultiplexIndex",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_UdpPortMultiplexIndex.st",
+   "function_tags": [
+    "UDP",
+    "端口",
+    "复用"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "UDPPORTMULTIPLEXINDEX",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TcpWindowScaleShift",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_TcpWindowScaleShift.st",
+   "function_tags": [
+    "TCP",
+    "窗口",
+    "缩放"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "TCPWINDOWSCALESHIFT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChecksumAccumulatorWrap",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_ChecksumAccumulatorWrap.st",
+   "function_tags": [
+    "校验和",
+    "累加",
+    "回绕"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CHECKSUMACCUMULATORWRAP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FramePriorityQueueDepth",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_FramePriorityQueueDepth.st",
+   "function_tags": [
+    "帧",
+    "优先级",
+    "队列"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FRAMEPRIORITYQUEUEDEPTH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SerialTimingGuardBand",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_SerialTimingGuardBand.st",
+   "function_tags": [
+    "串口",
+    "时序",
+    "保护带"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SERIALTIMINGGUARDBAND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CrcSeedResidualCheck",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_CrcSeedResidualCheck.st",
+   "function_tags": [
+    "CRC",
+    "初值",
+    "残余"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CRCSEEDRESIDUALCHECK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FrameBroadcastStormRate",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_FrameBroadcastStormRate.st",
+   "function_tags": [
+    "帧",
+    "广播",
+    "风暴"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FRAMEBROADCASTSTORMRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_UdpChecksumOffloadGain",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_UdpChecksumOffloadGain.st",
+   "function_tags": [
+    "UDP",
+    "校验卸载",
+    "收益"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "UDPCHECKSUMOFFLOADGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AlarmGroupIsolation",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_AlarmGroupIsolation.st",
+   "function_tags": [
+    "报警",
+    "分组",
+    "隔离"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "ALARMGROUPISOLATION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FaultSignatureMatch",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_FaultSignatureMatch.st",
+   "function_tags": [
+    "故障",
+    "特征",
+    "匹配"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FAULTSIGNATUREMATCH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DiagWindowCoverage",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_DiagWindowCoverage.st",
+   "function_tags": [
+    "诊断",
+    "窗口",
+    "覆盖"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DIAGWINDOWCOVERAGE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MaintDoneRatio",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_MaintDoneRatio.st",
+   "function_tags": [
+    "维护",
+    "完成率",
+    "工单"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MAINTDONERATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WatchdogCascadeDelay",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_WatchdogCascadeDelay.st",
+   "function_tags": [
+    "看门狗",
+    "级联",
+    "延迟"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "WATCHDOGCASCADEDELAY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FaultResetBudget",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_FaultResetBudget.st",
+   "function_tags": [
+    "故障",
+    "复位",
+    "预算"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FAULTRESETBUDGET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DiagAmbiguityGroupSize",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_DiagAmbiguityGroupSize.st",
+   "function_tags": [
+    "诊断",
+    "模糊组",
+    "规模"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DIAGAMBIGUITYGROUPSIZE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MaintSkillMatchIndex",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_MaintSkillMatchIndex.st",
+   "function_tags": [
+    "维护",
+    "技能",
+    "匹配"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MAINTSKILLMATCHINDEX",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FaultLatencyPercentile",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_FaultLatencyPercentile.st",
+   "function_tags": [
+    "故障",
+    "时延",
+    "分位"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FAULTLATENCYPERCENTILE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HealthWeibullShape",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_HealthWeibullShape.st",
+   "function_tags": [
+    "健康",
+    "威布尔",
+    "形状"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "HEALTHWEIBULLSHAPE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WatchdogRestartBudget",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_WatchdogRestartBudget.st",
+   "function_tags": [
+    "看门狗",
+    "重启",
+    "预算"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "WATCHDOGRESTARTBUDGET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DiagIsolationRate",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_DiagIsolationRate.st",
+   "function_tags": [
+    "诊断",
+    "隔离率",
+    "故障"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DIAGISOLATIONRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MaintDowntimeShare",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_MaintDowntimeShare.st",
+   "function_tags": [
+    "维护",
+    "停机",
+    "占比"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MAINTDOWNTIMESHARE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MovingVarianceWindow",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_MovingVarianceWindow.st",
+   "function_tags": [
+    "滑动方差",
+    "窗口",
+    "统计"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MOVINGVARIANCEWINDOW",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RobustZScoreClip",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_RobustZScoreClip.st",
+   "function_tags": [
+    "稳健",
+    "Z 分数",
+    "截断"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "ROBUSTZSCORECLIP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DeadbandQuantizerStep",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_DeadbandQuantizerStep.st",
+   "function_tags": [
+    "死区",
+    "量化",
+    "步长"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DEADBANDQUANTIZERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GaussianKernelWidth",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GaussianKernelWidth.st",
+   "function_tags": [
+    "高斯核",
+    "宽度",
+    "平滑"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "GAUSSIANKERNELWIDTH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PeakToPeakRatio",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_PeakToPeakRatio.st",
+   "function_tags": [
+    "峰峰值",
+    "比值",
+    "统计"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PEAKTOPEAKRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SkewnessMomentEstimate",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_SkewnessMomentEstimate.st",
+   "function_tags": [
+    "偏度",
+    "矩估计",
+    "统计"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SKEWNESSMOMENTESTIMATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_KurtosisExcessValue",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_KurtosisExcessValue.st",
+   "function_tags": [
+    "峰度",
+    "超额",
+    "统计"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "KURTOSISEXCESSVALUE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ZeroCrossingRateCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_ZeroCrossingRateCalc.st",
+   "function_tags": [
+    "过零率",
+    "频率",
+    "信号"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "ZEROCROSSINGRATECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimConveyorStartSlip",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimConveyorStartSlip.st",
+   "function_tags": [
+    "仿真",
+    "输送机",
+    "起动打滑"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMCONVEYORSTARTSLIP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimServoTrackingError",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SimServoTrackingError.st",
+   "function_tags": [
+    "仿真",
+    "伺服",
+    "跟踪误差"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:21:40+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMSERVOTRACKINGERROR",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_GlassAnnealingLehrLoad",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_GlassAnnealingLehrLoad.st",
+   "function_tags": [
+    "退火窑",
+    "装载率",
+    "玻璃"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_GLASSANNEALINGLEHRLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_CeramicKilnFiringCurve",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_CeramicKilnFiringCurve.st",
+   "function_tags": [
+    "陶瓷窑",
+    "烧成曲线",
+    "陶瓷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_CERAMICKILNFIRINGCURVE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_FloatGlassThicknessTolerance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_FloatGlassThicknessTolerance.st",
+   "function_tags": [
+    "浮法玻璃",
+    "厚度公差",
+    "玻璃"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_FLOATGLASSTHICKNESSTOLERANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_GlassMoldCoolingRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_GlassMoldCoolingRate.st",
+   "function_tags": [
+    "玻璃模具",
+    "冷却速率",
+    "玻璃"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_GLASSMOLDCOOLINGRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_CeramicPressCycleTime",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_CeramicPressCycleTime.st",
+   "function_tags": [
+    "压机",
+    "压制节拍",
+    "陶瓷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_CERAMICPRESSCYCLETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_RawMillThroughput",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_RawMillThroughput.st",
+   "function_tags": [
+    "生料磨",
+    "台时产量",
+    "水泥"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_RAWMILLTHROUGHPUT",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_CementMillSeparatorEff",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_CementMillSeparatorEff.st",
+   "function_tags": [
+    "水泥磨",
+    "选粉效率",
+    "水泥"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_CEMENTMILLSEPARATOREFF",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_KilnSpecificHeatConsumption",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_KilnSpecificHeatConsumption.st",
+   "function_tags": [
+    "回转窑",
+    "单位热耗",
+    "水泥"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_KILNSPECIFICHEATCONSUMPTION",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ClinkerCoolerRecovery",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ClinkerCoolerRecovery.st",
+   "function_tags": [
+    "篦冷机",
+    "热回收率",
+    "水泥"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_CLINKERCOOLERRECOVERY",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_CementPackingRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_CementPackingRate.st",
+   "function_tags": [
+    "包装机",
+    "包装能力",
+    "水泥"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_CEMENTPACKINGRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_SteelLadleTemperatureLoss",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_SteelLadleTemperatureLoss.st",
+   "function_tags": [
+    "钢包",
+    "温降",
+    "冶金"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_STEELLADLETEMPERATURELOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ContinuousCasterSpeedLimit",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ContinuousCasterSpeedLimit.st",
+   "function_tags": [
+    "连铸",
+    "拉速上限",
+    "冶金"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_CONTINUOUSCASTERSPEEDLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_LadleTurretCycle",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_LadleTurretCycle.st",
+   "function_tags": [
+    "钢包回转台",
+    "周转周期",
+    "冶金"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_LADLETURRETCYCLE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ReactorConversionYield",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ReactorConversionYield.st",
+   "function_tags": [
+    "反应器",
+    "转化收率",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_REACTORCONVERSIONYIELD",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_DryerMoistureRemovalDuty",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_DryerMoistureRemovalDuty.st",
+   "function_tags": [
+    "干燥器",
+    "除湿负荷",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_DRYERMOISTUREREMOVALDUTY",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_AbsorberStageEfficiency",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_AbsorberStageEfficiency.st",
+   "function_tags": [
+    "吸收塔",
+    "级效率",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_ABSORBERSTAGEEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ExtractionSolventRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ExtractionSolventRatio.st",
+   "function_tags": [
+    "萃取",
+    "溶剂比",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_EXTRACTIONSOLVENTRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_ReactorAgitatorTorque",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_ReactorAgitatorTorque.st",
+   "function_tags": [
+    "反应釜",
+    "搅拌扭矩",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_REACTORAGITATORTORQUE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_BleachChemicalCharge",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_BleachChemicalCharge.st",
+   "function_tags": [
+    "漂白",
+    "化学品用量",
+    "造纸"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_BLEACHCHEMICALCHARGE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_PaperMachineSteamRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_PaperMachineSteamRate.st",
+   "function_tags": [
+    "纸机",
+    "吨纸汽耗",
+    "造纸"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_PAPERMACHINESTEAMRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_ReelDensityProfile",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_ReelDensityProfile.st",
+   "function_tags": [
+    "卷取",
+    "紧度分布",
+    "造纸"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_REELDENSITYPROFILE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_BakingOvenZoneBalance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_BakingOvenZoneBalance.st",
+   "function_tags": [
+    "烤炉",
+    "分区热平衡",
+    "食品"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_BAKINGOVENZONEBALANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_FillerNozzleWear",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_FillerNozzleWear.st",
+   "function_tags": [
+    "灌装阀",
+    "磨损量",
+    "食品"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_FILLERNOZZLEWEAR",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_FluidBedDryingTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_FluidBedDryingTime.st",
+   "function_tags": [
+    "流化床",
+    "干燥时间",
+    "制药"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_FLUIDBEDDRYINGTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_GranulationBinderRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_GranulationBinderRatio.st",
+   "function_tags": [
+    "制粒",
+    "黏合剂比例",
+    "制药"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_GRANULATIONBINDERRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_AutoClaveCycleTime",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_AutoClaveCycleTime.st",
+   "function_tags": [
+    "灭菌柜",
+    "灭菌周期",
+    "制药"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_AUTOCLAVECYCLETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_DyeBathExhaustion",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_DyeBathExhaustion.st",
+   "function_tags": [
+    "染浴",
+    "上染率",
+    "纺织"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_DYEBATHEXHAUSTION",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_StenterHeatRecovery",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_StenterHeatRecovery.st",
+   "function_tags": [
+    "定型机",
+    "热回收率",
+    "纺织"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_STENTERHEATRECOVERY",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_LoomWeftDensity",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_LoomWeftDensity.st",
+   "function_tags": [
+    "织机",
+    "纬密",
+    "纺织"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_LOOMWEFTDENSITY",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_BoilerEfficiencyLoss",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_BoilerEfficiencyLoss.st",
+   "function_tags": [
+    "锅炉",
+    "效率损失",
+    "电力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_BOILEREFFICIENCYLOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_TurbineHeatRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_TurbineHeatRate.st",
+   "function_tags": [
+    "汽轮机",
+    "热耗率",
+    "电力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_TURBINEHEATRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_CondenserVacuumMargin",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_CondenserVacuumMargin.st",
+   "function_tags": [
+    "凝汽器",
+    "真空裕度",
+    "电力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_CONDENSERVACUUMMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_FilterBackwashRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_FilterBackwashRate.st",
+   "function_tags": [
+    "滤池",
+    "反冲洗强度",
+    "水务"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_FILTERBACKWASHRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_AhuCoolingCoilLoad",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_AhuCoolingCoilLoad.st",
+   "function_tags": [
+    "空调箱",
+    "表冷负荷",
+    "楼宇"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_AHUCOOLINGCOILLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_VavBoxAirflowCheck",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_VavBoxAirflowCheck.st",
+   "function_tags": [
+    "变风量末端",
+    "风量校核",
+    "楼宇"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_VAVBOXAIRFLOWCHECK",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_ShrinkFilmTension",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_ShrinkFilmTension.st",
+   "function_tags": [
+    "收缩膜",
+    "张力控制",
+    "包装"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_SHRINKFILMTENSION",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_SteamTrapDischargeLoss",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_SteamTrapDischargeLoss.st",
+   "function_tags": [
+    "疏水阀",
+    "漏汽损失",
+    "热工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_STEAMTRAPDISCHARGELOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_LehrCoolingZoneGradient",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_LehrCoolingZoneGradient.st",
+   "function_tags": [
+    "退火窑",
+    "冷却带梯度",
+    "玻璃"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_LEHRCOOLINGZONEGRADIENT",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_KilnTyreClearance",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_KilnTyreClearance.st",
+   "function_tags": [
+    "回转窑",
+    "轮带间隙",
+    "水泥"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_KILNTYRECLEARANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_PressFilterCycleTime",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_PressFilterCycleTime.st",
+   "function_tags": [
+    "压滤机",
+    "过滤周期",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_PRESSFILTERCYCLETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "PR_DigesterBlowYield",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\PR_DigesterBlowYield.st",
+   "function_tags": [
+    "蒸煮锅",
+    "放锅得率",
+    "造纸"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PR_DIGESTERBLOWYIELD",
+   "_t": "T2"
+  },
+  {
+   "name": "DV_SlitterKnifeLife",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\DV_SlitterKnifeLife.st",
+   "function_tags": [
+    "分切刀",
+    "刀具寿命",
+    "造纸"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DV_SLITTERKNIFELIFE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TunnelVentilationDemand",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TunnelVentilationDemand.st",
+   "function_tags": [
+    "隧道",
+    "通风量",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "TUNNELVENTILATIONDEMAND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RocketThrustCoeff",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RocketThrustCoeff.st",
+   "function_tags": [
+    "火箭",
+    "推力系数",
+    "航空"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "ROCKETTHRUSTCOEFF",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AirfoilLiftSlope",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AirfoilLiftSlope.st",
+   "function_tags": [
+    "翼型",
+    "升力斜率",
+    "航空"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "AIRFOILLIFTSLOPE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EngineBypassRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EngineBypassRatio.st",
+   "function_tags": [
+    "涡扇",
+    "涵道比",
+    "航空"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "ENGINEBYPASSRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EsterificationConversion",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EsterificationConversion.st",
+   "function_tags": [
+    "酯化",
+    "转化率",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "ESTERIFICATIONCONVERSION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScrubberAbsorptionEff",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ScrubberAbsorptionEff.st",
+   "function_tags": [
+    "洗涤塔",
+    "吸收效率",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SCRUBBERABSORPTIONEFF",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PSVReliefCapacity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PSVReliefCapacity.st",
+   "function_tags": [
+    "安全阀",
+    "泄放能力",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PSVRELIEFCAPACITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WindTurbineCpPower",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WindTurbineCpPower.st",
+   "function_tags": [
+    "风机",
+    "功率系数",
+    "新能源"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "WINDTURBINECPPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChpHeatToPowerRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ChpHeatToPowerRatio.st",
+   "function_tags": [
+    "热电联产",
+    "热电比",
+    "新能源"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CHPHEATTOPOWERRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PipeNetworkLeakRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PipeNetworkLeakRate.st",
+   "function_tags": [
+    "管网",
+    "漏损率",
+    "水务"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PIPENETWORKLEAKRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PumpStationCycleCount",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PumpStationCycleCount.st",
+   "function_tags": [
+    "泵站",
+    "启停次数",
+    "水务"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PUMPSTATIONCYCLECOUNT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SludgeAgeSRT",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SludgeAgeSRT.st",
+   "function_tags": [
+    "污泥龄",
+    "SRT",
+    "水务"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SLUDGEAGESRT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MembraneFluxDecline",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MembraneFluxDecline.st",
+   "function_tags": [
+    "膜通量",
+    "衰减",
+    "水务"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MEMBRANEFLUXDECLINE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StormwaterRetentionVolume",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_StormwaterRetentionVolume.st",
+   "function_tags": [
+    "雨水",
+    "调蓄容积",
+    "水务"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "STORMWATERRETENTIONVOLUME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OdorDilutionRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_OdorDilutionRatio.st",
+   "function_tags": [
+    "臭气",
+    "稀释倍数",
+    "环保"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "ODORDILUTIONRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FireWaterDemandFlow",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FireWaterDemandFlow.st",
+   "function_tags": [
+    "消防",
+    "需水量",
+    "楼宇"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FIREWATERDEMANDFLOW",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SprinklerCoverageArea",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SprinklerCoverageArea.st",
+   "function_tags": [
+    "喷淋",
+    "保护面积",
+    "楼宇"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SPRINKLERCOVERAGEAREA",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SmokeExhaustRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SmokeExhaustRate.st",
+   "function_tags": [
+    "排烟",
+    "排烟量",
+    "楼宇"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SMOKEEXHAUSTRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChillerPartLoadValue",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ChillerPartLoadValue.st",
+   "function_tags": [
+    "冷水机组",
+    "综合部分负荷",
+    "楼宇"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CHILLERPARTLOADVALUE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BoilerMakeupWater",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BoilerMakeupWater.st",
+   "function_tags": [
+    "锅炉",
+    "补水量",
+    "楼宇"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "BOILERMAKEUPWATER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DuctStaticBalance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DuctStaticBalance.st",
+   "function_tags": [
+    "风管",
+    "静压平衡",
+    "楼宇"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DUCTSTATICBALANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WeldingHeatInputKj",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WeldingHeatInputKj.st",
+   "function_tags": [
+    "焊接",
+    "线能量",
+    "制造"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "WELDINGHEATINPUTKJ",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PowderMetallurgyDensity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PowderMetallurgyDensity.st",
+   "function_tags": [
+    "粉末冶金",
+    "压制密度",
+    "制造"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "POWDERMETALLURGYDENSITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InjectionShotSizeMargin",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_InjectionShotSizeMargin.st",
+   "function_tags": [
+    "注塑",
+    "射胶量裕度",
+    "制造"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "INJECTIONSHOTSIZEMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ExtruderMeltPressure",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ExtruderMeltPressure.st",
+   "function_tags": [
+    "挤出",
+    "熔体压力",
+    "制造"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "EXTRUDERMELTPRESSURE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BlowMoldingParisonDrop",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BlowMoldingParisonDrop.st",
+   "function_tags": [
+    "吹塑",
+    "型坯垂伸",
+    "制造"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "BLOWMOLDINGPARISONDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TireCuringCycle",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TireCuringCycle.st",
+   "function_tags": [
+    "轮胎",
+    "硫化周期",
+    "制造"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "TIRECURINGCYCLE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ColdStorageCoolingLoad",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ColdStorageCoolingLoad.st",
+   "function_tags": [
+    "冷库",
+    "制冷负荷",
+    "冷链"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "COLDSTORAGECOOLINGLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RailWheelWearRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_RailWheelWearRate.st",
+   "function_tags": [
+    "轮轨",
+    "磨耗率",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "RAILWHEELWEARRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PlatformScreenDoorForce",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PlatformScreenDoorForce.st",
+   "function_tags": [
+    "站台门",
+    "闭合力",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PLATFORMSCREENDOORFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RailThermalExpansion",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_RailThermalExpansion.st",
+   "function_tags": [
+    "钢轨",
+    "热伸长",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "RAILTHERMALEXPANSION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BallastTampingInterval",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_BallastTampingInterval.st",
+   "function_tags": [
+    "道砟",
+    "捣固周期",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "BALLASTTAMPINGINTERVAL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MixerPowerPerVolume",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_MixerPowerPerVolume.st",
+   "function_tags": [
+    "搅拌",
+    "单位体积功率",
+    "化工"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MIXERPOWERPERVOLUME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ConveyorSortThroughput",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ConveyorSortThroughput.st",
+   "function_tags": [
+    "分拣",
+    "通过能力",
+    "物流"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CONVEYORSORTTHROUGHPUT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EthernetCableLengthLimit",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_EthernetCableLengthLimit.st",
+   "function_tags": [
+    "以太网",
+    "线缆长度",
+    "通信"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "ETHERNETCABLELENGTHLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SwitchBufferHeadroom",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_SwitchBufferHeadroom.st",
+   "function_tags": [
+    "交换机",
+    "缓冲余量",
+    "通信"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SWITCHBUFFERHEADROOM",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RingRecoveryTime",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_RingRecoveryTime.st",
+   "function_tags": [
+    "环网",
+    "恢复时间",
+    "通信"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "RINGRECOVERYTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OpcuakeepaliveTimeout",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_OpcuakeepaliveTimeout.st",
+   "function_tags": [
+    "OPC UA",
+    "会话保活",
+    "通信"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "OPCUAKEEPALIVETIMEOUT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TsnCycleJitter",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_TsnCycleJitter.st",
+   "function_tags": [
+    "TSN",
+    "周期抖动",
+    "通信"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "TSNCYCLEJITTER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WirelessRssiMargin",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_WirelessRssiMargin.st",
+   "function_tags": [
+    "无线",
+    "信号裕度",
+    "通信"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "WIRELESSRSSIMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FiberOpticBudget",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_FiberOpticBudget.st",
+   "function_tags": [
+    "光缆",
+    "链路预算",
+    "通信"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FIBEROPTICBUDGET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GatewayTagThroughput",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_GatewayTagThroughput.st",
+   "function_tags": [
+    "网关",
+    "标签吞吐",
+    "通信"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "GATEWAYTAGTHROUGHPUT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ButterworthQFactor",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_ButterworthQFactor.st",
+   "function_tags": [
+    "巴特沃斯",
+    "品质因数",
+    "信号"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "BUTTERWORTHQFACTOR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FirTapCountEstimate",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_FirTapCountEstimate.st",
+   "function_tags": [
+    "FIR",
+    "抽头数",
+    "信号"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "FIRTAPCOUNTESTIMATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WaveletEnergyRatio",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_WaveletEnergyRatio.st",
+   "function_tags": [
+    "小波",
+    "能量占比",
+    "信号"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "WAVELETENERGYRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AutocorrLagPeak",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_AutocorrLagPeak.st",
+   "function_tags": [
+    "自相关",
+    "滞后峰",
+    "信号"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "AUTOCORRLAGPEAK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EntropyShannonValue",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EntropyShannonValue.st",
+   "function_tags": [
+    "香农熵",
+    "信息量",
+    "统计"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "ENTROPYSHANNONVALUE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InterquartileSpread",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_InterquartileSpread.st",
+   "function_tags": [
+    "四分位距",
+    "离散度",
+    "统计"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "INTERQUARTILESPREAD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PhaseLagDegrees",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_PhaseLagDegrees.st",
+   "function_tags": [
+    "相位滞后",
+    "频率响应",
+    "信号"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PHASELAGDEGREES",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoherenceBandwidth",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_CoherenceBandwidth.st",
+   "function_tags": [
+    "相干带宽",
+    "相关",
+    "信号"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "COHERENCEBANDWIDTH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VibrationIsoZone",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_VibrationIsoZone.st",
+   "function_tags": [
+    "振动",
+    "ISO 区间",
+    "维护"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "VIBRATIONISOZONE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MotorInsulationLife",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_MotorInsulationLife.st",
+   "function_tags": [
+    "电机",
+    "绝缘寿命",
+    "维护"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MOTORINSULATIONLIFE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AlignmentTolerance",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_AlignmentTolerance.st",
+   "function_tags": [
+    "对中",
+    "偏差容限",
+    "维护"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "ALIGNMENTTOLERANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MtbfConfidenceLower",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_MtbfConfidenceLower.st",
+   "function_tags": [
+    "MTBF",
+    "置信下限",
+    "维护"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "MTBFCONFIDENCELOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PmComplianceRate",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_PmComplianceRate.st",
+   "function_tags": [
+    "预防性维护",
+    "执行率",
+    "维护"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PMCOMPLIANCERATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TurnoutSwitchTiming",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_TurnoutSwitchTiming.st",
+   "function_tags": [
+    "道岔",
+    "转辙时间",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "TURNOUTSWITCHTIMING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AxleCountBalance",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_AxleCountBalance.st",
+   "function_tags": [
+    "计轴",
+    "平衡校验",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "AXLECOUNTBALANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SignalHeadwayMargin",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_SignalHeadwayMargin.st",
+   "function_tags": [
+    "信号",
+    "追踪间隔",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIGNALHEADWAYMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TrainDwellTimeMargin",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_TrainDwellTimeMargin.st",
+   "function_tags": [
+    "停站",
+    "时间裕度",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "TRAINDWELLTIMEMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DeadTimeCompensationGain",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_DeadTimeCompensationGain.st",
+   "function_tags": [
+    "纯滞后",
+    "补偿增益",
+    "Smith"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "DEADTIMECOMPENSATIONGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CascadeRatioStation",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_CascadeRatioStation.st",
+   "function_tags": [
+    "串级",
+    "比值站",
+    "控制"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CASCADERATIOSTATION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SamplingAliasGuard",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_SamplingAliasGuard.st",
+   "function_tags": [
+    "采样",
+    "混叠防护",
+    "控制"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SAMPLINGALIASGUARD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PayloadMassMargin",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_PayloadMassMargin.st",
+   "function_tags": [
+    "载荷",
+    "质量裕度",
+    "航空"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PAYLOADMASSMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TruckLoadFillRate",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_TruckLoadFillRate.st",
+   "function_tags": [
+    "装车",
+    "满载率",
+    "物流"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "TRUCKLOADFILLRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PalletTurnoverDays",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_PalletTurnoverDays.st",
+   "function_tags": [
+    "托盘",
+    "周转天数",
+    "物流"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PALLETTURNOVERDAYS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BitfieldGrayDecode",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_BitfieldGrayDecode.st",
+   "function_tags": [
+    "格雷码",
+    "解码",
+    "位域"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "BITFIELDGRAYDECODE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WordSwapEndianness",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_WordSwapEndianness.st",
+   "function_tags": [
+    "字节序",
+    "字交换",
+    "位域"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "WORDSWAPENDIANNESS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScaledIntToReal",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_ScaledIntToReal.st",
+   "function_tags": [
+    "标定",
+    "整型转实数",
+    "位域"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SCALEDINTTOREAL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OnDelayTimerPreset",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_OnDelayTimerPreset.st",
+   "function_tags": [
+    "接通延时",
+    "定时器",
+    "时序"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "ONDELAYTIMERPRESET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EdgeDetectPulseWidth",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_EdgeDetectPulseWidth.st",
+   "function_tags": [
+    "边沿",
+    "脉冲宽度",
+    "时序"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "EDGEDETECTPULSEWIDTH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TrainBrakeDistance",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_TrainBrakeDistance.st",
+   "function_tags": [
+    "列车",
+    "制动距离",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "TRAINBRAKEDISTANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TractionMotorLoad",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_TractionMotorLoad.st",
+   "function_tags": [
+    "牵引电机",
+    "负荷率",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "TRACTIONMOTORLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CatenaryVoltageDrop",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_CatenaryVoltageDrop.st",
+   "function_tags": [
+    "接触网",
+    "电压降",
+    "轨道"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "CATENARYVOLTAGEDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BatteryCellBalanceCurrent",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_BatteryCellBalanceCurrent.st",
+   "function_tags": [
+    "电池",
+    "均衡电流",
+    "新能源"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "BATTERYCELLBALANCECURRENT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ProtectionReachSetting",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_ProtectionReachSetting.st",
+   "function_tags": [
+    "继电保护",
+    "保护范围",
+    "电力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "PROTECTIONREACHSETTING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PowerFactorCompensation",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_PowerFactorCompensation.st",
+   "function_tags": [
+    "功率因数",
+    "补偿容量",
+    "电力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "POWERFACTORCOMPENSATION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_NeutralGroundingResistance",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_NeutralGroundingResistance.st",
+   "function_tags": [
+    "中性点",
+    "接地电阻",
+    "电力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "NEUTRALGROUNDINGRESISTANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LightingPowerDensity",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_LightingPowerDensity.st",
+   "function_tags": [
+    "照明",
+    "功率密度",
+    "楼宇"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "LIGHTINGPOWERDENSITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimValveBonnetLeak",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_SimValveBonnetLeak.st",
+   "function_tags": [
+    "仿真",
+    "阀盖泄漏",
+    "故障"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMVALVEBONNETLEAK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimBoilerDrumLevelSwell",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_SimBoilerDrumLevelSwell.st",
+   "function_tags": [
+    "仿真",
+    "汽包水位",
+    "膨胀"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMBOILERDRUMLEVELSWELL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimTransformerInrush",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_SimTransformerInrush.st",
+   "function_tags": [
+    "仿真",
+    "变压器励磁涌流",
+    "暂态"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMTRANSFORMERINRUSH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimBeltSlippageTrace",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_SimBeltSlippageTrace.st",
+   "function_tags": [
+    "仿真",
+    "皮带打滑",
+    "轨迹"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMBELTSLIPPAGETRACE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimFurnaceDoorOpenLoss",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_SimFurnaceDoorOpenLoss.st",
+   "function_tags": [
+    "仿真",
+    "炉门开启热损",
+    "轨迹"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMFURNACEDOOROPENLOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SimSteamHeaderSag",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_SimSteamHeaderSag.st",
+   "function_tags": [
+    "仿真",
+    "蒸汽母管压降",
+    "轨迹"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T07:35:38+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room 独立实现（R214 四路径·C 虚拟场景/D AUTHOR）",
+    "license": "MIT",
+    "ref_tag": "R214"
+   },
+   "_key": "SIMSTEAMHEADERSAG",
+   "_t": "T2"
   }
  ],
  "counts": {
-  "DL_Base": 1711,
-  "DL_MathData": 1107,
+  "DL_Base": 1731,
+  "DL_MathData": 1129,
   "DL_Algo": 801,
-  "DL_Device": 1783,
+  "DL_Device": 1850,
   "DL_Motion": 572,
-  "DL_Process": 3312,
-  "DL_Comm": 383,
-  "DL_Diag": 221,
+  "DL_Process": 3426,
+  "DL_Comm": 412,
+  "DL_Diag": 254,
   "DL_Types": 116,
-  "DL_Control": 117,
+  "DL_Control": 124,
   "DL_Math": 1,
-  "DL_Electric": 103
+  "DL_Electric": 111
  },
  "provenance": {
   "version": 1,
@@ -270725,5 +277025,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 10367
+ "total": 10667
 }

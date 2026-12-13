@@ -1,0 +1,464 @@
+[
+ {
+  "name": "FC_DL_PowderMetallurgyDensity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PowderMetallurgyDensity.st",
+  "tags": [
+   "粉末冶金",
+   "压制密度",
+   "制造"
+  ],
+  "acc": "代入 rPressedKg=0.19、rVolumeCm3=25.6、rTheoDensity=7850 → 0.094546（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PowderMetallurgyDensity",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_InjectionShotSizeMargin",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_InjectionShotSizeMargin.st",
+  "tags": [
+   "注塑",
+   "射胶量裕度",
+   "制造"
+  ],
+  "acc": "代入 rShotCm3=250、rPartCm3=180、rRunnerCm3=20 → 80（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_InjectionShotSizeMargin",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_ExtruderMeltPressure",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ExtruderMeltPressure.st",
+  "tags": [
+   "挤出",
+   "熔体压力",
+   "制造"
+  ],
+  "acc": "代入 rPressureBar=180、rLastBar=160、rScrewRpm=60、rMaxBar=250 → 12.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ExtruderMeltPressure",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_BlowMoldingParisonDrop",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BlowMoldingParisonDrop.st",
+  "tags": [
+   "吹塑",
+   "型坯垂伸",
+   "制造"
+  ],
+  "acc": "代入 rDropMm=300、rFallTimeS=2.5、rParisonLenMm=450 → 120（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BlowMoldingParisonDrop",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_TireCuringCycle",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TireCuringCycle.st",
+  "tags": [
+   "轮胎",
+   "硫化周期",
+   "制造"
+  ],
+  "acc": "代入 rBladderMin=10、rHoldMin=25、rOpenMin=5、rCureTempC=154 → 40（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TireCuringCycle",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_ColdStorageCoolingLoad",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ColdStorageCoolingLoad.st",
+  "tags": [
+   "冷库",
+   "制冷负荷",
+   "冷链"
+  ],
+  "acc": "代入 rVolM3=500、rAmbC=32、rRoomC=-18、rLoadPerM3KWPerK=0.0025 → 62.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ColdStorageCoolingLoad",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_RailWheelWearRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RailWheelWearRate.st",
+  "tags": [
+   "轮轨",
+   "磨耗率",
+   "轨道"
+  ],
+  "acc": "代入 rDiaStartMm=920、rDiaNowMm=900、rMileageKm=150000 → 10（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RailWheelWearRate",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_PlatformScreenDoorForce",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PlatformScreenDoorForce.st",
+  "tags": [
+   "站台门",
+   "闭合力",
+   "轨道"
+  ],
+  "acc": "代入 rForceN=120、rLimitN=150、rTravelMm=2000、rCloseTimeS=2.5 → 80（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PlatformScreenDoorForce",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_RailThermalExpansion",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RailThermalExpansion.st",
+  "tags": [
+   "钢轨",
+   "热伸长",
+   "轨道"
+  ],
+  "acc": "代入 rLenM=1000、rDeltaTK=40、rGapMm=460 → 460（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RailThermalExpansion",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_BallastTampingInterval",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BallastTampingInterval.st",
+  "tags": [
+   "道砟",
+   "捣固周期",
+   "轨道"
+  ],
+  "acc": "代入 rMgtPerYear=40、rPasses=4、rWindowH=6 → 3（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BallastTampingInterval",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_MixerPowerPerVolume",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_MixerPowerPerVolume.st",
+  "tags": [
+   "搅拌",
+   "单位体积功率",
+   "化工"
+  ],
+  "acc": "代入 rPowerKw=45、rVolM3=30、rDiaM=1.2、rRpm=120 → 1.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_MixerPowerPerVolume",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_ConveyorSortThroughput",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ConveyorSortThroughput.st",
+  "tags": [
+   "分拣",
+   "通过能力",
+   "物流"
+  ],
+  "acc": "代入 rItemsPerMin=120、rDivertPct=30、rRecircPct=4.5 → 7200（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ConveyorSortThroughput",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_EthernetCableLengthLimit",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_EthernetCableLengthLimit.st",
+  "tags": [
+   "以太网",
+   "线缆长度",
+   "通信"
+  ],
+  "acc": "代入 rCableM=80、rLimitM=100 → 80（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_EthernetCableLengthLimit",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_SwitchBufferHeadroom",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_SwitchBufferHeadroom.st",
+  "tags": [
+   "交换机",
+   "缓冲余量",
+   "通信"
+  ],
+  "acc": "代入 rBufferKb=4096、rBurstKb=3500、rPorts=24 → 85.449219（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SwitchBufferHeadroom",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_RingRecoveryTime",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_RingRecoveryTime.st",
+  "tags": [
+   "环网",
+   "恢复时间",
+   "通信"
+  ],
+  "acc": "代入 rLinks=8、rHoldMs=5、rFaultDetectMs=20 → 60（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RingRecoveryTime",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_OpcuakeepaliveTimeout",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_OpcuakeepaliveTimeout.st",
+  "tags": [
+   "OPC UA",
+   "会话保活",
+   "通信"
+  ],
+  "acc": "代入 rIntervalMs=1000、rRetries=2、rLatencyMs=50 → 3050（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OpcuakeepaliveTimeout",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_TsnCycleJitter",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_TsnCycleJitter.st",
+  "tags": [
+   "TSN",
+   "周期抖动",
+   "通信"
+  ],
+  "acc": "代入 rCycleUs=250、rJitterUs=8 → 3.2（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TsnCycleJitter",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_WirelessRssiMargin",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_WirelessRssiMargin.st",
+  "tags": [
+   "无线",
+   "信号裕度",
+   "通信"
+  ],
+  "acc": "代入 rRssiDbm=-72、rSensDbm=-90 → 18（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WirelessRssiMargin",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_FiberOpticBudget",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_FiberOpticBudget.st",
+  "tags": [
+   "光缆",
+   "链路预算",
+   "通信"
+  ],
+  "acc": "代入 rTxDbm=0、rSensDbm=-28、rConnectors=4、rLenKm=5 → 25.05（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FiberOpticBudget",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_GatewayTagThroughput",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_GatewayTagThroughput.st",
+  "tags": [
+   "网关",
+   "标签吞吐",
+   "通信"
+  ],
+  "acc": "代入 rTags=500、rPeriodMs=100、rPerTagUs=20 → 10（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GatewayTagThroughput",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_ButterworthQFactor",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_ButterworthQFactor.st",
+  "tags": [
+   "巴特沃斯",
+   "品质因数",
+   "信号"
+  ],
+  "acc": "代入 rDamping=0.5 → 1（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ButterworthQFactor",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_FirTapCountEstimate",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_FirTapCountEstimate.st",
+  "tags": [
+   "FIR",
+   "抽头数",
+   "信号"
+  ],
+  "acc": "代入 rTransitionHz=100、rSampleHz=1000、rAttenDb=60 → 36.219068（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FirTapCountEstimate",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_WaveletEnergyRatio",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_WaveletEnergyRatio.st",
+  "tags": [
+   "小波",
+   "能量占比",
+   "信号"
+  ],
+  "acc": "代入 rDetailSum=300、rApproxSum=700 → 30（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WaveletEnergyRatio",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_AutocorrLagPeak",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_AutocorrLagPeak.st",
+  "tags": [
+   "自相关",
+   "滞后峰",
+   "信号"
+  ],
+  "acc": "代入 rPeakLag=25、rSampleMs=4 → 100（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AutocorrLagPeak",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_EntropyShannonValue",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_EntropyShannonValue.st",
+  "tags": [
+   "香农熵",
+   "信息量",
+   "统计"
+  ],
+  "acc": "代入 rBinCount=8、rDominantPct=40 → 88.512118（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_EntropyShannonValue",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_InterquartileSpread",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_InterquartileSpread.st",
+  "tags": [
+   "四分位距",
+   "离散度",
+   "统计"
+  ],
+  "acc": "代入 rQ1=12、rQ3=20 → 8（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_InterquartileSpread",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_PhaseLagDegrees",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_PhaseLagDegrees.st",
+  "tags": [
+   "相位滞后",
+   "频率响应",
+   "信号"
+  ],
+  "acc": "代入 rFreqHz=1、rTauS=0.1 → -32.141908（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PhaseLagDegrees",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_CoherenceBandwidth",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_CoherenceBandwidth.st",
+  "tags": [
+   "相干带宽",
+   "相关",
+   "信号"
+  ],
+  "acc": "代入 rDelaySpreadUs=2、rSymbolRateMbaud=0.05 → 0.1（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CoherenceBandwidth",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_VibrationIsoZone",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_VibrationIsoZone.st",
+  "tags": [
+   "振动",
+   "ISO 区间",
+   "维护"
+  ],
+  "acc": "代入 rRmsMmPerS=3.2 → 71.111111（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_VibrationIsoZone",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_MotorInsulationLife",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MotorInsulationLife.st",
+  "tags": [
+   "电机",
+   "绝缘寿命",
+   "维护"
+  ],
+  "acc": "代入 rTempC=130、rRatedC=120、rLifeH=40000 → 20000（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MotorInsulationLife",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_AlignmentTolerance",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_AlignmentTolerance.st",
+  "tags": [
+   "对中",
+   "偏差容限",
+   "维护"
+  ],
+  "acc": "代入 rOffsetMm=0.03、rAllowMm=0.05、rAngularMdeg=0.2、rAllowMdeg=0.5 → 60（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AlignmentTolerance",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_MtbfConfidenceLower",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MtbfConfidenceLower.st",
+  "tags": [
+   "MTBF",
+   "置信下限",
+   "维护"
+  ],
+  "acc": "代入 rMtbfH=5000、rFailures=25、rZValue=1.645 → 3355（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MtbfConfidenceLower",
+  "fam": "_r214_s12"
+ },
+ {
+  "name": "FC_DL_PmComplianceRate",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_PmComplianceRate.st",
+  "tags": [
+   "预防性维护",
+   "执行率",
+   "维护"
+  ],
+  "acc": "代入 rDoneItems=190、rPlanItems=200、rOverdueItems=6 → 95（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PmComplianceRate",
+  "fam": "_r214_s12"
+ }
+]
