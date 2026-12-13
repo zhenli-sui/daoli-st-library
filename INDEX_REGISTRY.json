@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
- "version": "v3.35.5",
- "total_components": 8341,
- "last_updated": "2026-12-13T16:10:15+08:00",
+ "version": "v3.35.6",
+ "total_components": 8361,
+ "last_updated": "2026-12-13T17:09:32+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -226681,19 +226681,559 @@
    "description": "R198-MIXED-C 件：FC_DL_DiscretizePoleCompare（前向欧拉、双线性变换）",
    "_key": "FCDLDISCRETIZEPOLECOMPARE",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FlashSmeltMatteGrade",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FlashSmeltMatteGrade.st",
+   "function_tags": [
+    "铜闪速熔炼",
+    "冰铜品位",
+    "铜锍",
+    "硫氧化",
+    "造锍"
+   ],
+   "complexity": "C2",
+   "lines": 66,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_FlashSmeltMatteGrade；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_FlashSmeltMatteGrade（铜闪速熔炼、冰铜品位）",
+   "_key": "FCDLFLASHSMELTMATTEGRADE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FloatGlassPullHeatRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FloatGlassPullHeatRate.st",
+   "function_tags": [
+    "浮法玻璃",
+    "拉引量",
+    "熔窑热耗",
+    "玻璃液",
+    "熔化率"
+   ],
+   "complexity": "C2",
+   "lines": 63,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_FloatGlassPullHeatRate；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_FloatGlassPullHeatRate（浮法玻璃、拉引量）",
+   "_key": "FCDLFLOATGLASSPULLHEATRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChlorAlkaliMembraneCaustic",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ChlorAlkaliMembraneCaustic.st",
+   "function_tags": [
+    "氯碱",
+    "离子膜",
+    "碱液浓度",
+    "盐分解率",
+    "阳极效率"
+   ],
+   "complexity": "C2",
+   "lines": 70,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_ChlorAlkaliMembraneCaustic；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_ChlorAlkaliMembraneCaustic（氯碱、离子膜）",
+   "_key": "FCDLCHLORALKALIMEMBRANECAUSTIC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WetPhosphoricExtraction",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WetPhosphoricExtraction.st",
+   "function_tags": [
+    "湿法磷酸",
+    "萃取率",
+    "过滤强度",
+    "磷石膏",
+    "磷酸"
+   ],
+   "complexity": "C2",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_WetPhosphoricExtraction；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_WetPhosphoricExtraction（湿法磷酸、萃取率）",
+   "_key": "FCDLWETPHOSPHORICEXTRACTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CaneSugarEvaporatorIntensity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CaneSugarEvaporatorIntensity.st",
+   "function_tags": [
+    "甘蔗糖厂",
+    "蒸发站",
+    "蒸发强度",
+    "蒸汽单耗",
+    "糖汁"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_CaneSugarEvaporatorIntensity；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_CaneSugarEvaporatorIntensity（甘蔗糖厂、蒸发站）",
+   "_key": "FCDLCANESUGAREVAPORATORINTENSITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RubberMixerFillFactor",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RubberMixerFillFactor.st",
+   "function_tags": [
+    "密炼机",
+    "填充系数",
+    "转子",
+    "胶料",
+    "混炼"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_RubberMixerFillFactor；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_RubberMixerFillFactor（密炼机、填充系数）",
+   "_key": "FCDLRUBBERMIXERFILLFACTOR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TenterUnitHeatConsumption",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TenterUnitHeatConsumption.st",
+   "function_tags": [
+    "印染",
+    "定型机",
+    "单位能耗",
+    "织物",
+    "热风"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_TenterUnitHeatConsumption；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_TenterUnitHeatConsumption（印染、定型机）",
+   "_key": "FCDLTENTERUNITHEATCONSUMPTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SludgeAgeSludgeYield",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SludgeAgeSludgeYield.st",
+   "function_tags": [
+    "活性污泥",
+    "污泥龄",
+    "剩余污泥",
+    "泥龄",
+    "曝气池"
+   ],
+   "complexity": "C2",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_SludgeAgeSludgeYield；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_SludgeAgeSludgeYield（活性污泥、污泥龄）",
+   "_key": "FCDLSLUDGEAGESLUDGEYIELD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BagFilterFaceVelocity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BagFilterFaceVelocity.st",
+   "function_tags": [
+    "布袋除尘",
+    "过滤风速",
+    "滤袋",
+    "清灰",
+    "含尘"
+   ],
+   "complexity": "C1",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_BagFilterFaceVelocity；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_BagFilterFaceVelocity（布袋除尘、过滤风速）",
+   "_key": "FCDLBAGFILTERFACEVELOCITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OpenPitBlastPowderFactor",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_OpenPitBlastPowderFactor.st",
+   "function_tags": [
+    "露天矿",
+    "爆破",
+    "单位炸药消耗",
+    "台阶",
+    "炮孔"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_OpenPitBlastPowderFactor；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_OpenPitBlastPowderFactor（露天矿、爆破）",
+   "_key": "FCDLOPENPITBLASTPOWDERFACTOR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WaterInjectivityIndex",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WaterInjectivityIndex.st",
+   "function_tags": [
+    "注水井",
+    "注水指数",
+    "井口压力",
+    "吸水能力",
+    "油藏"
+   ],
+   "complexity": "C1",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_WaterInjectivityIndex；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_WaterInjectivityIndex（注水井、注水指数）",
+   "_key": "FCDLWATERINJECTIVITYINDEX",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InductionBilletHeatTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_InductionBilletHeatTime.st",
+   "function_tags": [
+    "感应加热",
+    "功率密度",
+    "坯料",
+    "加热时间",
+    "锻造"
+   ],
+   "complexity": "C2",
+   "lines": 63,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_InductionBilletHeatTime；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_InductionBilletHeatTime（感应加热、功率密度）",
+   "_key": "FCDLINDUCTIONBILLETHEATTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PelletMillCapacity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PelletMillCapacity.st",
+   "function_tags": [
+    "制粒机",
+    "环模",
+    "产能",
+    "成型率",
+    "饲料"
+   ],
+   "complexity": "C2",
+   "lines": 71,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_PelletMillCapacity；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_PelletMillCapacity（制粒机、环模）",
+   "_key": "FCDLPELLETMILLCAPACITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BridgeCraneHoistPower",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_BridgeCraneHoistPower.st",
+   "function_tags": [
+    "桥式起重机",
+    "起升机构",
+    "静功率",
+    "工作级别",
+    "吊具"
+   ],
+   "complexity": "C2",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_BridgeCraneHoistPower；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-C"
+   },
+   "round": "R199-MIXED-C",
+   "description": "R199-MIXED-C 件：FC_DL_BridgeCraneHoistPower（桥式起重机、起升机构）",
+   "_key": "FCDLBRIDGECRANEHOISTPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_QFormatScaleOverflow",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_QFormatScaleOverflow.st",
+   "function_tags": [
+    "定点数",
+    "Q格式",
+    "缩放因子",
+    "溢出裕度",
+    "整型运算"
+   ],
+   "complexity": "C2",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-D"
+   },
+   "round": "R199-MIXED-D",
+   "description": "R199-MIXED-D 件：FC_DL_QFormatScaleOverflow（定点数、Q格式）",
+   "_key": "FCDLQFORMATSCALEOVERFLOW",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MinHeapOpCost",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_MinHeapOpCost.st",
+   "function_tags": [
+    "最小堆",
+    "优先队列",
+    "上浮下沉",
+    "比较次数",
+    "调度"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-D"
+   },
+   "round": "R199-MIXED-D",
+   "description": "R199-MIXED-D 件：FC_DL_MinHeapOpCost（最小堆、优先队列）",
+   "_key": "FCDLMINHEAPOPCOST",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SafetyLoopResponseBudget",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_SafetyLoopResponseBudget.st",
+   "function_tags": [
+    "安全回路",
+    "响应时间",
+    "扫描周期",
+    "执行器",
+    "时间预算"
+   ],
+   "complexity": "C1",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-D"
+   },
+   "round": "R199-MIXED-D",
+   "description": "R199-MIXED-D 件：FC_DL_SafetyLoopResponseBudget（安全回路、响应时间）",
+   "_key": "FCDLSAFETYLOOPRESPONSEBUDGET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MotorLoadEffInterp",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_MotorLoadEffInterp.st",
+   "function_tags": [
+    "电机",
+    "负载率",
+    "效率插值",
+    "能效",
+    "损耗"
+   ],
+   "complexity": "C2",
+   "lines": 61,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-D"
+   },
+   "round": "R199-MIXED-D",
+   "description": "R199-MIXED-D 件：FC_DL_MotorLoadEffInterp（电机、负载率）",
+   "_key": "FCDLMOTORLOADEFFINTERP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SystemAvailabilityCalc",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_SystemAvailabilityCalc.st",
+   "function_tags": [
+    "可用度",
+    "平均无故障时间",
+    "平均修复时间",
+    "停机",
+    "可靠性"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-D"
+   },
+   "round": "R199-MIXED-D",
+   "description": "R199-MIXED-D 件：FC_DL_SystemAvailabilityCalc（可用度、平均无故障时间）",
+   "_key": "FCDLSYSTEMAVAILABILITYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SwingingDoorCompression",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_SwingingDoorCompression.st",
+   "function_tags": [
+    "历史数据",
+    "压缩比",
+    "死区",
+    "最大偏差",
+    "趋势"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T17:09:32+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R199-MIXED-D"
+   },
+   "round": "R199-MIXED-D",
+   "description": "R199-MIXED-D 件：FC_DL_SwingingDoorCompression（历史数据、压缩比）",
+   "_key": "FCDLSWINGINGDOORCOMPRESSION",
+   "_t": "T2"
   }
  ],
  "counts": {
   "DL_Base": 1686,
   "DL_MathData": 1003,
-  "DL_Algo": 732,
-  "DL_Device": 1304,
+  "DL_Algo": 734,
+  "DL_Device": 1305,
   "DL_Motion": 524,
-  "DL_Process": 2603,
+  "DL_Process": 2616,
   "DL_Comm": 269,
-  "DL_Diag": 94,
+  "DL_Diag": 97,
   "DL_Types": 116,
-  "DL_Control": 10
+  "DL_Control": 11
  },
  "provenance": {
   "version": 1,
@@ -226703,5 +227243,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8341
+ "total": 8361
 }
