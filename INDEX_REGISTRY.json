@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
- "version": "v3.35.0",
- "total_components": 8241,
- "last_updated": "2026-12-13T11:11:29+08:00",
+ "version": "v3.35.1",
+ "total_components": 8261,
+ "last_updated": "2026-12-13T12:10:16+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -223981,17 +223981,557 @@
    "description": "R193-MIXED 件：FC_DL_HoltDoubleExpTrendCalc（双指数平滑、趋势外推）",
    "_key": "FCDLHOLTDOUBLEEXPTRENDCALC",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AmmoniaChillerSeparationTemp",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AmmoniaChillerSeparationTemp.st",
+   "function_tags": [
+    "化工",
+    "合成氨",
+    "氨冷器",
+    "分离率",
+    "氨净值"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_AmmoniaChillerSeparationTemp；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_AmmoniaChillerSeparationTemp（化工、合成氨）",
+   "_key": "FCDLAMMONIACHILLERSEPARATIONTEMP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CrackerCoilResidenceTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CrackerCoilResidenceTime.st",
+   "function_tags": [
+    "石化",
+    "乙烯",
+    "裂解炉",
+    "停留时间",
+    "炉管"
+   ],
+   "complexity": "C1",
+   "lines": 46,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_CrackerCoilResidenceTime；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_CrackerCoilResidenceTime（石化、乙烯）",
+   "_key": "FCDLCRACKERCOILRESIDENCETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VcmInitiatorHalfLifeTemp",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_VcmInitiatorHalfLifeTemp.st",
+   "function_tags": [
+    "化工",
+    "PVC",
+    "引发剂",
+    "半衰期",
+    "聚合"
+   ],
+   "complexity": "C1",
+   "lines": 41,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_VcmInitiatorHalfLifeTemp；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_VcmInitiatorHalfLifeTemp（化工、PVC）",
+   "_key": "FCDLVCMINITIATORHALFLIFETEMP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FreezeDrySublimationRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FreezeDrySublimationRate.st",
+   "function_tags": [
+    "冻干",
+    "制药",
+    "升华",
+    "传热",
+    "干燥"
+   ],
+   "complexity": "C1",
+   "lines": 42,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_FreezeDrySublimationRate；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_FreezeDrySublimationRate（冻干、制药）",
+   "_key": "FCDLFREEZEDRYSUBLIMATIONRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DetergentRinseResidueCount",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DetergentRinseResidueCount.st",
+   "function_tags": [
+    "化工",
+    "洗涤剂",
+    "漂洗",
+    "稀释",
+    "残留"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_DetergentRinseResidueCount；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_DetergentRinseResidueCount（化工、洗涤剂）",
+   "_key": "FCDLDETERGENTRINSERESIDUECOUNT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EnzymeMichaelisRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EnzymeMichaelisRate.st",
+   "function_tags": [
+    "化工",
+    "酶催化",
+    "米氏",
+    "底物抑制",
+    "生化"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_EnzymeMichaelisRate；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_EnzymeMichaelisRate（化工、酶催化）",
+   "_key": "FCDLENZYMEMICHAELISRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RailBrakeDistanceReaction",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RailBrakeDistanceReaction.st",
+   "function_tags": [
+    "轨道交通",
+    "制动",
+    "空走",
+    "黏着",
+    "列车"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_RailBrakeDistanceReaction；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_RailBrakeDistanceReaction（轨道交通、制动）",
+   "_key": "FCDLRAILBRAKEDISTANCEREACTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BiomassMoistureLhvCorrection",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BiomassMoistureLhvCorrection.st",
+   "function_tags": [
+    "生物质",
+    "含水率",
+    "低位热值",
+    "燃料",
+    "热工"
+   ],
+   "complexity": "C1",
+   "lines": 46,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_BiomassMoistureLhvCorrection；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_BiomassMoistureLhvCorrection（生物质、含水率）",
+   "_key": "FCDLBIOMASSMOISTURELHVCORRECTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LandfillGasGensetFuelRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LandfillGasGensetFuelRate.st",
+   "function_tags": [
+    "电力",
+    "填埋气",
+    "发电",
+    "气耗",
+    "机组"
+   ],
+   "complexity": "C1",
+   "lines": 43,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_LandfillGasGensetFuelRate；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_LandfillGasGensetFuelRate（电力、填埋气）",
+   "_key": "FCDLLANDFILLGASGENSETFUELRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_UhvShuntReactorRating",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_UhvShuntReactorRating.st",
+   "function_tags": [
+    "电力",
+    "电网",
+    "特高压",
+    "电抗器",
+    "补偿"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_UhvShuntReactorRating；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_UhvShuntReactorRating（电力、电网）",
+   "_key": "FCDLUHVSHUNTREACTORRATING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GasTurbineInletAirCooling",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GasTurbineInletAirCooling.st",
+   "function_tags": [
+    "电力",
+    "燃机",
+    "进气冷却",
+    "出力",
+    "发电"
+   ],
+   "complexity": "C1",
+   "lines": 37,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_GasTurbineInletAirCooling；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_GasTurbineInletAirCooling（电力、燃机）",
+   "_key": "FCDLGASTURBINEINLETAIRCOOLING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EdmDischargeEnergyRoughness",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EdmDischargeEnergyRoughness.st",
+   "function_tags": [
+    "机加工",
+    "电火花",
+    "放电能量",
+    "粗糙度",
+    "模具"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_EdmDischargeEnergyRoughness；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_EdmDischargeEnergyRoughness（机加工、电火花）",
+   "_key": "FCDLEDMDISCHARGEENERGYROUGHNESS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CompositeCureExothermPeak",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CompositeCureExothermPeak.st",
+   "function_tags": [
+    "化工",
+    "复合材料",
+    "固化",
+    "放热",
+    "峰温"
+   ],
+   "complexity": "C1",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_CompositeCureExothermPeak；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_CompositeCureExothermPeak（化工、复合材料）",
+   "_key": "FCDLCOMPOSITECUREEXOTHERMPEAK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CageAquacultureDoBalance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CageAquacultureDoBalance.st",
+   "function_tags": [
+    "农业",
+    "渔业",
+    "网箱",
+    "溶解氧",
+    "换水"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_CageAquacultureDoBalance；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-C"
+   },
+   "round": "R194-MIXED-C",
+   "description": "R194-MIXED-C 件：FC_DL_CageAquacultureDoBalance（农业、渔业）",
+   "_key": "FCDLCAGEAQUACULTUREDOBALANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ImcLambdaPidGain",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ImcLambdaPidGain.st",
+   "function_tags": [
+    "控制",
+    "内模",
+    "增益",
+    "整定",
+    "PID"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-D"
+   },
+   "round": "R194-MIXED-D",
+   "description": "R194-MIXED-D 件：FC_DL_ImcLambdaPidGain（控制、内模）",
+   "_key": "FCDLIMCLAMBDAPIDGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ExternalResetBackCalcGain",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ExternalResetBackCalcGain.st",
+   "function_tags": [
+    "控制",
+    "积分饱和",
+    "外部复位",
+    "反算",
+    "跟踪"
+   ],
+   "complexity": "C1",
+   "lines": 39,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-D"
+   },
+   "round": "R194-MIXED-D",
+   "description": "R194-MIXED-D 件：FC_DL_ExternalResetBackCalcGain（控制、积分饱和）",
+   "_key": "FCDLEXTERNALRESETBACKCALCGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DiagTransmitterSpanShift",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DiagTransmitterSpanShift.st",
+   "function_tags": [
+    "诊断",
+    "变送器",
+    "满度偏差",
+    "线性化",
+    "电流环"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-D"
+   },
+   "round": "R194-MIXED-D",
+   "description": "R194-MIXED-D 件：FC_DL_DiagTransmitterSpanShift（诊断、变送器）",
+   "_key": "FCDLDIAGTRANSMITTERSPANSHIFT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SilProofTestMaintInterval",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SilProofTestMaintInterval.st",
+   "function_tags": [
+    "功能安全",
+    "覆盖率",
+    "验证周期",
+    "周期测试",
+    "降级"
+   ],
+   "complexity": "C2",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-D"
+   },
+   "round": "R194-MIXED-D",
+   "description": "R194-MIXED-D 件：FC_DL_SilProofTestMaintInterval（功能安全、覆盖率）",
+   "_key": "FCDLSILPROOFTESTMAINTINTERVAL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BitFieldMaskOffset",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_BitFieldMaskOffset.st",
+   "function_tags": [
+    "数据结构",
+    "位域",
+    "掩码",
+    "偏移",
+    "打包"
+   ],
+   "complexity": "C1",
+   "lines": 46,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-D"
+   },
+   "round": "R194-MIXED-D",
+   "description": "R194-MIXED-D 件：FC_DL_BitFieldMaskOffset（数据结构、位域）",
+   "_key": "FCDLBITFIELDMASKOFFSET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BatchLotCheckDigit",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_BatchLotCheckDigit.st",
+   "function_tags": [
+    "批处理",
+    "批次",
+    "校验位",
+    "追溯",
+    "序列号"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T12:10:16+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R194-MIXED-D"
+   },
+   "round": "R194-MIXED-D",
+   "description": "R194-MIXED-D 件：FC_DL_BatchLotCheckDigit（批处理、批次）",
+   "_key": "FCDLBATCHLOTCHECKDIGIT",
+   "_t": "T2"
   }
  ],
  "counts": {
-  "DL_Base": 1680,
-  "DL_MathData": 985,
-  "DL_Algo": 571,
-  "DL_Device": 1166,
-  "DL_Motion": 475,
-  "DL_Process": 1783,
-  "DL_Comm": 232,
-  "DL_Diag": 53,
+  "DL_Base": 1686,
+  "DL_MathData": 1002,
+  "DL_Algo": 731,
+  "DL_Device": 1304,
+  "DL_Motion": 523,
+  "DL_Process": 2546,
+  "DL_Comm": 267,
+  "DL_Diag": 86,
   "DL_Types": 116
  },
  "provenance": {
@@ -224002,5 +224542,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8241
+ "total": 8261
 }
