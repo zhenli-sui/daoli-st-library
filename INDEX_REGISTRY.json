@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.0",
- "total_components": 8181,
- "last_updated": "2026-12-13T08:11:59+08:00",
+ "total_components": 8201,
+ "last_updated": "2026-12-13T09:24:21+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -222301,6 +222301,566 @@
    "description": "R190-MIXED-D 件：FC_DL_ValveStrokeDegradeTrendCalc（行程时间、退化）",
    "_key": "FCDLVALVESTROKEDEGRADETRENDCALC",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HydrocrackerChemH2DemandCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_HydrocrackerChemH2DemandCalc.st",
+   "function_tags": [
+    "加氢",
+    "炼油",
+    "石化",
+    "氢耗",
+    "hydrocracker",
+    "hydrogen"
+   ],
+   "complexity": "C1",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_HydrocrackerChemH2DemandCalc（加氢、炼油）",
+   "_key": "FCDLHYDROCRACKERCHEMH2DEMANDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LngAmbientVaporizerMarginCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LngAmbientVaporizerMarginCalc.st",
+   "function_tags": [
+    "液化天然气",
+    "气化器",
+    "冷能",
+    "换热裕度",
+    "lng",
+    "vaporizer"
+   ],
+   "complexity": "C1",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_LngAmbientVaporizerMarginCalc（液化天然气、气化器）",
+   "_key": "FCDLLNGAMBIENTVAPORIZERMARGINCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DeaeratorSteamDemandCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DeaeratorSteamDemandCalc.st",
+   "function_tags": [
+    "除氧器",
+    "给水",
+    "汽耗率",
+    "热力除氧",
+    "deaerator",
+    "boiler"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_DeaeratorSteamDemandCalc（除氧器、给水）",
+   "_key": "FCDLDEAERATORSTEAMDEMANDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ConcreteBatchMoistureCorrectCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ConcreteBatchMoistureCorrectCalc.st",
+   "function_tags": [
+    "混凝",
+    "搅拌站",
+    "配合比",
+    "含水率",
+    "concrete",
+    "batching"
+   ],
+   "complexity": "C1",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_ConcreteBatchMoistureCorrectCalc（混凝、搅拌站）",
+   "_key": "FCDLCONCRETEBATCHMOISTURECORRECTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AsphaltMixOilStoneRatioCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AsphaltMixOilStoneRatioCalc.st",
+   "function_tags": [
+    "沥青",
+    "拌合",
+    "油石比",
+    "骨料",
+    "asphalt",
+    "mix"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_AsphaltMixOilStoneRatioCalc（沥青、拌合）",
+   "_key": "FCDLASPHALTMIXOILSTONERATIOCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GypsumBoardDryerHeatDutyCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GypsumBoardDryerHeatDutyCalc.st",
+   "function_tags": [
+    "石膏板",
+    "窑",
+    "干燥",
+    "热负荷",
+    "gypsum",
+    "dryer"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_GypsumBoardDryerHeatDutyCalc（石膏板、窑）",
+   "_key": "FCDLGYPSUMBOARDDRYERHEATDUTYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HfcsIsomerizationFructoseYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_HfcsIsomerizationFructoseYieldCalc.st",
+   "function_tags": [
+    "食品",
+    "果葡糖浆",
+    "异构化",
+    "收率",
+    "glucose",
+    "isomerization"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_HfcsIsomerizationFructoseYieldCalc（食品、果葡糖浆）",
+   "_key": "FCDLHFCSISOMERIZATIONFRUCTOSEYIELDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BaijiuDistillLiquorYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BaijiuDistillLiquorYieldCalc.st",
+   "function_tags": [
+    "食品",
+    "发酵",
+    "白酒",
+    "蒸馏",
+    "出酒率",
+    "distillation"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_BaijiuDistillLiquorYieldCalc（食品、发酵）",
+   "_key": "FCDLBAIJIUDISTILLLIQUORYIELDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VegoilDeodorizerStripSteamCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_VegoilDeodorizerStripSteamCalc.st",
+   "function_tags": [
+    "食品",
+    "精馏",
+    "脱臭",
+    "汽提",
+    "vegetable oil",
+    "deodorizer"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_VegoilDeodorizerStripSteamCalc（食品、精馏）",
+   "_key": "FCDLVEGOILDEODORIZERSTRIPSTEAMCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SolarSaltEvapCrystalYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SolarSaltEvapCrystalYieldCalc.st",
+   "function_tags": [
+    "结晶",
+    "日晒盐",
+    "卤水",
+    "析盐",
+    "salt",
+    "crystallization"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_SolarSaltEvapCrystalYieldCalc（结晶、日晒盐）",
+   "_key": "FCDLSOLARSALTEVAPCRYSTALYIELDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_KclFlotationRecoveryCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_KclFlotationRecoveryCalc.st",
+   "function_tags": [
+    "浮选",
+    "氯化钾",
+    "回收率",
+    "精矿",
+    "flotation",
+    "kcl"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_KclFlotationRecoveryCalc（浮选、氯化钾）",
+   "_key": "FCDLKCLFLOTATIONRECOVERYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WhiteCarbonSilicaYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WhiteCarbonSilicaYieldCalc.st",
+   "function_tags": [
+    "化工",
+    "白炭黑",
+    "硅酸钠",
+    "收率",
+    "silica",
+    "precipitated"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_WhiteCarbonSilicaYieldCalc（化工、白炭黑）",
+   "_key": "FCDLWHITECARBONSILICAYIELDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LfpPrecursorMolarRatioCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LfpPrecursorMolarRatioCalc.st",
+   "function_tags": [
+    "锂电",
+    "磷酸铁锂",
+    "前驱体",
+    "摩尔比",
+    "lfp",
+    "precursor"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_LfpPrecursorMolarRatioCalc（锂电、磷酸铁锂）",
+   "_key": "FCDLLFPPRECURSORMOLARRATIOCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WaferDiamondSawYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WaferDiamondSawYieldCalc.st",
+   "function_tags": [
+    "半导体",
+    "硅片",
+    "切割",
+    "出片率",
+    "wafer",
+    "diamond"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_WaferDiamondSawYieldCalc（半导体、硅片）",
+   "_key": "FCDLWAFERDIAMONDSAWYIELDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PadeDelayPhaseErrorCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_PadeDelayPhaseErrorCalc.st",
+   "function_tags": [
+    "控制",
+    "纯滞后",
+    "pade",
+    "相位裕度",
+    "delay",
+    "stability"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:21+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_PadeDelayPhaseErrorCalc（控制、纯滞后）",
+   "_key": "FCDLPADEDELAYPHASEERRORCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DpTransmitterSqrtShiftCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_DpTransmitterSqrtShiftCalc.st",
+   "function_tags": [
+    "数学",
+    "差压",
+    "开方",
+    "迁移",
+    "transmitter",
+    "flow"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:21+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_DpTransmitterSqrtShiftCalc（数学、差压）",
+   "_key": "FCDLDPTRANSMITTERSQRTSHIFTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DiagSifBypassPfdImpactCalc",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_DiagSifBypassPfdImpactCalc.st",
+   "function_tags": [
+    "诊断",
+    "功能安全",
+    "旁路时间",
+    "联锁",
+    "bypass",
+    "impact"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:21+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_DiagSifBypassPfdImpactCalc（诊断、功能安全）",
+   "_key": "FCDLDIAGSIFBYPASSPFDIMPACTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AccumulatorHoldTimeCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_AccumulatorHoldTimeCalc.st",
+   "function_tags": [
+    "保压时间",
+    "蓄能器",
+    "泄漏排油",
+    "accumulator",
+    "holdtime",
+    "discharge"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:21+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_AccumulatorHoldTimeCalc（保压时间、蓄能器）",
+   "_key": "FCDLACCUMULATORHOLDTIMECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_JacketCoolingWaterFlowCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_JacketCoolingWaterFlowCalc.st",
+   "function_tags": [
+    "批处理",
+    "夹套",
+    "冷却水量",
+    "传热平衡",
+    "jacket",
+    "flowrate"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:21+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_JacketCoolingWaterFlowCalc（批处理、夹套）",
+   "_key": "FCDLJACKETCOOLINGWATERFLOWCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AdcEnobFromSinadCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_AdcEnobFromSinadCalc.st",
+   "function_tags": [
+    "有效位数",
+    "量化台阶",
+    "adc",
+    "enob",
+    "quantization",
+    "sinad"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T09:24:21+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R191-MIXED-B1"
+   },
+   "round": "R191-MIXED-B1",
+   "description": "R191-MIXED-B1 件：FC_DL_AdcEnobFromSinadCalc（有效位数、量化台阶）",
+   "_key": "FCDLADCENOBFROMSINADCALC",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -222322,5 +222882,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8181
+ "total": 8201
 }
