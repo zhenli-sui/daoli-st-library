@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
- "version": "v3.35.4",
- "total_components": 8321,
- "last_updated": "2026-12-13T15:09:43+08:00",
+ "version": "v3.35.5",
+ "total_components": 8341,
+ "last_updated": "2026-12-13T16:10:15+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -226141,19 +226141,559 @@
    "description": "R197-MIXED-D 件：FC_DL_SafetyChainResponseTime（安全链、响应时间）",
    "_key": "FCDLSAFETYCHAINRESPONSETIME",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AluCellDcAcEnergy",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AluCellDcAcEnergy.st",
+   "function_tags": [
+    "铝电解槽",
+    "直流电耗",
+    "交流电耗",
+    "整流效率",
+    "系列电流"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_AluCellDcAcEnergy；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_AluCellDcAcEnergy（铝电解槽、直流电耗）",
+   "_key": "FCDLALUCELLDCACENERGY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BlastFurnaceCokeFuelRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BlastFurnaceCokeFuelRate.st",
+   "function_tags": [
+    "高炉",
+    "焦比",
+    "燃料比",
+    "喷煤",
+    "风耗"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_BlastFurnaceCokeFuelRate；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_BlastFurnaceCokeFuelRate（高炉、焦比）",
+   "_key": "FCDLBLASTFURNACECOKEFUELRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CasterSolidificationLength",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CasterSolidificationLength.st",
+   "function_tags": [
+    "连铸",
+    "凝固终点",
+    "冶金长度",
+    "坯壳厚度",
+    "凝固系数"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_CasterSolidificationLength；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_CasterSolidificationLength（连铸、凝固终点）",
+   "_key": "FCDLCASTERSOLIDIFICATIONLENGTH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ConverterOxygenBlow",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ConverterOxygenBlow.st",
+   "function_tags": [
+    "转炉",
+    "供氧强度",
+    "吹炼时间",
+    "脱碳",
+    "氧耗"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_ConverterOxygenBlow；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_ConverterOxygenBlow（转炉、供氧强度）",
+   "_key": "FCDLCONVERTEROXYGENBLOW",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BallMillFillSpeedRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BallMillFillSpeedRatio.st",
+   "function_tags": [
+    "球磨机",
+    "充填率",
+    "临界转速",
+    "装球量",
+    "磨矿"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_BallMillFillSpeedRatio；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_BallMillFillSpeedRatio（球磨机、充填率）",
+   "_key": "FCDLBALLMILLFILLSPEEDRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FlotationTimeReagentDose",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FlotationTimeReagentDose.st",
+   "function_tags": [
+    "浮选机",
+    "浮选时间",
+    "药剂单耗",
+    "矿浆",
+    "有效容积"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_FlotationTimeReagentDose；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_FlotationTimeReagentDose（浮选机、浮选时间）",
+   "_key": "FCDLFLOTATIONTIMEREAGENTDOSE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RollerKilnFiringHeat",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RollerKilnFiringHeat.st",
+   "function_tags": [
+    "辊道窑",
+    "烧成热耗",
+    "陶瓷",
+    "单位热耗",
+    "坯体"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_RollerKilnFiringHeat；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_RollerKilnFiringHeat（辊道窑、烧成热耗）",
+   "_key": "FCDLROLLERKILNFIRINGHEAT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_KraftCookingHFactor",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_KraftCookingHFactor.st",
+   "function_tags": [
+    "硫酸盐法",
+    "蒸煮",
+    "H因子",
+    "制浆",
+    "保温时间"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_KraftCookingHFactor；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_KraftCookingHFactor（硫酸盐法、蒸煮）",
+   "_key": "FCDLKRAFTCOOKINGHFACTOR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RoRecoveryBrineSalt",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RoRecoveryBrineSalt.st",
+   "function_tags": [
+    "反渗透",
+    "回收率",
+    "浓水含盐",
+    "产水量",
+    "膜组件"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_RoRecoveryBrineSalt；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_RoRecoveryBrineSalt（反渗透、回收率）",
+   "_key": "FCDLRORECOVERYBRINESALT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GasThrottleTempDrop",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GasThrottleTempDrop.st",
+   "function_tags": [
+    "天然气",
+    "节流",
+    "焦耳汤姆逊",
+    "温降",
+    "水合物"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_GasThrottleTempDrop；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_GasThrottleTempDrop（天然气、节流）",
+   "_key": "FCDLGASTHROTTLETEMPDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PumpingUnitPumpEfficiency",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PumpingUnitPumpEfficiency.st",
+   "function_tags": [
+    "抽油机",
+    "泵效",
+    "理论排量",
+    "冲程",
+    "冲次"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_PumpingUnitPumpEfficiency；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_PumpingUnitPumpEfficiency（抽油机、泵效）",
+   "_key": "FCDLPUMPINGUNITPUMPEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MineVentilationOrifice",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MineVentilationOrifice.st",
+   "function_tags": [
+    "矿井通风",
+    "等积孔",
+    "风阻",
+    "负压",
+    "风量"
+   ],
+   "complexity": "C1",
+   "lines": 46,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_MineVentilationOrifice；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_MineVentilationOrifice（矿井通风、等积孔）",
+   "_key": "FCDLMINEVENTILATIONORIFICE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ElevatorBalanceFactor",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ElevatorBalanceFactor.st",
+   "function_tags": [
+    "电梯",
+    "平衡系数",
+    "对重",
+    "曳引",
+    "不平衡载荷"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_ElevatorBalanceFactor；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_ElevatorBalanceFactor（电梯、平衡系数）",
+   "_key": "FCDLELEVATORBALANCEFACTOR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AgvFleetSizing",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AgvFleetSizing.st",
+   "function_tags": [
+    "AGV",
+    "台数配置",
+    "循环时间",
+    "节拍",
+    "搬运能力"
+   ],
+   "complexity": "C2",
+   "lines": 67,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_AgvFleetSizing；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_AgvFleetSizing（AGV、台数配置）",
+   "_key": "FCDLAGVFLEETSIZING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SecondOrderSpecMetrics",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_SecondOrderSpecMetrics.st",
+   "function_tags": [
+    "二阶系统",
+    "阻尼比",
+    "超调量",
+    "调节时间",
+    "峰值时间"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_SecondOrderSpecMetrics；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_SecondOrderSpecMetrics（二阶系统、阻尼比）",
+   "_key": "FCDLSECONDORDERSPECMETRICS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CusumDriftAlarm",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_CusumDriftAlarm.st",
+   "function_tags": [
+    "CUSUM",
+    "累积和",
+    "统计过程控制",
+    "决策界限",
+    "漂移"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_CusumDriftAlarm；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_CusumDriftAlarm（CUSUM、累积和）",
+   "_key": "FCDLCUSUMDRIFTALARM",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SafetyFailureFractionCalc",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_SafetyFailureFractionCalc.st",
+   "function_tags": [
+    "安全失效分数",
+    "SFF",
+    "硬件容错",
+    "失效率",
+    "安全仪表"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_SafetyFailureFractionCalc；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_SafetyFailureFractionCalc（安全失效分数、SFF）",
+   "_key": "FCDLSAFETYFAILUREFRACTIONCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_JacketAreaSizing",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_JacketAreaSizing.st",
+   "function_tags": [
+    "反应釜",
+    "夹套",
+    "换热面积",
+    "传热系数",
+    "升温"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_JacketAreaSizing；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_JacketAreaSizing（反应釜、夹套）",
+   "_key": "FCDLJACKETAREASIZING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BloomFilterFalsePositive",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_BloomFilterFalsePositive.st",
+   "function_tags": [
+    "布隆过滤器",
+    "误判率",
+    "位数组",
+    "哈希",
+    "概率结构"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_BloomFilterFalsePositive；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_BloomFilterFalsePositive（布隆过滤器、误判率）",
+   "_key": "FCDLBLOOMFILTERFALSEPOSITIVE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DiscretizePoleCompare",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_DiscretizePoleCompare.st",
+   "function_tags": [
+    "前向欧拉",
+    "双线性变换",
+    "离散极点",
+    "稳定性判据",
+    "时间常数"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T16:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_DiscretizePoleCompare；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R198-MIXED-C"
+   },
+   "round": "R198-MIXED-C",
+   "description": "R198-MIXED-C 件：FC_DL_DiscretizePoleCompare（前向欧拉、双线性变换）",
+   "_key": "FCDLDISCRETIZEPOLECOMPARE",
+   "_t": "T2"
   }
  ],
  "counts": {
   "DL_Base": 1686,
   "DL_MathData": 1003,
-  "DL_Algo": 731,
+  "DL_Algo": 732,
   "DL_Device": 1304,
   "DL_Motion": 524,
-  "DL_Process": 2588,
+  "DL_Process": 2603,
   "DL_Comm": 269,
-  "DL_Diag": 93,
+  "DL_Diag": 94,
   "DL_Types": 116,
-  "DL_Control": 7
+  "DL_Control": 10
  },
  "provenance": {
   "version": 1,
@@ -226163,5 +226703,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8321
+ "total": 8341
 }
