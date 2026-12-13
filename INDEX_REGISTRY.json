@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.8",
- "total_components": 9157,
- "last_updated": "2026-12-14T02:20:49+08:00",
+ "total_components": 9465,
+ "last_updated": "2026-12-14T03:33:53+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -245291,21 +245291,6489 @@
    },
    "_key": "BITMAPCARDINALITYERROR",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_KilnTertiaryAirRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_KilnTertiaryAirRatio.st",
+   "function_tags": [
+    "分解炉",
+    "三次风",
+    "配风比例"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "KILNTERTIARYAIRRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CementMillGrindingAidDose",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CementMillGrindingAidDose.st",
+   "function_tags": [
+    "助磨剂",
+    "掺量",
+    "水泥磨"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CEMENTMILLGRINDINGAIDDOSE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RawMillSeparationEfficiency",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RawMillSeparationEfficiency.st",
+   "function_tags": [
+    "生料",
+    "选粉",
+    "分离效率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "RAWMILLSEPARATIONEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_KilnClinkerHeatRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_KilnClinkerHeatRate.st",
+   "function_tags": [
+    "回转窑",
+    "熟料热耗",
+    "标准煤"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "KILNCLINKERHEATRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BallMillMediaChargeMass",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_BallMillMediaChargeMass.st",
+   "function_tags": [
+    "球磨机",
+    "研磨体",
+    "填充率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BALLMILLMEDIACHARGEMASS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GlassFurnacePullRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_GlassFurnacePullRate.st",
+   "function_tags": [
+    "玻璃窑",
+    "拉引量",
+    "熔化面积"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "GLASSFURNACEPULLRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FurnaceWallHeatFlux",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FurnaceWallHeatFlux.st",
+   "function_tags": [
+    "窑墙",
+    "热流密度",
+    "导热"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FURNACEWALLHEATFLUX",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RefractoryExpansionJoint",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RefractoryExpansionJoint.st",
+   "function_tags": [
+    "膨胀缝",
+    "热膨胀",
+    "耐火砌体"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "REFRACTORYEXPANSIONJOINT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PicklingLineAcidConsumption",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PicklingLineAcidConsumption.st",
+   "function_tags": [
+    "酸洗",
+    "酸耗",
+    "带钢"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PICKLINGLINEACIDCONSUMPTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ZincPotDrossRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ZincPotDrossRate.st",
+   "function_tags": [
+    "热镀锌",
+    "锌锅",
+    "浮渣率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ZINCPOTDROSSRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StripAnnealingSoakTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_StripAnnealingSoakTime.st",
+   "function_tags": [
+    "连退",
+    "均热",
+    "带速"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "STRIPANNEALINGSOAKTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LadlePreheatGasRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LadlePreheatGasRate.st",
+   "function_tags": [
+    "钢包",
+    "烘烤",
+    "煤气单耗"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LADLEPREHEATGASRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MoldCoolingWaterDeltaT",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MoldCoolingWaterDeltaT.st",
+   "function_tags": [
+    "结晶器",
+    "冷却水温升",
+    "热流"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MOLDCOOLINGWATERDELTAT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MoldOscillationFrequency",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MoldOscillationFrequency.st",
+   "function_tags": [
+    "结晶器",
+    "振动频率",
+    "振痕间距"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MOLDOSCILLATIONFREQUENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoilerWindingDiameter",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CoilerWindingDiameter.st",
+   "function_tags": [
+    "卷取",
+    "卷径",
+    "卷重"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "COILERWINDINGDIAMETER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WireDrawingReduction",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WireDrawingReduction.st",
+   "function_tags": [
+    "拉丝",
+    "减面率",
+    "道次"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WIREDRAWINGREDUCTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_KraftAlkaliCharge",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_KraftAlkaliCharge.st",
+   "function_tags": [
+    "蒸煮",
+    "用碱量",
+    "活性碱"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "KRAFTALKALICHARGE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BlackLiquorSolidsBalance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BlackLiquorSolidsBalance.st",
+   "function_tags": [
+    "黑液",
+    "固形物",
+    "蒸发"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BLACKLIQUORSOLIDSBALANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WorkRollCoolingHeatRemoval",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_WorkRollCoolingHeatRemoval.st",
+   "function_tags": [
+    "轧辊",
+    "冷却水",
+    "热流"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WORKROLLCOOLINGHEATREMOVAL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BagFilterPulseAirVolume",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_BagFilterPulseAirVolume.st",
+   "function_tags": [
+    "布袋除尘",
+    "脉冲喷吹",
+    "耗气量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BAGFILTERPULSEAIRVOLUME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DryerSteamEconomy",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_DryerSteamEconomy.st",
+   "function_tags": [
+    "烘缸",
+    "蒸汽经济性",
+    "蒸发"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DRYERSTEAMECONOMY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PressSectionDrynessGain",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PressSectionDrynessGain.st",
+   "function_tags": [
+    "压榨",
+    "干度提升",
+    "出压榨"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PRESSSECTIONDRYNESSGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LadleLiningLifeCycles",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LadleLiningLifeCycles.st",
+   "function_tags": [
+    "钢包",
+    "包衬",
+    "寿命"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LADLELININGLIFECYCLES",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DeaeratorVentSteamLoss",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_DeaeratorVentSteamLoss.st",
+   "function_tags": [
+    "除氧器",
+    "排汽损失",
+    "热经济"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DEAERATORVENTSTEAMLOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoolingTowerSprayDensity",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CoolingTowerSprayDensity.st",
+   "function_tags": [
+    "冷却塔",
+    "淋水密度",
+    "填料"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "COOLINGTOWERSPRAYDENSITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChimneyDraftPa",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ChimneyDraftPa.st",
+   "function_tags": [
+    "烟囱",
+    "自生抽力",
+    "浮力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CHIMNEYDRAFTPA",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StaticMixerPressureDrop",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_StaticMixerPressureDrop.st",
+   "function_tags": [
+    "静态混合器",
+    "压降",
+    "阻力系数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "STATICMIXERPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ActuatorStrokeTime",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_ActuatorStrokeTime.st",
+   "function_tags": [
+    "执行器",
+    "行程时间",
+    "校验"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ACTUATORSTROKETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OnOffDutyCycle",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_OnOffDutyCycle.st",
+   "function_tags": [
+    "位式控制",
+    "占空比",
+    "周期"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ONOFFDUTYCYCLE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AlarmDelayOnTime",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_AlarmDelayOnTime.st",
+   "function_tags": [
+    "报警延时",
+    "去抖",
+    "确认时间"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ALARMDELAYONTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RateOfChangeAlarmMargin",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_RateOfChangeAlarmMargin.st",
+   "function_tags": [
+    "变化速率",
+    "报警余量",
+    "爬坡"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "RATEOFCHANGEALARMMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LinearGuideLifeKm",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_LinearGuideLifeKm.st",
+   "function_tags": [
+    "直线导轨",
+    "额定寿命",
+    "动载荷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LINEARGUIDELIFEKM",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScrewBucklingLoad",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_ScrewBucklingLoad.st",
+   "function_tags": [
+    "丝杠",
+    "压杆稳定",
+    "临界载荷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SCREWBUCKLINGLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AccelerationTorque",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_AccelerationTorque.st",
+   "function_tags": [
+    "转矩",
+    "转动惯量",
+    "角加速度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ACCELERATIONTORQUE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MultiTurnEncoderValue",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_MultiTurnEncoderValue.st",
+   "function_tags": [
+    "多圈编码器",
+    "圈数",
+    "绝对值还原"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MULTITURNENCODERVALUE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FixedPointRawToEng",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_FixedPointRawToEng.st",
+   "function_tags": [
+    "定点标定",
+    "量程换算",
+    "原始码"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FIXEDPOINTRAWTOENG",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ModbusScalingGain",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_ModbusScalingGain.st",
+   "function_tags": [
+    "通讯标定",
+    "增益",
+    "寄存器"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MODBUSSCALINGGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OeeAvailability",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_OeeAvailability.st",
+   "function_tags": [
+    "OEE",
+    "可用率",
+    "计划时间"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "OEEAVAILABILITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WeibullBetaTwoPoint",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_WeibullBetaTwoPoint.st",
+   "function_tags": [
+    "威布尔",
+    "形状参数",
+    "可靠性"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WEIBULLBETATWOPOINT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SprocketPitchDiameter",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SprocketPitchDiameter.st",
+   "function_tags": [
+    "链轮",
+    "分度圆",
+    "节距"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:06:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SPROCKETPITCHDIAMETER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DesiccantPurgeRatio",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_DesiccantPurgeRatio.st",
+   "function_tags": [
+    "吸附干燥",
+    "再生气耗",
+    "切换周期"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DESICCANTPURGERATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ExpansionTankEffectiveVolume",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ExpansionTankEffectiveVolume.st",
+   "function_tags": [
+    "膨胀水箱",
+    "定压",
+    "系统水量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "EXPANSIONTANKEFFECTIVEVOLUME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PipeInsulationLossPerM",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PipeInsulationLossPerM.st",
+   "function_tags": [
+    "保温管",
+    "散热损失",
+    "导热"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PIPEINSULATIONLOSSPERM",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DuctFrictionPerMeter",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_DuctFrictionPerMeter.st",
+   "function_tags": [
+    "风管",
+    "沿程阻力",
+    "比摩阻"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DUCTFRICTIONPERMETER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RotaryValveAirLeakage",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_RotaryValveAirLeakage.st",
+   "function_tags": [
+    "旋转阀",
+    "漏风率",
+    "气力输送"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ROTARYVALVEAIRLEAKAGE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PneumaticSolidGasRatio",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PneumaticSolidGasRatio.st",
+   "function_tags": [
+    "气力输送",
+    "气固比",
+    "输送浓度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PNEUMATICSOLIDGASRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SoftenerSaltConsumption",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SoftenerSaltConsumption.st",
+   "function_tags": [
+    "软化水",
+    "盐耗",
+    "树脂"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SOFTENERSALTCONSUMPTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LimeSofteningDose",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LimeSofteningDose.st",
+   "function_tags": [
+    "石灰软化",
+    "投加量",
+    "硬度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LIMESOFTENINGDOSE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MeteringPumpStrokeVolume",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_MeteringPumpStrokeVolume.st",
+   "function_tags": [
+    "计量泵",
+    "冲程",
+    "流量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "METERINGPUMPSTROKEVOLUME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AgitatorPowerRequirement",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_AgitatorPowerRequirement.st",
+   "function_tags": [
+    "搅拌",
+    "功率准数",
+    "桨叶"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "AGITATORPOWERREQUIREMENT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FlangeGasketSeatingStress",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_FlangeGasketSeatingStress.st",
+   "function_tags": [
+    "法兰",
+    "垫片",
+    "预紧比压"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FLANGEGASKETSEATINGSTRESS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CylinderThrustForce",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_CylinderThrustForce.st",
+   "function_tags": [
+    "气缸",
+    "推力",
+    "工作压力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CYLINDERTHRUSTFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VenturiFlowDifferential",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_VenturiFlowDifferential.st",
+   "function_tags": [
+    "文丘里",
+    "差压",
+    "流量系数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "VENTURIFLOWDIFFERENTIAL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ElectromagneticFlowEmf",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ElectromagneticFlowEmf.st",
+   "function_tags": [
+    "电磁流量计",
+    "感应电动势",
+    "流速"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ELECTROMAGNETICFLOWEMF",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RadarLevelEchoTime",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_RadarLevelEchoTime.st",
+   "function_tags": [
+    "雷达液位",
+    "回波时间",
+    "介电常数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "RADARLEVELECHOTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DifferentialPressureLevel",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_DifferentialPressureLevel.st",
+   "function_tags": [
+    "差压液位",
+    "量程",
+    "密度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DIFFERENTIALPRESSURELEVEL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LoadCellBridgeOutput",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LoadCellBridgeOutput.st",
+   "function_tags": [
+    "称重传感器",
+    "桥路输出",
+    "激励电压"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LOADCELLBRIDGEOUTPUT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WeighFeederFeedRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_WeighFeederFeedRate.st",
+   "function_tags": [
+    "定量给料机",
+    "给料量",
+    "皮带负荷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WEIGHFEEDERFEEDRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ThermowellImmersionDepth",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ThermowellImmersionDepth.st",
+   "function_tags": [
+    "热电偶套管",
+    "插入深度",
+    "响应"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "THERMOWELLIMMERSIONDEPTH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ValveStemPackingFriction",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ValveStemPackingFriction.st",
+   "function_tags": [
+    "阀杆",
+    "填料摩擦",
+    "摩擦力矩"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "VALVESTEMPACKINGFRICTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DuctLeakageClassRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_DuctLeakageClassRate.st",
+   "function_tags": [
+    "风管漏风",
+    "漏风率",
+    "静压"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DUCTLEAKAGECLASSRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LaminarHoodPressureDrop",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LaminarHoodPressureDrop.st",
+   "function_tags": [
+    "层流罩",
+    "过滤压降",
+    "初阻力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LAMINARHOODPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InductionHeatingPower",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_InductionHeatingPower.st",
+   "function_tags": [
+    "感应加热",
+    "功率",
+    "比热容"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "INDUCTIONHEATINGPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ResistanceWeldingCurrent",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_ResistanceWeldingCurrent.st",
+   "function_tags": [
+    "电阻焊",
+    "焊接电流",
+    "二次电压"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "RESISTANCEWELDINGCURRENT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LaserWeldEnergyDensity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LaserWeldEnergyDensity.st",
+   "function_tags": [
+    "激光焊",
+    "能量密度",
+    "光斑"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LASERWELDENERGYDENSITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EbwVacuumPumpdownTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EbwVacuumPumpdownTime.st",
+   "function_tags": [
+    "电子束焊",
+    "抽真空时间",
+    "漏率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "EBWVACUUMPUMPDOWNTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StandardVolumeFlow",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_StandardVolumeFlow.st",
+   "function_tags": [
+    "标况流量",
+    "温压补偿",
+    "换算"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "STANDARDVOLUMEFLOW",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StackDustCorrection",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_StackDustCorrection.st",
+   "function_tags": [
+    "排放浓度",
+    "过量空气系数",
+    "折算"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "STACKDUSTCORRECTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MotorAccelStartTime",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_MotorAccelStartTime.st",
+   "function_tags": [
+    "电机",
+    "启动时间",
+    "加速转矩"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MOTORACCELSTARTTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BrakeEnergyPerStop",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_BrakeEnergyPerStop.st",
+   "function_tags": [
+    "制动器",
+    "制动能量",
+    "惯量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BRAKEENERGYPERSTOP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GearboxThermalRating",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_GearboxThermalRating.st",
+   "function_tags": [
+    "减速机",
+    "热功率",
+    "油温"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "GEARBOXTHERMALRATING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BearingRatingLifeL10",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_BearingRatingLifeL10.st",
+   "function_tags": [
+    "轴承",
+    "额定寿命",
+    "当量动载荷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BEARINGRATINGLIFEL10",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_KeyShearCheck",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_KeyShearCheck.st",
+   "function_tags": [
+    "平键",
+    "剪切强度",
+    "挤压强度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "KEYSHEARCHECK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ServoInertiaMismatchRatio",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_ServoInertiaMismatchRatio.st",
+   "function_tags": [
+    "伺服",
+    "惯量比",
+    "负载"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SERVOINERTIAMISMATCHRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CouplingTorqueRating",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_CouplingTorqueRating.st",
+   "function_tags": [
+    "联轴器",
+    "工况系数",
+    "额定转矩"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "COUPLINGTORQUERATING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BearingOilFlowRate",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_BearingOilFlowRate.st",
+   "function_tags": [
+    "滑动轴承",
+    "润滑油量",
+    "供油"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BEARINGOILFLOWRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GreaseRelubInterval",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_GreaseRelubInterval.st",
+   "function_tags": [
+    "润滑脂",
+    "补加周期",
+    "转速"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "GREASERELUBINTERVAL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScanTimeUtilization",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_ScanTimeUtilization.st",
+   "function_tags": [
+    "扫描时间",
+    "占用率",
+    "实时性"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SCANTIMEUTILIZATION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LinkRetryBackoff",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_LinkRetryBackoff.st",
+   "function_tags": [
+    "重试退避",
+    "二次退避",
+    "链路"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LINKRETRYBACKOFF",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ThresholdHysteresisBand",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_ThresholdHysteresisBand.st",
+   "function_tags": [
+    "滞环",
+    "阈值带宽",
+    "抖动"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:10:15+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "THRESHOLDHYSTERESISBAND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SealLeakRatePam3s",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SealLeakRatePam3s.st",
+   "function_tags": [
+    "密封",
+    "泄漏率",
+    "压差"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SEALLEAKRATEPAM3S",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CastingYieldRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CastingYieldRate.st",
+   "function_tags": [
+    "铸造",
+    "成品率",
+    "浇冒口"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CASTINGYIELDRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoreBinderRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CoreBinderRatio.st",
+   "function_tags": [
+    "芯砂",
+    "树脂加入量",
+    "强度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "COREBINDERRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MeltingLossRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MeltingLossRate.st",
+   "function_tags": [
+    "熔炼",
+    "烧损率",
+    "炉料"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MELTINGLOSSRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FurnaceTapToTapTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FurnaceTapToTapTime.st",
+   "function_tags": [
+    "电炉",
+    "冶炼周期",
+    "通电时间"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FURNACETAPTOTAPTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LarsonMillerParameter",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LarsonMillerParameter.st",
+   "function_tags": [
+    "回火参数",
+    "拉森米勒",
+    "蠕变"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LARSONMILLERPARAMETER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_QuenchMediumTempRise",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_QuenchMediumTempRise.st",
+   "function_tags": [
+    "淬火介质",
+    "温升",
+    "热平衡"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "QUENCHMEDIUMTEMPRISE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AstmGrainSizeNo",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AstmGrainSizeNo.st",
+   "function_tags": [
+    "晶粒度",
+    "ASTM",
+    "截点"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ASTMGRAINSIZENO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PicklingIronLossRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PicklingIronLossRate.st",
+   "function_tags": [
+    "酸洗",
+    "铁损",
+    "氧化铁皮"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PICKLINGIRONLOSSRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WortBoilIntensity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WortBoilIntensity.st",
+   "function_tags": [
+    "麦汁",
+    "煮沸强度",
+    "蒸发率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WORTBOILINTENSITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FermenterOxygenUptake",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FermenterOxygenUptake.st",
+   "function_tags": [
+    "发酵",
+    "耗氧速率",
+    "溶氧"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FERMENTEROXYGENUPTAKE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SprayDryerEvapCapacity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SprayDryerEvapCapacity.st",
+   "function_tags": [
+    "喷雾干燥",
+    "蒸发强度",
+    "干燥塔"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SPRAYDRYEREVAPCAPACITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FluidBedDryMoistureRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FluidBedDryMoistureRate.st",
+   "function_tags": [
+    "流化床干燥",
+    "蒸发强度",
+    "床面积"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FLUIDBEDDRYMOISTURERATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ElectrolyteFillVolume",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ElectrolyteFillVolume.st",
+   "function_tags": [
+    "电解液",
+    "注液量",
+    "电芯"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ELECTROLYTEFILLVOLUME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PvTempCoeffPowerLoss",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PvTempCoeffPowerLoss.st",
+   "function_tags": [
+    "光伏",
+    "温度系数",
+    "出力损失"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PVTEMPCOEFFPOWERLOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScrCatalystVolume",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ScrCatalystVolume.st",
+   "function_tags": [
+    "脱硝",
+    "催化剂体积",
+    "空速"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SCRCATALYSTVOLUME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoolingWaterConcentrationRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CoolingWaterConcentrationRatio.st",
+   "function_tags": [
+    "循环水",
+    "浓缩倍率",
+    "补水"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "COOLINGWATERCONCENTRATIONRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BoilerBlowdownRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BoilerBlowdownRatio.st",
+   "function_tags": [
+    "锅炉",
+    "排污率",
+    "含盐量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BOILERBLOWDOWNRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AirSeparationO2Power",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AirSeparationO2Power.st",
+   "function_tags": [
+    "制氧",
+    "单位电耗",
+    "氧产量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "AIRSEPARATIONO2POWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SolarCollectorEfficiency",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SolarCollectorEfficiency.st",
+   "function_tags": [
+    "太阳能集热",
+    "集热效率",
+    "辐照"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SOLARCOLLECTOREFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InjectionShotCapacity",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_InjectionShotCapacity.st",
+   "function_tags": [
+    "注塑",
+    "注射量",
+    "螺杆"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "INJECTIONSHOTCAPACITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RubberCuringTime",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_RubberCuringTime.st",
+   "function_tags": [
+    "硫化",
+    "正硫化时间",
+    "厚壁"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "RUBBERCURINGTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BondCrushWorkIndex",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_BondCrushWorkIndex.st",
+   "function_tags": [
+    "破碎",
+    "邦德功指数",
+    "功耗"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BONDCRUSHWORKINDEX",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BeltCapacityTph",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_BeltCapacityTph.st",
+   "function_tags": [
+    "皮带输送机",
+    "输送能力",
+    "断面"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BELTCAPACITYTPH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HoistMotorPower",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_HoistMotorPower.st",
+   "function_tags": [
+    "起重",
+    "起升功率",
+    "起重量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "HOISTMOTORPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StackerReclaimRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_StackerReclaimRate.st",
+   "function_tags": [
+    "堆取料机",
+    "取料能力",
+    "斗轮"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "STACKERRECLAIMRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CableVoltageDropPct",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_CableVoltageDropPct.st",
+   "function_tags": [
+    "电缆",
+    "电压降",
+    "截面积"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CABLEVOLTAGEDROPPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VfdHarmonicThd",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_VfdHarmonicThd.st",
+   "function_tags": [
+    "变频器",
+    "谐波畸变",
+    "总谐波"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "VFDHARMONICTHD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_UpsBackupTimeMin",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_UpsBackupTimeMin.st",
+   "function_tags": [
+    "UPS",
+    "后备时间",
+    "电池容量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "UPSBACKUPTIMEMIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BatteryCDischargeRate",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_BatteryCDischargeRate.st",
+   "function_tags": [
+    "电池",
+    "放电倍率",
+    "容量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BATTERYCDISCHARGERATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GeneratorH2PurityDrop",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_GeneratorH2PurityDrop.st",
+   "function_tags": [
+    "氢冷发电机",
+    "漏氢量",
+    "纯度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "GENERATORH2PURITYDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ChainPitchElongation",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_ChainPitchElongation.st",
+   "function_tags": [
+    "链条",
+    "伸长率",
+    "磨损"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CHAINPITCHELONGATION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MessageLengthBudget",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_MessageLengthBudget.st",
+   "function_tags": [
+    "报文长度",
+    "预算",
+    "余量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MESSAGELENGTHBUDGET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RoundToResolution",
+   "category": "DL_Base",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Base\\FC_DL_RoundToResolution.st",
+   "function_tags": [
+    "取整",
+    "分辨率",
+    "工程量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ROUNDTORESOLUTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StdDevStandardError",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_StdDevStandardError.st",
+   "function_tags": [
+    "标准误",
+    "置信区间",
+    "样本量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "STDDEVSTANDARDERROR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LinearScaleInterp",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_LinearScaleInterp.st",
+   "function_tags": [
+    "线性插值",
+    "折线",
+    "标定表"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LINEARSCALEINTERP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CpkFromTolerance",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_CpkFromTolerance.st",
+   "function_tags": [
+    "Cpk",
+    "公差",
+    "过程能力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CPKFROMTOLERANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GrRPercentStudy",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_GrRPercentStudy.st",
+   "function_tags": [
+    "GRR",
+    "测量系统",
+    "重复性"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "GRRPERCENTSTUDY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_XbarControlLimits",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_XbarControlLimits.st",
+   "function_tags": [
+    "控制图",
+    "控制限",
+    "均值极差"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "XBARCONTROLLIMITS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MovingRangeLimit",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_MovingRangeLimit.st",
+   "function_tags": [
+    "移动极差",
+    "控制限",
+    "单值图"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:14:10+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MOVINGRANGELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FilterAreaFromFlux",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_FilterAreaFromFlux.st",
+   "function_tags": [
+    "过滤",
+    "通量",
+    "过滤面积"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FILTERAREAFROMFLUX",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FlameArrestorPressureDrop",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_FlameArrestorPressureDrop.st",
+   "function_tags": [
+    "阻火器",
+    "压降",
+    "阻火芯"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FLAMEARRESTORPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TankBreathingRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_TankBreathingRate.st",
+   "function_tags": [
+    "储罐",
+    "呼吸量",
+    "热膨胀"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "TANKBREATHINGRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FanBladePitchPower",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_FanBladePitchPower.st",
+   "function_tags": [
+    "轴流风机",
+    "叶片角度",
+    "轴功率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FANBLADEPITCHPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DesuperheatSprayFlow",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DesuperheatSprayFlow.st",
+   "function_tags": [
+    "减温水",
+    "喷水",
+    "过热度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DESUPERHEATSPRAYFLOW",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AshConveyingAirVolume",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_AshConveyingAirVolume.st",
+   "function_tags": [
+    "输灰",
+    "气灰比",
+    "气力输送"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ASHCONVEYINGAIRVOLUME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AshSiloStorageHours",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_AshSiloStorageHours.st",
+   "function_tags": [
+    "灰库",
+    "储存时间",
+    "输灰"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ASHSILOSTORAGEHOURS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PressForceTonnage",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PressForceTonnage.st",
+   "function_tags": [
+    "冲压",
+    "吨位",
+    "剪切强度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PRESSFORCETONNAGE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BlankDiameterCup",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_BlankDiameterCup.st",
+   "function_tags": [
+    "拉深",
+    "毛坯直径",
+    "圆筒"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BLANKDIAMETERCUP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FlangeMinWidth",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_FlangeMinWidth.st",
+   "function_tags": [
+    "翻边",
+    "最小宽度",
+    "预冲孔"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FLANGEMINWIDTH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WeldMetalVolume",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_WeldMetalVolume.st",
+   "function_tags": [
+    "焊接",
+    "熔敷量",
+    "坡口"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WELDMETALVOLUME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WeldShrinkageAmount",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_WeldShrinkageAmount.st",
+   "function_tags": [
+    "焊接",
+    "收缩量",
+    "变形"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WELDSHRINKAGEAMOUNT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ElectrodeConsumptionRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ElectrodeConsumptionRate.st",
+   "function_tags": [
+    "焊条",
+    "消耗量",
+    "熔敷效率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ELECTRODECONSUMPTIONRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ShieldGasFlowRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ShieldGasFlowRate.st",
+   "function_tags": [
+    "保护气",
+    "流量",
+    "喷嘴"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SHIELDGASFLOWRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WeldT85CoolingTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WeldT85CoolingTime.st",
+   "function_tags": [
+    "t8/5",
+    "冷却时间",
+    "线能量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WELDT85COOLINGTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WeldPassCount",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_WeldPassCount.st",
+   "function_tags": [
+    "焊接",
+    "道数",
+    "坡口"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WELDPASSCOUNT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SlagVolumePerHeat",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SlagVolumePerHeat.st",
+   "function_tags": [
+    "炼钢",
+    "渣量",
+    "吨钢"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SLAGVOLUMEPERHEAT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_IngotMoldLifeCycles",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_IngotMoldLifeCycles.st",
+   "function_tags": [
+    "钢锭模",
+    "使用次数",
+    "寿命"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "INGOTMOLDLIFECYCLES",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RollWearPerTon",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RollWearPerTon.st",
+   "function_tags": [
+    "轧辊",
+    "磨损量",
+    "轧制量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ROLLWEARPERTON",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PickleTankHeatingSteam",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PickleTankHeatingSteam.st",
+   "function_tags": [
+    "酸洗槽",
+    "加热蒸汽",
+    "热损失"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PICKLETANKHEATINGSTEAM",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AnnealingFurnaceAtmosphere",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AnnealingFurnaceAtmosphere.st",
+   "function_tags": [
+    "退火炉",
+    "保护气氛",
+    "换气次数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ANNEALINGFURNACEATMOSPHERE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GalvanizingBathAlContent",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GalvanizingBathAlContent.st",
+   "function_tags": [
+    "锌锅",
+    "铝含量",
+    "锌渣"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "GALVANIZINGBATHALCONTENT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EmulsionConcentration",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EmulsionConcentration.st",
+   "function_tags": [
+    "乳化液",
+    "浓度",
+    "轧制润滑"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "EMULSIONCONCENTRATION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoilWeightEstimate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CoilWeightEstimate.st",
+   "function_tags": [
+    "钢卷",
+    "卷重",
+    "宽度厚度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "COILWEIGHTESTIMATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ShearCutLengthTolerance",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ShearCutLengthTolerance.st",
+   "function_tags": [
+    "定尺剪",
+    "剪切长度",
+    "公差"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SHEARCUTLENGTHTOLERANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SlittingBurrHeight",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SlittingBurrHeight.st",
+   "function_tags": [
+    "纵剪",
+    "毛刺高度",
+    "刀间隙"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SLITTINGBURRHEIGHT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FurnaceZoneTempSpread",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FurnaceZoneTempSpread.st",
+   "function_tags": [
+    "加热炉",
+    "炉温",
+    "分区温差"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FURNACEZONETEMPSPREAD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OeePerformanceRate",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_OeePerformanceRate.st",
+   "function_tags": [
+    "OEE",
+    "性能率",
+    "理论节拍"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "OEEPERFORMANCERATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OeeQualityRate",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_OeeQualityRate.st",
+   "function_tags": [
+    "OEE",
+    "质量率",
+    "良品"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "OEEQUALITYRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SmedChangeoverTime",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_SmedChangeoverTime.st",
+   "function_tags": [
+    "SMED",
+    "换型时间",
+    "节约率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SMEDCHANGEOVERTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ReliabilityExpRt",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_ReliabilityExpRt.st",
+   "function_tags": [
+    "可靠度",
+    "指数分布",
+    "运行时间"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "RELIABILITYEXPRT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FailureRateFromMtbf",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_FailureRateFromMtbf.st",
+   "function_tags": [
+    "失效率",
+    "MTBF",
+    "FIT"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FAILURERATEFROMMTBF",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ReorderPointCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_ReorderPointCalc.st",
+   "function_tags": [
+    "订购点",
+    "提前期",
+    "日均耗用"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "REORDERPOINTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EoqBatchSize",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_EoqBatchSize.st",
+   "function_tags": [
+    "经济批量",
+    "订货成本",
+    "持有成本"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "EOQBATCHSIZE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TimeSyncErrorBudget",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_TimeSyncErrorBudget.st",
+   "function_tags": [
+    "对时",
+    "误差预算",
+    "同步"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "TIMESYNCERRORBUDGET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HistoryStorageEstimate",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_HistoryStorageEstimate.st",
+   "function_tags": [
+    "历史库",
+    "存储估算",
+    "采样点"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "HISTORYSTORAGEESTIMATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ShiftOutputSummary",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_ShiftOutputSummary.st",
+   "function_tags": [
+    "班产",
+    "统计",
+    "小时产能"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SHIFTOUTPUTSUMMARY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AdaptiveGainSchedule",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_AdaptiveGainSchedule.st",
+   "function_tags": [
+    "自适应",
+    "增益限幅",
+    "工况"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ADAPTIVEGAINSCHEDULE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PhaseLeadAngleBoost",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_PhaseLeadAngleBoost.st",
+   "function_tags": [
+    "相位超前",
+    "补偿",
+    "相位角"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PHASELEADANGLEBOOST",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ValveSlewRateLimit",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_ValveSlewRateLimit.st",
+   "function_tags": [
+    "阀位",
+    "变化率",
+    "限速"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:18:14+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "VALVESLEWRATELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DrumLevelShrinkFactor",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DrumLevelShrinkFactor.st",
+   "function_tags": [
+    "汽包",
+    "虚假水位",
+    "压力骤降"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DRUMLEVELSHRINKFACTOR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SlideModeReachingTime",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_SlideModeReachingTime.st",
+   "function_tags": [
+    "滑模",
+    "到达时间",
+    "切换面"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SLIDEMODEREACHINGTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FuzzyWeightNormalize",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_FuzzyWeightNormalize.st",
+   "function_tags": [
+    "模糊",
+    "规则权重",
+    "归一"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FUZZYWEIGHTNORMALIZE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TabletCoatingGain",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TabletCoatingGain.st",
+   "function_tags": [
+    "包衣",
+    "增重",
+    "薄膜"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "TABLETCOATINGGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CleanResidueMaco",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CleanResidueMaco.st",
+   "function_tags": [
+    "清洁验证",
+    "残留限度",
+    "MACO"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CLEANRESIDUEMACO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BakeWeightLoss",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BakeWeightLoss.st",
+   "function_tags": [
+    "烘焙",
+    "失重",
+    "水分"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BAKEWEIGHTLOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BrixSugarContent",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BrixSugarContent.st",
+   "function_tags": [
+    "糖度",
+    "白利度",
+    "可溶固形物"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BRIXSUGARCONTENT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SaltContentConductivity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SaltContentConductivity.st",
+   "function_tags": [
+    "盐分",
+    "电导率",
+    "食品"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SALTCONTENTCONDUCTIVITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CartonCompressionStrength",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CartonCompressionStrength.st",
+   "function_tags": [
+    "纸箱",
+    "抗压强度",
+    "麦基公式"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CARTONCOMPRESSIONSTRENGTH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PalletStackLoad",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PalletStackLoad.st",
+   "function_tags": [
+    "托盘",
+    "堆码载荷",
+    "层数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PALLETSTACKLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StretchFilmConsumption",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_StretchFilmConsumption.st",
+   "function_tags": [
+    "缠绕膜",
+    "用量",
+    "裹包"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "STRETCHFILMCONSUMPTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WarehouseSpaceUtil",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_WarehouseSpaceUtil.st",
+   "function_tags": [
+    "库容",
+    "利用率",
+    "货位"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WAREHOUSESPACEUTIL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ConveyorCycleTime",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ConveyorCycleTime.st",
+   "function_tags": [
+    "输送节拍",
+    "周期",
+    "间距"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CONVEYORCYCLETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PickingEfficiency",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PickingEfficiency.st",
+   "function_tags": [
+    "拣选",
+    "效率",
+    "行走时间"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PICKINGEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DustRemovalEfficiency",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DustRemovalEfficiency.st",
+   "function_tags": [
+    "除尘效率",
+    "进出口浓度",
+    "排放"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DUSTREMOVALEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DesulfurizationEfficiency",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DesulfurizationEfficiency.st",
+   "function_tags": [
+    "脱硫效率",
+    "二氧化硫",
+    "进口"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DESULFURIZATIONEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CodRemovalRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CodRemovalRate.st",
+   "function_tags": [
+    "COD",
+    "去除率",
+    "生化"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CODREMOVALRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AmmoniaNitrogenRemoval",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AmmoniaNitrogenRemoval.st",
+   "function_tags": [
+    "氨氮",
+    "去除率",
+    "硝化"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "AMMONIANITROGENREMOVAL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_NoiseAttenuationDistance",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_NoiseAttenuationDistance.st",
+   "function_tags": [
+    "噪声",
+    "衰减",
+    "距离"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "NOISEATTENUATIONDISTANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VocAdsorptionCapacity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_VocAdsorptionCapacity.st",
+   "function_tags": [
+    "VOC",
+    "吸附容量",
+    "活性炭"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "VOCADSORPTIONCAPACITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_IrrigationApplicationRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_IrrigationApplicationRate.st",
+   "function_tags": [
+    "灌溉",
+    "灌水强度",
+    "流量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "IRRIGATIONAPPLICATIONRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FertilizerNpkRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FertilizerNpkRatio.st",
+   "function_tags": [
+    "肥料",
+    "氮磷钾",
+    "配比"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FERTILIZERNPKRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FeedFormulationCost",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FeedFormulationCost.st",
+   "function_tags": [
+    "饲料",
+    "配方成本",
+    "原料单价"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FEEDFORMULATIONCOST",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HydraulicValveFlowCoeff",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_HydraulicValveFlowCoeff.st",
+   "function_tags": [
+    "液压阀",
+    "流量系数",
+    "节流"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "HYDRAULICVALVEFLOWCOEFF",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HydraulicLinePressureLoss",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_HydraulicLinePressureLoss.st",
+   "function_tags": [
+    "液压管路",
+    "压力损失",
+    "沿程"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "HYDRAULICLINEPRESSURELOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OilTankHeatBalance",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_OilTankHeatBalance.st",
+   "function_tags": [
+    "油箱",
+    "热平衡",
+    "油温"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "OILTANKHEATBALANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SensorRangeMargin",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SensorRangeMargin.st",
+   "function_tags": [
+    "变送器",
+    "量程余量",
+    "满量程"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SENSORRANGEMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CalibrationDriftRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CalibrationDriftRate.st",
+   "function_tags": [
+    "标定",
+    "漂移率",
+    "周期"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CALIBRATIONDRIFTRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SampleLineTransportLag",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SampleLineTransportLag.st",
+   "function_tags": [
+    "取样线",
+    "传输滞后",
+    "管容积"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SAMPLELINETRANSPORTLAG",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HopperReposeFlowAngle",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_HopperReposeFlowAngle.st",
+   "function_tags": [
+    "料斗",
+    "安息角",
+    "自流"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "HOPPERREPOSEFLOWANGLE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BeltTakeupTravel",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_BeltTakeupTravel.st",
+   "function_tags": [
+    "皮带",
+    "张紧行程",
+    "伸长率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BELTTAKEUPTRAVEL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DemisterFaceVelocity",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_DemisterFaceVelocity.st",
+   "function_tags": [
+    "除雾器",
+    "面流速",
+    "雾滴"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DEMISTERFACEVELOCITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RelayPickupSetting",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_RelayPickupSetting.st",
+   "function_tags": [
+    "继电保护",
+    "整定值",
+    "可靠系数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "RELAYPICKUPSETTING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BusbarThermalWithstand",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_BusbarThermalWithstand.st",
+   "function_tags": [
+    "母线",
+    "热稳定",
+    "短路电流"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BUSBARTHERMALWITHSTAND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ShaftTorsionStress",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_ShaftTorsionStress.st",
+   "function_tags": [
+    "轴",
+    "扭转应力",
+    "抗扭截面"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SHAFTTORSIONSTRESS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PneumaticActuatorTorque",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_PneumaticActuatorTorque.st",
+   "function_tags": [
+    "气动执行器",
+    "输出力矩",
+    "拨叉"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PNEUMATICACTUATORTORQUE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_QueuingWaitTime",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_QueuingWaitTime.st",
+   "function_tags": [
+    "排队",
+    "等待时间",
+    "服务率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "QUEUINGWAITTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BatchQueueThroughput",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_BatchQueueThroughput.st",
+   "function_tags": [
+    "批次",
+    "吞吐",
+    "在制品"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BATCHQUEUETHROUGHPUT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_IndexSelectivity",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_IndexSelectivity.st",
+   "function_tags": [
+    "索引",
+    "选择性",
+    "基数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "INDEXSELECTIVITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TaskSchedulingSlack",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_TaskSchedulingSlack.st",
+   "function_tags": [
+    "调度",
+    "松弛时间",
+    "截止期"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:21:01+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "TASKSCHEDULINGSLACK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PultrusionPullSpeed",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PultrusionPullSpeed.st",
+   "function_tags": [
+    "拉挤",
+    "牵引速度",
+    "固化"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PULTRUSIONPULLSPEED",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TensileStrengthRubber",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TensileStrengthRubber.st",
+   "function_tags": [
+    "拉伸强度",
+    "橡胶",
+    "哑铃试样"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "TENSILESTRENGTHRUBBER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScorchTimeSafety",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ScorchTimeSafety.st",
+   "function_tags": [
+    "焦烧时间",
+    "安全余量",
+    "加工窗口"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SCORCHTIMESAFETY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CompressionSetRubber",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CompressionSetRubber.st",
+   "function_tags": [
+    "压缩永久变形",
+    "橡胶",
+    "密封"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "COMPRESSIONSETRUBBER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MeltFlowIndexCheck",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MeltFlowIndexCheck.st",
+   "function_tags": [
+    "熔融指数",
+    "流动性",
+    "注塑"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MELTFLOWINDEXCHECK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PlasticShrinkageRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PlasticShrinkageRate.st",
+   "function_tags": [
+    "成型收缩率",
+    "模具",
+    "尺寸"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PLASTICSHRINKAGERATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ResinDryingTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ResinDryingTime.st",
+   "function_tags": [
+    "树脂干燥",
+    "干燥能力",
+    "含水率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "RESINDRYINGTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PaintTransferEfficiency",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PaintTransferEfficiency.st",
+   "function_tags": [
+    "上漆率",
+    "喷涂",
+    "过喷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PAINTTRANSFEREFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EtchRateUniformity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EtchRateUniformity.st",
+   "function_tags": [
+    "刻蚀",
+    "均匀性",
+    "速率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ETCHRATEUNIFORMITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InsulationWallThickness",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_InsulationWallThickness.st",
+   "function_tags": [
+    "绝缘厚度",
+    "挤出",
+    "偏心"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "INSULATIONWALLTHICKNESS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TransformerOilTempRise",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_TransformerOilTempRise.st",
+   "function_tags": [
+    "变压器",
+    "油温升",
+    "负载损耗"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "TRANSFORMEROILTEMPRISE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BoilerEfficiencyIndirect",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BoilerEfficiencyIndirect.st",
+   "function_tags": [
+    "锅炉",
+    "反平衡效率",
+    "排烟损失"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BOILEREFFICIENCYINDIRECT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_IncineratorResidence2s",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_IncineratorResidence2s.st",
+   "function_tags": [
+    "焚烧",
+    "停留时间",
+    "二燃室"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "INCINERATORRESIDENCE2S",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SlagBurnoutLoss",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SlagBurnoutLoss.st",
+   "function_tags": [
+    "炉渣",
+    "热灼减率",
+    "燃尽"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SLAGBURNOUTLOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WasteBlendingLhv",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WasteBlendingLhv.st",
+   "function_tags": [
+    "危废",
+    "配伍",
+    "热值"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WASTEBLENDINGLHV",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FabricShrinkageRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FabricShrinkageRate.st",
+   "function_tags": [
+    "缩水率",
+    "织物",
+    "水洗"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FABRICSHRINKAGERATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FabricWeightGsm",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FabricWeightGsm.st",
+   "function_tags": [
+    "克重",
+    "织物",
+    "平方米"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FABRICWEIGHTGSM",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CuttingMarkerUtilization",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CuttingMarkerUtilization.st",
+   "function_tags": [
+    "排料",
+    "利用率",
+    "裁剪"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CUTTINGMARKERUTILIZATION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CellInternalResistance",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CellInternalResistance.st",
+   "function_tags": [
+    "内阻",
+    "电芯",
+    "直流"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CELLINTERNALRESISTANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PvModuleDegradationRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PvModuleDegradationRate.st",
+   "function_tags": [
+    "光伏",
+    "衰减率",
+    "组件"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PVMODULEDEGRADATIONRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WindAepEstimate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WindAepEstimate.st",
+   "function_tags": [
+    "风电",
+    "年发电量",
+    "等效小时"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WINDAEPESTIMATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_YawMisalignmentLoss",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_YawMisalignmentLoss.st",
+   "function_tags": [
+    "偏航",
+    "对风",
+    "功率损失"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "YAWMISALIGNMENTLOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SocCoulombCounting",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SocCoulombCounting.st",
+   "function_tags": [
+    "SOC",
+    "安时积分",
+    "储能"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SOCCOULOMBCOUNTING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HydrogenStorageDensity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_HydrogenStorageDensity.st",
+   "function_tags": [
+    "储氢",
+    "质量密度",
+    "瓶组"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "HYDROGENSTORAGEDENSITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HydraulicBalanceRatio",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_HydraulicBalanceRatio.st",
+   "function_tags": [
+    "水力平衡",
+    "流量比",
+    "支路"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "HYDRAULICBALANCERATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PumpHeadSelection",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PumpHeadSelection.st",
+   "function_tags": [
+    "泵扬程",
+    "选型",
+    "富余系数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PUMPHEADSELECTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PipeDiameterSelection",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PipeDiameterSelection.st",
+   "function_tags": [
+    "管径",
+    "流速",
+    "选型"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PIPEDIAMETERSELECTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BoltGroupCapacity",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_BoltGroupCapacity.st",
+   "function_tags": [
+    "螺栓群",
+    "抗剪承载力",
+    "摩擦型"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BOLTGROUPCAPACITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ConcreteCuringDegree",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ConcreteCuringDegree.st",
+   "function_tags": [
+    "混凝土",
+    "养护度",
+    "成熟度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CONCRETECURINGDEGREE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FormworkTurnover",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_FormworkTurnover.st",
+   "function_tags": [
+    "模板",
+    "周转次数",
+    "摊销"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FORMWORKTURNOVER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_KneaderSpecificEnergy",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_KneaderSpecificEnergy.st",
+   "function_tags": [
+    "密炼",
+    "比能耗",
+    "混炼"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "KNEADERSPECIFICENERGY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TwinScrewLdRatio",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_TwinScrewLdRatio.st",
+   "function_tags": [
+    "双螺杆",
+    "长径比",
+    "挤出"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "TWINSCREWLDRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DieSwellRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DieSwellRatio.st",
+   "function_tags": [
+    "口模膨胀",
+    "挤出",
+    "离模"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DIESWELLRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoolingLineLength",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CoolingLineLength.st",
+   "function_tags": [
+    "冷却线",
+    "长度",
+    "牵引"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "COOLINGLINELENGTH",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ThermoformingDrawRatio",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ThermoformingDrawRatio.st",
+   "function_tags": [
+    "热成型",
+    "拉伸比",
+    "片材"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "THERMOFORMINGDRAWRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ImpregnationResinContent",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ImpregnationResinContent.st",
+   "function_tags": [
+    "含胶量",
+    "浸渍",
+    "预浸料"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "IMPREGNATIONRESINCONTENT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PrepregVolatileContent",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PrepregVolatileContent.st",
+   "function_tags": [
+    "挥发分",
+    "预浸料",
+    "干燥"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PREPREGVOLATILECONTENT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SequencerStepTime",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_SequencerStepTime.st",
+   "function_tags": [
+    "步序",
+    "步时间",
+    "序列"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SEQUENCERSTEPTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MasterPollCycle",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_MasterPollCycle.st",
+   "function_tags": [
+    "主从轮询",
+    "周期",
+    "从站数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MASTERPOLLCYCLE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ModbusResponseTimeout",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_ModbusResponseTimeout.st",
+   "function_tags": [
+    "响应超时",
+    "从站",
+    "轮询"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:23:50+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MODBUSRESPONSETIMEOUT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LimeKilnCalcinationHeat",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LimeKilnCalcinationHeat.st",
+   "function_tags": [
+    "石灰窑",
+    "石灰石分解",
+    "热耗"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LIMEKILNCALCINATIONHEAT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GlassFurnaceSpecificEnergy",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_GlassFurnaceSpecificEnergy.st",
+   "function_tags": [
+    "玻璃池窑",
+    "单位能耗",
+    "熔化率"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "GLASSFURNACESPECIFICENERGY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TunnelKilnSettingDensity",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_TunnelKilnSettingDensity.st",
+   "function_tags": [
+    "隧道窑",
+    "装窑密度",
+    "陶瓷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "TUNNELKILNSETTINGDENSITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EafArcPowerDensity",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_EafArcPowerDensity.st",
+   "function_tags": [
+    "电弧炉",
+    "功率密度",
+    "炉容"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "EAFARCPOWERDENSITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LfLadleHeatingRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LfLadleHeatingRate.st",
+   "function_tags": [
+    "精炼炉",
+    "升温速率",
+    "钢包"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LFLADLEHEATINGRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ReheatFurnaceSoakTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ReheatFurnaceSoakTime.st",
+   "function_tags": [
+    "加热炉",
+    "均热时间",
+    "钢坯"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "REHEATFURNACESOAKTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ZincCoatingWeight",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ZincCoatingWeight.st",
+   "function_tags": [
+    "热镀锌",
+    "锌层重量",
+    "镀层"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ZINCCOATINGWEIGHT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ColorCoatingFilmThick",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ColorCoatingFilmThick.st",
+   "function_tags": [
+    "彩涂",
+    "涂层厚度",
+    "辊涂"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "COLORCOATINGFILMTHICK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RefinerFreenessDrop",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RefinerFreenessDrop.st",
+   "function_tags": [
+    "打浆",
+    "游离度",
+    "磨浆"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "REFINERFREENESSDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GreenLiquorClarity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GreenLiquorClarity.st",
+   "function_tags": [
+    "苛化",
+    "绿液",
+    "澄清"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "GREENLIQUORCLARITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HomogenizerPressureEnergy",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_HomogenizerPressureEnergy.st",
+   "function_tags": [
+    "均质机",
+    "压力能",
+    "乳品"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "HOMOGENIZERPRESSUREENERGY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CarcassChillerLoad",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CarcassChillerLoad.st",
+   "function_tags": [
+    "屠宰",
+    "预冷",
+    "冷负荷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CARCASSCHILLERLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ColdStoreDeltaT",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ColdStoreDeltaT.st",
+   "function_tags": [
+    "冷库",
+    "蒸发温差",
+    "制冷"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "COLDSTOREDELTAT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SugarJuiceBrix",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SugarJuiceBrix.st",
+   "function_tags": [
+    "糖厂",
+    "糖度",
+    "蒸发"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SUGARJUICEBRIX",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScrCatalystSpaceVelocity",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ScrCatalystSpaceVelocity.st",
+   "function_tags": [
+    "SCR脱硝",
+    "空速",
+    "催化剂"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SCRCATALYSTSPACEVELOCITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SncrAmmoniaRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SncrAmmoniaRatio.st",
+   "function_tags": [
+    "SNCR",
+    "氨氮比",
+    "喷氨"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SNCRAMMONIARATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AerationOxygenTransfer",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_AerationOxygenTransfer.st",
+   "function_tags": [
+    "曝气",
+    "氧转移效率",
+    "风机"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "AERATIONOXYGENTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CompostMoistureBalance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CompostMoistureBalance.st",
+   "function_tags": [
+    "堆肥",
+    "含水率",
+    "通风"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "COMPOSTMOISTUREBALANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CondenserVacuumTightness",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CondenserVacuumTightness.st",
+   "function_tags": [
+    "凝汽器",
+    "真空严密性",
+    "漏入"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CONDENSERVACUUMTIGHTNESS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SlagAshRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SlagAshRatio.st",
+   "function_tags": [
+    "燃煤锅炉",
+    "灰渣比",
+    "排渣"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SLAGASHRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BiomassPelletDensity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BiomassPelletDensity.st",
+   "function_tags": [
+    "生物质",
+    "颗粒密度",
+    "压缩"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BIOMASSPELLETDENSITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BatterySlurrySolidContent",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BatterySlurrySolidContent.st",
+   "function_tags": [
+    "锂电",
+    "浆料固含量",
+    "涂布"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BATTERYSLURRYSOLIDCONTENT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LeadLagPhaseBoost",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_LeadLagPhaseBoost.st",
+   "function_tags": [
+    "超前滞后",
+    "相位提升",
+    "补偿器"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "LEADLAGPHASEBOOST",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_NotchDepthDb",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_NotchDepthDb.st",
+   "function_tags": [
+    "陷波器",
+    "深度",
+    "谐振抑制"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "NOTCHDEPTHDB",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PidOutputClampBand",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_PidOutputClampBand.st",
+   "function_tags": [
+    "输出限幅",
+    "带宽",
+    "执行器"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PIDOUTPUTCLAMPBAND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SampleJitterTolerance",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_SampleJitterTolerance.st",
+   "function_tags": [
+    "采样抖动",
+    "容忍",
+    "周期"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SAMPLEJITTERTOLERANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CamProfileSlope",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_CamProfileSlope.st",
+   "function_tags": [
+    "凸轮",
+    "斜率",
+    "从动"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CAMPROFILESLOPE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RopeSlackDetect",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_RopeSlackDetect.st",
+   "function_tags": [
+    "绳索",
+    "松弛",
+    "张力"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ROPESLACKDETECT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BrakeStopDistance",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_BrakeStopDistance.st",
+   "function_tags": [
+    "制动",
+    "停止距离",
+    "惯量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "BRAKESTOPDISTANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HomeSensorOffset",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_HomeSensorOffset.st",
+   "function_tags": [
+    "回零",
+    "传感器偏置",
+    "挡块"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "HOMESENSOROFFSET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SoftLimitMargin",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_SoftLimitMargin.st",
+   "function_tags": [
+    "软限位",
+    "余量",
+    "行程"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SOFTLIMITMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GearLostMotion",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_GearLostMotion.st",
+   "function_tags": [
+    "失动量",
+    "齿轮",
+    "反转"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "GEARLOSTMOTION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SolarCellEfficiency",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SolarCellEfficiency.st",
+   "function_tags": [
+    "光伏",
+    "电池效率",
+    "IV"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SOLARCELLEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WaferSawKerfLoss",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WaferSawKerfLoss.st",
+   "function_tags": [
+    "硅片",
+    "切割损耗",
+    "金刚线"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WAFERSAWKERFLOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SolderPasteVolume",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SolderPasteVolume.st",
+   "function_tags": [
+    "SMT",
+    "锡膏量",
+    "钢网"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SOLDERPASTEVOLUME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ReflowSoakTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ReflowSoakTime.st",
+   "function_tags": [
+    "回流焊",
+    "均热时间",
+    "炉温"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "REFLOWSOAKTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PcbCopperBalance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PcbCopperBalance.st",
+   "function_tags": [
+    "PCB",
+    "铜厚",
+    "电镀"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PCBCOPPERBALANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PrintInkCoverage",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PrintInkCoverage.st",
+   "function_tags": [
+    "印刷",
+    "墨层覆盖率",
+    "网纹辊"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PRINTINKCOVERAGE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WireEnamelBuild",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WireEnamelBuild.st",
+   "function_tags": [
+    "漆包线",
+    "漆膜厚度",
+    "涂漆"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WIREENAMELBUILD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HydraulicCylinderSpeed",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_HydraulicCylinderSpeed.st",
+   "function_tags": [
+    "液压缸",
+    "速度",
+    "流量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "HYDRAULICCYLINDERSPEED",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScrewConveyorFillRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ScrewConveyorFillRate.st",
+   "function_tags": [
+    "螺旋输送",
+    "填充率",
+    "输送量"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SCREWCONVEYORFILLRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CrusherThroughputGap",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_CrusherThroughputGap.st",
+   "function_tags": [
+    "破碎机",
+    "排料口",
+    "产能"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CRUSHERTHROUGHPUTGAP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ThickenerRiseRate",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ThickenerRiseRate.st",
+   "function_tags": [
+    "浓密机",
+    "上升流速",
+    "沉降"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "THICKENERRISERATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AgitatorTipSpeed",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_AgitatorTipSpeed.st",
+   "function_tags": [
+    "搅拌",
+    "叶尖线速度",
+    "桨径"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "AGITATORTIPSPEED",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SteamTrapCapacity",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_SteamTrapCapacity.st",
+   "function_tags": [
+    "疏水阀",
+    "排量",
+    "凝结水"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "STEAMTRAPCAPACITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PipeThermalExpansion",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PipeThermalExpansion.st",
+   "function_tags": [
+    "管道",
+    "热膨胀",
+    "补偿器"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PIPETHERMALEXPANSION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InsulationEconomicThickness",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_InsulationEconomicThickness.st",
+   "function_tags": [
+    "保温",
+    "经济厚度",
+    "散热"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "INSULATIONECONOMICTHICKNESS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EncoderQuadratureErr",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_EncoderQuadratureErr.st",
+   "function_tags": [
+    "编码器",
+    "正交误差",
+    "分度"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ENCODERQUADRATUREERR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ProximitySensorHyst",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_ProximitySensorHyst.st",
+   "function_tags": [
+    "接近开关",
+    "回差",
+    "检测距离"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PROXIMITYSENSORHYST",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PhotoelectricMargin",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_PhotoelectricMargin.st",
+   "function_tags": [
+    "光电开关",
+    "裕度",
+    "遮光"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "虚拟产线场景合成（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PHOTOELECTRICMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MultiAxisSyncError",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_MultiAxisSyncError.st",
+   "function_tags": [
+    "多轴同步",
+    "跟随误差",
+    "主轴"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MULTIAXISSYNCERROR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PositioningRepeatability",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_PositioningRepeatability.st",
+   "function_tags": [
+    "定位精度",
+    "重复性",
+    "标准差"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "POSITIONINGREPEATABILITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RlsForgettingFactor",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_RlsForgettingFactor.st",
+   "function_tags": [
+    "递推最小二乘",
+    "遗忘因子",
+    "辨识"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "RLSFORGETTINGFACTOR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_QuantizationSnr",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_QuantizationSnr.st",
+   "function_tags": [
+    "量化误差",
+    "信噪比",
+    "位数"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "QUANTIZATIONSNR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PwmDeadbandComp",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_PwmDeadbandComp.st",
+   "function_tags": [
+    "PWM",
+    "死区补偿",
+    "桥臂"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "PWMDEADBANDCOMP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FluxWeakeningLimit",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_FluxWeakeningLimit.st",
+   "function_tags": [
+    "弱磁",
+    "转速上限",
+    "反电势"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "FLUXWEAKENINGLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RegenEnergySizing",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_RegenEnergySizing.st",
+   "function_tags": [
+    "回馈",
+    "制动能量",
+    "电阻"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "REGENENERGYSIZING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DutyCycleThermal",
+   "category": "DL_Electric",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Electric\\FC_DL_DutyCycleThermal.st",
+   "function_tags": [
+    "占空比",
+    "热校核",
+    "温升"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "DUTYCYCLETHERMAL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SafetyResponseTime",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_SafetyResponseTime.st",
+   "function_tags": [
+    "安全响应时间",
+    "联锁",
+    "回路"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SAFETYRESPONSETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AlarmDelayOptimize",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_AlarmDelayOptimize.st",
+   "function_tags": [
+    "报警延时",
+    "抖动",
+    "确认"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "ALARMDELAYOPTIMIZE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_NtpDriftComp",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_NtpDriftComp.st",
+   "function_tags": [
+    "时钟漂移",
+    "对时",
+    "补偿"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "NTPDRIFTCOMP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RedundancySwitchTime",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_RedundancySwitchTime.st",
+   "function_tags": [
+    "冗余",
+    "切换时间",
+    "主备"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "REDUNDANCYSWITCHTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WatchdogMargin",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_WatchdogMargin.st",
+   "function_tags": [
+    "看门狗",
+    "余量",
+    "复位"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "WATCHDOGMARGIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TaskJitterBudget",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_TaskJitterBudget.st",
+   "function_tags": [
+    "任务抖动",
+    "预算",
+    "周期"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "TASKJITTERBUDGET",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CpuLoadHeadroom",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_CpuLoadHeadroom.st",
+   "function_tags": [
+    "CPU 负荷",
+    "余量",
+    "扫描"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "CPULOADHEADROOM",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MemoryFragIndex",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_MemoryFragIndex.st",
+   "function_tags": [
+    "内存碎片",
+    "指数",
+    "分配"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "MEMORYFRAGINDEX",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SoakTimeRamp",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_SoakTimeRamp.st",
+   "function_tags": [
+    "保温",
+    "斜坡",
+    "工艺"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "SOAKTIMERAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RetortBatchYield",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_RetortBatchYield.st",
+   "function_tags": [
+    "批次收率",
+    "投料",
+    "产出"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-14T03:33:53+08:00",
+   "origin": {
+    "mode": "self-authored-cleanroom",
+    "source": "道莅自研 clean-room（R210 班7）",
+    "license": "MIT",
+    "ref_tag": "R210-MIXED"
+   },
+   "_key": "RETORTBATCHYIELD",
+   "_t": "T2"
   }
  ],
  "counts": {
-  "DL_Base": 1688,
-  "DL_MathData": 1048,
-  "DL_Algo": 762,
-  "DL_Device": 1432,
-  "DL_Motion": 527,
-  "DL_Process": 2903,
-  "DL_Comm": 320,
-  "DL_Diag": 139,
+  "DL_Base": 1690,
+  "DL_MathData": 1068,
+  "DL_Algo": 769,
+  "DL_Device": 1532,
+  "DL_Motion": 552,
+  "DL_Process": 3014,
+  "DL_Comm": 327,
+  "DL_Diag": 146,
   "DL_Types": 116,
-  "DL_Control": 72,
+  "DL_Control": 86,
   "DL_Math": 1,
-  "DL_Electric": 9
+  "DL_Electric": 24
  },
  "provenance": {
   "version": 1,
@@ -245315,5 +251783,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 9157
+ "total": 9465
 }

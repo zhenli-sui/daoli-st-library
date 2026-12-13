@@ -1,0 +1,642 @@
+[
+ {
+  "name": "FC_DL_DrumLevelShrinkFactor",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "汽包",
+   "虚假水位",
+   "压力骤降"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_SlideModeReachingTime",
+  "sub": "DL_Control",
+  "type": "FC",
+  "tags": [
+   "滑模",
+   "到达时间",
+   "切换面"
+  ],
+  "origin": {
+   "mode": "self-authored-cleanroom",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_FuzzyWeightNormalize",
+  "sub": "DL_Control",
+  "type": "FC",
+  "tags": [
+   "模糊",
+   "规则权重",
+   "归一"
+  ],
+  "origin": {
+   "mode": "self-authored-cleanroom",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_TabletCoatingGain",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "包衣",
+   "增重",
+   "薄膜"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_CleanResidueMaco",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "清洁验证",
+   "残留限度",
+   "MACO"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_BakeWeightLoss",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "烘焙",
+   "失重",
+   "水分"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_BrixSugarContent",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "糖度",
+   "白利度",
+   "可溶固形物"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_SaltContentConductivity",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "盐分",
+   "电导率",
+   "食品"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_CartonCompressionStrength",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "纸箱",
+   "抗压强度",
+   "麦基公式"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_PalletStackLoad",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "托盘",
+   "堆码载荷",
+   "层数"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_StretchFilmConsumption",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "缠绕膜",
+   "用量",
+   "裹包"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_WarehouseSpaceUtil",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "库容",
+   "利用率",
+   "货位"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_ConveyorCycleTime",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "输送节拍",
+   "周期",
+   "间距"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_PickingEfficiency",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "拣选",
+   "效率",
+   "行走时间"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_DustRemovalEfficiency",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "除尘效率",
+   "进出口浓度",
+   "排放"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_DesulfurizationEfficiency",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "脱硫效率",
+   "二氧化硫",
+   "进口"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_CodRemovalRate",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "COD",
+   "去除率",
+   "生化"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_AmmoniaNitrogenRemoval",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "氨氮",
+   "去除率",
+   "硝化"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_NoiseAttenuationDistance",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "噪声",
+   "衰减",
+   "距离"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_VocAdsorptionCapacity",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "VOC",
+   "吸附容量",
+   "活性炭"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_IrrigationApplicationRate",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "灌溉",
+   "灌水强度",
+   "流量"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_FertilizerNpkRatio",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "肥料",
+   "氮磷钾",
+   "配比"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_FeedFormulationCost",
+  "sub": "DL_Process",
+  "type": "FC",
+  "tags": [
+   "饲料",
+   "配方成本",
+   "原料单价"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_HydraulicValveFlowCoeff",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "液压阀",
+   "流量系数",
+   "节流"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_HydraulicLinePressureLoss",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "液压管路",
+   "压力损失",
+   "沿程"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_OilTankHeatBalance",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "油箱",
+   "热平衡",
+   "油温"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_SensorRangeMargin",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "变送器",
+   "量程余量",
+   "满量程"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_CalibrationDriftRate",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "标定",
+   "漂移率",
+   "周期"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_SampleLineTransportLag",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "取样线",
+   "传输滞后",
+   "管容积"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_HopperReposeFlowAngle",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "料斗",
+   "安息角",
+   "自流"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_BeltTakeupTravel",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "皮带",
+   "张紧行程",
+   "伸长率"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_DemisterFaceVelocity",
+  "sub": "DL_Device",
+  "type": "FC",
+  "tags": [
+   "除雾器",
+   "面流速",
+   "雾滴"
+  ],
+  "origin": {
+   "mode": "scenario-synth",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_RelayPickupSetting",
+  "sub": "DL_Electric",
+  "type": "FC",
+  "tags": [
+   "继电保护",
+   "整定值",
+   "可靠系数"
+  ],
+  "origin": {
+   "mode": "self-authored-cleanroom",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_BusbarThermalWithstand",
+  "sub": "DL_Electric",
+  "type": "FC",
+  "tags": [
+   "母线",
+   "热稳定",
+   "短路电流"
+  ],
+  "origin": {
+   "mode": "self-authored-cleanroom",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_ShaftTorsionStress",
+  "sub": "DL_Motion",
+  "type": "FC",
+  "tags": [
+   "轴",
+   "扭转应力",
+   "抗扭截面"
+  ],
+  "origin": {
+   "mode": "self-authored-cleanroom",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_PneumaticActuatorTorque",
+  "sub": "DL_Motion",
+  "type": "FC",
+  "tags": [
+   "气动执行器",
+   "输出力矩",
+   "拨叉"
+  ],
+  "origin": {
+   "mode": "self-authored-cleanroom",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_QueuingWaitTime",
+  "sub": "DL_MathData",
+  "type": "FC",
+  "tags": [
+   "排队",
+   "等待时间",
+   "服务率"
+  ],
+  "origin": {
+   "mode": "self-authored-cleanroom",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_BatchQueueThroughput",
+  "sub": "DL_MathData",
+  "type": "FC",
+  "tags": [
+   "批次",
+   "吞吐",
+   "在制品"
+  ],
+  "origin": {
+   "mode": "self-authored-cleanroom",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_IndexSelectivity",
+  "sub": "DL_Algo",
+  "type": "FC",
+  "tags": [
+   "索引",
+   "选择性",
+   "基数"
+  ],
+  "origin": {
+   "mode": "self-authored-cleanroom",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ },
+ {
+  "name": "FC_DL_TaskSchedulingSlack",
+  "sub": "DL_MathData",
+  "type": "FC",
+  "tags": [
+   "调度",
+   "松弛时间",
+   "截止期"
+  ],
+  "origin": {
+   "mode": "self-authored-cleanroom",
+   "source": "道莅自研",
+   "license": "MIT",
+   "ref_tag": "R210-MIXED"
+  }
+ }
+]

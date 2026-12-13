@@ -1,0 +1,562 @@
+[
+ {
+  "name": "FC_DL_DesiccantPurgeRatio",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DesiccantPurgeRatio.st",
+  "tags": [
+   "吸附干燥",
+   "再生气耗",
+   "切换周期"
+  ],
+  "acc": "代入 rRegenNm3H=420、rProcessNm3H=12000 → 3.5（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DesiccantPurgeRatio",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_ExpansionTankEffectiveVolume",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ExpansionTankEffectiveVolume.st",
+  "tags": [
+   "膨胀水箱",
+   "定压",
+   "系统水量"
+  ],
+  "acc": "代入 rSysM3=25、rExpPct=4.5、rEffFactor=1.3 → 1462.5（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ExpansionTankEffectiveVolume",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_PipeInsulationLossPerM",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PipeInsulationLossPerM.st",
+  "tags": [
+   "保温管",
+   "散热损失",
+   "导热"
+  ],
+  "acc": "代入 rCondWmK=0.045、rDoM=0.42、rDiM=0.32、rTinC=350、rAmbC=20 → 343.117813（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PipeInsulationLossPerM",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_DuctFrictionPerMeter",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DuctFrictionPerMeter.st",
+  "tags": [
+   "风管",
+   "沿程阻力",
+   "比摩阻"
+  ],
+  "acc": "代入 rLambda=0.02、rDiaM=0.5、rRhoKgM3=1.2、rVelMs=8 → 1.536（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DuctFrictionPerMeter",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_RotaryValveAirLeakage",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RotaryValveAirLeakage.st",
+  "tags": [
+   "旋转阀",
+   "漏风率",
+   "气力输送"
+  ],
+  "acc": "代入 rLeakNm3H=150、rTotalNm3H=8000 → 1.875（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RotaryValveAirLeakage",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_PneumaticSolidGasRatio",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PneumaticSolidGasRatio.st",
+  "tags": [
+   "气力输送",
+   "气固比",
+   "输送浓度"
+  ],
+  "acc": "代入 rSolidsKgH=12000、rAirKgH=2400 → 5（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PneumaticSolidGasRatio",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_SoftenerSaltConsumption",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SoftenerSaltConsumption.st",
+  "tags": [
+   "软化水",
+   "盐耗",
+   "树脂"
+  ],
+  "acc": "代入 rSaltKgD=85、rResinL=1200 → 70.833333（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SoftenerSaltConsumption",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_LimeSofteningDose",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LimeSofteningDose.st",
+  "tags": [
+   "石灰软化",
+   "投加量",
+   "硬度"
+  ],
+  "acc": "代入 rInHardMmol=2.5、rOutHardMmol=0.3、rFlowM3H=120、rPurity=0.85 → 17.417788（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LimeSofteningDose",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_MeteringPumpStrokeVolume",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_MeteringPumpStrokeVolume.st",
+  "tags": [
+   "计量泵",
+   "冲程",
+   "流量"
+  ],
+  "acc": "代入 rCapMlStroke=12、rStrokePct=60、rSpm=120 → 51.84（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_MeteringPumpStrokeVolume",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_AgitatorPowerRequirement",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AgitatorPowerRequirement.st",
+  "tags": [
+   "搅拌",
+   "功率准数",
+   "桨叶"
+  ],
+  "acc": "代入 rNp=5、rRhoKgM3=1050、rNRevS=2、rDiaM=0.7 → 7058.94（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AgitatorPowerRequirement",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_FlangeGasketSeatingStress",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_FlangeGasketSeatingStress.st",
+  "tags": [
+   "法兰",
+   "垫片",
+   "预紧比压"
+  ],
+  "acc": "代入 rBoltForceN=420000、rGasketAreaMm2=4800、rYRequireMpa=50 → 1.75（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FlangeGasketSeatingStress",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_CylinderThrustForce",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_CylinderThrustForce.st",
+  "tags": [
+   "气缸",
+   "推力",
+   "工作压力"
+  ],
+  "acc": "代入 rBoreMm=80、rRodMm=25、rPressMpa=0.6、rEff=0.85 → 2563.539605（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CylinderThrustForce",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_VenturiFlowDifferential",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_VenturiFlowDifferential.st",
+  "tags": [
+   "文丘里",
+   "差压",
+   "流量系数"
+  ],
+  "acc": "代入 rCd=0.98、rBeta=0.6、rDiaMm=100、rDpPa=12000、rRhoKgM3=998 → 145.64627（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_VenturiFlowDifferential",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_ElectromagneticFlowEmf",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ElectromagneticFlowEmf.st",
+  "tags": [
+   "电磁流量计",
+   "感应电动势",
+   "流速"
+  ],
+  "acc": "代入 rTesla=0.03、rDiaMm=100、rVelMs=2 → 6（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ElectromagneticFlowEmf",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_RadarLevelEchoTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RadarLevelEchoTime.st",
+  "tags": [
+   "雷达液位",
+   "回波时间",
+   "介电常数"
+  ],
+  "acc": "代入 rHeightM=8、rEr=2.2 → 79.160881（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RadarLevelEchoTime",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_DifferentialPressureLevel",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DifferentialPressureLevel.st",
+  "tags": [
+   "差压液位",
+   "量程",
+   "密度"
+  ],
+  "acc": "代入 rDpKpa=45、rRhoKgM3=1050、rG=9.80665 → 4.370212（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DifferentialPressureLevel",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_LoadCellBridgeOutput",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LoadCellBridgeOutput.st",
+  "tags": [
+   "称重传感器",
+   "桥路输出",
+   "激励电压"
+  ],
+  "acc": "代入 rExcitV=10、rSensMvv=2、rLoadKn=30、rCapKn=50 → 12（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LoadCellBridgeOutput",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_WeighFeederFeedRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_WeighFeederFeedRate.st",
+  "tags": [
+   "定量给料机",
+   "给料量",
+   "皮带负荷"
+  ],
+  "acc": "代入 rLoadKgM=12.5、rSpeedMmin=8 → 6（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_WeighFeederFeedRate",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_ThermowellImmersionDepth",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ThermowellImmersionDepth.st",
+  "tags": [
+   "热电偶套管",
+   "插入深度",
+   "响应"
+  ],
+  "acc": "代入 rWellOdMm=12、rWallThkMm=6 → 120（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ThermowellImmersionDepth",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_ValveStemPackingFriction",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ValveStemPackingFriction.st",
+  "tags": [
+   "阀杆",
+   "填料摩擦",
+   "摩擦力矩"
+  ],
+  "acc": "代入 rStemDiaMm=20、rPackLenMm=40、rSidePressMpa=2、rMu=0.12 → 6.031858（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ValveStemPackingFriction",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_DuctLeakageClassRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DuctLeakageClassRate.st",
+  "tags": [
+   "风管漏风",
+   "漏风率",
+   "静压"
+  ],
+  "acc": "代入 rClassPct=3、rStaticPa=800 → 4.8（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DuctLeakageClassRate",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_LaminarHoodPressureDrop",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LaminarHoodPressureDrop.st",
+  "tags": [
+   "层流罩",
+   "过滤压降",
+   "初阻力"
+  ],
+  "acc": "代入 rInitPa=180、rK=8、rRhoKgM3=1.2、rFaceVelMs=0.45 → 180.972（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LaminarHoodPressureDrop",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_InductionHeatingPower",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_InductionHeatingPower.st",
+  "tags": [
+   "感应加热",
+   "功率",
+   "比热容"
+  ],
+  "acc": "代入 rMassKg=12、rCpJkgK=470、rDeltaTK=800、rTimeS=90、rEff=0.65 → 77.128205（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_InductionHeatingPower",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_ResistanceWeldingCurrent",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_ResistanceWeldingCurrent.st",
+  "tags": [
+   "电阻焊",
+   "焊接电流",
+   "二次电压"
+  ],
+  "acc": "代入 rSecV=4.2、rLoopOhm=0.00018 → 23.333333（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ResistanceWeldingCurrent",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_LaserWeldEnergyDensity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LaserWeldEnergyDensity.st",
+  "tags": [
+   "激光焊",
+   "能量密度",
+   "光斑"
+  ],
+  "acc": "代入 rPowerW=3000、rSpeedMmin=3、rSpotMm=0.6 → 100（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LaserWeldEnergyDensity",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_EbwVacuumPumpdownTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_EbwVacuumPumpdownTime.st",
+  "tags": [
+   "电子束焊",
+   "抽真空时间",
+   "漏率"
+  ],
+  "acc": "代入 rVolM3=0.8、rPumpLs=500、rP0Pa=100000、rP1Pa=0.01 → 25.788953（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_EbwVacuumPumpdownTime",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_StandardVolumeFlow",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_StandardVolumeFlow.st",
+  "tags": [
+   "标况流量",
+   "温压补偿",
+   "换算"
+  ],
+  "acc": "代入 rActualM3H=1200、rPressKpa=350、rTempC=45 → 3558.786671（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_StandardVolumeFlow",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_StackDustCorrection",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_StackDustCorrection.st",
+  "tags": [
+   "排放浓度",
+   "过量空气系数",
+   "折算"
+  ],
+  "acc": "代入 rMeasMgM3=18、rO2Pct=8、rRefO2Pct=9 → 16.615385（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_StackDustCorrection",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_MotorAccelStartTime",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_MotorAccelStartTime.st",
+  "tags": [
+   "电机",
+   "启动时间",
+   "加速转矩"
+  ],
+  "acc": "代入 rJtotKgm2=1.2、rNratedRpm=1480、rTstNm=95、rTloadNm=40 → 3.381496（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MotorAccelStartTime",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_BrakeEnergyPerStop",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_BrakeEnergyPerStop.st",
+  "tags": [
+   "制动器",
+   "制动能量",
+   "惯量"
+  ],
+  "acc": "代入 rJtotKgm2=2.5、rN1Rpm=1200、rN2Rpm=0 → 19.739209（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BrakeEnergyPerStop",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_GearboxThermalRating",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_GearboxThermalRating.st",
+  "tags": [
+   "减速机",
+   "热功率",
+   "油温"
+  ],
+  "acc": "代入 rKwm2k=12、rAreaM2=2.4、rOilC=85、rAmbC=30 → 1.584（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GearboxThermalRating",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_BearingRatingLifeL10",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_BearingRatingLifeL10.st",
+  "tags": [
+   "轴承",
+   "额定寿命",
+   "当量动载荷"
+  ],
+  "acc": "代入 rCapKn=52、rLoadKn=9、rNpm=1450 → 2216.987528（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BearingRatingLifeL10",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_KeyShearCheck",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_KeyShearCheck.st",
+  "tags": [
+   "平键",
+   "剪切强度",
+   "挤压强度"
+  ],
+  "acc": "代入 rTorqueNm=120、rShaftDiaMm=35、rKeyWidthMm=10、rKeyLenMm=40 → 68.571429（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_KeyShearCheck",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_ServoInertiaMismatchRatio",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_ServoInertiaMismatchRatio.st",
+  "tags": [
+   "伺服",
+   "惯量比",
+   "负载"
+  ],
+  "acc": "代入 rLoadKgm2=0.00042、rMotorKgm2=8e-05 → 5.25（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ServoInertiaMismatchRatio",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_CouplingTorqueRating",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_CouplingTorqueRating.st",
+  "tags": [
+   "联轴器",
+   "工况系数",
+   "额定转矩"
+  ],
+  "acc": "代入 rMotorKw=15、rRpm=1450、rServiceFactor=1.8 → 177.827586（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CouplingTorqueRating",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_BearingOilFlowRate",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_BearingOilFlowRate.st",
+  "tags": [
+   "滑动轴承",
+   "润滑油量",
+   "供油"
+  ],
+  "acc": "代入 rDiaMm=100、rLenMm=80、rQper100Cm2=0.4 → 0.32（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BearingOilFlowRate",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_GreaseRelubInterval",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_GreaseRelubInterval.st",
+  "tags": [
+   "润滑脂",
+   "补加周期",
+   "转速"
+  ],
+  "acc": "代入 rBaseHours=8000、rNpm=1450、rNrefRpm=1000、rTempFactor=0.6 → 3310.344828（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GreaseRelubInterval",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_ScanTimeUtilization",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_ScanTimeUtilization.st",
+  "tags": [
+   "扫描时间",
+   "占用率",
+   "实时性"
+  ],
+  "acc": "代入 rTaskMs=18、rCycleMs=50 → 36（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ScanTimeUtilization",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_LinkRetryBackoff",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_LinkRetryBackoff.st",
+  "tags": [
+   "重试退避",
+   "二次退避",
+   "链路"
+  ],
+  "acc": "代入 rBaseMs=200、rAttempt=3、rCapMs=2000 → 1800（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LinkRetryBackoff",
+  "fam": "_r210_c2"
+ },
+ {
+  "name": "FC_DL_ThresholdHysteresisBand",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_ThresholdHysteresisBand.st",
+  "tags": [
+   "滞环",
+   "阈值带宽",
+   "抖动"
+  ],
+  "acc": "代入 rSetpoint=120、rNoisePp=1.6、rK=3 → 4.8（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ThresholdHysteresisBand",
+  "fam": "_r210_c2"
+ }
+]

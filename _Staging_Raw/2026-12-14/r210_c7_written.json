@@ -1,0 +1,954 @@
+[
+ {
+  "name": "FC_DL_LimeKilnCalcinationHeat",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LimeKilnCalcinationHeat.st",
+  "tags": [
+   "石灰窑",
+   "石灰石分解",
+   "热耗"
+  ],
+  "acc": "代入 rFuelKgH=5100、rLhvKjKg=26000、rLimeTh=34 → 3.9（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LimeKilnCalcinationHeat",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_GlassFurnaceSpecificEnergy",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_GlassFurnaceSpecificEnergy.st",
+  "tags": [
+   "玻璃池窑",
+   "单位能耗",
+   "熔化率"
+  ],
+  "acc": "代入 rGasM3H=1150、rCalMjm3=36、rPullTd=180 → 5.52（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_GlassFurnaceSpecificEnergy",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_TunnelKilnSettingDensity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TunnelKilnSettingDensity.st",
+  "tags": [
+   "隧道窑",
+   "装窑密度",
+   "陶瓷"
+  ],
+  "acc": "代入 rPcs=480、rVolL=3.5、rCarVolL=2400 → 70（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TunnelKilnSettingDensity",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_EafArcPowerDensity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_EafArcPowerDensity.st",
+  "tags": [
+   "电弧炉",
+   "功率密度",
+   "炉容"
+  ],
+  "acc": "代入 rMva=72、rCosPhi=0.82、rTapT=110 → 0.654545（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_EafArcPowerDensity",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_LfLadleHeatingRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LfLadleHeatingRate.st",
+  "tags": [
+   "精炼炉",
+   "升温速率",
+   "钢包"
+  ],
+  "acc": "代入 rKw=12000、rEff=0.42、rMassT=120、rCpKjKgk=0.82 → 3.073171（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LfLadleHeatingRate",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_ReheatFurnaceSoakTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ReheatFurnaceSoakTime.st",
+  "tags": [
+   "加热炉",
+   "均热时间",
+   "钢坯"
+  ],
+  "acc": "代入 rThickMm=220、rAlpha=6.2e-06、rRatioTarget=0.05 → 9.872921（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ReheatFurnaceSoakTime",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_ZincCoatingWeight",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ZincCoatingWeight.st",
+  "tags": [
+   "热镀锌",
+   "锌层重量",
+   "镀层"
+  ],
+  "acc": "代入 rZincKgH=1400、rWidthM=1.25、rSpeedMpm=110 → 169.69697（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ZincCoatingWeight",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_ColorCoatingFilmThick",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ColorCoatingFilmThick.st",
+  "tags": [
+   "彩涂",
+   "涂层厚度",
+   "辊涂"
+  ],
+  "acc": "代入 rWetGm2=48、rSolidPct=55、rDensity=1.35 → 19.555556（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ColorCoatingFilmThick",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_RefinerFreenessDrop",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RefinerFreenessDrop.st",
+  "tags": [
+   "打浆",
+   "游离度",
+   "磨浆"
+  ],
+  "acc": "代入 rCsfIn=680、rCsfOut=560、rPowerKw=1800、rFlowTd=520 → 120（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RefinerFreenessDrop",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_GreenLiquorClarity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GreenLiquorClarity.st",
+  "tags": [
+   "苛化",
+   "绿液",
+   "澄清"
+  ],
+  "acc": "代入 rTareMg=82.5、rAfterMg=96.3、rSampleMl=250 → 55.2（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_GreenLiquorClarity",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_HomogenizerPressureEnergy",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HomogenizerPressureEnergy.st",
+  "tags": [
+   "均质机",
+   "压力能",
+   "乳品"
+  ],
+  "acc": "代入 rBar=250、rFlowLh=8000、rEff=0.85 → 21.25（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_HomogenizerPressureEnergy",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_CarcassChillerLoad",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CarcassChillerLoad.st",
+  "tags": [
+   "屠宰",
+   "预冷",
+   "冷负荷"
+  ],
+  "acc": "代入 rKgH=1200、rCpKj=3.35、rDtK=28、rHours=6 → 31.266667（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CarcassChillerLoad",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_ColdStoreDeltaT",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ColdStoreDeltaT.st",
+  "tags": [
+   "冷库",
+   "蒸发温差",
+   "制冷"
+  ],
+  "acc": "代入 rQkw=85、rKwm2k=28、rRoomC=-18、rEvapC=-26 → 379.464286（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ColdStoreDeltaT",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_SugarJuiceBrix",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SugarJuiceBrix.st",
+  "tags": [
+   "糖厂",
+   "糖度",
+   "蒸发"
+  ],
+  "acc": "代入 rBrixIn=14.5、rFlowInTh=180、rFlowOutTh=42 → 62.142857（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SugarJuiceBrix",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_ScrCatalystSpaceVelocity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ScrCatalystSpaceVelocity.st",
+  "tags": [
+   "SCR脱硝",
+   "空速",
+   "催化剂"
+  ],
+  "acc": "代入 rFlowNm3h=420000、rCatVolM3=112 → 3750（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ScrCatalystSpaceVelocity",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_SncrAmmoniaRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SncrAmmoniaRatio.st",
+  "tags": [
+   "SNCR",
+   "氨氮比",
+   "喷氨"
+  ],
+  "acc": "代入 rNh3KgH=120、rNh3Pct=20、rNoxMgNm3=320、rFlowNm3h=180000 → 1.125465（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SncrAmmoniaRatio",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_AerationOxygenTransfer",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AerationOxygenTransfer.st",
+  "tags": [
+   "曝气",
+   "氧转移效率",
+   "风机"
+  ],
+  "acc": "代入 rQairNm3h=9000、rO2UptakeKgH=520 → 19.2608（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AerationOxygenTransfer",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_CompostMoistureBalance",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CompostMoistureBalance.st",
+  "tags": [
+   "堆肥",
+   "含水率",
+   "通风"
+  ],
+  "acc": "代入 rWetKg=1000、rDryKg=380、rTargetPct=55 → 377.777778（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CompostMoistureBalance",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_CondenserVacuumTightness",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CondenserVacuumTightness.st",
+  "tags": [
+   "凝汽器",
+   "真空严密性",
+   "漏入"
+  ],
+  "acc": "代入 rP1Kpa=4.2、rP2Kpa=5.9、rMin=5、rVolM3=1800、rTempK=320 → 0.34（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CondenserVacuumTightness",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_SlagAshRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SlagAshRatio.st",
+  "tags": [
+   "燃煤锅炉",
+   "灰渣比",
+   "排渣"
+  ],
+  "acc": "代入 rSlagTh=12.5、rAshTh=7.5 → 62.5（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SlagAshRatio",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_BiomassPelletDensity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BiomassPelletDensity.st",
+  "tags": [
+   "生物质",
+   "颗粒密度",
+   "压缩"
+  ],
+  "acc": "代入 rMassG=0.78、rDiaMm=6、rLenMm=24 → 1.149452（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BiomassPelletDensity",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_BatterySlurrySolidContent",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BatterySlurrySolidContent.st",
+  "tags": [
+   "锂电",
+   "浆料固含量",
+   "涂布"
+  ],
+  "acc": "代入 rWetG=1500、rDryG=1050、rTargetPct=68 → 44.117647（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BatterySlurrySolidContent",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_LeadLagPhaseBoost",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_LeadLagPhaseBoost.st",
+  "tags": [
+   "超前滞后",
+   "相位提升",
+   "补偿器"
+  ],
+  "acc": "代入 rT1S=0.8、rT2S=4 → 41.810315（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LeadLagPhaseBoost",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_NotchDepthDb",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_NotchDepthDb.st",
+  "tags": [
+   "陷波器",
+   "深度",
+   "谐振抑制"
+  ],
+  "acc": "代入 rZeta=0.05、rF0Hz=120 → 20（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_NotchDepthDb",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_PidOutputClampBand",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_PidOutputClampBand.st",
+  "tags": [
+   "输出限幅",
+   "带宽",
+   "执行器"
+  ],
+  "acc": "代入 rOutMaxPct=95、rOutMinPct=15、rRangeability=50 → 80（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PidOutputClampBand",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_SampleJitterTolerance",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_SampleJitterTolerance.st",
+  "tags": [
+   "采样抖动",
+   "容忍",
+   "周期"
+  ],
+  "acc": "代入 rFreqHz=25、rJitterUs=80、rTsMs=10 → 0.72（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SampleJitterTolerance",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_CamProfileSlope",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_CamProfileSlope.st",
+  "tags": [
+   "凸轮",
+   "斜率",
+   "从动"
+  ],
+  "acc": "代入 rStrokeMm=120、rRiseDeg=90、rMasterRpm=60 → 480（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CamProfileSlope",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_RopeSlackDetect",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_RopeSlackDetect.st",
+  "tags": [
+   "绳索",
+   "松弛",
+   "张力"
+  ],
+  "acc": "代入 rTensionN=9800、rMassKg=1200、rAccelMs2=1.5 → 98.27517（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RopeSlackDetect",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_BrakeStopDistance",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_BrakeStopDistance.st",
+  "tags": [
+   "制动",
+   "停止距离",
+   "惯量"
+  ],
+  "acc": "代入 rVmpm=48、rDecelMs2=2.5、rDelayMs=120 → 0.224（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BrakeStopDistance",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_HomeSensorOffset",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_HomeSensorOffset.st",
+  "tags": [
+   "回零",
+   "传感器偏置",
+   "挡块"
+  ],
+  "acc": "代入 rSensorMm=8、rApproachMm=25、rLatencyMs=4 → 4.1（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HomeSensorOffset",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_SoftLimitMargin",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_SoftLimitMargin.st",
+  "tags": [
+   "软限位",
+   "余量",
+   "行程"
+  ],
+  "acc": "代入 rTravelMm=1200、rDistMm=180、rSafetyMm=50 → 970（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SoftLimitMargin",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_GearLostMotion",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_GearLostMotion.st",
+  "tags": [
+   "失动量",
+   "齿轮",
+   "反转"
+  ],
+  "acc": "代入 rLostUm=15、rPitchDiaMm=120 → 0.859437（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GearLostMotion",
+  "fam": "_r210_c7a"
+ },
+ {
+  "name": "FC_DL_SolarCellEfficiency",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SolarCellEfficiency.st",
+  "tags": [
+   "光伏",
+   "电池效率",
+   "IV"
+  ],
+  "acc": "代入 rPmaxW=6.2、rAreaM2=0.0274、rIrrWm2=1000 → 22.627737（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SolarCellEfficiency",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_WaferSawKerfLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_WaferSawKerfLoss.st",
+  "tags": [
+   "硅片",
+   "切割损耗",
+   "金刚线"
+  ],
+  "acc": "代入 rIngotMm=800、rWaferUm=130、rKerfUm=60、rPcs=4200 → 68.25（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_WaferSawKerfLoss",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_SolderPasteVolume",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SolderPasteVolume.st",
+  "tags": [
+   "SMT",
+   "锡膏量",
+   "钢网"
+  ],
+  "acc": "代入 rApertureMm2=0.36、rStencilUm=120、rTransferPct=65 → 0.207792（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SolderPasteVolume",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_ReflowSoakTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ReflowSoakTime.st",
+  "tags": [
+   "回流焊",
+   "均热时间",
+   "炉温"
+  ],
+  "acc": "代入 rSoakC=150、rPeakC=245、rRampCs=1.8、rPlateauS=90 → 142.777778（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ReflowSoakTime",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_PcbCopperBalance",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PcbCopperBalance.st",
+  "tags": [
+   "PCB",
+   "铜厚",
+   "电镀"
+  ],
+  "acc": "代入 rAsf=3、rMin=45、rEff=95 → 28.29195（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PcbCopperBalance",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_PrintInkCoverage",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PrintInkCoverage.st",
+  "tags": [
+   "印刷",
+   "墨层覆盖率",
+   "网纹辊"
+  ],
+  "acc": "代入 rCoverPct=35、rAreaM2=0.62、rFilmUm=1.8、rDensity=1.05 → 0.41013（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PrintInkCoverage",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_WireEnamelBuild",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_WireEnamelBuild.st",
+  "tags": [
+   "漆包线",
+   "漆膜厚度",
+   "涂漆"
+  ],
+  "acc": "代入 rOuterMm=1.02、rCopperMm=0.9、rPasses=8 → 60（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_WireEnamelBuild",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_HydraulicCylinderSpeed",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HydraulicCylinderSpeed.st",
+  "tags": [
+   "液压缸",
+   "速度",
+   "流量"
+  ],
+  "acc": "代入 rFlowLmin=25、rBoreMm=80、rRodMm=45 → 82.8932（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_HydraulicCylinderSpeed",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_ScrewConveyorFillRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ScrewConveyorFillRate.st",
+  "tags": [
+   "螺旋输送",
+   "填充率",
+   "输送量"
+  ],
+  "acc": "代入 rDiaM=0.32、rPitchM=0.32、rRpm=45、rFillPct=30、rDensityTm3=0.75 → 15.634576（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ScrewConveyorFillRate",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_CrusherThroughputGap",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CrusherThroughputGap.st",
+  "tags": [
+   "破碎机",
+   "排料口",
+   "产能"
+  ],
+  "acc": "代入 rFeedMm=600、rGapMm=80、rCapacityTh=180 → 7.5（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CrusherThroughputGap",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_ThickenerRiseRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ThickenerRiseRate.st",
+  "tags": [
+   "浓密机",
+   "上升流速",
+   "沉降"
+  ],
+  "acc": "代入 rOverflowM3h=320、rDiaM=26 → 0.602717（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ThickenerRiseRate",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_AgitatorTipSpeed",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AgitatorTipSpeed.st",
+  "tags": [
+   "搅拌",
+   "叶尖线速度",
+   "桨径"
+  ],
+  "acc": "代入 rDiaM=1.8、rRpm=48 → 4.523893（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AgitatorTipSpeed",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_SteamTrapCapacity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SteamTrapCapacity.st",
+  "tags": [
+   "疏水阀",
+   "排量",
+   "凝结水"
+  ],
+  "acc": "代入 rCondKgH=850、rSafety=1.5、rDpRatio=0.64 → 1593.75（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SteamTrapCapacity",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_PipeThermalExpansion",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PipeThermalExpansion.st",
+  "tags": [
+   "管道",
+   "热膨胀",
+   "补偿器"
+  ],
+  "acc": "代入 rLenM=120、rAlphaUmk=12、rDtK=180、rPerExpMm=40 → 259.2（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PipeThermalExpansion",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_InsulationEconomicThickness",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_InsulationEconomicThickness.st",
+  "tags": [
+   "保温",
+   "经济厚度",
+   "散热"
+  ],
+  "acc": "代入 rR1Mm=108、rKwmK=0.045、rDtK=250、rQallow=120 → 86.645479（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_InsulationEconomicThickness",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_EncoderQuadratureErr",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_EncoderQuadratureErr.st",
+  "tags": [
+   "编码器",
+   "正交误差",
+   "分度"
+  ],
+  "acc": "代入 rAmpA=980、rAmpB=910、rPhaseErrDeg=3 → 7.407407（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_EncoderQuadratureErr",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_ProximitySensorHyst",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ProximitySensorHyst.st",
+  "tags": [
+   "接近开关",
+   "回差",
+   "检测距离"
+  ],
+  "acc": "代入 rActMm=6.4、rRelMm=5.6、rSnMm=8 → 14.285714（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ProximitySensorHyst",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_PhotoelectricMargin",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PhotoelectricMargin.st",
+  "tags": [
+   "光电开关",
+   "裕度",
+   "遮光"
+  ],
+  "acc": "代入 rLightPct=85、rThreshPct=40、rDustPct=30 → 19.5（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PhotoelectricMargin",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_MultiAxisSyncError",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_MultiAxisSyncError.st",
+  "tags": [
+   "多轴同步",
+   "跟随误差",
+   "主轴"
+  ],
+  "acc": "代入 rMasterMm=250、rSlaveMm=124.6、rRatio=0.5 → -0.32（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MultiAxisSyncError",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_PositioningRepeatability",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_PositioningRepeatability.st",
+  "tags": [
+   "定位精度",
+   "重复性",
+   "标准差"
+  ],
+  "acc": "代入 rMaxMm=0.012、rMinMm=-0.008 → 0.051591（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PositioningRepeatability",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_RlsForgettingFactor",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_RlsForgettingFactor.st",
+  "tags": [
+   "递推最小二乘",
+   "遗忘因子",
+   "辨识"
+  ],
+  "acc": "代入 rLambda=0.98、rTsMs=20 → 50（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RlsForgettingFactor",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_QuantizationSnr",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_QuantizationSnr.st",
+  "tags": [
+   "量化误差",
+   "信噪比",
+   "位数"
+  ],
+  "acc": "代入 rBits=12、rRangeV=10 → 74（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_QuantizationSnr",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_PwmDeadbandComp",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_PwmDeadbandComp.st",
+  "tags": [
+   "PWM",
+   "死区补偿",
+   "桥臂"
+  ],
+  "acc": "代入 rDeadNs=2000、rVdcV=540、rFpwmKhz=10 → 10.8（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PwmDeadbandComp",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_FluxWeakeningLimit",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_FluxWeakeningLimit.st",
+  "tags": [
+   "弱磁",
+   "转速上限",
+   "反电势"
+  ],
+  "acc": "代入 rVmaxV=311、rFluxWb=0.32、rPoles=2 → 4640.36131（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FluxWeakeningLimit",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_RegenEnergySizing",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_RegenEnergySizing.st",
+  "tags": [
+   "回馈",
+   "制动能量",
+   "电阻"
+  ],
+  "acc": "代入 rInertiaKgm2=1.2、rRpm1=1500、rRpm2=0、rDecelS=2.5 → 5.921763（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RegenEnergySizing",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_DutyCycleThermal",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_DutyCycleThermal.st",
+  "tags": [
+   "占空比",
+   "热校核",
+   "温升"
+  ],
+  "acc": "代入 rDutyPct=60、rPonW=45、rPoffW=8、rRthK=1.2、rTaC=45 → 81.24（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DutyCycleThermal",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_SafetyResponseTime",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SafetyResponseTime.st",
+  "tags": [
+   "安全响应时间",
+   "联锁",
+   "回路"
+  ],
+  "acc": "代入 rSensorMs=20、rLogicMs=30、rActuatorMs=150、rProcessMs=300 → 33.333333（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SafetyResponseTime",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_AlarmDelayOptimize",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_AlarmDelayOptimize.st",
+  "tags": [
+   "报警延时",
+   "抖动",
+   "确认"
+  ],
+  "acc": "代入 rNoisePv=0.8、rRatePvS=0.05、rSensitivity=3 → 48（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AlarmDelayOptimize",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_NtpDriftComp",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_NtpDriftComp.st",
+  "tags": [
+   "时钟漂移",
+   "对时",
+   "补偿"
+  ],
+  "acc": "代入 rDriftPpm=25、rSyncS=3600 → 2160（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_NtpDriftComp",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_RedundancySwitchTime",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_RedundancySwitchTime.st",
+  "tags": [
+   "冗余",
+   "切换时间",
+   "主备"
+  ],
+  "acc": "代入 rHbMs=50、rMissCnt=3、rArbMs=40、rTakeMs=60 → 250（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RedundancySwitchTime",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_WatchdogMargin",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_WatchdogMargin.st",
+  "tags": [
+   "看门狗",
+   "余量",
+   "复位"
+  ],
+  "acc": "代入 rTimeoutMs=500、rCycleMs=20、rMaxTasks=12 → 52（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WatchdogMargin",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_TaskJitterBudget",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_TaskJitterBudget.st",
+  "tags": [
+   "任务抖动",
+   "预算",
+   "周期"
+  ],
+  "acc": "代入 rPeriodUs=10000、rWcetUs=3500、rLoadPct=60 → 5（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TaskJitterBudget",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_CpuLoadHeadroom",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_CpuLoadHeadroom.st",
+  "tags": [
+   "CPU 负荷",
+   "余量",
+   "扫描"
+  ],
+  "acc": "代入 rSumWcetUs=4200、rPeriodUs=10000、rIsrUs=900 → 51（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CpuLoadHeadroom",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_MemoryFragIndex",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_MemoryFragIndex.st",
+  "tags": [
+   "内存碎片",
+   "指数",
+   "分配"
+  ],
+  "acc": "代入 rLargestFreeB=4800、rTotalFreeB=12000 → 60（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MemoryFragIndex",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_SoakTimeRamp",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_SoakTimeRamp.st",
+  "tags": [
+   "保温",
+   "斜坡",
+   "工艺"
+  ],
+  "acc": "代入 rDtK=120、rRampKmin=4、rSoakMin=45 → 75（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SoakTimeRamp",
+  "fam": "_r210_c7b"
+ },
+ {
+  "name": "FC_DL_RetortBatchYield",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_RetortBatchYield.st",
+  "tags": [
+   "批次收率",
+   "投料",
+   "产出"
+  ],
+  "acc": "代入 rFeedKg=2000、rProductKg=1780、rRejectKg=120 → 89（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RetortBatchYield",
+  "fam": "_r210_c7b"
+ }
+]

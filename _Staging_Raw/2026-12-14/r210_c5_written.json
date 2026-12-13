@@ -1,0 +1,562 @@
+[
+ {
+  "name": "FC_DL_DrumLevelShrinkFactor",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DrumLevelShrinkFactor.st",
+  "tags": [
+   "汽包",
+   "虚假水位",
+   "压力骤降"
+  ],
+  "acc": "代入 rLevelDeltaMm=25、rSteamDeltaPct=12、rKmmPerPct=2 → 1（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DrumLevelShrinkFactor",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_SlideModeReachingTime",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_SlideModeReachingTime.st",
+  "tags": [
+   "滑模",
+   "到达时间",
+   "切换面"
+  ],
+  "acc": "代入 rS0=0.35、rEta=0.8 → 0.4375（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SlideModeReachingTime",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_FuzzyWeightNormalize",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_FuzzyWeightNormalize.st",
+  "tags": [
+   "模糊",
+   "规则权重",
+   "归一"
+  ],
+  "acc": "代入 rW1=0.6、rW2=0.3、rW3=0.1 → 0.6（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FuzzyWeightNormalize",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_TabletCoatingGain",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TabletCoatingGain.st",
+  "tags": [
+   "包衣",
+   "增重",
+   "薄膜"
+  ],
+  "acc": "代入 rCoreMg=500、rCoatedMg=512 → 2.4（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TabletCoatingGain",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_CleanResidueMaco",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CleanResidueMaco.st",
+  "tags": [
+   "清洁验证",
+   "残留限度",
+   "MACO"
+  ],
+  "acc": "代入 rLdMinMg=5、rBatchKg=200、rMddNextMg=200、rSf=1000 → 5000（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CleanResidueMaco",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_BakeWeightLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BakeWeightLoss.st",
+  "tags": [
+   "烘焙",
+   "失重",
+   "水分"
+  ],
+  "acc": "代入 rRawG=850、rBakedG=800 → 5.882353（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BakeWeightLoss",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_BrixSugarContent",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BrixSugarContent.st",
+  "tags": [
+   "糖度",
+   "白利度",
+   "可溶固形物"
+  ],
+  "acc": "代入 rBrix=12.5、rRhoGcm3=1.05 → 131.25（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BrixSugarContent",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_SaltContentConductivity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SaltContentConductivity.st",
+  "tags": [
+   "盐分",
+   "电导率",
+   "食品"
+  ],
+  "acc": "代入 rCondUsCm=3500、rKmgL=0.55 → 0.1925（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SaltContentConductivity",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_CartonCompressionStrength",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CartonCompressionStrength.st",
+  "tags": [
+   "纸箱",
+   "抗压强度",
+   "麦基公式"
+  ],
+  "acc": "代入 rEctKnm=7、rCaliperMm=3、rPerimMm=1200 → 2465.4（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CartonCompressionStrength",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_PalletStackLoad",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PalletStackLoad.st",
+  "tags": [
+   "托盘",
+   "堆码载荷",
+   "层数"
+  ],
+  "acc": "代入 rBoxKg=18、rLayers=5、rAreaM2=1.2 → 0.735499（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PalletStackLoad",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_StretchFilmConsumption",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_StretchFilmConsumption.st",
+  "tags": [
+   "缠绕膜",
+   "用量",
+   "裹包"
+  ],
+  "acc": "代入 rPerimM=4.2、rHeightM=1.6、rWraps=3、rPallets=20、rGsm=23 → 9.2736（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_StretchFilmConsumption",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_WarehouseSpaceUtil",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_WarehouseSpaceUtil.st",
+  "tags": [
+   "库容",
+   "利用率",
+   "货位"
+  ],
+  "acc": "代入 rUsed=860、rAvail=1000 → 86（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_WarehouseSpaceUtil",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_ConveyorCycleTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ConveyorCycleTime.st",
+  "tags": [
+   "输送节拍",
+   "周期",
+   "间距"
+  ],
+  "acc": "代入 rPitchM=1.2、rSpeedMs=0.4 → 3（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ConveyorCycleTime",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_PickingEfficiency",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PickingEfficiency.st",
+  "tags": [
+   "拣选",
+   "效率",
+   "行走时间"
+  ],
+  "acc": "代入 rLines=420、rHours=7、rWalkMin=84 → 60（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PickingEfficiency",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_DustRemovalEfficiency",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DustRemovalEfficiency.st",
+  "tags": [
+   "除尘效率",
+   "进出口浓度",
+   "排放"
+  ],
+  "acc": "代入 rCinMgM3=8000、rCoutMgM3=20 → 99.75（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DustRemovalEfficiency",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_DesulfurizationEfficiency",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DesulfurizationEfficiency.st",
+  "tags": [
+   "脱硫效率",
+   "二氧化硫",
+   "进口"
+  ],
+  "acc": "代入 rSinMgM3=2400、rSoutMgM3=35 → 98.541667（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DesulfurizationEfficiency",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_CodRemovalRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CodRemovalRate.st",
+  "tags": [
+   "COD",
+   "去除率",
+   "生化"
+  ],
+  "acc": "代入 rCodIn=420、rCodOut=45 → 89.285714（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CodRemovalRate",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_AmmoniaNitrogenRemoval",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AmmoniaNitrogenRemoval.st",
+  "tags": [
+   "氨氮",
+   "去除率",
+   "硝化"
+  ],
+  "acc": "代入 rNh3In=45、rNh3Out=5 → 88.888889（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AmmoniaNitrogenRemoval",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_NoiseAttenuationDistance",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_NoiseAttenuationDistance.st",
+  "tags": [
+   "噪声",
+   "衰减",
+   "距离"
+  ],
+  "acc": "代入 rLwDb=105、rDistM=30 → 64.457575（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_NoiseAttenuationDistance",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_VocAdsorptionCapacity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_VocAdsorptionCapacity.st",
+  "tags": [
+   "VOC",
+   "吸附容量",
+   "活性炭"
+  ],
+  "acc": "代入 rCarbonKg=500、rCapacityPct=25、rVocKgH=12 → 10.416667（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_VocAdsorptionCapacity",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_IrrigationApplicationRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_IrrigationApplicationRate.st",
+  "tags": [
+   "灌溉",
+   "灌水强度",
+   "流量"
+  ],
+  "acc": "代入 rFlowM3h=45、rAreaHa=3.5 → 1.285714（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_IrrigationApplicationRate",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_FertilizerNpkRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FertilizerNpkRatio.st",
+  "tags": [
+   "肥料",
+   "氮磷钾",
+   "配比"
+  ],
+  "acc": "代入 rN=15、rP=15、rK=15、rTotalKg=1000 → 45（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FertilizerNpkRatio",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_FeedFormulationCost",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FeedFormulationCost.st",
+  "tags": [
+   "饲料",
+   "配方成本",
+   "原料单价"
+  ],
+  "acc": "代入 rW1=0.6、rW2=0.4、rP1=3.2、rP2=2.4 → 2.88（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FeedFormulationCost",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_HydraulicValveFlowCoeff",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HydraulicValveFlowCoeff.st",
+  "tags": [
+   "液压阀",
+   "流量系数",
+   "节流"
+  ],
+  "acc": "代入 rCd=0.62、rAreaMm2=12、rDpBar=2、rRhoKgm3=870 → 9.571821（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_HydraulicValveFlowCoeff",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_HydraulicLinePressureLoss",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HydraulicLinePressureLoss.st",
+  "tags": [
+   "液压管路",
+   "压力损失",
+   "沿程"
+  ],
+  "acc": "代入 rLambda=0.03、rLenM=6、rDiaMm=12、rRho=870、rVelMs=4.5 → 1.321312（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_HydraulicLinePressureLoss",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_OilTankHeatBalance",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_OilTankHeatBalance.st",
+  "tags": [
+   "油箱",
+   "热平衡",
+   "油温"
+  ],
+  "acc": "代入 rHeatKw=1.2、rKWm2K=12、rAreaM2=2.5、rAmbC=30 → 70（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_OilTankHeatBalance",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_SensorRangeMargin",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SensorRangeMargin.st",
+  "tags": [
+   "变送器",
+   "量程余量",
+   "满量程"
+  ],
+  "acc": "代入 rSpan=250、rMaxProc=180 → 28（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SensorRangeMargin",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_CalibrationDriftRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CalibrationDriftRate.st",
+  "tags": [
+   "标定",
+   "漂移率",
+   "周期"
+  ],
+  "acc": "代入 rDevPct=0.35、rMonths=9 → 0.466667（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CalibrationDriftRate",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_SampleLineTransportLag",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SampleLineTransportLag.st",
+  "tags": [
+   "取样线",
+   "传输滞后",
+   "管容积"
+  ],
+  "acc": "代入 rLenM=25、rDiaMm=8、rFlowLh=300 → 15.079645（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SampleLineTransportLag",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_HopperReposeFlowAngle",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HopperReposeFlowAngle.st",
+  "tags": [
+   "料斗",
+   "安息角",
+   "自流"
+  ],
+  "acc": "代入 rReposeDeg=35、rMarginDeg=15 → 50（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_HopperReposeFlowAngle",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_BeltTakeupTravel",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BeltTakeupTravel.st",
+  "tags": [
+   "皮带",
+   "张紧行程",
+   "伸长率"
+  ],
+  "acc": "代入 rCenterM=30、rElongPct=1.5、rMarginMm=200 → 1100（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BeltTakeupTravel",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_DemisterFaceVelocity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DemisterFaceVelocity.st",
+  "tags": [
+   "除雾器",
+   "面流速",
+   "雾滴"
+  ],
+  "acc": "代入 rFlowM3h=350000、rAreaM2=60 → 1.62037（脚本回代 R210.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DemisterFaceVelocity",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_RelayPickupSetting",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_RelayPickupSetting.st",
+  "tags": [
+   "继电保护",
+   "整定值",
+   "可靠系数"
+  ],
+  "acc": "代入 rLoadA=200、rKrel=1.2、rKreturn=0.9、rCtRatio=40 → 6.666667（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RelayPickupSetting",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_BusbarThermalWithstand",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_BusbarThermalWithstand.st",
+  "tags": [
+   "母线",
+   "热稳定",
+   "短路电流"
+  ],
+  "acc": "代入 rIkA=25、rTimeS=1、rC=87 → 287.356322（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BusbarThermalWithstand",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_ShaftTorsionStress",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_ShaftTorsionStress.st",
+  "tags": [
+   "轴",
+   "扭转应力",
+   "抗扭截面"
+  ],
+  "acc": "代入 rTorqueNm=120、rDiaMm=35 → 14.254344（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ShaftTorsionStress",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_PneumaticActuatorTorque",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_PneumaticActuatorTorque.st",
+  "tags": [
+   "气动执行器",
+   "输出力矩",
+   "拨叉"
+  ],
+  "acc": "代入 rBoreMm=100、rPressMpa=0.5、rArmMm=40、rEff=0.9 → 141.371669（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PneumaticActuatorTorque",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_QueuingWaitTime",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_QueuingWaitTime.st",
+  "tags": [
+   "排队",
+   "等待时间",
+   "服务率"
+  ],
+  "acc": "代入 rLambda=18、rMu=30 → 3（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_QueuingWaitTime",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_BatchQueueThroughput",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_BatchQueueThroughput.st",
+  "tags": [
+   "批次",
+   "吞吐",
+   "在制品"
+  ],
+  "acc": "代入 rWip=48、rCycleH=0.8 → 60（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BatchQueueThroughput",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_IndexSelectivity",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_IndexSelectivity.st",
+  "tags": [
+   "索引",
+   "选择性",
+   "基数"
+  ],
+  "acc": "代入 rMatchRows=250、rTotalRows=1e+06 → 99.975（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_IndexSelectivity",
+  "fam": "_r210_c5"
+ },
+ {
+  "name": "FC_DL_TaskSchedulingSlack",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_TaskSchedulingSlack.st",
+  "tags": [
+   "调度",
+   "松弛时间",
+   "截止期"
+  ],
+  "acc": "代入 rDeadlineH=8、rNowH=5.5、rRemainH=1.2 → 1.3（脚本回代 R210.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TaskSchedulingSlack",
+  "fam": "_r210_c5"
+ }
+]
