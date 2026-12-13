@@ -39,6 +39,29 @@ def to_st(e):
     return s
 
 
+# ST 函数名 → py 函数名（规格表 eqs 允许直接写 ST 形式，py 侧自动反译）
+REV = [
+    (r"\bSQRT\(", "math.sqrt("),
+    (r"\bLN\(", "math.log("),
+    (r"\bEXP\(", "math.exp("),
+    (r"\bCEIL\(", "math.ceil("),
+    (r"\bSIN\(", "math.sin("),
+    (r"\bCOS\(", "math.cos("),
+    (r"\bTAN\(", "math.tan("),
+    (r"\bATAN\(", "math.atan("),
+    (r"\bABS\(", "abs("),
+    (r"\bMIN\(", "min("),
+    (r"\bMAX\(", "max("),
+]
+
+
+def to_py(e):
+    s = e
+    for a, b in REV:
+        s = re.sub(a, b, s)
+    return s
+
+
 def _pairs(s):
     out = []
     for chunk in str(s).split(";"):
@@ -69,8 +92,8 @@ def S(n, cat, tags, desc, ins, outs, eqs, ret, sec, vec, aux="", pos="", nz="", 
         else:
             body, cm = e, ""
         var_, rest = body.split("=", 1)
-        py = rest.strip()
-        asg.append((var_.strip(), to_st(py), py, cm or var_.strip()))
+        py = to_py(rest.strip())
+        asg.append((var_.strip(), to_st(rest.strip()), py, cm or var_.strip()))
     guards = []
     for p in [x.strip() for x in pos.split(",") if x.strip()]:
         guards.append(("%s <= 0.0" % p, "%s 必须为正，否则剔除并返回无效" % p))
