@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
- "version": "v3.35.2",
- "total_components": 8281,
- "last_updated": "2026-12-13T13:07:42+08:00",
+ "version": "v3.35.3",
+ "total_components": 8301,
+ "last_updated": "2026-12-13T14:18:46+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -225061,6 +225061,546 @@
    "description": "R195-MIXED-D 件：FC_DL_ValveStictionDescribingFn（阀门粘滞、描述函数）",
    "_key": "FCDLVALVESTICTIONDESCRIBINGFN",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AluCellAnodeEffectVolt",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AluCellAnodeEffectVolt.st",
+   "function_tags": [
+    "电解铝",
+    "阳极效应",
+    "槽电压",
+    "分摊电压",
+    "冶金"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_AluCellAnodeEffectVolt；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_AluCellAnodeEffectVolt（电解铝、阳极效应）",
+   "_key": "FCDLALUCELLANODEEFFECTVOLT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TunnelJetFanCount",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TunnelJetFanCount.st",
+   "function_tags": [
+    "隧道",
+    "射流风机",
+    "需风量",
+    "推力",
+    "通风"
+   ],
+   "complexity": "C2",
+   "lines": 80,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_TunnelJetFanCount；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_TunnelJetFanCount（隧道、射流风机）",
+   "_key": "FCDLTUNNELJETFANCOUNT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HeatNetBranchFlowDeviation",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_HeatNetBranchFlowDeviation.st",
+   "function_tags": [
+    "供热管网",
+    "水力平衡",
+    "支路阻抗",
+    "流量偏差",
+    "管网"
+   ],
+   "complexity": "C2",
+   "lines": 74,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_HeatNetBranchFlowDeviation；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_HeatNetBranchFlowDeviation（供热管网、水力平衡）",
+   "_key": "FCDLHEATNETBRANCHFLOWDEVIATION",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DecanterSepFactorLoad",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DecanterSepFactorLoad.st",
+   "function_tags": [
+    "卧螺离心机",
+    "分离因数",
+    "处理量",
+    "转鼓",
+    "污泥"
+   ],
+   "complexity": "C1",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_DecanterSepFactorLoad；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_DecanterSepFactorLoad（卧螺离心机、分离因数）",
+   "_key": "FCDLDECANTERSEPFACTORLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ThickenerUnitArea",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ThickenerUnitArea.st",
+   "function_tags": [
+    "浓密机",
+    "沉降面积",
+    "单位面积",
+    "澄清",
+    "矿山"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_ThickenerUnitArea；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_ThickenerUnitArea（浓密机、沉降面积）",
+   "_key": "FCDLTHICKENERUNITAREA",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MbrDesignFluxArea",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MbrDesignFluxArea.st",
+   "function_tags": [
+    "膜生物反应器",
+    "膜通量",
+    "膜面积",
+    "污泥浓度",
+    "曝气"
+   ],
+   "complexity": "C2",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_MbrDesignFluxArea；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_MbrDesignFluxArea（膜生物反应器、膜通量）",
+   "_key": "FCDLMBRDESIGNFLUXAREA",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AmmoniumPhosphateNeutralRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AmmoniumPhosphateNeutralRatio.st",
+   "function_tags": [
+    "磷铵",
+    "中和度",
+    "氨",
+    "磷酸",
+    "化工"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_AmmoniumPhosphateNeutralRatio；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_AmmoniumPhosphateNeutralRatio（磷铵、中和度）",
+   "_key": "FCDLAMMONIUMPHOSPHATENEUTRALRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PumpParallelOperatingPoint",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PumpParallelOperatingPoint.st",
+   "function_tags": [
+    "水泵并联",
+    "工况点",
+    "管路特性",
+    "流量分配",
+    "扬程"
+   ],
+   "complexity": "C2",
+   "lines": 65,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_PumpParallelOperatingPoint；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_PumpParallelOperatingPoint（水泵并联、工况点）",
+   "_key": "FCDLPUMPPARALLELOPERATINGPOINT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FanAffinitySpeedDemand",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FanAffinitySpeedDemand.st",
+   "function_tags": [
+    "风机",
+    "变速",
+    "叶轮",
+    "系统曲线",
+    "调速"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_FanAffinitySpeedDemand；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_FanAffinitySpeedDemand（风机、变速）",
+   "_key": "FCDLFANAFFINITYSPEEDDEMAND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HeatExchangerFoulingPenalty",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_HeatExchangerFoulingPenalty.st",
+   "function_tags": [
+    "换热器",
+    "污垢热阻",
+    "传热系数",
+    "劣化",
+    "清洗"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_HeatExchangerFoulingPenalty；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_HeatExchangerFoulingPenalty（换热器、污垢热阻）",
+   "_key": "FCDLHEATEXCHANGERFOULINGPENALTY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SulfurBurningAirDemand",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SulfurBurningAirDemand.st",
+   "function_tags": [
+    "硫磺制酸",
+    "焚硫炉",
+    "配风量",
+    "转化",
+    "化工"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_SulfurBurningAirDemand；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_SulfurBurningAirDemand（硫磺制酸、焚硫炉）",
+   "_key": "FCDLSULFURBURNINGAIRDEMAND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AluCellCurrentEfficiency",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AluCellCurrentEfficiency.st",
+   "function_tags": [
+    "电解铝",
+    "电流效率",
+    "法拉第",
+    "产铝量",
+    "冶金"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_AluCellCurrentEfficiency；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_AluCellCurrentEfficiency（电解铝、电流效率）",
+   "_key": "FCDLALUCELLCURRENTEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CompressedAirLeakRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CompressedAirLeakRate.st",
+   "function_tags": [
+    "压缩空气",
+    "泄漏率",
+    "压降",
+    "节能",
+    "气动"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_CompressedAirLeakRate；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_CompressedAirLeakRate（压缩空气、泄漏率）",
+   "_key": "FCDLCOMPRESSEDAIRLEAKRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScrewConveyorThroughput",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ScrewConveyorThroughput.st",
+   "function_tags": [
+    "螺旋输送机",
+    "输送量",
+    "螺距",
+    "填充系数",
+    "水泥"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_ScrewConveyorThroughput；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-C"
+   },
+   "round": "R196-MIXED-C",
+   "description": "R196-MIXED-C 件：FC_DL_ScrewConveyorThroughput（螺旋输送机、输送量）",
+   "_key": "FCDLSCREWCONVEYORTHROUGHPUT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CtrlRateLimiterLag",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_CtrlRateLimiterLag.st",
+   "function_tags": [
+    "速率限制",
+    "变化率",
+    "到达时间",
+    "执行器",
+    "限幅"
+   ],
+   "complexity": "C2",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-D"
+   },
+   "round": "R196-MIXED-D",
+   "description": "R196-MIXED-D 件：FC_DL_CtrlRateLimiterLag（速率限制、变化率）",
+   "_key": "FCDLCTRLRATELIMITERLAG",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CtrlIntegralSaturationExit",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_CtrlIntegralSaturationExit.st",
+   "function_tags": [
+    "积分饱和",
+    "退饱和",
+    "恢复时间",
+    "限幅",
+    "PID"
+   ],
+   "complexity": "C2",
+   "lines": 66,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-D"
+   },
+   "round": "R196-MIXED-D",
+   "description": "R196-MIXED-D 件：FC_DL_CtrlIntegralSaturationExit（积分饱和、退饱和）",
+   "_key": "FCDLCTRLINTEGRALSATURATIONEXIT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InterlockBypassTimer",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_InterlockBypassTimer.st",
+   "function_tags": [
+    "互锁",
+    "旁路",
+    "超时",
+    "计时",
+    "安全"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-D"
+   },
+   "round": "R196-MIXED-D",
+   "description": "R196-MIXED-D 件：FC_DL_InterlockBypassTimer（互锁、旁路）",
+   "_key": "FCDLINTERLOCKBYPASSTIMER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScanCycleOverrunStat",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_ScanCycleOverrunStat.st",
+   "function_tags": [
+    "扫描周期",
+    "超时",
+    "抖动",
+    "CPU负荷",
+    "实时"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-D"
+   },
+   "round": "R196-MIXED-D",
+   "description": "R196-MIXED-D 件：FC_DL_ScanCycleOverrunStat（扫描周期、超时）",
+   "_key": "FCDLSCANCYCLEOVERRUNSTAT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TaskPriorityInvBound",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_TaskPriorityInvBound.st",
+   "function_tags": [
+    "优先级反转",
+    "阻塞时间",
+    "实时调度",
+    "临界区",
+    "时限"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-D"
+   },
+   "round": "R196-MIXED-D",
+   "description": "R196-MIXED-D 件：FC_DL_TaskPriorityInvBound（优先级反转、阻塞时间）",
+   "_key": "FCDLTASKPRIORITYINVBOUND",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AlarmChatterCount",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_AlarmChatterCount.st",
+   "function_tags": [
+    "报警",
+    "抖动",
+    "颤振",
+    "计数",
+    "去抖"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T14:18:46+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R196-MIXED-D"
+   },
+   "round": "R196-MIXED-D",
+   "description": "R196-MIXED-D 件：FC_DL_AlarmChatterCount（报警、抖动）",
+   "_key": "FCDLALARMCHATTERCOUNT",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -225069,11 +225609,11 @@
   "DL_Algo": 731,
   "DL_Device": 1304,
   "DL_Motion": 524,
-  "DL_Process": 2560,
+  "DL_Process": 2574,
   "DL_Comm": 268,
-  "DL_Diag": 89,
+  "DL_Diag": 91,
   "DL_Types": 116,
-  "DL_Control": 1
+  "DL_Control": 5
  },
  "provenance": {
   "version": 1,
@@ -225083,5 +225623,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8281
+ "total": 8301
 }
