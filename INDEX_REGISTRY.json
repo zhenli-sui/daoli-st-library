@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.8",
- "total_components": 8401,
- "last_updated": "2026-12-13T19:09:43+08:00",
+ "total_components": 8421,
+ "last_updated": "2026-12-13T20:10:27+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -228301,6 +228301,526 @@
    "description": "R201-MIXED-D 件：FC_DL_LubeOilCleanlinessDiag（油液、颗粒计数）",
    "_key": "FCDLLUBEOILCLEANLINESSDIAG",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BagasseFiberBalance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BagasseFiberBalance.st",
+   "function_tags": [
+    "食品",
+    "制糖",
+    "蔗渣",
+    "纤维分"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_BagasseFiberBalance（食品、制糖）",
+   "_key": "FCDLBAGASSEFIBERBALANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_YeastPitchingRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_YeastPitchingRate.st",
+   "function_tags": [
+    "发酵",
+    "酵母",
+    "接种量",
+    "麦汁"
+   ],
+   "complexity": "C1",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_YeastPitchingRate（发酵、酵母）",
+   "_key": "FCDLYEASTPITCHINGRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PsaOxygenRecovery",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PsaOxygenRecovery.st",
+   "function_tags": [
+    "空分",
+    "变压吸附",
+    "制氧",
+    "回收率"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_PsaOxygenRecovery（空分、变压吸附）",
+   "_key": "FCDLPSAOXYGENRECOVERY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_H2StationStorageCapacity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_H2StationStorageCapacity.st",
+   "function_tags": [
+    "氢能",
+    "储氢",
+    "加氢站",
+    "加注"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_H2StationStorageCapacity（氢能、储氢）",
+   "_key": "FCDLH2STATIONSTORAGECAPACITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EsrMeltRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EsrMeltRate.st",
+   "function_tags": [
+    "冶金",
+    "电渣",
+    "重熔",
+    "熔化速率"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_EsrMeltRate（冶金、电渣）",
+   "_key": "FCDLESRMELTRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RhDecarbCycleTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RhDecarbCycleTime.st",
+   "function_tags": [
+    "冶金",
+    "真空脱气",
+    "脱碳",
+    "钢水"
+   ],
+   "complexity": "C1",
+   "lines": 46,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_RhDecarbCycleTime（冶金、真空脱气）",
+   "_key": "FCDLRHDECARBCYCLETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TurbineExtractionFlow",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TurbineExtractionFlow.st",
+   "function_tags": [
+    "电力",
+    "汽轮机",
+    "抽汽",
+    "回热"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_TurbineExtractionFlow（电力、汽轮机）",
+   "_key": "FCDLTURBINEEXTRACTIONFLOW",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ArcSuppressionCoilTuning",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ArcSuppressionCoilTuning.st",
+   "function_tags": [
+    "配电",
+    "消弧",
+    "补偿度",
+    "电容电流"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_ArcSuppressionCoilTuning（配电、消弧）",
+   "_key": "FCDLARCSUPPRESSIONCOILTUNING",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GroundGridResistance",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GroundGridResistance.st",
+   "function_tags": [
+    "配电",
+    "接地网",
+    "接地电阻",
+    "土壤电阻率"
+   ],
+   "complexity": "C1",
+   "lines": 44,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_GroundGridResistance（配电、接地网）",
+   "_key": "FCDLGROUNDGRIDRESISTANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BoosterPumpPressureSetpoint",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BoosterPumpPressureSetpoint.st",
+   "function_tags": [
+    "管网",
+    "二次供水",
+    "加压",
+    "最不利点"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_BoosterPumpPressureSetpoint（管网、二次供水）",
+   "_key": "FCDLBOOSTERPUMPPRESSURESETPOINT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WaterLossIndex",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_WaterLossIndex.st",
+   "function_tags": [
+    "管网",
+    "漏损",
+    "产销差",
+    "水量"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_WaterLossIndex（管网、漏损）",
+   "_key": "FCDLWATERLOSSINDEX",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CmpPrestonRemovalRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CmpPrestonRemovalRate.st",
+   "function_tags": [
+    "半导体",
+    "化学机械",
+    "抛光",
+    "去除率"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_CmpPrestonRemovalRate（半导体、化学机械）",
+   "_key": "FCDLCMPPRESTONREMOVALRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RockWoolMeltEnergy",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RockWoolMeltEnergy.st",
+   "function_tags": [
+    "冶金",
+    "岩棉",
+    "熔化",
+    "能耗"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_RockWoolMeltEnergy（冶金、岩棉）",
+   "_key": "FCDLROCKWOOLMELTENERGY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CombineHarvesterLossRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CombineHarvesterLossRate.st",
+   "function_tags": [
+    "农业",
+    "收割",
+    "损失率",
+    "谷物"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_CombineHarvesterLossRate（农业、收割）",
+   "_key": "FCDLCOMBINEHARVESTERLOSSRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OnlineLeastSquaresSlope",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_OnlineLeastSquaresSlope.st",
+   "function_tags": [
+    "数学",
+    "正规方程",
+    "累加量",
+    "在线统计"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_OnlineLeastSquaresSlope（数学、正规方程）",
+   "_key": "FCDLONLINELEASTSQUARESSLOPE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DebounceStableTime",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_DebounceStableTime.st",
+   "function_tags": [
+    "控制",
+    "数字量",
+    "去抖",
+    "滤波"
+   ],
+   "complexity": "C1",
+   "lines": 43,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_DebounceStableTime（控制、数字量）",
+   "_key": "FCDLDEBOUNCESTABLETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WatchdogHeartbeatTimeout",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_WatchdogHeartbeatTimeout.st",
+   "function_tags": [
+    "看门狗",
+    "心跳",
+    "超时",
+    "通信"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_WatchdogHeartbeatTimeout（看门狗、心跳）",
+   "_key": "FCDLWATCHDOGHEARTBEATTIMEOUT",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PeakHoldDecayRate",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_PeakHoldDecayRate.st",
+   "function_tags": [
+    "控制",
+    "信号",
+    "峰值",
+    "保持"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_PeakHoldDecayRate（控制、信号）",
+   "_key": "FCDLPEAKHOLDDECAYRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MatrixDet3",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_MatrixDet3.st",
+   "function_tags": [
+    "数学",
+    "线性代数",
+    "行列式",
+    "矩阵"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_MatrixDet3（数学、线性代数）",
+   "_key": "FCDLMATRIXDET3",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RungeKutta4Step",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_RungeKutta4Step.st",
+   "function_tags": [
+    "数学",
+    "数值积分",
+    "RK4",
+    "仿真"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T20:10:27+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R202-MIXED"
+   },
+   "round": "R202-MIXED",
+   "description": "R202-MIXED 件：FC_DL_RungeKutta4Step（数学、数值积分）",
+   "_key": "FCDLRUNGEKUTTA4STEP",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -228323,5 +228843,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8401
+ "total": 8421
 }
