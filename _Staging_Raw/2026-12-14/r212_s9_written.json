@@ -1,0 +1,366 @@
+[
+ {
+  "name": "FC_DL_StockConsistencyPct",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_StockConsistencyPct.st",
+  "tags": [
+   "造纸",
+   "浆浓",
+   "配浆"
+  ],
+  "acc": "代入 rThickPct=4、rThickFlowM3H=30、rDilutePct=0.5、rDiluteFlowM3H=50 → 1.8125（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_StockConsistencyPct",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_DyePickupPct",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DyePickupPct.st",
+  "tags": [
+   "染整",
+   "上染率",
+   "浴比"
+  ],
+  "acc": "代入 rWetKg=120、rDryKg=100 → 20（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DyePickupPct",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_FermentDegreeCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FermentDegreeCalc.st",
+  "tags": [
+   "发酵",
+   "发酵度",
+   "糖降"
+  ],
+  "acc": "代入 rOrigPlato=12、rFinalPlato=2.4 → 80（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FermentDegreeCalc",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_HoldingTimePasteur",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_HoldingTimePasteur.st",
+  "tags": [
+   "巴氏杀菌",
+   "保持时间",
+   "温度"
+  ],
+  "acc": "代入 rFlowLh=3000、rHoldL=60 → 72（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HoldingTimePasteur",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_MineVentFlowNeed",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MineVentFlowNeed.st",
+  "tags": [
+   "矿井",
+   "通风量",
+   "需风"
+  ],
+  "acc": "代入 rOutputTd=2000、rAirPerT=1.2 → 2400（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MineVentFlowNeed",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_StepTestDuration",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_StepTestDuration.st",
+  "tags": [
+   "阶跃试验",
+   "时长",
+   "稳态"
+  ],
+  "acc": "代入 rTauS=30、rDeadS=10、rFactor=5 → 160（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_StepTestDuration",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_LoopSimGain",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_LoopSimGain.st",
+  "tags": [
+   "回路仿真",
+   "增益",
+   "被控对象"
+  ],
+  "acc": "代入 rKp=2、rTauS=20、rDeadS=5、rStepPct=5 → 10（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LoopSimGain",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_ProcessDelaySim",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_ProcessDelaySim.st",
+  "tags": [
+   "仿真",
+   "纯滞后",
+   "对象"
+  ],
+  "acc": "代入 rDeadS=8、rScanMs=100 → 80（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ProcessDelaySim",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_BatchCycleSimTime",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_BatchCycleSimTime.st",
+  "tags": [
+   "间歇",
+   "批次",
+   "周期仿真"
+  ],
+  "acc": "代入 rFillMin=15、rHeatMin=40、rHoldMin=20、rDischargeMin=10、rCleanMin=8、rTargetMin=120 → 93（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BatchCycleSimTime",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_FaultInjectionRate",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_FaultInjectionRate.st",
+  "tags": [
+   "故障注入",
+   "频次",
+   "试验"
+  ],
+  "acc": "代入 rInjectCount=24、rTestH=8、rPlannedCount=40 → 3（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FaultInjectionRate",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_HeatTracePowerNeed",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_HeatTracePowerNeed.st",
+  "tags": [
+   "伴热",
+   "功率",
+   "保温"
+  ],
+  "acc": "代入 rPipeLenM=120、rLossWm=35、rMargin=1.3 → 5460（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HeatTracePowerNeed",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_GroundLoopResistance",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_GroundLoopResistance.st",
+  "tags": [
+   "接地",
+   "电阻",
+   "等电位"
+  ],
+  "acc": "代入 rMeasOhm=3.2、rLimitOhm=4 → 80（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GroundLoopResistance",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_SpdEnergyMargin",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_SpdEnergyMargin.st",
+  "tags": [
+   "浪涌保护",
+   "能量",
+   "裕度"
+  ],
+  "acc": "代入 rSpdKj=40、rSurgeKj=12、rMarginFactor=2 → 16（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SpdEnergyMargin",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_GeneratorDroopSetting",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_GeneratorDroopSetting.st",
+  "tags": [
+   "发电机",
+   "下垂",
+   "调差"
+  ],
+  "acc": "代入 rDroopPct=4、rRatedKw=500、rFreqHz=50 → 2（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GeneratorDroopSetting",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_InrushCurrentEst",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_InrushCurrentEst.st",
+  "tags": [
+   "涌流",
+   "启动",
+   "保护"
+  ],
+  "acc": "代入 rRatedA=100、rInrushMultiple=6、rDurationMs=120 → 600（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_InrushCurrentEst",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_CycleTimeEfficiency",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CycleTimeEfficiency.st",
+  "tags": [
+   "节拍",
+   "效率",
+   "产线"
+  ],
+  "acc": "代入 rIdealS=45、rActualS=52 → 86.538462（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CycleTimeEfficiency",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_TaktTimeBalance",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TaktTimeBalance.st",
+  "tags": [
+   "节拍",
+   "平衡率",
+   "工位"
+  ],
+  "acc": "代入 rMaxStationS=52、rSumStationS=380、rStations=8 → 91.346154（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TaktTimeBalance",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_ScrapRateCalc",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ScrapRateCalc.st",
+  "tags": [
+   "废品率",
+   "质量",
+   "产线"
+  ],
+  "acc": "代入 rScrap=140、rTotal=9800 → 1.428571（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ScrapRateCalc",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_ChangeoverTimePct",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ChangeoverTimePct.st",
+  "tags": [
+   "换型",
+   "时间",
+   "占比"
+  ],
+  "acc": "代入 rChangeMin=45、rShiftMin=480、rChangeCount=2 → 18.75（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ChangeoverTimePct",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_OrificeRangeability",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_OrificeRangeability.st",
+  "tags": [
+   "量程比",
+   "差压",
+   "可测下限"
+  ],
+  "acc": "代入 rMaxFlow=100、rMinFlow=8、rTurnDown=10 → 12.5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OrificeRangeability",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_MixingTankResidenceTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MixingTankResidenceTime.st",
+  "tags": [
+   "混合罐",
+   "停留时间",
+   "搅拌"
+  ],
+  "acc": "代入 rVolumeM3=12、rFlowM3H=18、rMixTimeMin=10 → 40（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MixingTankResidenceTime",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_ScreenPressureDrop",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ScreenPressureDrop.st",
+  "tags": [
+   "筛网",
+   "压降",
+   "堵塞"
+  ],
+  "acc": "代入 rFlowM3H=45、rOpenAreaM2=0.6、rK=1.8 → 1.35（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ScreenPressureDrop",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_SludgeAgeDays",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SludgeAgeDays.st",
+  "tags": [
+   "污泥龄",
+   "回流",
+   "生化"
+  ],
+  "acc": "代入 rMlssMgL=3000、rAerationM3=4000、rWasteKgD=600 → 20（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SludgeAgeDays",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_StackDraftMargin",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_StackDraftMargin.st",
+  "tags": [
+   "烟囱",
+   "抽力",
+   "余量"
+  ],
+  "acc": "代入 rStackHm=30、rGasTempC=150、rAmbientC=20、rSystemPa=80 → 28.876141（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_StackDraftMargin",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_LabelApplyAccuracy",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LabelApplyAccuracy.st",
+  "tags": [
+   "贴标",
+   "精度",
+   "偏差"
+  ],
+  "acc": "代入 rDevMm=0.8、rTolMm=1.5 → 53.333333（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LabelApplyAccuracy",
+  "fam": "_r212_s9"
+ },
+ {
+  "name": "FC_DL_WifiRoamGapMs",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_WifiRoamGapMs.st",
+  "tags": [
+   "漫游",
+   "断链",
+   "AGV"
+  ],
+  "acc": "代入 rGapMs=120、rCycleMs=50、rMaxDropPkts=3 → 2.4（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WifiRoamGapMs",
+  "fam": "_r212_s9"
+ }
+]

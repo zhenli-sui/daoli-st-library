@@ -1,0 +1,184 @@
+[
+ {
+  "name": "FC_DL_MotorNoLoadTestLoss",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_MotorNoLoadTestLoss.st",
+  "tags": [
+   "电机试验",
+   "空载损耗",
+   "铁耗"
+  ],
+  "acc": "代入 rVoltV=380、rNoLoadA=12、rNoLoadKw=1.6、rStatorOhm=0.4 → 1.4272（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_MotorNoLoadTestLoss",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_PumpPerformanceCurveFit",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PumpPerformanceCurveFit.st",
+  "tags": [
+   "泵性能试验",
+   "扬程流量",
+   "拟合"
+  ],
+  "acc": "代入 rP1Kpa=100、rP2Kpa=350、rV1Ms=1.5、rV2Ms=2.5、rDzM=0.5、rRho=1000、rQm3h=100、rEff=0.72 → 26.196849（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PumpPerformanceCurveFit",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_ValveSeatLeakageTest",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ValveSeatLeakageTest.st",
+  "tags": [
+   "阀门试验",
+   "阀座泄漏",
+   "气泡数"
+  ],
+  "acc": "代入 rBubbles=6、rTimeS=60、rPressureBar=6、rDnMm=50 → 6（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ValveSeatLeakageTest",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_BatteryCapacityDischarge",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BatteryCapacityDischarge.st",
+  "tags": [
+   "蓄电池",
+   "容量试验",
+   "放电"
+  ],
+  "acc": "代入 rRatedAh=500、rDischargeA=50、rTimeH=8、rTempC=15 → 400（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BatteryCapacityDischarge",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_PvIvCurveFillFactor",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PvIvCurveFillFactor.st",
+  "tags": [
+   "光伏",
+   "I-V曲线",
+   "填充因子"
+  ],
+  "acc": "代入 rVocV=45、rIscA=10、rVmpV=37、rImpA=9.4、rAreaM2=2、rIrrWm2=1000 → 0.772889（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PvIvCurveFillFactor",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_LoadCellCalibrationSlope",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LoadCellCalibrationSlope.st",
+  "tags": [
+   "称重传感器",
+   "标定",
+   "斜率"
+  ],
+  "acc": "代入 rRaw1=0、rLoad1=0、rRaw2=10000、rLoad2=500、rRaw3=20000、rLoad3=1002 → 0.05（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LoadCellCalibrationSlope",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_UltrasonicMeterComparison",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_UltrasonicMeterComparison.st",
+  "tags": [
+   "超声波流量计",
+   "比对",
+   "示值误差"
+  ],
+  "acc": "代入 rRefM3h=120、rTestM3h=121.4、rPipeDn=300、rRepeatPct=0.4 → 1.166667（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_UltrasonicMeterComparison",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_TransmitterHysteresis",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TransmitterHysteresis.st",
+  "tags": [
+   "变送器",
+   "回差",
+   "量程"
+  ],
+  "acc": "代入 rUpMa=12.05、rDownMa=11.95、rSpanMa=16、rRangeKpa=100 → 0.625（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TransmitterHysteresis",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_EarthTesterThreePoint",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_EarthTesterThreePoint.st",
+  "tags": [
+   "接地电阻",
+   "三极法",
+   "布极"
+  ],
+  "acc": "代入 rVoltV=2.5、rCurrentA=0.5、rSpacingM=5、rSoilRho=100 → 5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_EarthTesterThreePoint",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_UpsTransferTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_UpsTransferTime.st",
+  "tags": [
+   "UPS",
+   "切换时间",
+   "中断"
+  ],
+  "acc": "代入 rTransferMs=4、rLoadKw=40、rRatedKw=60 → 6（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_UpsTransferTime",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_ThdVoltageLimit",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_ThdVoltageLimit.st",
+  "tags": [
+   "谐波",
+   "总畸变率",
+   "限值"
+  ],
+  "acc": "代入 rFundV=220、rH5V=8、rH7V=5、rH11V=2、rH13V=1.5 → 4.436187（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ThdVoltageLimit",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_MeterErrorCalibration",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_MeterErrorCalibration.st",
+  "tags": [
+   "电能表",
+   "误差",
+   "标准表"
+  ],
+  "acc": "代入 rStdKwh=10、rTestKwh=10.05、rPulses=1610、rPulseConst=160 → 0.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_MeterErrorCalibration",
+  "fam": "_r212_t1a"
+ },
+ {
+  "name": "FC_DL_CtRatioErrorComposite",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_CtRatioErrorComposite.st",
+  "tags": [
+   "电流互感器",
+   "比差",
+   "复合误差"
+  ],
+  "acc": "代入 rRatedRatio=80、rActualRatio=82、rBurdenVa=15、rAccuracyClass=0.5 → 2.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CtRatioErrorComposite",
+  "fam": "_r212_t1a"
+ }
+]

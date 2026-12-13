@@ -1,0 +1,198 @@
+[
+ {
+  "name": "FC_DL_ChillerApproachTemp",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ChillerApproachTemp.st",
+  "tags": [
+   "冷水机组",
+   "逼近温度",
+   "冷凝"
+  ],
+  "acc": "代入 rCondSatC=38、rWaterOutC=36.5、rWaterInC=32 → 1.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ChillerApproachTemp",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_VavBoxAirflowLimit",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_VavBoxAirflowLimit.st",
+  "tags": [
+   "变风量",
+   "末端",
+   "最小风量"
+  ],
+  "acc": "代入 rMaxFlowM3h=1200、rMinRatioPct=30、rDuctAreaM2=0.04、rMeasDpPa=64、rKFactor=140 → 1120（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_VavBoxAirflowLimit",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_PressurizationFanFlow",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PressurizationFanFlow.st",
+  "tags": [
+   "防排烟",
+   "加压送风",
+   "漏风量"
+  ],
+  "acc": "代入 rDoorAreaM2=1.6、rDoorCount=2、rLeakAreaM2=0.02、rDpPa=50 → 8485.039662（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PressurizationFanFlow",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_ElevatorHandlingCapacity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ElevatorHandlingCapacity.st",
+  "tags": [
+   "电梯",
+   "输送能力",
+   "候梯"
+  ],
+  "acc": "代入 rRatedP=13、rRoundTripS=90、rCarCount=2、rBuildingPop=3000 → 1040（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ElevatorHandlingCapacity",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_GasBoilerFlueLoss",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_GasBoilerFlueLoss.st",
+  "tags": [
+   "燃气锅炉",
+   "排烟损失",
+   "过量空气"
+  ],
+  "acc": "代入 rFlueTempC=180、rAmbientC=20、rO2Pct=3.5、rFuelLhvMJ=35.6 → 7.705672（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_GasBoilerFlueLoss",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_GshpGroundLoopLength",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_GshpGroundLoopLength.st",
+  "tags": [
+   "地源热泵",
+   "地埋管",
+   "换热量"
+  ],
+  "acc": "代入 rLoadKw=120、rBoreholeDepth=100、rExtractWm=50 → 2400（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_GshpGroundLoopLength",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_SludgeReturnRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SludgeReturnRatio.st",
+  "tags": [
+   "污泥回流比",
+   "活性污泥",
+   "MLSS"
+  ],
+  "acc": "代入 rRasM3h=800、rQinM3h=2000、rMlssMgl=3000、rRssMgl=8000 → 0.4（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SludgeReturnRatio",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_ChemicalPhosphorusDose",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ChemicalPhosphorusDose.st",
+  "tags": [
+   "除磷",
+   "铝盐",
+   "投加"
+  ],
+  "acc": "代入 rQinM3h=2000、rPInMgl=4.5、rPOutMgl=0.5、rAlDoseMgl=12、rAlPStoich=2 → 6.967742（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ChemicalPhosphorusDose",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_WaterworksSelfUseRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_WaterworksSelfUseRate.st",
+  "tags": [
+   "自用水率",
+   "水厂",
+   "反冲水量"
+  ],
+  "acc": "代入 rSupplyM3d=50000、rBackwashM3d=2500、rSludgeM3d=500、rPlantInM3d=54000 → 6（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_WaterworksSelfUseRate",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_BallscrewPreloadForce",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BallscrewPreloadForce.st",
+  "tags": [
+   "滚珠丝杠",
+   "预紧力",
+   "刚度"
+  ],
+  "acc": "代入 rPreloadN=3000、rDiaMm=40、rLeadMm=10、rTorqueNm=8、rEff=0.9 → 5.305165（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BallscrewPreloadForce",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_GuidewayLubeFlow",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_GuidewayLubeFlow.st",
+  "tags": [
+   "导轨",
+   "润滑",
+   "流量"
+  ],
+  "acc": "代入 rRailWidthMm=45、rRailLenMm=1200、rFilmUm=20、rCycleMin=15、rPumpCc=0.5 → 1.08（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_GuidewayLubeFlow",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_EdmMaterialRemovalRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_EdmMaterialRemovalRate.st",
+  "tags": [
+   "电火花",
+   "去除率",
+   "放电"
+  ],
+  "acc": "代入 rCurrentA=12、rPulseOnUs=100、rPulseOffUs=50、rWorkFactor=1 → 48（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_EdmMaterialRemovalRate",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_LaserCladdingPowderEff",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LaserCladdingPowderEff.st",
+  "tags": [
+   "激光熔覆",
+   "粉末利用率",
+   "送粉"
+  ],
+  "acc": "代入 rFeedGmin=20、rTrackWidthMm=3、rTrackHeightMm=1.2、rSpeedMmMin=300、rDensityGcm3=7.8 → 42.12（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LaserCladdingPowderEff",
+  "fam": "_r212_a2"
+ },
+ {
+  "name": "FC_DL_BeltDriveTension",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BeltDriveTension.st",
+  "tags": [
+   "皮带传动",
+   "张力",
+   "包角"
+  ],
+  "acc": "代入 rPowerKw=7.5、rSpeedRpm=1450、rPulleyMm=120、rWrapDeg=160、rFriction=0.35 → 823.215223（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BeltDriveTension",
+  "fam": "_r212_a2"
+ }
+]

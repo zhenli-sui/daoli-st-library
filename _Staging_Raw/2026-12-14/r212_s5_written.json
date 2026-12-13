@@ -1,0 +1,240 @@
+[
+ {
+  "name": "FC_DL_ReactionCurveParams",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_ReactionCurveParams.st",
+  "tags": [
+   "反应曲线",
+   "增益",
+   "时间常数"
+  ],
+  "acc": "代入 rDuPct=10、rDyPct=32、rT1S=20、rT2S=48 → 3.2（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ReactionCurveParams",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_DerivativeFilterTime",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_DerivativeFilterTime.st",
+  "tags": [
+   "微分",
+   "滤波时间",
+   "噪声"
+  ],
+  "acc": "代入 rTdS=8、rFilterFactor=0.1、rNoisePct=0.5 → 5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DerivativeFilterTime",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_SampleToDeadTimeRatio",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_SampleToDeadTimeRatio.st",
+  "tags": [
+   "采样周期",
+   "滞后",
+   "比值"
+  ],
+  "acc": "代入 rSampleS=0.5、rDeadS=2、rTauS=10 → 0.25（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SampleToDeadTimeRatio",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_LoopNonlinearityIndex",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_LoopNonlinearityIndex.st",
+  "tags": [
+   "回路",
+   "非线性",
+   "指数"
+  ],
+  "acc": "代入 rGainLow=2、rGainMid=2.8、rGainHigh=3.6 → 57.142857（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LoopNonlinearityIndex",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_SetpointCrossCount",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_SetpointCrossCount.st",
+  "tags": [
+   "设定值",
+   "穿越",
+   "次数"
+  ],
+  "acc": "代入 rCrossCount=14、rWindowMin=30、rTolBandPct=1 → 28（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SetpointCrossCount",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_ControlEffortIndex",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_ControlEffortIndex.st",
+  "tags": [
+   "控制作用",
+   "幅度",
+   "指数"
+  ],
+  "acc": "代入 rOutChangePct=45、rWindowMin=10、rOutRangePct=100、rLimitPerMin=5 → 4.5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ControlEffortIndex",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_RobustnessGainMargin",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_RobustnessGainMargin.st",
+  "tags": [
+   "鲁棒",
+   "增益裕度",
+   "模型"
+  ],
+  "acc": "代入 rModelGainErrPct=15、rLoopGain=2、rGainMarginDb=6 → 4.786043（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RobustnessGainMargin",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_RatioStationBalance",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_RatioStationBalance.st",
+  "tags": [
+   "比值",
+   "配比",
+   "平衡"
+  ],
+  "acc": "代入 rFlowAM3H=120、rFlowBM3H=50、rRatioSet=0.4、rTolPct=2 → 0.416667（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RatioStationBalance",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_FeedforwardLeadLag",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_FeedforwardLeadLag.st",
+  "tags": [
+   "前馈",
+   "超前滞后",
+   "动态"
+  ],
+  "acc": "代入 rLeadS=12、rLagS=30、rGain=0.8 → 1.12（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FeedforwardLeadLag",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_BearingWearTrend",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_BearingWearTrend.st",
+  "tags": [
+   "轴承",
+   "磨损",
+   "趋势"
+  ],
+  "acc": "代入 rVib1MmS=2.4、rVib2MmS=3.1、rDays=90、rAlarmMmS=4.5 → 180（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BearingWearTrend",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_LubricantServiceLife",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_LubricantServiceLife.st",
+  "tags": [
+   "润滑",
+   "寿命",
+   "更换"
+  ],
+  "acc": "代入 rBaseLifeH=8000、rTempC=85、rTempRefC=70、rContamFactor=1.3 → 5200（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LubricantServiceLife",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_BatteryBackupRuntime",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_BatteryBackupRuntime.st",
+  "tags": [
+   "后备电池",
+   "续航",
+   "放电"
+  ],
+  "acc": "代入 rBattAh=7、rLoadA=0.8、rDerate=0.8、rNeedH=4 → 7（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BatteryBackupRuntime",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_UpsLoadFactor",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_UpsLoadFactor.st",
+  "tags": [
+   "UPS",
+   "负载率",
+   "容量"
+  ],
+  "acc": "代入 rLoadKw=12.5、rRatingKva=20、rPf=0.9 → 69.444444（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_UpsLoadFactor",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_ValveCycleToService",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_ValveCycleToService.st",
+  "tags": [
+   "阀门",
+   "动作次数",
+   "维修"
+  ],
+  "acc": "代入 rCycleTotal=180000、rCyclesPerDay=420、rRatedCycle=250000 → 72（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ValveCycleToService",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_CouplingWearLimit",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_CouplingWearLimit.st",
+  "tags": [
+   "联轴器",
+   "磨损",
+   "余量"
+  ],
+  "acc": "代入 rBacklashMeasDeg=1.8、rBacklashNewDeg=0.3、rBacklashMaxDeg=2.5 → 68.181818（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CouplingWearLimit",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_CableAgingIndex",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_CableAgingIndex.st",
+  "tags": [
+   "电缆",
+   "老化",
+   "指数"
+  ],
+  "acc": "代入 rIrNowMohm=260、rIrRefMohm=800、rAgeYear=12 → 2.222222（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CableAgingIndex",
+  "fam": "_r212_s5"
+ },
+ {
+  "name": "FC_DL_ThermalCycleFatigue",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_ThermalCycleFatigue.st",
+  "tags": [
+   "热循环",
+   "疲劳",
+   "寿命"
+  ],
+  "acc": "代入 rCycleCount=1800、rAllowCycle=5000、rDeltaTK=45、rRefDeltaTK=40 → 45.5625（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ThermalCycleFatigue",
+  "fam": "_r212_s5"
+ }
+]

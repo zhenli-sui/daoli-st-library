@@ -1,0 +1,226 @@
+[
+ {
+  "name": "FC_DL_OpticalLinkBudget",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_OpticalLinkBudget.st",
+  "tags": [
+   "光纤",
+   "链路预算",
+   "衰减"
+  ],
+  "acc": "代入 rTxPowerDbm=-3、rSensDbm=-28、rFiberLenKm=12、rAttenDbKm=0.35、rConnLossDb=1.5、rSpliceLossDb=0.6、rMarginDb=3 → 18.7（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OpticalLinkBudget",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_RfPathLossEstimate",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_RfPathLossEstimate.st",
+  "tags": [
+   "无线",
+   "路径损耗",
+   "距离"
+  ],
+  "acc": "代入 rFreqMhz=2400、rDistM=200、rTxDbm=20、rSensDbm=-95、rExtraLossDb=10 → 18.935175（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RfPathLossEstimate",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_CurrentLoopDrop",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_CurrentLoopDrop.st",
+  "tags": [
+   "4-20mA",
+   "环路压降",
+   "负载"
+  ],
+  "acc": "代入 rSupplyV=24、rSenseOhm=250、rWireOhm=30、rDeviceMinV=12、rCurrentMa=20 → 18.4（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CurrentLoopDrop",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_HartFskAmplitude",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_HartFskAmplitude.st",
+  "tags": [
+   "HART",
+   "频移键控",
+   "幅值"
+  ],
+  "acc": "代入 rFskMaPp=1、rNoiseMa=0.15、rLoopOhm=250 → 16.478175（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HartFskAmplitude",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_IsolatorPowerBudget",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_IsolatorPowerBudget.st",
+  "tags": [
+   "隔离栅",
+   "功耗预算",
+   "回路"
+  ],
+  "acc": "代入 rChanCount=8、rPerChanMa=22、rSupplyV=24、rIsolatorDropV=6.5、rSupplyA=1 → 17.6（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_IsolatorPowerBudget",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_CableCrosstalkMargin",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_CableCrosstalkMargin.st",
+  "tags": [
+   "串扰",
+   "余量",
+   "双绞"
+  ],
+  "acc": "代入 rAggressorVpp=10、rIsolationDb=60、rNoiseLimitMv=50 → 13.9794（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CableCrosstalkMargin",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_PoePowerBudget",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_PoePowerBudget.st",
+  "tags": [
+   "PoE",
+   "功率预算",
+   "供电"
+  ],
+  "acc": "代入 rPseW=30、rPdW=12.5、rCableLenM=80、rOhmPerKm=56 → 16.94（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PoePowerBudget",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_MirrorPortBandwidth",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_MirrorPortBandwidth.st",
+  "tags": [
+   "镜像口",
+   "带宽",
+   "抓包"
+  ],
+  "acc": "代入 rMirrorPorts=4、rAvgMbps=35、rPeakFactor=3、rPortGbps=1、rHeadroomPct=70 → 42（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MirrorPortBandwidth",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_MulticastFilterCapacity",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_MulticastFilterCapacity.st",
+  "tags": [
+   "组播",
+   "过滤表",
+   "容量"
+  ],
+  "acc": "代入 rGroupCount=180、rTableEntries=256、rChurnPerMin=6、rAgingSec=300 → 82.03125（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MulticastFilterCapacity",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_TimestampAccuracyBudget",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_TimestampAccuracyBudget.st",
+  "tags": [
+   "时间戳",
+   "精度预算",
+   "误差链"
+  ],
+  "acc": "代入 rSyncNs=100、rStampNs=50、rPathNs=200、rOscPpm=50、rIntervalS=1 → 5.000052（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TimestampAccuracyBudget",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_FrameFragmentOverhead",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_FrameFragmentOverhead.st",
+  "tags": [
+   "分片",
+   "开销",
+   "MTU"
+  ],
+  "acc": "代入 rPayloadB=4000、rMtuB=1500、rHeaderB=48、rLinkMbps=100 → 88.888889（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FrameFragmentOverhead",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_RetransmitWindowSize",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_RetransmitWindowSize.st",
+  "tags": [
+   "重传窗口",
+   "吞吐",
+   "时延积"
+  ],
+  "acc": "代入 rBandwidthMbps=10、rRttMs=40、rFrameB=256、rWindowFrames=8 → 4.096（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RetransmitWindowSize",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_SlaveAddressConflict",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_SlaveAddressConflict.st",
+  "tags": [
+   "从站地址",
+   "冲突",
+   "规划"
+  ],
+  "acc": "代入 rNodeCount=64、rAddrSpace=247、rReservedCount=10、rSegmentCount=4 → 39.729602（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SlaveAddressConflict",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_ParityDetectionRate",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_ParityDetectionRate.st",
+  "tags": [
+   "校验位",
+   "检出率",
+   "误码"
+  ],
+  "acc": "代入 rFrameBytes=64、rBerPpm=100、rCrcBits=16 → 7.61587e-05（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ParityDetectionRate",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_InterFrameGapCompliance",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_InterFrameGapCompliance.st",
+  "tags": [
+   "帧间隔",
+   "合规",
+   "最小"
+  ],
+  "acc": "代入 rBaud=9600、rBitsPerChar=11、rGapMeasMs=4.5、rFrameBytes=32 → 0.489583（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_InterFrameGapCompliance",
+  "fam": "_r212_s3"
+ },
+ {
+  "name": "FC_DL_RingNodeLimit",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_RingNodeLimit.st",
+  "tags": [
+   "环网",
+   "节点上限",
+   "收敛"
+  ],
+  "acc": "代入 rNodeCount=40、rPerNodeUs=30、rHopDelayUs=8、rMaxRecoveryMs=200 → 1.52（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RingNodeLimit",
+  "fam": "_r212_s3"
+ }
+]

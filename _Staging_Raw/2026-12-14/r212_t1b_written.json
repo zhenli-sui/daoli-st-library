@@ -1,0 +1,198 @@
+[
+ {
+  "name": "FC_DL_BreakerOpeningTime",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_BreakerOpeningTime.st",
+  "tags": [
+   "断路器",
+   "分闸时间",
+   "同期"
+  ],
+  "acc": "代入 rOpenMs=45、rCloseMs=70、rPoleSpreadMs=3、rRatedMs=60 → 15（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BreakerOpeningTime",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_ContactorPickupVoltage",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_ContactorPickupVoltage.st",
+  "tags": [
+   "接触器",
+   "吸合电压",
+   "释放"
+  ],
+  "acc": "代入 rPickupV=200、rReleaseV=90、rRatedV=220、rCoilOhm=500 → 90.909091（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ContactorPickupVoltage",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_AxialVibrationSeverity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AxialVibrationSeverity.st",
+  "tags": [
+   "轴振动",
+   "烈度",
+   "频谱"
+  ],
+  "acc": "代入 rRmsVelMmS=4.5、rRpm=1500、rPowerKw=75 → 2.6（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AxialVibrationSeverity",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_AcousticNoiseLevel",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AcousticNoiseLevel.st",
+  "tags": [
+   "噪声",
+   "A声级",
+   "测点"
+  ],
+  "acc": "代入 rL1Db=85、rL2Db=83、rL3Db=81、rDistM=3、rRefDistM=1 → 83.301746（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AcousticNoiseLevel",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_TemperatureRiseLimit",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_TemperatureRiseLimit.st",
+  "tags": [
+   "温升试验",
+   "限值",
+   "绕组"
+  ],
+  "acc": "代入 rR0Ohm=1.2、rR1Ohm=1.42、rAmbientC=30、rClassLimitK=105 → 48.583333（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TemperatureRiseLimit",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_VibrationTableSweep",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_VibrationTableSweep.st",
+  "tags": [
+   "振动台",
+   "扫频",
+   "共振点"
+  ],
+  "acc": "代入 rF1Hz=10、rF2Hz=2000、rOctPerMin=1 → 7.643856（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_VibrationTableSweep",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_AcceleratedLifeArrhenius",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_AcceleratedLifeArrhenius.st",
+  "tags": [
+   "加速寿命",
+   "阿伦尼乌斯",
+   "活化能"
+  ],
+  "acc": "代入 rUseTempC=40、rTestTempC=85、rEaEv=0.7、rTestHours=1000 → 26.0338（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AcceleratedLifeArrhenius",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_FirstOrderPlusDeadTimeSim",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_FirstOrderPlusDeadTimeSim.st",
+  "tags": [
+   "一阶惯性",
+   "纯滞后",
+   "仿真步"
+  ],
+  "acc": "代入 rK=2、rTauS=10、rDeadS=5、rDtS=0.1、rU=1、rYPrev=0 → 0.019802（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FirstOrderPlusDeadTimeSim",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_ValveFlowCharacteristicSim",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ValveFlowCharacteristicSim.st",
+  "tags": [
+   "阀门特性",
+   "等百分比",
+   "仿真"
+  ],
+  "acc": "代入 rLiftPct=60、rCvMax=100、rRangeability=50、rDpBar=1 → 20.912791（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ValveFlowCharacteristicSim",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_HeatExchangerDynamicSim",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HeatExchangerDynamicSim.st",
+  "tags": [
+   "换热器",
+   "动态",
+   "集总"
+  ],
+  "acc": "代入 rThInC=120、rTcInC=40、rUaKwK=50、rChKwK=20 → 46.5668（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_HeatExchangerDynamicSim",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_TankLevelIntegratorSim",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TankLevelIntegratorSim.st",
+  "tags": [
+   "储罐",
+   "液位积分",
+   "进出料"
+  ],
+  "acc": "代入 rQinM3h=50、rQoutM3h=30、rAreaM2=20、rLevelPrevM=2、rDtS=60 → 2.016667（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TankLevelIntegratorSim",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_MotorTorqueSpeedSim",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_MotorTorqueSpeedSim.st",
+  "tags": [
+   "电机",
+   "转矩转速",
+   "机械特性"
+  ],
+  "acc": "代入 rTmaxNm=150、rSmPct=12、rNsRpm=1500、rSpeedRpm=1440、rJTotal=2.5、rTloadNm=80 → 90（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_MotorTorqueSpeedSim",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_ConveyorQueueSim",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ConveyorQueueSim.st",
+  "tags": [
+   "输送线",
+   "排队",
+   "节拍仿真"
+  ],
+  "acc": "代入 rArrivalPerMin=11、rCycleS=6.5、rBufferSlots=10 → 1.191667（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ConveyorQueueSim",
+  "fam": "_r212_t1b"
+ },
+ {
+  "name": "FC_DL_PipePressureWaveSim",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PipePressureWaveSim.st",
+  "tags": [
+   "管道",
+   "压力波",
+   "传播"
+  ],
+  "acc": "代入 rRho=1000、rWaveMs=1200、rVelChangeMs=1.5、rPnomBar=16、rLenM=200 → 18（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PipePressureWaveSim",
+  "fam": "_r212_t1b"
+ }
+]

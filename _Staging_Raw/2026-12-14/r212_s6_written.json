@@ -1,0 +1,142 @@
+[
+ {
+  "name": "FC_DL_BlowdownHeatLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BlowdownHeatLoss.st",
+  "tags": [
+   "排污",
+   "热损失",
+   "锅炉"
+  ],
+  "acc": "代入 rSteamKgH=10000、rTdsFeed=300、rTdsLimit=3000、rEnthalpyRatioPct=20 → 11.111111（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BlowdownHeatLoss",
+  "fam": "_r212_s6"
+ },
+ {
+  "name": "FC_DL_ExcessAirRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ExcessAirRatio.st",
+  "tags": [
+   "过量空气系数",
+   "烟气",
+   "含氧量"
+  ],
+  "acc": "代入 rO2Pct=4.5、rO2RefPct=3 → 1.272727（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ExcessAirRatio",
+  "fam": "_r212_s6"
+ },
+ {
+  "name": "FC_DL_CombustionEfficiency",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CombustionEfficiency.st",
+  "tags": [
+   "燃烧效率",
+   "排烟",
+   "热损"
+  ],
+  "acc": "代入 rFlueTempC=180、rAmbientC=25、rO2Pct=4.5 → 92.405（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CombustionEfficiency",
+  "fam": "_r212_s6"
+ },
+ {
+  "name": "FC_DL_HeatRecoveryPct",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_HeatRecoveryPct.st",
+  "tags": [
+   "余热回收",
+   "回收率",
+   "换热"
+  ],
+  "acc": "代入 rExhaustKw=1200、rRecoveredKw=420、rDemandKw=350 → 35（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HeatRecoveryPct",
+  "fam": "_r212_s6"
+ },
+ {
+  "name": "FC_DL_AirReceiverCapacity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AirReceiverCapacity.st",
+  "tags": [
+   "储气罐",
+   "容量",
+   "缓冲"
+  ],
+  "acc": "代入 rReceiverL=2000、rDemandNm3Min=6、rPressBar=7、rMinPressBar=5.5、rAtmBar=1 → 30（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AirReceiverCapacity",
+  "fam": "_r212_s6"
+ },
+ {
+  "name": "FC_DL_FanStaticPressure",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FanStaticPressure.st",
+  "tags": [
+   "风机",
+   "静压",
+   "余量"
+  ],
+  "acc": "代入 rFanPa=1200、rDuctPa=780、rFilterPa=250、rDamperPa=80 → 90（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FanStaticPressure",
+  "fam": "_r212_s6"
+ },
+ {
+  "name": "FC_DL_ValveAuthorityRatio",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_ValveAuthorityRatio.st",
+  "tags": [
+   "调节阀",
+   "权度",
+   "压降比"
+  ],
+  "acc": "代入 rValveDropKpa=60、rSystemDropKpa=180 → 0.25（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ValveAuthorityRatio",
+  "fam": "_r212_s6"
+ },
+ {
+  "name": "FC_DL_TankTurnoverRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TankTurnoverRate.st",
+  "tags": [
+   "储罐",
+   "周转率",
+   "停留"
+  ],
+  "acc": "代入 rTankM3=200、rThroughputM3H=15 → 13.333333（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TankTurnoverRate",
+  "fam": "_r212_s6"
+ },
+ {
+  "name": "FC_DL_ReactorHeatRemovalMargin",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ReactorHeatRemovalMargin.st",
+  "tags": [
+   "反应器",
+   "移热",
+   "裕度"
+  ],
+  "acc": "代入 rHeatGenKw=850、rCoolCapKw=1100、rCoolInC=30、rCoolOutC=38、rCpKjKgK=4.18 → 29.411765（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ReactorHeatRemovalMargin",
+  "fam": "_r212_s6"
+ },
+ {
+  "name": "FC_DL_AerationDemandKw",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AerationDemandKw.st",
+  "tags": [
+   "曝气",
+   "需氧",
+   "功率"
+  ],
+  "acc": "代入 rFlowM3D=20000、rBodInMgL=250、rBodOutMgL=20、rO2PerKgBod=1.1、rBlowerKwhPerKg=0.6 → 126.5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AerationDemandKw",
+  "fam": "_r212_s6"
+ }
+]

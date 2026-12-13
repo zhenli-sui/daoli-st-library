@@ -1,0 +1,212 @@
+[
+ {
+  "name": "FC_DL_TimingWheelSlotCount",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_TimingWheelSlotCount.st",
+  "tags": [
+   "时间轮",
+   "定时器",
+   "槽位"
+  ],
+  "acc": "代入 rMaxDelayMs=60000、rTickMs=10、rSlotPerWheel=64、rTimerCount=5000 → 6000（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TimingWheelSlotCount",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_PriorityQueueSiftCost",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_PriorityQueueSiftCost.st",
+  "tags": [
+   "优先队列",
+   "堆",
+   "调整"
+  ],
+  "acc": "代入 rSize=10000、rInsertPerSec=2000、rRemovePerSec=1500 → 46506.993328（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PriorityQueueSiftCost",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_RunLengthCompressionRatio",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_RunLengthCompressionRatio.st",
+  "tags": [
+   "游程编码",
+   "压缩比",
+   "位图"
+  ],
+  "acc": "代入 rRawBytes=100000、rRunCount=8000、rHeaderBytes=16 → 4.163891（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RunLengthCompressionRatio",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_VarintByteCount",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_VarintByteCount.st",
+  "tags": [
+   "变长整数",
+   "编码",
+   "字节"
+  ],
+  "acc": "代入 rValue=300000、rGroupBits=7 → 3（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_VarintByteCount",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_TokenBucketBurst",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_TokenBucketBurst.st",
+  "tags": [
+   "令牌桶",
+   "突发",
+   "限速"
+  ],
+  "acc": "代入 rRatePerSec=100、rBurstSize=200、rElapsedS=0.5、rTokensStart=50、rReqCount=180 → 100（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TokenBucketBurst",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_LeakyBucketQueueDelay",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_LeakyBucketQueueDelay.st",
+  "tags": [
+   "漏桶",
+   "排队",
+   "时延"
+  ],
+  "acc": "代入 rArrivalRate=800、rServiceRate=1000 → 0.002（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LeakyBucketQueueDelay",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_SlidingWindowRate",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_SlidingWindowRate.st",
+  "tags": [
+   "滑动窗口",
+   "速率",
+   "计数"
+  ],
+  "acc": "代入 rEvents=120、rWindowS=10、rPrevEvents=90、rWeight=0.5 → 11（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SlidingWindowRate",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_CardinalityEstimatorError",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_CardinalityEstimatorError.st",
+  "tags": [
+   "基数估计",
+   "误差",
+   "寄存器"
+  ],
+  "acc": "代入 rRegisterCount=1024、rTrueCardinality=100000、rCorrectionFactor=1.03 → 3.25（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CardinalityEstimatorError",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_HysteresisBandWidth",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_HysteresisBandWidth.st",
+  "tags": [
+   "滞环",
+   "带宽",
+   "切换"
+  ],
+  "acc": "代入 rSetpoint=100、rHystPct=4、rMeas=103 → 4（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HysteresisBandWidth",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_PwmDutyFromVoltage",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_PwmDutyFromVoltage.st",
+  "tags": [
+   "占空比",
+   "调制",
+   "平均电压"
+  ],
+  "acc": "代入 rRefV=24、rOutV=9.6、rFreqHz=20000、rDeadTimeUs=1 → 40（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PwmDutyFromVoltage",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_AdaptiveGainStep",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_AdaptiveGainStep.st",
+  "tags": [
+   "自适应",
+   "步长",
+   "增益"
+  ],
+  "acc": "代入 rErr=0.5、rPrevErr=0.4、rGain=2、rMu=0.1、rGainLimit=5 → 2.02（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AdaptiveGainStep",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_ProportionalBandOutput",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_ProportionalBandOutput.st",
+  "tags": [
+   "比例带",
+   "输出",
+   "偏差"
+  ],
+  "acc": "代入 rPv=45、rSp=50、rPbPct=20、rOutMin=0、rOutMax=100、rBias=50 → 75（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ProportionalBandOutput",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_SetpointFilterTime",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_SetpointFilterTime.st",
+  "tags": [
+   "设定值滤波",
+   "时间常数",
+   "超调"
+  ],
+  "acc": "代入 rSpTarget=80、rSpFiltered=70、rTauS=5、rDtS=0.1 → 70.196078（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SetpointFilterTime",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_CircularQueueMask",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_CircularQueueMask.st",
+  "tags": [
+   "循环队列",
+   "掩码",
+   "索引"
+  ],
+  "acc": "代入 rCapacity=1024、rHeadIdx=100、rTailIdx=200、rCount=100 → 1023（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CircularQueueMask",
+  "fam": "_r212_d1"
+ },
+ {
+  "name": "FC_DL_FixedPointScaleRound",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_FixedPointScaleRound.st",
+  "tags": [
+   "定点",
+   "缩放",
+   "舍入"
+  ],
+  "acc": "代入 rRaw=12345、rScale=0.1、rOffset=0、rDecimals=2 → 1234.5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FixedPointScaleRound",
+  "fam": "_r212_d1"
+ }
+]

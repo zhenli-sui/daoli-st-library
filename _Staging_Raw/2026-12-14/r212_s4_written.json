@@ -1,0 +1,296 @@
+[
+ {
+  "name": "FC_DL_OrificeTapRatioCheck",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_OrificeTapRatioCheck.st",
+  "tags": [
+   "孔板",
+   "取压比",
+   "节流"
+  ],
+  "acc": "代入 rPipeDmm=100、rTapDistMm=95 → 5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OrificeTapRatioCheck",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_TurbineMeterKFactor",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TurbineMeterKFactor.st",
+  "tags": [
+   "涡轮流量计",
+   "仪表系数",
+   "脉冲"
+  ],
+  "acc": "代入 rPulseCount=12620、rVolumeL=100、rNominalK=125 → 126.2（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TurbineMeterKFactor",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_UltrasonicPathSkew",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_UltrasonicPathSkew.st",
+  "tags": [
+   "超声流量计",
+   "声路",
+   "偏角"
+  ],
+  "acc": "代入 rPipeDmm=300、rPathAngleDeg=45、rMeasuredChordMm=430 → 1.333938（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_UltrasonicPathSkew",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_ConductivityCellConst",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_ConductivityCellConst.st",
+  "tags": [
+   "电导池",
+   "常数",
+   "标定"
+  ],
+  "acc": "代入 rResistanceOhm=520、rRefCondUsCm=2000、rNominalConst=1 → 4（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ConductivityCellConst",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_GasCompressFactor",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GasCompressFactor.st",
+  "tags": [
+   "气体",
+   "压缩因子",
+   "工况换算"
+  ],
+  "acc": "代入 rPressKpa=3000、rMolarVolL=0.9、rTempK=303 → 7.179349（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GasCompressFactor",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_ViscosityReynoldsShift",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ViscosityReynoldsShift.st",
+  "tags": [
+   "粘度",
+   "雷诺数",
+   "偏移"
+  ],
+  "acc": "代入 rDensityKgm3=850、rVelMs=1.2、rPipeDmm=100、rViscCst=20、rViscRefCst=10 → -50（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ViscosityReynoldsShift",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_ImmersionTimeConstant",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ImmersionTimeConstant.st",
+  "tags": [
+   "温度套管",
+   "插入深度",
+   "时间常数"
+  ],
+  "acc": "代入 rImmersionMm=80、rWellOdMm=20 → 8（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ImmersionTimeConstant",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_ManometerZeroDrift",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_ManometerZeroDrift.st",
+  "tags": [
+   "压力表",
+   "零点",
+   "漂移"
+  ],
+  "acc": "代入 rZeroUpMpa=0.012、rZeroDownMpa=0.008、rSpanMpa=1.6 → 0.625（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ManometerZeroDrift",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_TachoPulseAveraging",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_TachoPulseAveraging.st",
+  "tags": [
+   "转速",
+   "脉冲",
+   "平均"
+  ],
+  "acc": "代入 rPulsePerRev=60、rSampleMs=500、rPulseCount=1500、rGearRatio=1 → 3000（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TachoPulseAveraging",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_ModbusRtuFrameTime",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_ModbusRtuFrameTime.st",
+  "tags": [
+   "Modbus",
+   "帧时间",
+   "串行"
+  ],
+  "acc": "代入 rBaud=19200、rBitsPerChar=11、rReqBytes=8、rRespBytes=25、rCycleMs=100 → 22.916667（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ModbusRtuFrameTime",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_TokenHoldTime",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_TokenHoldTime.st",
+  "tags": [
+   "令牌",
+   "持有时间",
+   "轮询"
+  ],
+  "acc": "代入 rNodeCount=32、rTokenTargetMs=100、rFrameBytes=64、rBaudKbps=500 → 45.056（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TokenHoldTime",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_EthercatCycleJitter",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_EthercatCycleJitter.st",
+  "tags": [
+   "EtherCAT",
+   "循环",
+   "抖动"
+  ],
+  "acc": "代入 rCycleUs=1000、rFrameCount=12、rProcUsPerFrame=6、rMeasJitterUs=60 → 13.2（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_EthercatCycleJitter",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_SerialByteTime",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_SerialByteTime.st",
+  "tags": [
+   "串口",
+   "字节时间",
+   "波特率"
+  ],
+  "acc": "代入 rBaud=115200、rBitsPerChar=10、rFrameBytes=100、rGapBytes=3.5 → 111.304348（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SerialByteTime",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_WirelessRetryBudget",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_WirelessRetryBudget.st",
+  "tags": [
+   "无线",
+   "重传",
+   "预算"
+  ],
+  "acc": "代入 rPerPct=8、rRttMs=60、rDeadlineMs=400 → 99.995904（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WirelessRetryBudget",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_OpcUaSessionLimit",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_OpcUaSessionLimit.st",
+  "tags": [
+   "OPC UA",
+   "会话",
+   "上限"
+  ],
+  "acc": "代入 rClientCount=40、rSessionCap=100、rPerSessionMb=8、rServerMemMb=2048、rCpuPctPerSession=0.4 → 15.625（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OpcUaSessionLimit",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_NtpOffsetEstimate",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_NtpOffsetEstimate.st",
+  "tags": [
+   "时间同步",
+   "偏差",
+   "估计"
+  ],
+  "acc": "代入 rOffset1Ms=12、rOffset2Ms=14、rIntervalS=60、rDriftPpm=80、rTolMs=5 → 18.8（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_NtpOffsetEstimate",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_SegmentRepeaterCount",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_SegmentRepeaterCount.st",
+  "tags": [
+   "网段",
+   "中继器",
+   "级数"
+  ],
+  "acc": "代入 rSegmentLenM=1200、rMaxSegLenM=500、rRepeaterDelayUs=2.5、rMaxDelayUs=20 → 25（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SegmentRepeaterCount",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_TrunkCableLength",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_TrunkCableLength.st",
+  "tags": [
+   "干线",
+   "电缆长度",
+   "衰减"
+  ],
+  "acc": "代入 rTrunkM=380、rDropCount=4、rDropM=25、rMaxTrunkM=500、rOhmPerKm=45 → 96（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TrunkCableLength",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_AddressSpaceFragmentation",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_AddressSpaceFragmentation.st",
+  "tags": [
+   "地址空间",
+   "碎片",
+   "分配"
+  ],
+  "acc": "代入 rTotalAddr=4096、rFreeAddr=1200、rMaxBlock=180 → 85（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AddressSpaceFragmentation",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_HeartbeatLossDetect",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_HeartbeatLossDetect.st",
+  "tags": [
+   "心跳",
+   "丢失",
+   "检测"
+  ],
+  "acc": "代入 rHeartbeatMs=100、rMissLimit=3、rJitterMs=15、rDetectTargetMs=500 → 315（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HeartbeatLossDetect",
+  "fam": "_r212_s4"
+ },
+ {
+  "name": "FC_DL_PortUtilizationPeak",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_PortUtilizationPeak.st",
+  "tags": [
+   "端口",
+   "利用率",
+   "峰值"
+  ],
+  "acc": "代入 rAvgMbps=26、rPeakFactor=2.5、rPortMbps=100、rAlarmPct=70 → 65（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PortUtilizationPeak",
+  "fam": "_r212_s4"
+ }
+]

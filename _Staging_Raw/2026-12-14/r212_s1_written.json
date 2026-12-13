@@ -1,0 +1,282 @@
+[
+ {
+  "name": "FC_DL_LoopCheckPassRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LoopCheckPassRate.st",
+  "tags": [
+   "回路检查",
+   "通过率",
+   "点对点"
+  ],
+  "acc": "代入 rTotalLoops=1200、rPassLoops=1150、rRetestLoops=60 → 95.833333（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LoopCheckPassRate",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_InterlockTestCoverage",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_InterlockTestCoverage.st",
+  "tags": [
+   "联锁试验",
+   "覆盖率",
+   "旁路"
+  ],
+  "acc": "代入 rInterlockCount=240、rTestedCount=228、rBypassedCount=12 → 90（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_InterlockTestCoverage",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_ThreePointCalPass",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ThreePointCalPass.st",
+  "tags": [
+   "三点校准",
+   "合格率",
+   "量程"
+  ],
+  "acc": "代入 rPointCount=60、rPassPointCount=57、rMaxDevPct=0.4、rAllowDevPct=0.5 → 95（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ThreePointCalPass",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_ValveStrokeTestTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ValveStrokeTestTime.st",
+  "tags": [
+   "阀门行程试验",
+   "全行程时间",
+   "动作"
+  ],
+  "acc": "代入 rStrokeMm=100、rSpeedMmS=5、rDeadS=1.5、rAllowS=30 → 8.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ValveStrokeTestTime",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_VfdLoadTestMargin",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_VfdLoadTestMargin.st",
+  "tags": [
+   "变频器",
+   "带载试验",
+   "裕度"
+  ],
+  "acc": "代入 rRatedKw=75、rLoadKw=60、rAmbientC=50、rRunH=4 → 80（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_VfdLoadTestMargin",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_NoLoadCurrentUnbalance",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_NoLoadCurrentUnbalance.st",
+  "tags": [
+   "空载电流",
+   "不平衡度",
+   "三相"
+  ],
+  "acc": "代入 rIaA=12、rIbA=12.4、rIcA=11.8 → 2.762431（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_NoLoadCurrentUnbalance",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_ThermalSteadyCriterion",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ThermalSteadyCriterion.st",
+  "tags": [
+   "温升稳定",
+   "判据",
+   "梯度"
+  ],
+  "acc": "代入 rT1C=78、rT2C=79、rDtMin=30、rRiseTotalK=60 → 2（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ThermalSteadyCriterion",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_PressureDecayLeakTest",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PressureDecayLeakTest.st",
+  "tags": [
+   "压力衰减",
+   "泄漏试验",
+   "保压"
+  ],
+  "acc": "代入 rP1Bar=6、rP2Bar=5.7、rHoldMin=10、rAllowBarMin=0.02 → 0.03（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PressureDecayLeakTest",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_TightnessHoldTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TightnessHoldTime.st",
+  "tags": [
+   "气密性",
+   "保压时间",
+   "压降"
+  ],
+  "acc": "代入 rPressBar=6、rAllowDropBar=0.05、rLeakRateBarMin=0.005 → 10（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TightnessHoldTime",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_TestReproducibility",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_TestReproducibility.st",
+  "tags": [
+   "再现性",
+   "实验室间",
+   "偏差"
+  ],
+  "acc": "代入 rLab1=50.2、rLab2=49.8、rLab3=50.5 → 1.395349（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TestReproducibility",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_UncertaintyCombined",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_UncertaintyCombined.st",
+  "tags": [
+   "不确定度",
+   "合成",
+   "扩展"
+  ],
+  "acc": "代入 rTypeA=0.02、rTypeB1=0.05、rTypeB2=0.03、rCoverageK=2、rMeasured=100 → 0.123288（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_UncertaintyCombined",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_CalibrationIntervalDrift",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_CalibrationIntervalDrift.st",
+  "tags": [
+   "校准间隔",
+   "漂移",
+   "复校"
+  ],
+  "acc": "代入 rDriftPerY=0.02、rTolPct=0.5、rLastDriftPct=0.18、rIntervalY=2 → 36（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CalibrationIntervalDrift",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_AcceptanceSamplingPlan",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_AcceptanceSamplingPlan.st",
+  "tags": [
+   "抽样",
+   "接收质量限",
+   "判定"
+  ],
+  "acc": "代入 rLotSize=1000、rSampleSize=80、rAcceptNum=2、rDefectFound=1 → 1.25（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AcceptanceSamplingPlan",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_TestStandUtilization",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TestStandUtilization.st",
+  "tags": [
+   "试验台",
+   "利用率",
+   "排程"
+  ],
+  "acc": "代入 rBusyH=300、rAvailH=400、rSetupH=60、rFailH=15 → 75（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TestStandUtilization",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_FatigueCycleCount",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_FatigueCycleCount.st",
+  "tags": [
+   "疲劳试验",
+   "循环数",
+   "载荷谱"
+  ],
+  "acc": "代入 rCycles=120000、rTargetCycles=200000、rRunH=48 → 60（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FatigueCycleCount",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_BurstPressureMargin",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BurstPressureMargin.st",
+  "tags": [
+   "爆破压力",
+   "裕度",
+   "设计压力"
+  ],
+  "acc": "代入 rBurstBar=60、rDesignBar=16、rTestBar=24 → 3.75（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BurstPressureMargin",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_InsulationAbsorptionRatio",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_InsulationAbsorptionRatio.st",
+  "tags": [
+   "绝缘",
+   "吸收比",
+   "60秒"
+  ],
+  "acc": "代入 rR60M=1200、rR15M=800、rTempC=35 → 1.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_InsulationAbsorptionRatio",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_ContactResistanceRise",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_ContactResistanceRise.st",
+  "tags": [
+   "接触电阻",
+   "温升",
+   "触头"
+  ],
+  "acc": "代入 rR0Uohm=50、rR1Uohm=68、rRatedA=630 → 36（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ContactResistanceRise",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_RelayPickupDropout",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_RelayPickupDropout.st",
+  "tags": [
+   "继电器",
+   "动作值",
+   "返回值"
+  ],
+  "acc": "代入 rPickupV=170、rDropoutV=85、rRatedV=220、rCoilOhm=2000 → 0.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RelayPickupDropout",
+  "fam": "_r212_s1"
+ },
+ {
+  "name": "FC_DL_EncoderPulseLossCheck",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_EncoderPulseLossCheck.st",
+  "tags": [
+   "编码器",
+   "丢脉冲",
+   "计数"
+  ],
+  "acc": "代入 rTravelMm=1000、rResMm=0.01、rCountedPulses=99990 → 0.01（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_EncoderPulseLossCheck",
+  "fam": "_r212_s1"
+ }
+]

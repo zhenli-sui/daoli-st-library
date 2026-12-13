@@ -1,0 +1,86 @@
+[
+ {
+  "name": "FC_DL_RingBufferOverwritePolicy",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_RingBufferOverwritePolicy.st",
+  "tags": [
+   "环形缓冲",
+   "覆盖策略",
+   "指针"
+  ],
+  "acc": "代入 rCapacity=256、rWriteCount=1300、rReadCount=900、rMask=255 → 144（脚本回代 R212.py，非手写）",
+  "origin": "original-cport",
+  "sid": "CP-FC_DL_RingBufferOverwritePolicy",
+  "fam": "_r212_b1"
+ },
+ {
+  "name": "FC_DL_HfsmTransitionMatrix",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_HfsmTransitionMatrix.st",
+  "tags": [
+   "分层状态机",
+   "转移矩阵",
+   "状态"
+  ],
+  "acc": "代入 rStateCount=8、rEventCount=12、rTransitionCount=40、rCrossLevelCount=6 → 41.666667（脚本回代 R212.py，非手写）",
+  "origin": "original-cport",
+  "sid": "CP-FC_DL_HfsmTransitionMatrix",
+  "fam": "_r212_b1"
+ },
+ {
+  "name": "FC_DL_EkfCovarianceUpdate",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_EkfCovarianceUpdate.st",
+  "tags": [
+   "扩展卡尔曼",
+   "协方差",
+   "更新"
+  ],
+  "acc": "代入 rTraceP=2、rGainTrace=0.35、rProcessNoise=0.01、rMeasDim=2 → 1.31（脚本回代 R212.py，非手写）",
+  "origin": "original-cport",
+  "sid": "CP-FC_DL_EkfCovarianceUpdate",
+  "fam": "_r212_b1"
+ },
+ {
+  "name": "FC_DL_TracIkJointLimit",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_TracIkJointLimit.st",
+  "tags": [
+   "逆运动学",
+   "关节限位",
+   "迭代"
+  ],
+  "acc": "代入 rJointCount=6、rAvgMarginDeg=20、rMinMarginDeg=5、rIterations=45、rMaxIterations=100 → 45（脚本回代 R212.py，非手写）",
+  "origin": "original-cport",
+  "sid": "CP-FC_DL_TracIkJointLimit",
+  "fam": "_r212_b1"
+ },
+ {
+  "name": "FC_DL_PackmlStateTimer",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_PackmlStateTimer.st",
+  "tags": [
+   "PackML",
+   "状态计时",
+   "包装"
+  ],
+  "acc": "代入 rStateDurationS=3600、rIdleS=300、rFaultS=200 → 86.111111（脚本回代 R212.py，非手写）",
+  "origin": "original-cport",
+  "sid": "CP-FC_DL_PackmlStateTimer",
+  "fam": "_r212_b1"
+ },
+ {
+  "name": "FC_DL_BiquadCoeffFromFc",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_BiquadCoeffFromFc.st",
+  "tags": [
+   "双二阶",
+   "截止频率",
+   "系数"
+  ],
+  "acc": "代入 rFcHz=100、rFsHz=1000、rQ=0.707 → 0.067452（脚本回代 R212.py，非手写）",
+  "origin": "original-cport",
+  "sid": "CP-FC_DL_BiquadCoeffFromFc",
+  "fam": "_r212_b1"
+ }
+]

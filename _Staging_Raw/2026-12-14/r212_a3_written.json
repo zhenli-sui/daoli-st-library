@@ -1,0 +1,254 @@
+[
+ {
+  "name": "FC_DL_SmtPlacementOffset",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SmtPlacementOffset.st",
+  "tags": [
+   "贴片",
+   "偏移",
+   "吸嘴"
+  ],
+  "acc": "代入 rNomXMm=10、rActXMm=10.08、rNomYMm=5、rActYMm=5.06、rPitchMm=0.5 → 0.1（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SmtPlacementOffset",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_ReflowPeakSoak",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ReflowPeakSoak.st",
+  "tags": [
+   "回流焊",
+   "峰值温度",
+   "保温区"
+  ],
+  "acc": "代入 rPeakC=245、rLiquidusC=217、rSoakC=170、rSoakTimeS=90、rTalS=55 → 28（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ReflowPeakSoak",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_WireBondLoopHeight",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_WireBondLoopHeight.st",
+  "tags": [
+   "键合",
+   "弧高",
+   "金线"
+  ],
+  "acc": "代入 rSpanUm=800、rLoopUm=200、rWireDiaUm=25、rPullGf=8 → 25（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_WireBondLoopHeight",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_AgingRoomEnergy",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AgingRoomEnergy.st",
+  "tags": [
+   "老化房",
+   "能耗",
+   "负载率"
+  ],
+  "acc": "代入 rLoadKw=120、rHoursH=8、rRoomVolM3=200、rCop=2.8、rUtilPct=75 → 720（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AgingRoomEnergy",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_SolderPasteViscosity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SolderPasteViscosity.st",
+  "tags": [
+   "锡膏",
+   "黏度",
+   "印刷"
+  ],
+  "acc": "代入 rViscPas=180、rTempC=25、rShearRate=10、rRefViscPas=200、rRefTempC=25 → 180（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SolderPasteViscosity",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_CaStorageGasRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CaStorageGasRatio.st",
+  "tags": [
+   "气调",
+   "氧气",
+   "二氧化碳"
+  ],
+  "acc": "代入 rO2Pct=3、rCo2Pct=4、rN2Pct=93、rO2Set=2.5、rCo2Set=4.5 → 0.707107（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CaStorageGasRatio",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_PondAerationDose",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PondAerationDose.st",
+  "tags": [
+   "增氧",
+   "鱼塘",
+   "溶氧"
+  ],
+  "acc": "代入 rPondVolM3=3000、rStockKg=3000、rFeedKgD=90、rDoMeasMgl=4、rDoTargetMgl=6、rAerEff=1.8 → 46.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PondAerationDose",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_OilPressYield",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_OilPressYield.st",
+  "tags": [
+   "榨油",
+   "出油率",
+   "饼粕"
+  ],
+  "acc": "代入 rSeedT=100、rOilT=18、rSeedOilPct=22、rCakeOilPct=8 → 18（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_OilPressYield",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_PurifiedWaterToc",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PurifiedWaterToc.st",
+  "tags": [
+   "纯化水",
+   "总有机碳",
+   "氧化"
+  ],
+  "acc": "代入 rTocPpb=180、rLimitPpb=500、rCondUs=1.2、rTempC=22 → 64（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PurifiedWaterToc",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_CrusherReductionRatio",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CrusherReductionRatio.st",
+  "tags": [
+   "破碎机",
+   "破碎比",
+   "给料粒度"
+  ],
+  "acc": "代入 rFeedMm=800、rProductMm=25、rThroughputTph=300、rPowerKw=450 → 32（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CrusherReductionRatio",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_ConveyorBeltCapacity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ConveyorBeltCapacity.st",
+  "tags": [
+   "带式输送",
+   "输送能力",
+   "堆积角"
+  ],
+  "acc": "代入 rBeltWidthMm=1000、rBeltSpeedMs=2、rTroughFactor=0.9、rDensityTm3=1.6、rInclineDeg=12 → 1036.8（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ConveyorBeltCapacity",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_StackerBoomRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_StackerBoomRate.st",
+  "tags": [
+   "堆料机",
+   "悬臂",
+   "能力"
+  ],
+  "acc": "代入 rBoomLenM=40、rSlewDeg=180、rPileHeightM=12、rStackRateTph=1500、rDensityTm3=1.6 → 15079.644737（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_StackerBoomRate",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_ScreenApertureEfficiency",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ScreenApertureEfficiency.st",
+  "tags": [
+   "振动筛",
+   "筛分效率",
+   "筛孔"
+  ],
+  "acc": "代入 rFeedTph=200、rFinesInFeedPct=40、rOversizeTph=90、rFinesInOverPct=8 → 91（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ScreenApertureEfficiency",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_KnittingYarnTension",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_KnittingYarnTension.st",
+  "tags": [
+   "纬编",
+   "纱线张力",
+   "送纱"
+  ],
+  "acc": "代入 rTensionCn=4、rYarnCountTex=18、rSpeedRpm=25、rFeeders=48、rCourseMm=300 → 0.222222（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_KnittingYarnTension",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_StockConsistencyControl",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_StockConsistencyControl.st",
+  "tags": [
+   "浆料",
+   "浓度",
+   "打浆"
+  ],
+  "acc": "代入 rFiberTph=3.5、rWaterTph=96.5、rTargetPct=3 → 3.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_StockConsistencyControl",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_SteamHeaderBalance",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SteamHeaderBalance.st",
+  "tags": [
+   "蒸汽母管",
+   "平衡",
+   "减温"
+  ],
+  "acc": "代入 rGenTph=120、rUser1Tph=55、rUser2Tph=48、rVentTph=1.5 → 15.5（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SteamHeaderBalance",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_CompressedAirDryerDew",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CompressedAirDryerDew.st",
+  "tags": [
+   "压缩空气",
+   "干燥",
+   "压力露点"
+  ],
+  "acc": "代入 rInletTempC=30、rInletRhPct=70、rPressureBar=7、rDewTargetC=3 → 3.191189（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CompressedAirDryerDew",
+  "fam": "_r212_a3"
+ },
+ {
+  "name": "FC_DL_TankMixingTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TankMixingTime.st",
+  "tags": [
+   "搅拌槽",
+   "混合时间",
+   "功率密度"
+  ],
+  "acc": "代入 rVolumeM3=10、rPowerW=1200、rDensityKgm3=1000、rViscPas=0.001 → 40.612773（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TankMixingTime",
+  "fam": "_r212_a3"
+ }
+]

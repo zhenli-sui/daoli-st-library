@@ -1,0 +1,226 @@
+[
+ {
+  "name": "FC_DL_SensorDriftCompensation",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SensorDriftCompensation.st",
+  "tags": [
+   "传感器",
+   "漂移补偿",
+   "零点"
+  ],
+  "acc": "代入 rRawCount=16000、rZeroCount=4000、rSpanCount=12000、rRefZero=3900 → 100（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SensorDriftCompensation",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_RedundantVoteAgreement",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_RedundantVoteAgreement.st",
+  "tags": [
+   "冗余",
+   "表决一致",
+   "偏差"
+  ],
+  "acc": "代入 rA=50.1、rB=49.9、rC=50.4、rTolPct=2 → 0.99734（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RedundantVoteAgreement",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_LatentFaultProofInterval",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_LatentFaultProofInterval.st",
+  "tags": [
+   "潜伏故障",
+   "检验周期",
+   "覆盖率"
+  ],
+  "acc": "代入 rCoveragePct=90、rDemandRateY=0.05、rProofIntervalY=1、rPfdTarget=0.01 → 0.0025（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LatentFaultProofInterval",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_PartialStrokeCoverage",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_PartialStrokeCoverage.st",
+  "tags": [
+   "部分行程",
+   "试验覆盖",
+   "阀"
+  ],
+  "acc": "代入 rPstRangePct=30、rPstFreqY=12、rFullProofY=5 → 12.2（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PartialStrokeCoverage",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_BypassTimeLimit",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_BypassTimeLimit.st",
+  "tags": [
+   "旁路",
+   "时限",
+   "解除"
+  ],
+  "acc": "代入 rBypassH=36、rLimitH=72、rBypassCount=5、rWindowDays=30 → 50（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BypassTimeLimit",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_AlarmPriorityRanking",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_AlarmPriorityRanking.st",
+  "tags": [
+   "报警优先级",
+   "排序",
+   "后果"
+  ],
+  "acc": "代入 rConsequence=8、rLikelihood=7、rDetectability=4 → 224（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AlarmPriorityRanking",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_MaintenanceWindowUse",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MaintenanceWindowUse.st",
+  "tags": [
+   "检修窗口",
+   "利用率",
+   "计划"
+  ],
+  "acc": "代入 rWindowH=8、rPlannedH=6、rActualH=7、rOverrunH=1 → 87.5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MaintenanceWindowUse",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_MttrEstimate",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MttrEstimate.st",
+  "tags": [
+   "平均修复时间",
+   "MTTR",
+   "工时"
+  ],
+  "acc": "代入 rRepairCount=20、rTotalRepairH=60、rWaitH=18、rLogisticsH=6 → 3（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MttrEstimate",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_FirstTimeFixRate",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_FirstTimeFixRate.st",
+  "tags": [
+   "首次修复率",
+   "返修",
+   "工单"
+  ],
+  "acc": "代入 rWorkOrders=200、rFirstFix=176、rRevisit=18、rUnitCostK=1.5 → 88（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FirstTimeFixRate",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_FaultIsolationRate",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_FaultIsolationRate.st",
+  "tags": [
+   "故障隔离率",
+   "定位",
+   "歧义组"
+  ],
+  "acc": "代入 rFaults=100、rToSingle=78、rToGroup=15 → 78（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FaultIsolationRate",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_FalseIsolationRate",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_FalseIsolationRate.st",
+  "tags": [
+   "误隔离",
+   "拆换",
+   "确诊"
+  ],
+  "acc": "代入 rReplaced=50、rConfirmedBad=38、rUnitCostK=2 → 24（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FalseIsolationRate",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_PredictRemainingUseful",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_PredictRemainingUseful.st",
+  "tags": [
+   "剩余可用时间",
+   "预测",
+   "退化"
+  ],
+  "acc": "代入 rHealthIdx=82、rThreshold=60、rDegradePerDay=0.15 → 146.666667（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PredictRemainingUseful",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_DegradationThresholdSet",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_DegradationThresholdSet.st",
+  "tags": [
+   "退化",
+   "阈值",
+   "分位"
+  ],
+  "acc": "代入 rMean=50、rStd=2、rSigmaK=3、rSpecLimit=56 → 44（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DegradationThresholdSet",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_HealthIndexWeighting",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_HealthIndexWeighting.st",
+  "tags": [
+   "健康指数",
+   "权重",
+   "融合"
+  ],
+  "acc": "代入 rW1=0.5、rW2=0.3、rW3=0.2、rS1=80、rS2=90、rS3=70 → 81（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HealthIndexWeighting",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_OverhaulDecisionIndex",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_OverhaulDecisionIndex.st",
+  "tags": [
+   "大修决策",
+   "成本",
+   "风险"
+  ],
+  "acc": "代入 rOverhaulCostK=80、rFailureCostK=500、rFailProbPct=30、rRemainLifeY=2 → 1.875（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OverhaulDecisionIndex",
+  "fam": "_r212_s2"
+ },
+ {
+  "name": "FC_DL_ConditionMonitorCoverage",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_ConditionMonitorCoverage.st",
+  "tags": [
+   "状态监测",
+   "覆盖",
+   "测点"
+  ],
+  "acc": "代入 rTotalTags=3000、rMonitoredTags=2100、rCriticalTags=400、rMonCritical=380 → 95（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ConditionMonitorCoverage",
+  "fam": "_r212_s2"
+ }
+]

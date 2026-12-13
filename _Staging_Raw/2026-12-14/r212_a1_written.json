@@ -1,0 +1,198 @@
+[
+ {
+  "name": "FC_DL_LadlePreheatFuelRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LadlePreheatFuelRate.st",
+  "tags": [
+   "钢包烘烤",
+   "燃耗",
+   "蓄热"
+  ],
+  "acc": "代入 rSteelT=120、rTargetC=1000、rAmbientC=30、rEff=0.45、rLhvMJ=35.6 → 1816.479401（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LadlePreheatFuelRate",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_TundishCoverFluxDepth",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TundishCoverFluxDepth.st",
+  "tags": [
+   "中间包",
+   "覆盖剂",
+   "液面"
+  ],
+  "acc": "代入 rFluxKgH=120、rAreaM2=6、rDensityKgm3=900、rTimeMin=45 → 16.666667（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TundishCoverFluxDepth",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_MoldTaperGradient",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MoldTaperGradient.st",
+  "tags": [
+   "结晶器",
+   "锥度",
+   "坯壳收缩"
+  ],
+  "acc": "代入 rTopW=1300、rBotW=1268、rLenMm=800、rShrinkPct=1.2 → 3.076923（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_MoldTaperGradient",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_LooperHeightControl",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LooperHeightControl.st",
+  "tags": [
+   "活套",
+   "套量",
+   "张力"
+  ],
+  "acc": "代入 rLooperAngDeg=12、rArmMm=800、rSpeedMpm=900、rSpeedDiffPct=4 → 0.332659（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LooperHeightControl",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_EafElectrodeConsumption",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_EafElectrodeConsumption.st",
+  "tags": [
+   "石墨电极",
+   "消耗",
+   "电弧"
+  ],
+  "acc": "代入 rHeatT=120、rPowerMwh=48、rElecPerT=1.8、rDiaMm=500、rCurrentKa=30 → 216（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_EafElectrodeConsumption",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_MgDesulfurizationRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MgDesulfurizationRate.st",
+  "tags": [
+   "铁水脱硫",
+   "钝化镁",
+   "喷吹"
+  ],
+  "acc": "代入 rHotMetalT=250、rS0=0.035、rS1=0.008、rMgRatio=0.45 → 45.486588（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_MgDesulfurizationRate",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_SinterMachineLeakRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SinterMachineLeakRate.st",
+  "tags": [
+   "烧结机",
+   "漏风率",
+   "风箱"
+  ],
+  "acc": "代入 rFanFlow=12000、rProcessFlow=7800、rAreaM2=360 → 35（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SinterMachineLeakRate",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_DelayedCokerRecycleRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DelayedCokerRecycleRatio.st",
+  "tags": [
+   "延迟焦化",
+   "循环比",
+   "加热炉"
+  ],
+  "acc": "代入 rFreshFeed=100、rRecycle=25、rCokeYieldPct=28 → 0.25（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DelayedCokerRecycleRatio",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_EthyleneCitSetpoint",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_EthyleneCitSetpoint.st",
+  "tags": [
+   "裂解炉",
+   "出口温度",
+   "结焦"
+  ],
+  "acc": "代入 rMaxC=852、rMinC=838、rAvgC=843、rSetC=845 → 14（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_EthyleneCitSetpoint",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_BoilerPrimaryAirRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BoilerPrimaryAirRatio.st",
+  "tags": [
+   "一次风率",
+   "磨煤",
+   "配风"
+  ],
+  "acc": "代入 rPrimaryTh=180、rSecondaryTh=420、rCoalTh=65 → 30（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BoilerPrimaryAirRatio",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_GeneratorUnderexcitation",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GeneratorUnderexcitation.st",
+  "tags": [
+   "进相",
+   "深度",
+   "静稳极限"
+  ],
+  "acc": "代入 rPMW=300、rQMvar=-60、rXdp=2.1、rUpu=1、rSnMva=350 → 64（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_GeneratorUnderexcitation",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_AuxPowerRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AuxPowerRatio.st",
+  "tags": [
+   "厂用电率",
+   "发电量",
+   "辅机"
+  ],
+  "acc": "代入 rGenMwh=600、rAuxMwh=36、rCoalT=180 → 6（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AuxPowerRatio",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_PrimaryFrequencyResponse",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_PrimaryFrequencyResponse.st",
+  "tags": [
+   "一次调频",
+   "贡献电量",
+   "死区"
+  ],
+  "acc": "代入 rFreqDevHz=-0.08、rDeadbandHz=0.03、rDroopPct=4、rRatedMW=600、rDurationS=30 → 15（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PrimaryFrequencyResponse",
+  "fam": "_r212_a1"
+ },
+ {
+  "name": "FC_DL_AmmoniaInjectionUniformity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AmmoniaInjectionUniformity.st",
+  "tags": [
+   "喷氨",
+   "分区",
+   "均匀性"
+  ],
+  "acc": "代入 rTotalKgH=240、rZoneCount=8、rMaxZone=36、rMinZone=24 → 60（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AmmoniaInjectionUniformity",
+  "fam": "_r212_a1"
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "name": "FC_DL_PcaHotellingT2",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_PcaHotellingT2.st",
+  "tags": [
+   "主元分析",
+   "T2统计量",
+   "投影"
+  ],
+  "acc": "代入 rScore1=2.5、rScore2=1.2、rEigVal1=1.8、rEigVal2=0.6、rLimitT2=8 → 5.872222（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PcaHotellingT2",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_ContributionPlotShare",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_ContributionPlotShare.st",
+  "tags": [
+   "贡献图",
+   "份额",
+   "变量"
+  ],
+  "acc": "代入 rVarCount=12、rMaxContrib=0.42、rTotalContrib=1 → 42（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ContributionPlotShare",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_FaultTreeQuantification",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_FaultTreeQuantification.st",
+  "tags": [
+   "故障树",
+   "割集",
+   "概率"
+  ],
+  "acc": "代入 rBasicCount=5、rFailRatePh=1e-05、rMissionH=8760 → 0.342535（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FaultTreeQuantification",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_MarkovAvailabilitySteady",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MarkovAvailabilitySteady.st",
+  "tags": [
+   "马尔可夫",
+   "稳态可用度",
+   "修复率"
+  ],
+  "acc": "代入 rFailRatePh=0.0001、rRepairRatePh=0.25 → 0.9996（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MarkovAvailabilitySteady",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_DetectionDelayIndex",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_DetectionDelayIndex.st",
+  "tags": [
+   "检测延迟",
+   "报警",
+   "响应"
+  ],
+  "acc": "代入 rAlarmDelayS=3、rProcessTauS=10、rThreshold=4、rNoiseSigma=1 → 0.3（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DetectionDelayIndex",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_FalseAlarmRateBudget",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_FalseAlarmRateBudget.st",
+  "tags": [
+   "误报率",
+   "预算",
+   "报警器"
+  ],
+  "acc": "代入 rTagCount=5000、rNuisancePerDay=0.02、rFilterFactor=4、rBudgetPerDay=50 → 25（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FalseAlarmRateBudget",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_SerialFramingOverhead",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_SerialFramingOverhead.st",
+  "tags": [
+   "串口",
+   "帧开销",
+   "字节"
+  ],
+  "acc": "代入 rPayloadBytes=64、rHeaderBytes=6、rCrcBytes=2、rBaud=19200、rBitsPerByte=10 → 11.111111（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SerialFramingOverhead",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_Crc32TableSize",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_Crc32TableSize.st",
+  "tags": [
+   "CRC32",
+   "查表",
+   "大小"
+  ],
+  "acc": "代入 rWidthBits=8、rFlashKb=64、rBitwiseCycles=8、rTableCycles=1.5 → 1024（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_Crc32TableSize",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_Base64ExpansionRatio",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_Base64ExpansionRatio.st",
+  "tags": [
+   "Base64",
+   "膨胀",
+   "编码"
+  ],
+  "acc": "代入 rRawBytes=1000、rLineBreakEvery=76 → 1336（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_Base64ExpansionRatio",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_MultiAxisInterpolationTime",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_MultiAxisInterpolationTime.st",
+  "tags": [
+   "多轴",
+   "插补",
+   "时间"
+  ],
+  "acc": "代入 rDeltaXmm=100、rDeltaYmm=50、rDeltaZmm=25、rFeedMmMin=1200、rAccMmS2=500 → 114.564392（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MultiAxisInterpolationTime",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_AxisAccelerationLimit",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_AxisAccelerationLimit.st",
+  "tags": [
+   "加速度",
+   "限值",
+   "转矩"
+  ],
+  "acc": "代入 rTorqueNm=2、rMotorInertia=0.0005、rLeadMm=10、rMassKg=50、rEff=0.9 → 4571.582561（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AxisAccelerationLimit",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_JerkLimitedSettle",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_JerkLimitedSettle.st",
+  "tags": [
+   "加加速度",
+   "整定",
+   "残余振动"
+  ],
+  "acc": "代入 rAccTimeS=0.2、rJerkTimeS=0.05、rResidualRatio=50 → 0.25（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_JerkLimitedSettle",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_SavitzkyGolayCoeff",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_SavitzkyGolayCoeff.st",
+  "tags": [
+   "平滑",
+   "卷积",
+   "系数"
+  ],
+  "acc": "代入 rWindowSize=11、rPolyOrder=2 → 8（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SavitzkyGolayCoeff",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_WelchSegmentOverlap",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_WelchSegmentOverlap.st",
+  "tags": [
+   "谱估计",
+   "分段",
+   "重叠"
+  ],
+  "acc": "代入 rSignalLen=4096、rSegLen=1024、rOverlapPct=50、rFs=1000 → 7（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WelchSegmentOverlap",
+  "fam": "_r212_d2"
+ },
+ {
+  "name": "FC_DL_WaveletEnergyShare",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_WaveletEnergyShare.st",
+  "tags": [
+   "小波",
+   "能量",
+   "分解"
+  ],
+  "acc": "代入 rApproxE=100、rDetail1E=25、rDetail2E=10、rDetail3E=5 → 71.428571（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WaveletEnergyShare",
+  "fam": "_r212_d2"
+ }
+]

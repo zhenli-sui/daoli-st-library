@@ -1,0 +1,282 @@
+[
+ {
+  "name": "FC_DL_GearRatioError",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_GearRatioError.st",
+  "tags": [
+   "传动比",
+   "误差",
+   "标定"
+  ],
+  "acc": "代入 rCmdRev=100、rActRev=100.4 → 0.4（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GearRatioError",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_PositionWindowTol",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_PositionWindowTol.st",
+  "tags": [
+   "定位窗口",
+   "容差",
+   "到位"
+  ],
+  "acc": "代入 rTolMm=0.05、rSpeedMmS=10、rScanMs=2 → 0.02（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PositionWindowTol",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_HomeOffsetDrift",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_HomeOffsetDrift.st",
+  "tags": [
+   "回零",
+   "偏移",
+   "漂移"
+  ],
+  "acc": "代入 rOffset1Um=5、rOffset2Um=12、rDays=30、rTolUm=20 → 7（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HomeOffsetDrift",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_EncoderSyncJitter",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_EncoderSyncJitter.st",
+  "tags": [
+   "编码器",
+   "同步",
+   "抖动"
+  ],
+  "acc": "代入 rJitterUs=8、rScanUs=1000 → 0.8（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_EncoderSyncJitter",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_CableDragForceEst",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_CableDragForceEst.st",
+  "tags": [
+   "拖链",
+   "阻力",
+   "估算"
+  ],
+  "acc": "代入 rChainKg=6、rFriction=0.25、rSpeedMmS=500、rG=9.81 → 14.715（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CableDragForceEst",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_AgvPathDeviation",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_AgvPathDeviation.st",
+  "tags": [
+   "AGV",
+   "路径",
+   "偏差"
+  ],
+  "acc": "代入 rDevMm=35、rTolMm=30、rSpeedMmS=800 → 116.666667（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AgvPathDeviation",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_AlarmFloodIndex",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_AlarmFloodIndex.st",
+  "tags": [
+   "报警泛滥",
+   "指数",
+   "治理"
+  ],
+  "acc": "代入 rAlarmCount=42、rWindowMin=10、rOperatorCap=10 → 4.2（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AlarmFloodIndex",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_NuisanceAlarmRatio",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_NuisanceAlarmRatio.st",
+  "tags": [
+   "无效报警",
+   "占比",
+   "梳理"
+  ],
+  "acc": "代入 rNuisance=180、rTotal=600 → 30（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_NuisanceAlarmRatio",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_WireBreakDetect",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_WireBreakDetect.st",
+  "tags": [
+   "断线",
+   "检测",
+   "回路"
+  ],
+  "acc": "代入 rLoopMa=4.05、rLowLimitMa=3.8、rFilterMs=200 → 0.25（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WireBreakDetect",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_DriftAlarmLimit",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_DriftAlarmLimit.st",
+  "tags": [
+   "漂移",
+   "报警限",
+   "趋势"
+  ],
+  "acc": "代入 rDriftPerDayPct=0.05、rAlarmPct=1、rTolDays=7 → 20（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DriftAlarmLimit",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_MaintenanceTriggerScore",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MaintenanceTriggerScore.st",
+  "tags": [
+   "维护",
+   "触发",
+   "评分"
+  ],
+  "acc": "代入 rVibScore=0.6、rTempScore=0.4、rWeight=0.5、rThreshold=0.6 → 0.5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MaintenanceTriggerScore",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_DiagCoverageGap",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_DiagCoverageGap.st",
+  "tags": [
+   "诊断",
+   "覆盖缺口",
+   "识别"
+  ],
+  "acc": "代入 rRequiredPct=90、rActualPct=76、rItemCount=48 → 14（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DiagCoverageGap",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_MixerPowerDraw",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_MixerPowerDraw.st",
+  "tags": [
+   "搅拌",
+   "功率",
+   "粘度"
+  ],
+  "acc": "代入 rDensityKgm3=1100、rRpm=120、rImpellerDm=0.5、rNp=5 → 1375（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MixerPowerDraw",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_ScrewFeedRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ScrewFeedRate.st",
+  "tags": [
+   "螺旋",
+   "给料量",
+   "转速"
+  ],
+  "acc": "代入 rDiaM=0.2、rPitchM=0.2、rRpm=30、rFillPct=40、rBulkKgm3=700 → 0.879646（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ScrewFeedRate",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_RollerGapSetting",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RollerGapSetting.st",
+  "tags": [
+   "辊缝",
+   "设定",
+   "厚度"
+  ],
+  "acc": "代入 rTargetMm=1.2、rSpringBackMm=0.05、rGapMeasMm=1.18 → 1.15（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RollerGapSetting",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_VacuumPumpCapacity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_VacuumPumpCapacity.st",
+  "tags": [
+   "真空泵",
+   "抽速",
+   "漏率"
+  ],
+  "acc": "代入 rLeakPam3s=0.5、rPumpM3h=60、rTargetPa=2000 → 30（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_VacuumPumpCapacity",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_DustCollectorAirCloth",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DustCollectorAirCloth.st",
+  "tags": [
+   "除尘器",
+   "气布比",
+   "滤袋"
+  ],
+  "acc": "代入 rAirM3Min=90、rClothM2=120、rLimitRatio=1 → 0.75（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DustCollectorAirCloth",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_SiloDischargeRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SiloDischargeRate.st",
+  "tags": [
+   "料仓",
+   "卸料",
+   "架桥"
+  ],
+  "acc": "代入 rOutletDm=0.3、rBulkKgm3=800、rFactor=0.6、rG=9.81 → 58.206135（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SiloDischargeRate",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_PalletStackHeight",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PalletStackHeight.st",
+  "tags": [
+   "码垛",
+   "层高",
+   "稳定"
+  ],
+  "acc": "代入 rLayerCount=8、rLayerHmm=180、rMaxHmm=1600、rWidthMm=1200 → 1440（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PalletStackHeight",
+  "fam": "_r212_s8"
+ },
+ {
+  "name": "FC_DL_BlowerSlipPct",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BlowerSlipPct.st",
+  "tags": [
+   "罗茨风机",
+   "滑移",
+   "压比"
+  ],
+  "acc": "代入 rTheoM3Min=20、rActM3Min=17.6 → 12（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BlowerSlipPct",
+  "fam": "_r212_s8"
+ }
+]

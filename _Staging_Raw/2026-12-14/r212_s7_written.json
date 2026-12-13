@@ -1,0 +1,282 @@
+[
+ {
+  "name": "FC_DL_FilterSettlingTime",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_FilterSettlingTime.st",
+  "tags": [
+   "滤波",
+   "建立时间",
+   "阶跃"
+  ],
+  "acc": "代入 rTauMs=200、rStepPct=10 → 800（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FilterSettlingTime",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_RmsWindowLength",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_RmsWindowLength.st",
+  "tags": [
+   "有效值",
+   "窗口长度",
+   "周期"
+  ],
+  "acc": "代入 rFreqHz=50、rSampleHz=6400、rCycles=3 → 384（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RmsWindowLength",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_InnovationGateWidth",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_InnovationGateWidth.st",
+  "tags": [
+   "卡尔曼",
+   "新息",
+   "门限"
+  ],
+  "acc": "代入 rMeasSigma=0.5、rModelSigma=0.3、rGateSigma=3 → 1.749286（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_InnovationGateWidth",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_SampleDropoutRate",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_SampleDropoutRate.st",
+  "tags": [
+   "采样",
+   "丢点率",
+   "看门狗"
+  ],
+  "acc": "代入 rDropCount=12、rTotalCount=4800、rMaxPct=0.5 → 0.25（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SampleDropoutRate",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_PhaseDelayEstimate",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_PhaseDelayEstimate.st",
+  "tags": [
+   "相位延迟",
+   "滤波",
+   "角度"
+  ],
+  "acc": "代入 rFreqHz=5、rTauMs=100 → 180（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PhaseDelayEstimate",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_GroupDelayCalc",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_GroupDelayCalc.st",
+  "tags": [
+   "群延迟",
+   "频带",
+   "失真"
+  ],
+  "acc": "代入 rTauMs=50、rOrder=4 → 200（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GroupDelayCalc",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_OversamplingRatio",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_OversamplingRatio.st",
+  "tags": [
+   "过采样",
+   "倍率",
+   "信噪"
+  ],
+  "acc": "代入 rSampleHz=6400、rBandHz=200 → 16（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OversamplingRatio",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_DitherAmplitude",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_DitherAmplitude.st",
+  "tags": [
+   "抖动",
+   "幅值",
+   "量化"
+  ],
+  "acc": "代入 rLsb=0.01、rDitherRatio=1 → 1（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DitherAmplitude",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_CubicRootApprox",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_CubicRootApprox.st",
+  "tags": [
+   "立方根",
+   "迭代",
+   "近似"
+  ],
+  "acc": "代入 rX=27、rGuess=2 → 3.583333（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CubicRootApprox",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_LogInterpolation",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_LogInterpolation.st",
+  "tags": [
+   "对数插值",
+   "表",
+   "查值"
+  ],
+  "acc": "代入 rX=5、rX1=1、rX2=10、rY1=0、rY2=100 → 69.897（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LogInterpolation",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_SplineTangentSlope",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_SplineTangentSlope.st",
+  "tags": [
+   "样条",
+   "切线",
+   "斜率"
+  ],
+  "acc": "代入 rY0=1、rY1=3、rY2=6、rH=1 → 2.5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SplineTangentSlope",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_BiasCorrectionFactor",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_BiasCorrectionFactor.st",
+  "tags": [
+   "偏置",
+   "修正",
+   "标定"
+  ],
+  "acc": "代入 rMeas=100、rRef=102 → 1.02（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BiasCorrectionFactor",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_OutlierSigmaClip",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_OutlierSigmaClip.st",
+  "tags": [
+   "野值",
+   "sigma",
+   "剔除"
+  ],
+  "acc": "代入 rSigma=0.4、rK=3、rSample=12.9、rMean=12 → 0.75（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OutlierSigmaClip",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_CorrelationLagPeak",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_CorrelationLagPeak.st",
+  "tags": [
+   "相关",
+   "滞后",
+   "峰值"
+  ],
+  "acc": "代入 rLagSamples=8、rSampleHz=100 → 80（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CorrelationLagPeak",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_DoubleExponential",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_DoubleExponential.st",
+  "tags": [
+   "二次平滑",
+   "趋势",
+   "预测"
+  ],
+  "acc": "代入 rAlpha=0.3、rLevel=100、rTrend=2、rHorizon=5 → 110（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DoubleExponential",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_StepOvershootPct",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_StepOvershootPct.st",
+  "tags": [
+   "阶跃",
+   "超调",
+   "响应"
+  ],
+  "acc": "代入 rPeak=1.25、rFinal=1 → 25（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_StepOvershootPct",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_IaeIndexCalc",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_IaeIndexCalc.st",
+  "tags": [
+   "IAE",
+   "性能指标",
+   "偏差积分"
+  ],
+  "acc": "代入 rErr0=5、rErr1=1、rSampleS=1 → 3（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_IaeIndexCalc",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_IseIndexCalc",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_IseIndexCalc.st",
+  "tags": [
+   "ISE",
+   "性能指标",
+   "平方积分"
+  ],
+  "acc": "代入 rErr0=5、rErr1=1、rSampleS=1 → 13（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_IseIndexCalc",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_ControlModeSwitchCount",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_ControlModeSwitchCount.st",
+  "tags": [
+   "手自动",
+   "切换次数",
+   "扰动"
+  ],
+  "acc": "代入 rSwitchCount=6、rWindowH=8、rLimitPerH=1 → 0.75（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ControlModeSwitchCount",
+  "fam": "_r212_s7"
+ },
+ {
+  "name": "FC_DL_LoopScanBudget",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_LoopScanBudget.st",
+  "tags": [
+   "扫描",
+   "预算",
+   "任务周期"
+  ],
+  "acc": "代入 rLoopCount=40、rCostUsPerLoop=25、rPeriodMs=100 → 1（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LoopScanBudget",
+  "fam": "_r212_s7"
+ }
+]

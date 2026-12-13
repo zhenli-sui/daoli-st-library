@@ -1,0 +1,352 @@
+[
+ {
+  "name": "FC_DL_SealServiceLife",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SealServiceLife.st",
+  "tags": [
+   "密封",
+   "寿命",
+   "磨损"
+  ],
+  "acc": "代入 rWearRateMmH=0.002、rAllowWearMm=1、rTempC=80 → 61.228214（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SealServiceLife",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_VibrationTrendSlope",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_VibrationTrendSlope.st",
+  "tags": [
+   "振动",
+   "趋势",
+   "劣化"
+  ],
+  "acc": "代入 rV1MmS=3、rV2MmS=4.5、rDays=90、rAlarmMmS=7.1 → 0.5（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_VibrationTrendSlope",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_PerformanceDecayIndex",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_PerformanceDecayIndex.st",
+  "tags": [
+   "性能衰减",
+   "基准",
+   "偏离"
+  ],
+  "acc": "代入 rRefEff=0.85、rCurEff=0.78、rRefCap=100、rCurCap=92、rRunH=20000 → 8.235294（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PerformanceDecayIndex",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_FoulingGrowthRate",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_FoulingGrowthRate.st",
+  "tags": [
+   "结垢",
+   "增长速率",
+   "清洗周期"
+  ],
+  "acc": "代入 rRf1=2、rRf2=8、rDays=180、rRfLimit=17 → 0.033333（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FoulingGrowthRate",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_CorrosionRateCoupon",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_CorrosionRateCoupon.st",
+  "tags": [
+   "腐蚀",
+   "挂片",
+   "失重"
+  ],
+  "acc": "代入 rMassLossG=0.85、rAreaCm2=20、rDays=90、rDensityGcm3=7.86 → 0.219289（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CorrosionRateCoupon",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_CathodicProtectionPotential",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_CathodicProtectionPotential.st",
+  "tags": [
+   "阴极保护",
+   "保护电位",
+   "参比"
+  ],
+  "acc": "代入 rOnMv=-780、rIrDropMv=120、rCriteriaMv=-850 → 50（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CathodicProtectionPotential",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_WallThinningRate",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_WallThinningRate.st",
+  "tags": [
+   "壁厚",
+   "减薄速率",
+   "测厚"
+  ],
+  "acc": "代入 rT1Mm=12.5、rT2Mm=11.8、rYears=5、rTminMm=8 → 0.14（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WallThinningRate",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_RemainingLifeFraction",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_RemainingLifeFraction.st",
+  "tags": [
+   "剩余寿命",
+   "消耗",
+   "裕度"
+  ],
+  "acc": "代入 rDesignH=100000、rRunH=20000、rLoadFactor=1.2、rTempFactor=1.15 → 72.4（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RemainingLifeFraction",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_ParisCrackGrowth",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_ParisCrackGrowth.st",
+  "tags": [
+   "疲劳裂纹",
+   "扩展",
+   "应力强度"
+  ],
+  "acc": "代入 rC=1e-09、rM=3、rDeltaK=20、rCycles=100000、rACritMm=10、rA0Mm=2 → 0.8（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ParisCrackGrowth",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_SnCurveDamageSum",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SnCurveDamageSum.st",
+  "tags": [
+   "S-N曲线",
+   "损伤累积",
+   "循环"
+  ],
+  "acc": "代入 rStress1=200、rCycles1=50000、rStress2=120、rCycles2=200000、rK=1e+12、rM=3 → 0.7456（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SnCurveDamageSum",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_LarsonMillerCreep",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_LarsonMillerCreep.st",
+  "tags": [
+   "蠕变",
+   "Larson-Miller",
+   "持久"
+  ],
+  "acc": "代入 rTempC=550、rRuptureH=100000、rLMConst=20 → 20.57875（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LarsonMillerCreep",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_PittingRateIndex",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_PittingRateIndex.st",
+  "tags": [
+   "点蚀",
+   "速率",
+   "坑深"
+  ],
+  "acc": "代入 rPitDepthMm=0.6、rExposureDays=365、rPitCount=12、rAreaCm2=25 → 0.6（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PittingRateIndex",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_ErosionCorrosionRate",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_ErosionCorrosionRate.st",
+  "tags": [
+   "冲刷腐蚀",
+   "流速",
+   "壁厚"
+  ],
+  "acc": "代入 rVelMs=4.5、rRefVelMs=2.5、rRefRateMmY=0.15、rExpN=2.6 → 0.691512（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ErosionCorrosionRate",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_RcmCriticalityRank",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_RcmCriticalityRank.st",
+  "tags": [
+   "RCM",
+   "关键度",
+   "失效后果"
+  ],
+  "acc": "代入 rFailPerY=2、rDownH=8、rCostK=30、rSafetyScore=8 → 80.48（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RcmCriticalityRank",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_ModbusExceptionRate",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_ModbusExceptionRate.st",
+  "tags": [
+   "Modbus",
+   "异常码",
+   "占比"
+  ],
+  "acc": "代入 rTotalReq=10000、rExcCount=45、rTimeoutCount=120 → 0.45（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ModbusExceptionRate",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_GatewayQueueDepth",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_GatewayQueueDepth.st",
+  "tags": [
+   "网关",
+   "队列深度",
+   "拥塞"
+  ],
+  "acc": "代入 rInPerSec=1200、rOutPerSec=1000、rQueueCap=200、rBurstS=1 → 200（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GatewayQueueDepth",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_RingRedundancyRecovery",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_RingRedundancyRecovery.st",
+  "tags": [
+   "冗余环网",
+   "恢复时间",
+   "倒换"
+  ],
+  "acc": "代入 rNodeCount=20、rHopDelayMs=1.5、rHelloMs=20、rAllowMs=500、rFrameMs=10 → 120（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RingRedundancyRecovery",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_SessionKeepaliveCost",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_SessionKeepaliveCost.st",
+  "tags": [
+   "会话",
+   "保活",
+   "开销"
+  ],
+  "acc": "代入 rSessionCount=500、rKeepaliveS=30、rMsgBytes=64、rLinkBps=1e+07 → 0.085333（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SessionKeepaliveCost",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_SequenceWrapAround",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_SequenceWrapAround.st",
+  "tags": [
+   "序列号",
+   "回绕",
+   "窗口"
+  ],
+  "acc": "代入 rSeqBits=16、rRateHz=1000、rWindowSize=64 → 65.536（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SequenceWrapAround",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_Ieee754EncodeError",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_Ieee754EncodeError.st",
+  "tags": [
+   "浮点编码",
+   "IEEE754",
+   "舍入"
+  ],
+  "acc": "代入 rValue=3.14159、rMantissaBits=23、rExpBits=8 → 1.87253e-07（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_Ieee754EncodeError",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_BcdPackingDensity",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_BcdPackingDensity.st",
+  "tags": [
+   "BCD",
+   "打包",
+   "密度"
+  ],
+  "acc": "代入 rDigits=7、rBytesPerWord=2 → 4（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BcdPackingDensity",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_GrayCodeTransition",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_GrayCodeTransition.st",
+  "tags": [
+   "格雷码",
+   "转换",
+   "单位距离"
+  ],
+  "acc": "代入 rBits=12、rValue=2047、rBinaryBits=12 → 4096（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GrayCodeTransition",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_ManchesterBitRate",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_ManchesterBitRate.st",
+  "tags": [
+   "曼彻斯特",
+   "编码",
+   "波特率"
+  ],
+  "acc": "代入 rBaud=125000、rPayloadBytes=8、rHeaderBytes=4 → 62500（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ManchesterBitRate",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_NtpPollIntervalDrift",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_NtpPollIntervalDrift.st",
+  "tags": [
+   "NTP",
+   "轮询间隔",
+   "偏差"
+  ],
+  "acc": "代入 rDriftPpm=50、rPollS=64、rToleranceMs=10、rOffsetMs=2 → 3.2（脚本回代 R212.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_NtpPollIntervalDrift",
+  "fam": "_r212_t2"
+ },
+ {
+  "name": "FC_DL_BatchReactorSim",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BatchReactorSim.st",
+  "tags": [
+   "间歇反应",
+   "升温",
+   "转化率仿真"
+  ],
+  "acc": "代入 rVolumeM3=5、rDensityKgm3=1000、rCpKjKgK=3.8、rPowerKw=300、rT0C=25、rTargetC=80、rKPerH=0.4 → 3483.333333（脚本回代 R212.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BatchReactorSim",
+  "fam": "_r212_t2"
+ }
+]
