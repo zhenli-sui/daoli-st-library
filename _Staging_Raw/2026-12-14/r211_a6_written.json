@@ -1,0 +1,492 @@
+[
+ {
+  "name": "FC_DL_LowPassRcCutoff",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_LowPassRcCutoff.st",
+  "tags": [
+   "低通",
+   "RC",
+   "截止"
+  ],
+  "acc": "代入 rROhm=1000、rCF=1e-06 → 159.154943（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LowPassRcCutoff",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_PidIntegralWindup",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_PidIntegralWindup.st",
+  "tags": [
+   "积分",
+   "饱和",
+   "累积"
+  ],
+  "acc": "代入 rKi=0.5、rErr=10、rTimeS=20、rImax=50 → 2（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PidIntegralWindup",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_DeadTimeStepCount",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_DeadTimeStepCount.st",
+  "tags": [
+   "纯滞后",
+   "步数",
+   "离散"
+  ],
+  "acc": "代入 rTauS=1.5、rTsMs=100 → 0（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DeadTimeStepCount",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_FirstOrderResponse63",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_FirstOrderResponse63.st",
+  "tags": [
+   "一阶",
+   "响应",
+   "63%"
+  ],
+  "acc": "代入 rTauS=2、rGain=1.5 → 6（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_FirstOrderResponse63",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_OvershootSettlePair",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_OvershootSettlePair.st",
+  "tags": [
+   "超调",
+   "调节时间",
+   "配对"
+  ],
+  "acc": "代入 rZeta=0.5、rWn=2 → 16.303353（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OvershootSettlePair",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_GainCrossoverFreq",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_GainCrossoverFreq.st",
+  "tags": [
+   "穿越频率",
+   "增益",
+   "交点"
+  ],
+  "acc": "代入 rK=5、rTauS=0.1 → 7.796968（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GainCrossoverFreq",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_ZPoleRadius",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_ZPoleRadius.st",
+  "tags": [
+   "Z 变换",
+   "极点",
+   "半径"
+  ],
+  "acc": "代入 rZr=0.9、rZi=0.1、rTsMs=100 → 0.905539（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ZPoleRadius",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_IntegerDivisionRemainder",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_IntegerDivisionRemainder.st",
+  "tags": [
+   "整除",
+   "余数",
+   "分配"
+  ],
+  "acc": "代入 rN=100、rD=12 → 9（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_IntegerDivisionRemainder",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_SaturatingAddCheck",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_SaturatingAddCheck.st",
+  "tags": [
+   "饱和",
+   "加法",
+   "溢出"
+  ],
+  "acc": "代入 rMax=32767、rA=32000、rB=500 → 267（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SaturatingAddCheck",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_QueueDepthEstimate",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_QueueDepthEstimate.st",
+  "tags": [
+   "队列",
+   "深度",
+   "估算"
+  ],
+  "acc": "代入 rArrPerS=20、rSvcMs=30、rCapacity=20 → 0.45（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_QueueDepthEstimate",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_RandomSeedQuality",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_RandomSeedQuality.st",
+  "tags": [
+   "随机",
+   "种子",
+   "质量"
+  ],
+  "acc": "代入 rBits=16、rDraws=100 → 7.629395（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RandomSeedQuality",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_PeakDetectionThreshold",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_PeakDetectionThreshold.st",
+  "tags": [
+   "峰值",
+   "检测",
+   "阈值"
+  ],
+  "acc": "代入 rBase=10、rSigma=0.5、rN=4 → 12（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PeakDetectionThreshold",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_ZeroCrossingFreq",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_ZeroCrossingFreq.st",
+  "tags": [
+   "过零",
+   "频率",
+   "估计"
+  ],
+  "acc": "代入 rCrossN=100、rWindowS=0.5 → 100（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ZeroCrossingFreq",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_InterpolationLinearWeight",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_InterpolationLinearWeight.st",
+  "tags": [
+   "插值",
+   "权重",
+   "线性"
+  ],
+  "acc": "代入 rX=3.2、rX0=3、rX1=4 → 0.2（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_InterpolationLinearWeight",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_UnitConversionChain",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_UnitConversionChain.st",
+  "tags": [
+   "单位",
+   "换算",
+   "链式"
+  ],
+  "acc": "代入 rSteps=5、rErrPerStepPct=0.001 → 0.005（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_UnitConversionChain",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_PhysicalRangeClamp",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_PhysicalRangeClamp.st",
+  "tags": [
+   "量程",
+   "钳位",
+   "饱和"
+  ],
+  "acc": "代入 rVal=72、rMax=100、rMin=0 → 72（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PhysicalRangeClamp",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_MotorCurrentSignature",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MotorCurrentSignature.st",
+  "tags": [
+   "电机",
+   "电流",
+   "特征"
+  ],
+  "acc": "代入 rFlineHz=50、rSlipPct=2 → 4（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MotorCurrentSignature",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_LubricantFilmThickness",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_LubricantFilmThickness.st",
+  "tags": [
+   "润滑",
+   "膜厚",
+   "转速"
+  ],
+  "acc": "代入 rEtaPas=0.05、rVelMs=2、rLoadMpa=500、rK=1000 → 0.2（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LubricantFilmThickness",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_CorrosionRateMpy",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_CorrosionRateMpy.st",
+  "tags": [
+   "腐蚀",
+   "速率",
+   "壁厚"
+  ],
+  "acc": "代入 rWeightLossG=5、rRho=7.85、rAreaCm2=100、rDays=10 → 0.055796（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CorrosionRateMpy",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_WallThicknessRetirement",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_WallThicknessRetirement.st",
+  "tags": [
+   "壁厚",
+   "退役",
+   "余量"
+  ],
+  "acc": "代入 rMeasMm=9.5、rMinMm=6、rRateMmY=0.2 → 58.333333（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WallThicknessRetirement",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_LeakRatePressureDecay",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_LeakRatePressureDecay.st",
+  "tags": [
+   "泄漏",
+   "压降",
+   "率"
+  ],
+  "acc": "代入 rVolL=50、rDpKpa=2、rTimeS=60 → 0.986923（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LeakRatePressureDecay",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_AcousticLeakArea",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_AcousticLeakArea.st",
+  "tags": [
+   "声学",
+   "泄漏",
+   "面积"
+  ],
+  "acc": "代入 rLeakLmin=1、rPressBar=6、rK=0.5 → 0.083333（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AcousticLeakArea",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_SpindleVibrationLimit",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SpindleVibrationLimit.st",
+  "tags": [
+   "主轴",
+   "振动",
+   "限值"
+  ],
+  "acc": "代入 rVrms=1.8、rLimit=2.8 → 0.642857（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SpindleVibrationLimit",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_TeaFermentationTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TeaFermentationTemp.st",
+  "tags": [
+   "茶叶",
+   "发酵",
+   "温度"
+  ],
+  "acc": "代入 rTempC=26、rTimeMin=120、rTarget=3000 → 1.04（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TeaFermentationTemp",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_MaltExtractYield",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MaltExtractYield.st",
+  "tags": [
+   "麦芽",
+   "浸出率",
+   "收率"
+  ],
+  "acc": "代入 rExtractKg=78、rMaltKg=100、rMoistPct=5 → 82.105263（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_MaltExtractYield",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_SoybeanOilExtraction",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SoybeanOilExtraction.st",
+  "tags": [
+   "大豆",
+   "浸出",
+   "出油率"
+  ],
+  "acc": "代入 rOilKg=185、rBeanKg=1000、rMoistPct=12 → 185（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SoybeanOilExtraction",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_StarchGelatinization",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_StarchGelatinization.st",
+  "tags": [
+   "淀粉",
+   "糊化",
+   "温度"
+  ],
+  "acc": "代入 rK=0.05、rTimeMin=30 → 77.686984（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_StarchGelatinization",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_PesticideDilutionRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PesticideDilutionRate.st",
+  "tags": [
+   "农药",
+   "稀释",
+   "倍数"
+  ],
+  "acc": "代入 rConcentrateMl=100、rDilution=1000、rAreaMu=2 → 50（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PesticideDilutionRate",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_AquafeedPelletDurability",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AquafeedPelletDurability.st",
+  "tags": [
+   "饲料",
+   "颗粒",
+   "耐久"
+  ],
+  "acc": "代入 rAfterG=96、rBeforeG=100 → 96（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AquafeedPelletDurability",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_HatcheryEggWeightLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_HatcheryEggWeightLoss.st",
+  "tags": [
+   "孵化",
+   "失重",
+   "湿度"
+  ],
+  "acc": "代入 rW0G=60、rW18G=51.6 → 14（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_HatcheryEggWeightLoss",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_PoultryVentilationRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PoultryVentilationRate.st",
+  "tags": [
+   "禽舍",
+   "通风",
+   "换气"
+  ],
+  "acc": "代入 rBirds=10000、rKgPerBird=2、rRateM3hkg=0.5、rHouseM3=1500 → 10000（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PoultryVentilationRate",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_SoilMoistureIrrigation",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SoilMoistureIrrigation.st",
+  "tags": [
+   "灌溉",
+   "土壤",
+   "湿度"
+  ],
+  "acc": "代入 rThetaF=0.3、rTheta0=0.18、rDepthMm=400、rAreaM2=1000 → 48（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SoilMoistureIrrigation",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_FishFilletYield",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FishFilletYield.st",
+  "tags": [
+   "水产",
+   "出肉率",
+   "加工"
+  ],
+  "acc": "代入 rFilletKg=42、rRawKg=100、rWasteKg=58 → 42（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FishFilletYield",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_PharmaBlendUniformity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PharmaBlendUniformity.st",
+  "tags": [
+   "制药",
+   "混合",
+   "均匀度"
+  ],
+  "acc": "代入 rSdPct=1.2、rMeanPct=50、rLimitPct=5 → 2.4（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PharmaBlendUniformity",
+  "fam": "_r211_a6"
+ },
+ {
+  "name": "FC_DL_RubberCompoundMooney",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_RubberCompoundMooney.st",
+  "tags": [
+   "橡胶",
+   "门尼",
+   "粘度"
+  ],
+  "acc": "代入 rMl=65、rTempC=105、rK=-0.5 → 62.5（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RubberCompoundMooney",
+  "fam": "_r211_a6"
+ }
+]

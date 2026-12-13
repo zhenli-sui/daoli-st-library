@@ -1,0 +1,450 @@
+[
+ {
+  "name": "FC_DL_BoltClampLoad",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BoltClampLoad.st",
+  "tags": [
+   "螺栓",
+   "夹紧力",
+   "预紧"
+  ],
+  "acc": "代入 rTorqueNm=200、rKFactor=0.2、rDiaMm=12、rReqKn=70 → 83.333333（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BoltClampLoad",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_AdhesiveBondStrength",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AdhesiveBondStrength.st",
+  "tags": [
+   "粘接",
+   "强度",
+   "搭接"
+  ],
+  "acc": "代入 rForceN=6000、rWidthMm=25、rLenMm=40、rDesignMpa=5 → 6（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AdhesiveBondStrength",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_RivetShearCapacity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RivetShearCapacity.st",
+  "tags": [
+   "铆接",
+   "剪切",
+   "承载"
+  ],
+  "acc": "代入 rTauMpa=180、rDiaMm=8、rCount=4、rLoadN=20000 → 1.809562（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RivetShearCapacity",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_SpringNaturalFreq",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SpringNaturalFreq.st",
+  "tags": [
+   "弹簧",
+   "固有频率",
+   "质量"
+  ],
+  "acc": "代入 rStiffNmm=50、rMassKg=2 → 25.164606（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SpringNaturalFreq",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_ConveyorTakeupStroke",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ConveyorTakeupStroke.st",
+  "tags": [
+   "输送带",
+   "张紧",
+   "行程"
+  ],
+  "acc": "代入 rLenM=45、rStrainPct=0.3、rMarginMm=50、rMaxMm=300 → 185（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ConveyorTakeupStroke",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_PumpSealFlushFlow",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PumpSealFlushFlow.st",
+  "tags": [
+   "泵",
+   "机封",
+   "冲洗量"
+  ],
+  "acc": "代入 rHeatKw=1.5、rRhoKgm3=1000、rCpKjkgk=4.18、rDtK=3 → 0.430622（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PumpSealFlushFlow",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_ExpansionTankSizing",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ExpansionTankSizing.st",
+  "tags": [
+   "膨胀罐",
+   "容积",
+   "选型"
+  ],
+  "acc": "代入 rVolL=500、rExpandPct=4、rPmaxKpa=400、rPminKpa=200 → 40（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ExpansionTankSizing",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_VesselShellThickness",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_VesselShellThickness.st",
+  "tags": [
+   "容器",
+   "壁厚",
+   "计算"
+  ],
+  "acc": "代入 rPmpa=1、rDiaMm=1000、rAllowMpa=137、rPhi=0.85、rCorrMm=1 → 5.312204（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_VesselShellThickness",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_NozzleReinforcement",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_NozzleReinforcement.st",
+  "tags": [
+   "开孔",
+   "补强",
+   "面积"
+  ],
+  "acc": "代入 rNozzleDiaMm=100、rShellThkMm=8、rAvailMm2=950 → 1.1875（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_NozzleReinforcement",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_EjectorNozzleArea",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_EjectorNozzleArea.st",
+  "tags": [
+   "喷射器",
+   "喷嘴",
+   "面积"
+  ],
+  "acc": "代入 rFlowKgh=500、rRhoKgm3=3、rDpKpa=200 → 12.705551（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_EjectorNozzleArea",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_DuctSilencerAtten",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DuctSilencerAtten.st",
+  "tags": [
+   "消声器",
+   "衰减",
+   "插入损失"
+  ],
+  "acc": "代入 rPhi=1.2、rPerimeterM=2.4、rAreaM2=0.8、rLenM=1.5 → 5.4（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DuctSilencerAtten",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_IsolatorDeflection",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_IsolatorDeflection.st",
+  "tags": [
+   "减振",
+   "隔振",
+   "挠度"
+  ],
+  "acc": "代入 rLoadN=12000、rCount=4、rStiffNmm=400、rFreqHz=25 → 4.343262（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_IsolatorDeflection",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_FilterLifePressure",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_FilterLifePressure.st",
+  "tags": [
+   "过滤器",
+   "寿命",
+   "压差"
+  ],
+  "acc": "代入 rDp0Kpa=8、rDpEndKpa=35、rKperH=0.0004 → 3689.7663（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FilterLifePressure",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_FluidBedFreeboard",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FluidBedFreeboard.st",
+  "tags": [
+   "流化床",
+   "分离高度",
+   "TDH"
+  ],
+  "acc": "代入 rDiaM=2、rUtMs=1.2、rUmfMs=0.15 → 2.828427（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FluidBedFreeboard",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_CycloneGradeEfficiency",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CycloneGradeEfficiency.st",
+  "tags": [
+   "旋风",
+   "分级",
+   "效率"
+  ],
+  "acc": "代入 rMuPas=2e-05、rInletWM=0.06、rTurns=6、rViMs=18、rRhoS=2500、rRhoG=1.2 → 2.523738（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CycloneGradeEfficiency",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_FanFilterClogDetect",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_FanFilterClogDetect.st",
+  "tags": [
+   "风扇",
+   "滤网",
+   "堵塞"
+  ],
+  "acc": "代入 rDpPa=180、rDp0Pa=60、rDpMaxPa=260 → 60（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FanFilterClogDetect",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_MotorStartingTime",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_MotorStartingTime.st",
+  "tags": [
+   "电机",
+   "启动",
+   "时间"
+  ],
+  "acc": "代入 rJkgm2=0.5、rNnomRpm=1470、rTstNm=120、rTlNm=40 → 0.962113（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MotorStartingTime",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_StarDeltaTransition",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_StarDeltaTransition.st",
+  "tags": [
+   "星三角",
+   "切换",
+   "电流"
+  ],
+  "acc": "代入 rIlyA=45、rDeadMs=40、rDeadMaxMs=60 → 135（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_StarDeltaTransition",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_SoftStarterThermal",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_SoftStarterThermal.st",
+  "tags": [
+   "软启",
+   "热容量",
+   "校核"
+  ],
+  "acc": "代入 rStartA=180、rStartS=8、rStartsH=4、rRatedA=60 → 8（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SoftStarterThermal",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_ContactorLifeCount",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_ContactorLifeCount.st",
+  "tags": [
+   "接触器",
+   "电寿命",
+   "次数"
+  ],
+  "acc": "代入 rN0Wan=100、rRatedA=40、rWorkA=25、rOpsDay=1200 → 9.351598（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ContactorLifeCount",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_TerminalTighteningTorque",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_TerminalTighteningTorque.st",
+  "tags": [
+   "端子",
+   "紧固",
+   "扭矩"
+  ],
+  "acc": "代入 rForceN=8000、rKFactor=0.2、rDiaMm=8、rLoNm=10、rHiNm=14 → 12.8（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TerminalTighteningTorque",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_CabinetHeatDissipation",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_CabinetHeatDissipation.st",
+  "tags": [
+   "机柜",
+   "散热",
+   "功率"
+  ],
+  "acc": "代入 rDevW=800、rOtherW=120、rAreaM2=4.5、rUwmk=3.5、rDtK=10、rCoolW=2000 → 1077.5（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CabinetHeatDissipation",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_HeatSinkSelection",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_HeatSinkSelection.st",
+  "tags": [
+   "散热器",
+   "选型",
+   "热阻"
+  ],
+  "acc": "代入 rTjC=125、rTaC=45、rPw=40、rRjcKwk=0.3、rRcsKwk=0.15、rRsaKwk=2.2 → 1.55（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HeatSinkSelection",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_UpsBatteryRipple",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_UpsBatteryRipple.st",
+  "tags": [
+   "UPS",
+   "纹波",
+   "电池"
+  ],
+  "acc": "代入 rRippleV=0.5、rFreqHz=50、rCapF=0.01、rIdcA=40 → 1.570796（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_UpsBatteryRipple",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_BatterySohEstimate",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_BatterySohEstimate.st",
+  "tags": [
+   "电池",
+   "SOH",
+   "估计"
+  ],
+  "acc": "代入 rRnowMohm=1.15、rRnewMohm=1、rReolMohm=2 → 85（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BatterySohEstimate",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_SupercapBackupTime",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_SupercapBackupTime.st",
+  "tags": [
+   "超级电容",
+   "后备",
+   "时间"
+  ],
+  "acc": "代入 rCapF=15、rV1V=24、rV2V=12、rPw=60 → 54（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SupercapBackupTime",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_EnergyBaselineEnpi",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_EnergyBaselineEnpi.st",
+  "tags": [
+   "能源",
+   "基线",
+   "指标"
+  ],
+  "acc": "代入 rEactKwh=4800、rEbaseKwh=5000、rVact=1100、rVbase=1000 → 0.872727（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_EnergyBaselineEnpi",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_DemandResponseShed",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_DemandResponseShed.st",
+  "tags": [
+   "需求响应",
+   "削减",
+   "负荷"
+  ],
+  "acc": "代入 rBaseloadKw=1200、rShedPct=8、rCommitKw=90 → 96（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_DemandResponseShed",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_LoadProfilePeak",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_LoadProfilePeak.st",
+  "tags": [
+   "负荷",
+   "峰值",
+   "曲线"
+  ],
+  "acc": "代入 rEnergyKwh=18000、rPmaxKw=1000、rPminKw=400、rHoursH=24 → 75（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_LoadProfilePeak",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_SteamLeakLoss",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_SteamLeakLoss.st",
+  "tags": [
+   "蒸汽",
+   "泄漏",
+   "损失"
+  ],
+  "acc": "代入 rCd=0.62、rAreaMm2=5、rRhoKgm3=5、rDpKpa=200、rHoursY=8000、rPriceYuan=0.25 → 31565.246712（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SteamLeakLoss",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_BoilerBlowdownTds",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_BoilerBlowdownTds.st",
+  "tags": [
+   "锅炉",
+   "排污",
+   "含盐量"
+  ],
+  "acc": "代入 rTdsFw=250、rTdsMax=3000、rSteamKgh=10000 → 9.090909（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BoilerBlowdownTds",
+  "fam": "_r211_b3"
+ },
+ {
+  "name": "FC_DL_RoCipFrequency",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_RoCipFrequency.st",
+  "tags": [
+   "反渗透",
+   "清洗",
+   "频次"
+  ],
+  "acc": "代入 rDpNormKpa=150、rDpNowKpa=180、rRiseKpaD=0.8 → 37.5（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RoCipFrequency",
+  "fam": "_r211_b3"
+ }
+]

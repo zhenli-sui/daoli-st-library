@@ -1,0 +1,478 @@
+[
+ {
+  "name": "FC_DL_StorageRackLoad",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_StorageRackLoad.st",
+  "tags": [
+   "货架",
+   "载荷",
+   "层"
+  ],
+  "acc": "代入 rTotalKg=24000、rLevels=4、rBays=10、rRatedKg=1000 → 60（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_StorageRackLoad",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_LiftTableStroke",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LiftTableStroke.st",
+  "tags": [
+   "升降台",
+   "行程",
+   "时间"
+  ],
+  "acc": "代入 rStrokeMm=800、rVelMms=50、rAccMms2=200 → 16.25（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LiftTableStroke",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_RollerTableGravity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RollerTableGravity.st",
+  "tags": [
+   "辊道",
+   "重力",
+   "坡度"
+  ],
+  "acc": "代入 rMu=0.01、rLenM=10 → 1.980909（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RollerTableGravity",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_PalletizerCycleTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PalletizerCycleTime.st",
+  "tags": [
+   "码垛机",
+   "循环",
+   "节拍"
+  ],
+  "acc": "代入 rLayers=8、rPerLayerS=12、rChangeS=25 → 29.752066（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PalletizerCycleTime",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_DepalletizerRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DepalletizerRate.st",
+  "tags": [
+   "拆垛机",
+   "速率",
+   "层"
+  ],
+  "acc": "代入 rLayers=10、rPerLayer=24、rCycleS=600 → 1440（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DepalletizerRate",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_AmrBatterySwapTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AmrBatterySwapTime.st",
+  "tags": [
+   "AMR",
+   "换电",
+   "时间"
+  ],
+  "acc": "代入 rSwapMin=8、rRuntimeH=6 → 2.173913（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AmrBatterySwapTime",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_MineDewateringHead",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MineDewateringHead.st",
+  "tags": [
+   "矿井",
+   "排水",
+   "扬程"
+  ],
+  "acc": "代入 rDepthM=350、rLossPct=12、rRatedM=500 → 78.4（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_MineDewateringHead",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_TunnelAdvanceRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TunnelAdvanceRate.st",
+  "tags": [
+   "隧道",
+   "掘进",
+   "速率"
+  ],
+  "acc": "代入 rStrokeM=1.5、rCycleH=8 → 4.5（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TunnelAdvanceRate",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_ShotcreteReboundRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ShotcreteReboundRate.st",
+  "tags": [
+   "喷浆",
+   "回弹",
+   "率"
+  ],
+  "acc": "代入 rSprayM3=40、rAttachM3=32 → 20（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ShotcreteReboundRate",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_PileDrivingBlowCount",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PileDrivingBlowCount.st",
+  "tags": [
+   "打桩",
+   "锤击",
+   "贯入"
+  ],
+  "acc": "代入 rSetMm=25、rBlows=10、rTargetMm=20 → 2.5（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PileDrivingBlowCount",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_ConcreteCuringTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ConcreteCuringTemp.st",
+  "tags": [
+   "混凝土",
+   "养护",
+   "温度"
+  ],
+  "acc": "代入 rTempC=20、rHours=72 → 2160（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ConcreteCuringTemp",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_CrushingRecirculation",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CrushingRecirculation.st",
+  "tags": [
+   "破碎",
+   "循环",
+   "负荷"
+  ],
+  "acc": "代入 rCircTph=150、rFreshTph=100 → 150（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CrushingRecirculation",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_BoilerDrumLevelTrim",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BoilerDrumLevelTrim.st",
+  "tags": [
+   "锅炉",
+   "汽包",
+   "水位"
+  ],
+  "acc": "代入 rLevelMm=15、rSetMm=0、rSteamTph=220、rFeedTph=215 → 15（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BoilerDrumLevelTrim",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_TurbineLoadRateLimit",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TurbineLoadRateLimit.st",
+  "tags": [
+   "汽机",
+   "负荷",
+   "变化率"
+  ],
+  "acc": "代入 rP1Mw=300、rP2Mw=360、rMin=10、rRatedMw=350 → 1.714286（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TurbineLoadRateLimit",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_GeneratorHydrogenCooling",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_GeneratorHydrogenCooling.st",
+  "tags": [
+   "发电机",
+   "氢冷",
+   "压力"
+  ],
+  "acc": "代入 rPressBar=3、rRefBar=3 → 100（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_GeneratorHydrogenCooling",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_CondensatePolishingFlow",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CondensatePolishingFlow.st",
+  "tags": [
+   "凝结水",
+   "精处理",
+   "流量"
+  ],
+  "acc": "代入 rCondTph=800、rTreatPct=50、rResinM3=12 → 33.333333（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CondensatePolishingFlow",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_CoolingTowerBlowdown",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CoolingTowerBlowdown.st",
+  "tags": [
+   "冷却塔",
+   "排污",
+   "浓缩"
+  ],
+  "acc": "代入 rEvapM3h=10、rCoc=4 → 3.333333（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CoolingTowerBlowdown",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_ChillerEvapApproach",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ChillerEvapApproach.st",
+  "tags": [
+   "冷机",
+   "蒸发器",
+   "接近温度"
+  ],
+  "acc": "代入 rChwOutC=7、rEvapC=4.5 → 2.5（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ChillerEvapApproach",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_SteamHumidifierCapacity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SteamHumidifierCapacity.st",
+  "tags": [
+   "加湿",
+   "蒸汽",
+   "能力"
+  ],
+  "acc": "代入 rFlowM3h=5000、rDgKg=6、rRho=1.2 → 36（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SteamHumidifierCapacity",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_DehumidifierRegenHeat",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DehumidifierRegenHeat.st",
+  "tags": [
+   "除湿",
+   "再生",
+   "热量"
+  ],
+  "acc": "代入 rWaterKgh=20、rLatKjkg=2500、rEffPct=70 → 19.84127（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DehumidifierRegenHeat",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_AirCurtainVelocity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AirCurtainVelocity.st",
+  "tags": [
+   "风幕",
+   "出风",
+   "速度"
+  ],
+  "acc": "代入 rWidthM=2、rHeightM=2.2、rVelMs=8 → 126720（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AirCurtainVelocity",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_KitchenHoodExhaust",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_KitchenHoodExhaust.st",
+  "tags": [
+   "厨房",
+   "排风",
+   "罩口"
+  ],
+  "acc": "代入 rLenM=3、rWidthM=1.2、rFaceMs=0.5 → 6480（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_KitchenHoodExhaust",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_HeatMeterFlowCheck",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HeatMeterFlowCheck.st",
+  "tags": [
+   "热量表",
+   "流量",
+   "校核"
+  ],
+  "acc": "代入 rFlowM3h=5、rDtK=10 → 58.152778（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_HeatMeterFlowCheck",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_GasMeterCompressFactor",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GasMeterCompressFactor.st",
+  "tags": [
+   "燃气",
+   "压缩因子",
+   "计量"
+  ],
+  "acc": "代入 rQm3h=100、rPbar=5、rTK=293、rZ=0.98 → 469.419256（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_GasMeterCompressFactor",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_LpgVaporizerDuty",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LpgVaporizerDuty.st",
+  "tags": [
+   "液化气",
+   "气化器",
+   "负荷"
+  ],
+  "acc": "代入 rFlowKgh=500、rLatKjkg=380、rAvailKw=70 → 75.396825（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LpgVaporizerDuty",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_TankFarmVentingRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TankFarmVentingRate.st",
+  "tags": [
+   "罐区",
+   "呼吸",
+   "排放"
+  ],
+  "acc": "代入 rInM3h=60、rThermalM3h=15、rValveM3h=120 → 75（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TankFarmVentingRate",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_LoadingArmFlow",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LoadingArmFlow.st",
+  "tags": [
+   "装车",
+   "臂",
+   "流量"
+  ],
+  "acc": "代入 rVolM3=30、rMin=40 → 45（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LoadingArmFlow",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_DrumFillingWeight",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DrumFillingWeight.st",
+  "tags": [
+   "灌装",
+   "桶",
+   "重量"
+  ],
+  "acc": "代入 rVolL=200、rRho=0.85、rTolPct=0.5 → 170（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DrumFillingWeight",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_PiggingPressure",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PiggingPressure.st",
+  "tags": [
+   "清管",
+   "压差",
+   "清管器"
+  ],
+  "acc": "代入 rFlowM3h=300、rDiaMm=300 → 1.178926（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PiggingPressure",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_ValveActuatorSizing",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ValveActuatorSizing.st",
+  "tags": [
+   "执行器",
+   "选型",
+   "推力"
+  ],
+  "acc": "代入 rSeatN=4000、rFricN=1200、rSf=1.3、rRatedN=9000 → 75.111111（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ValveActuatorSizing",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_SolenoidResponseTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SolenoidResponseTime.st",
+  "tags": [
+   "电磁阀",
+   "响应",
+   "时间"
+  ],
+  "acc": "代入 rElecMs=15、rPneuMs=45、rMechMs=20 → 80（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SolenoidResponseTime",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_GripperForceSizing",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_GripperForceSizing.st",
+  "tags": [
+   "夹爪",
+   "夹持力",
+   "选型"
+  ],
+  "acc": "代入 rMassKg=2、rAccMs2=5、rMu=0.3、rSf=2、rRatedN=140 → 98.733333（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_GripperForceSizing",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_RobotPayloadCheck",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_RobotPayloadCheck.st",
+  "tags": [
+   "机器人",
+   "负载",
+   "校核"
+  ],
+  "acc": "代入 rToolKg=8、rPartKg=12、rRatedKg=30、rCgMm=60 → 66.666667（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RobotPayloadCheck",
+  "fam": "_r211_b2"
+ },
+ {
+  "name": "FC_DL_TorqueWrenchCalibFreq",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_TorqueWrenchCalibFreq.st",
+  "tags": [
+   "扭矩扳手",
+   "校准",
+   "频次"
+  ],
+  "acc": "代入 rDriftPctMonth=0.5、rAllowPct=2 → 4（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TorqueWrenchCalibFreq",
+  "fam": "_r211_b2"
+ }
+]

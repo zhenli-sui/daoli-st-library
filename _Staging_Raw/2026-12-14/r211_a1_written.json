@@ -1,0 +1,478 @@
+[
+ {
+  "name": "FC_DL_SinterBedPermeability",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SinterBedPermeability.st",
+  "tags": [
+   "烧结",
+   "料层透气性",
+   "压差"
+  ],
+  "acc": "代入 rFlowM3min=3200、rAreaM2=90、rDpKpa=12.5 → 7.811986（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SinterBedPermeability",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_BlastRacewayDepth",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BlastRacewayDepth.st",
+  "tags": [
+   "高炉",
+   "回旋区",
+   "鼓风动能"
+  ],
+  "acc": "代入 rVelMs=180、rRhoKgm3=1.2 → 1.597427（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BlastRacewayDepth",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_ConverterLanceHeight",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ConverterLanceHeight.st",
+  "tags": [
+   "转炉",
+   "氧枪",
+   "枪位"
+  ],
+  "acc": "代入 rFlowNm3h=24000、rHeatT=120、rBlowMin=45、rHeightMm=1500、rJetDeg=12 → 4.444444（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ConverterLanceHeight",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_CokeOvenPushInterval",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CokeOvenPushInterval.st",
+  "tags": [
+   "焦炉",
+   "推焦",
+   "结焦时间"
+  ],
+  "acc": "代入 rCokingH=22.5、rOvenCount=65、rBatchMin=12 → 69.333333（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CokeOvenPushInterval",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_EafTapWeightControl",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_EafTapWeightControl.st",
+  "tags": [
+   "电炉",
+   "出钢量",
+   "配料"
+  ],
+  "acc": "代入 rChargeT=120、rSlagT=8、rLossT=5 → 89.166667（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_EafTapWeightControl",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_RecuperatorAirLeak",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RecuperatorAirLeak.st",
+  "tags": [
+   "加热炉",
+   "换热器",
+   "漏风率"
+  ],
+  "acc": "代入 rO2InPct=3.5、rO2OutPct=5 → 8.571429（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RecuperatorAirLeak",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_BilletHeatingRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BilletHeatingRate.st",
+  "tags": [
+   "钢坯",
+   "加热速率",
+   "炉温"
+  ],
+  "acc": "代入 rT1C=20、rT2C=1180、rMin=145 → 8（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BilletHeatingRate",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_WireRodLoopHeight",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_WireRodLoopHeight.st",
+  "tags": [
+   "线材",
+   "吐丝",
+   "圈高"
+  ],
+  "acc": "代入 rConvMmin=18、rLoopHz=10 → 30（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_WireRodLoopHeight",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_BlastHumiditySet",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BlastHumiditySet.st",
+  "tags": [
+   "高炉",
+   "鼓风湿度",
+   "调剂"
+  ],
+  "acc": "代入 rFlowNm3min=5200、rHumGm3=12 → 3.744（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BlastHumiditySet",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_ReactorJacketArea",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ReactorJacketArea.st",
+  "tags": [
+   "反应釜",
+   "夹套面积",
+   "移热"
+  ],
+  "acc": "代入 rHeatKw=450、rKKwm2k=0.35、rDtK=45、rAvailM2=32 → 12（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ReactorJacketArea",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_DryerAirSolidRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DryerAirSolidRatio.st",
+  "tags": [
+   "干燥",
+   "风料比",
+   "蒸发强度"
+  ],
+  "acc": "代入 rAirKgh=4200、rSolidKgh=1500、rWaterKgkg=0.25 → 2.8（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DryerAirSolidRatio",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_AbsorberPackingHeight",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AbsorberPackingHeight.st",
+  "tags": [
+   "吸收塔",
+   "填料高度",
+   "传质单元"
+  ],
+  "acc": "代入 rHtu=0.8、rNtu=5 → 4（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AbsorberPackingHeight",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_CrystallizerSlurryDensity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CrystallizerSlurryDensity.st",
+  "tags": [
+   "结晶",
+   "晶浆密度",
+   "悬浮"
+  ],
+  "acc": "代入 rRhoL=1200、rRhoC=2660、rCsKgm3=250 → 1.337218（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CrystallizerSlurryDensity",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_CompressorIntercoolDrop",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CompressorIntercoolDrop.st",
+  "tags": [
+   "压缩机",
+   "级间冷却",
+   "温降"
+  ],
+  "acc": "代入 rTinC=140、rTwC=32、rEffPct=90 → 42.8（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CompressorIntercoolDrop",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_ExchangerApproachTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ExchangerApproachTemp.st",
+  "tags": [
+   "换热器",
+   "端差",
+   "传热面积"
+  ],
+  "acc": "代入 rThIn=150、rThOut=90、rTcIn=30、rTcOut=70 → 69.52119（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ExchangerApproachTemp",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_ColumnFloodingPercent",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ColumnFloodingPercent.st",
+  "tags": [
+   "精馏",
+   "泛点率",
+   "气速"
+  ],
+  "acc": "代入 rOpVelMs=1.6、rFloodVelMs=2.2 → 72.727273（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ColumnFloodingPercent",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_AdsorberBedVelocity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AdsorberBedVelocity.st",
+  "tags": [
+   "吸附床",
+   "空塔气速",
+   "穿透"
+  ],
+  "acc": "代入 rFlowM3h=3600、rAreaM2=4、rBedM=1.2 → 0.25（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AdsorberBedVelocity",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_HydrogenPurgeVolume",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_HydrogenPurgeVolume.st",
+  "tags": [
+   "制氢",
+   "置换",
+   "纯度"
+  ],
+  "acc": "代入 rVolM3=20、rC0Pct=99、rCTargetPct=1 → 91.902397（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_HydrogenPurgeVolume",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_ChlorineEvaporatorDuty",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ChlorineEvaporatorDuty.st",
+  "tags": [
+   "氯碱",
+   "蒸发器",
+   "负荷"
+  ],
+  "acc": "代入 rFlowKgh=800、rLatKjkg=289、rAvailKw=90 → 40.138408（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ChlorineEvaporatorDuty",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_PolymerDilutionRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PolymerDilutionRatio.st",
+  "tags": [
+   "聚合",
+   "稀释比",
+   "粘度"
+  ],
+  "acc": "代入 rBatchKg=1000、rSolid0Pct=65、rSolidTargetPct=20 → 2250（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PolymerDilutionRatio",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_CoronaLossEstimate",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_CoronaLossEstimate.st",
+  "tags": [
+   "输电",
+   "电晕损耗",
+   "导线"
+  ],
+  "acc": "代入 rFreqHz=50、rRmm=15.9、rDmm=400、rEmKvcm=17、rE0Kvcm=15.8、rDelta=0.95 → 0.054624（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CoronaLossEstimate",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_BreakerResistorEnergy",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_BreakerResistorEnergy.st",
+  "tags": [
+   "断路器",
+   "合闸电阻",
+   "能量"
+  ],
+  "acc": "代入 rKv=550、rOhm=400、rMs=8 → 2016.666667（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BreakerResistorEnergy",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_CtSecondaryBurden",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_CtSecondaryBurden.st",
+  "tags": [
+   "CT",
+   "二次负担",
+   "精度"
+  ],
+  "acc": "代入 rBurdenVa=15、rRatedVa=30 → 50（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CtSecondaryBurden",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_BatteryRoomAirflow",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_BatteryRoomAirflow.st",
+  "tags": [
+   "蓄电池室",
+   "通风量",
+   "氢气"
+  ],
+  "acc": "代入 rCells=108、rCurrentA=30、rRoomM3=60 → 364.5（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BatteryRoomAirflow",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_GroundPotentialRise",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_GroundPotentialRise.st",
+  "tags": [
+   "接地",
+   "地电位升",
+   "故障电流"
+  ],
+  "acc": "代入 rFaultA=12000、rGridOhm=0.35、rLimitV=5000 → 4200（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GroundPotentialRise",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_ArresterEnergyDuty",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_ArresterEnergyDuty.st",
+  "tags": [
+   "避雷器",
+   "能量",
+   "放电"
+  ],
+  "acc": "代入 rUresKv=180、rIkA=10、rUs=2 → 1.8（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ArresterEnergyDuty",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_CableBendRadiusCheck",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_CableBendRadiusCheck.st",
+  "tags": [
+   "电缆",
+   "弯曲半径",
+   "敷设"
+  ],
+  "acc": "代入 rActualMm=300、rDiaMm=25、rRatioK=12 → 1（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CableBendRadiusCheck",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_GeneratorReactiveMargin",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_GeneratorReactiveMargin.st",
+  "tags": [
+   "发电机",
+   "无功裕度",
+   "进相"
+  ],
+  "acc": "代入 rSMva=300、rPMw=240、rQmaxMvar=200 → 10（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GeneratorReactiveMargin",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_StationBatteryAutonomy",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_StationBatteryAutonomy.st",
+  "tags": [
+   "直流屏",
+   "蓄电池",
+   "后备时间"
+  ],
+  "acc": "代入 rAh=200、rLoadA=40、rKt=1.15、rEffPct=90 → 3.913043（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_StationBatteryAutonomy",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_TinBathDepthControl",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TinBathDepthControl.st",
+  "tags": [
+   "浮法玻璃",
+   "锡槽",
+   "板厚"
+  ],
+  "acc": "代入 rWidthM=3.3、rThickMm=5、rSpeedMh=500、rRhoT=2.5 → 495（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TinBathDepthControl",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_PreheaterCycloneDrop",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PreheaterCycloneDrop.st",
+  "tags": [
+   "预热器",
+   "旋风筒",
+   "压损"
+  ],
+  "acc": "代入 rZeta=8、rRhoKgm3=1.35、rVelMs=18 → 1749.6（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PreheaterCycloneDrop",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_CementMillVentilation",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CementMillVentilation.st",
+  "tags": [
+   "水泥磨",
+   "通风量",
+   "细度"
+  ],
+  "acc": "代入 rFlowM3h=40000、rDiaM=3.8、rFillPct=28 → 1.360717（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CementMillVentilation",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_KilnAxisDeviation",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_KilnAxisDeviation.st",
+  "tags": [
+   "回转窑",
+   "轴线",
+   "偏差"
+  ],
+  "acc": "代入 rDxMm=1.2、rDyMm=-0.9、rAllowMm=2 → 1.5（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_KilnAxisDeviation",
+  "fam": "_r211_a1"
+ },
+ {
+  "name": "FC_DL_RefractoryHeatStorage",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RefractoryHeatStorage.st",
+  "tags": [
+   "耐火",
+   "蓄热",
+   "内衬"
+  ],
+  "acc": "代入 rVolM3=2、rRhoKgm3=2500、rCpKj=1、rDtK=600 → 3000（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RefractoryHeatStorage",
+  "fam": "_r211_a1"
+ }
+]

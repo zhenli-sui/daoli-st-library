@@ -1,0 +1,478 @@
+[
+ {
+  "name": "FC_DL_ElevatorBufferStroke",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ElevatorBufferStroke.st",
+  "tags": [
+   "电梯",
+   "缓冲器",
+   "行程"
+  ],
+  "acc": "代入 rVelMs=2.5、rDecelMs2=9.81 → 318.552497（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ElevatorBufferStroke",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_ElevatorDoorForce",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ElevatorDoorForce.st",
+  "tags": [
+   "电梯",
+   "门机",
+   "关闭力"
+  ],
+  "acc": "代入 rMassKg=40、rVelMs=0.25、rTimeS=0.2 → 50（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ElevatorDoorForce",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_CraneWheelLoad",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CraneWheelLoad.st",
+  "tags": [
+   "起重机",
+   "轮压",
+   "轨道"
+  ],
+  "acc": "代入 rWeightT=20、rLoadT=16、rWheels=4、rDynK=1.1 → 97.119（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CraneWheelLoad",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_CraneDutyClass",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CraneDutyClass.st",
+  "tags": [
+   "起重机",
+   "工作级别",
+   "利用等级"
+  ],
+  "acc": "代入 rCyclesY=100000、rYears=10、rDesignN=1e+06 → 1（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CraneDutyClass",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_HoistBrakeDistance",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_HoistBrakeDistance.st",
+  "tags": [
+   "起升",
+   "制动",
+   "距离"
+  ],
+  "acc": "代入 rVelMs=0.5、rBrakeS=0.2 → 50（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HoistBrakeDistance",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_PropellerSlipRatio",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PropellerSlipRatio.st",
+  "tags": [
+   "船舶",
+   "螺旋桨",
+   "滑脱比"
+  ],
+  "acc": "代入 rPitchM=4、rRpm=120、rSpeedMs=6 → 25（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PropellerSlipRatio",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_ShipFuelPerMile",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ShipFuelPerMile.st",
+  "tags": [
+   "船舶",
+   "燃油",
+   "单耗"
+  ],
+  "acc": "代入 rFuelTday=30、rSpeedKn=14 → 89.285714（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ShipFuelPerMile",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_RailWheelFlangeWear",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RailWheelFlangeWear.st",
+  "tags": [
+   "轨道",
+   "轮缘",
+   "磨耗"
+  ],
+  "acc": "代入 rWearMm=3、rKm=60000、rLimitMm=8 → 0.05（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RailWheelFlangeWear",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_RailBrakingDistance",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RailBrakingDistance.st",
+  "tags": [
+   "轨道",
+   "制动",
+   "距离"
+  ],
+  "acc": "代入 rVelMs=20、rDecelMs2=1、rReactS=1.5、rBlockM=400 → 57.5（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RailBrakingDistance",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_TractorPtoPower",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TractorPtoPower.st",
+  "tags": [
+   "农机",
+   "动力输出",
+   "功率"
+  ],
+  "acc": "代入 rEngKw=120、rEffPct=92 → 110.4（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TractorPtoPower",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_PlanterSeedRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PlanterSeedRate.st",
+  "tags": [
+   "播种机",
+   "播量",
+   "株距"
+  ],
+  "acc": "代入 rRowM=0.6、rSpacingM=0.2、rMuM2=666.7 → 5555.833333（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PlanterSeedRate",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_ThresherDrumSpeed",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ThresherDrumSpeed.st",
+  "tags": [
+   "脱粒",
+   "滚筒",
+   "转速"
+  ],
+  "acc": "代入 rDiaM=0.6、rRpm=900 → 28.274334（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ThresherDrumSpeed",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_MilkingVacuumLevel",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MilkingVacuumLevel.st",
+  "tags": [
+   "挤奶",
+   "真空",
+   "等级"
+  ],
+  "acc": "代入 rPulseCpm=60、rDutyPct=60、rVacKpa=45 → 300（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_MilkingVacuumLevel",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_EggCollectionRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_EggCollectionRate.st",
+  "tags": [
+   "集蛋",
+   "效率",
+   "破损"
+  ],
+  "acc": "代入 rCollected=9500、rTotal=10000、rBroken=120 → 95（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_EggCollectionRate",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_WaferBowMeasure",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_WaferBowMeasure.st",
+  "tags": [
+   "晶圆",
+   "翘曲",
+   "弓形"
+  ],
+  "acc": "代入 rCenterUm=35、rEdgeUm=10、rDiaMm=200 → 25（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_WaferBowMeasure",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_CleanroomParticleCount",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CleanroomParticleCount.st",
+  "tags": [
+   "洁净室",
+   "粒子",
+   "计数"
+  ],
+  "acc": "代入 rCountM3=3520、rLimitM3=3520 → 1（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CleanroomParticleCount",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_SputterTargetUse",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SputterTargetUse.st",
+  "tags": [
+   "溅射",
+   "靶材",
+   "利用率"
+  ],
+  "acc": "代入 rErosionMm=6、rThickMm=12 → 50（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SputterTargetUse",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_BatteryTabWeldResist",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BatteryTabWeldResist.st",
+  "tags": [
+   "电池",
+   "极耳",
+   "焊接电阻"
+  ],
+  "acc": "代入 rMv=25、rA=1000 → 0.025（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BatteryTabWeldResist",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_PvStringCurrent",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_PvStringCurrent.st",
+  "tags": [
+   "组件",
+   "组串",
+   "电流"
+  ],
+  "acc": "代入 rImpA=10.5、rVmpV=40、rParallel=2、rSeries=20 → 16.8（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PvStringCurrent",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_InverterOverloadMargin",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_InverterOverloadMargin.st",
+  "tags": [
+   "逆变器",
+   "过载",
+   "裕量"
+  ],
+  "acc": "代入 rPmaxKw=110、rPdcKw=95 → 13.636364（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_InverterOverloadMargin",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_HydrantPressureDrop",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_HydrantPressureDrop.st",
+  "tags": [
+   "消火栓",
+   "压降",
+   "流量"
+  ],
+  "acc": "代入 rCoeffBar=0.002、rFlowLs=15、rInletBar=0.5 → 0.05（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_HydrantPressureDrop",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_AccessControlDelay",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_AccessControlDelay.st",
+  "tags": [
+   "门禁",
+   "延时",
+   "开门"
+  ],
+  "acc": "代入 rDelayS=0.5、rOpenS=1.5 → 30（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AccessControlDelay",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_CctvStorageDays",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_CctvStorageDays.st",
+  "tags": [
+   "视频",
+   "存储",
+   "天数"
+  ],
+  "acc": "代入 rTb=8、rMbps=4、rChannels=16 → 11.574074（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CctvStorageDays",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_IntrusionZoneCoverage",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_IntrusionZoneCoverage.st",
+  "tags": [
+   "入侵",
+   "探测",
+   "区域"
+  ],
+  "acc": "代入 rRadiusM=8、rCount=6、rAreaM2=800 → 50.796447（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_IntrusionZoneCoverage",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_WeighbridgeSpanCalib",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_WeighbridgeSpanCalib.st",
+  "tags": [
+   "地磅",
+   "跨度",
+   "校准"
+  ],
+  "acc": "代入 rIndT=30.05、rWeightT=30 → 0.166667（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_WeighbridgeSpanCalib",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_SpectrometerResolution",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_SpectrometerResolution.st",
+  "tags": [
+   "光谱",
+   "分辨率",
+   "带宽"
+  ],
+  "acc": "代入 rBandNm=200、rPixels=2048 → 0.195312（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SpectrometerResolution",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_TitrationEndpointVolume",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_TitrationEndpointVolume.st",
+  "tags": [
+   "滴定",
+   "终点",
+   "体积"
+  ],
+  "acc": "代入 rConcMol=0.1、rVolMl=12.5、rSampleMl=25 → 0.05（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TitrationEndpointVolume",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_BalanceEccentricError",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_BalanceEccentricError.st",
+  "tags": [
+   "天平",
+   "偏载",
+   "误差"
+  ],
+  "acc": "代入 rLoadG=100、rIndG=100.002、rDivG=0.001 → 2（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BalanceEccentricError",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_SpcControlLimit",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_SpcControlLimit.st",
+  "tags": [
+   "SPC",
+   "控制限",
+   "标准差"
+  ],
+  "acc": "代入 rMean=50、rSigma=1.2、rN=5 → 1.609969（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SpcControlLimit",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_ProcessCapabilityCpk",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_ProcessCapabilityCpk.st",
+  "tags": [
+   "Cpk",
+   "能力",
+   "规格"
+  ],
+  "acc": "代入 rUsl=10.2、rLsl=9.8、rMean=10、rSigma=0.05 → 1.333333（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ProcessCapabilityCpk",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_GageRrPercent",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_GageRrPercent.st",
+  "tags": [
+   "MSA",
+   "重复性",
+   "再现性"
+  ],
+  "acc": "代入 rEv=0.01、rAv=0.01、rTol=0.3 → 28.284271（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_GageRrPercent",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_AttributeAgreementKappa",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_AttributeAgreementKappa.st",
+  "tags": [
+   "属性",
+   "一致性",
+   "Kappa"
+  ],
+  "acc": "代入 rPo=0.92、rPe=0.5 → 0.84（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AttributeAgreementKappa",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_InspectionSampleSize",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_InspectionSampleSize.st",
+  "tags": [
+   "抽检",
+   "样本量",
+   "置信"
+  ],
+  "acc": "代入 rZ=1.96、rP=0.05、rE=0.02 → 457（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_InspectionSampleSize",
+  "fam": "_r211_b1"
+ },
+ {
+  "name": "FC_DL_AqlAcceptNumber",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_AqlAcceptNumber.st",
+  "tags": [
+   "AQL",
+   "接收数",
+   "抽样"
+  ],
+  "acc": "代入 rN=125、rAqlPct=1、rZ=1.65 → 3.085509（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AqlAcceptNumber",
+  "fam": "_r211_b1"
+ }
+]

@@ -1,0 +1,450 @@
+[
+ {
+  "name": "FC_DL_SetpointWeightBeta",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_SetpointWeightBeta.st",
+  "tags": [
+   "设定值权重",
+   "微分",
+   "冲击"
+  ],
+  "acc": "代入 rBeta=0.1、rKd=2、rStepPv=50 → 90（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SetpointWeightBeta",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_SteadyStateDetect",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_SteadyStateDetect.st",
+  "tags": [
+   "稳态",
+   "判别",
+   "窗口"
+  ],
+  "acc": "代入 rMaxPv=52.1、rMinPv=49.8、rAvgPv=51、rWindowMin=5 → 4.509804（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SteadyStateDetect",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_AlarmShelveTimer",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_AlarmShelveTimer.st",
+  "tags": [
+   "报警",
+   "搁置",
+   "计时"
+  ],
+  "acc": "代入 rDurationS=3600、rElapsedS=2400 → 1200（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AlarmShelveTimer",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_SoeResolution",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SoeResolution.st",
+  "tags": [
+   "SOE",
+   "分辨率",
+   "时标"
+  ],
+  "acc": "代入 rBufferKb=512、rBytesEv=16、rResMs=1 → 32.768（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SoeResolution",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_SensorCrossSensitivity",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SensorCrossSensitivity.st",
+  "tags": [
+   "传感器",
+   "交叉灵敏度",
+   "干扰"
+  ],
+  "acc": "代入 rCrossPctK=0.15、rDtK=20、rSpan=100 → 3（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SensorCrossSensitivity",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_TransmitterTurndown",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_TransmitterTurndown.st",
+  "tags": [
+   "变送器",
+   "量程比",
+   "精度"
+  ],
+  "acc": "代入 rSpanMax=1000、rSpanSet=250、rBasePct=0.075 → 4（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TransmitterTurndown",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_OrificeBetaRatio",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_OrificeBetaRatio.st",
+  "tags": [
+   "孔板",
+   "直径比",
+   "流量"
+  ],
+  "acc": "代入 rDmm=60、rPipeMm=100 → 0.6（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OrificeBetaRatio",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_CableGroupDerating",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_CableGroupDerating.st",
+  "tags": [
+   "电缆",
+   "成组",
+   "降容"
+  ],
+  "acc": "代入 rBaseA=100、rGroupK=0.8、rTempK=0.9 → 72（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CableGroupDerating",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_BusCycleTimeEstimate",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_BusCycleTimeEstimate.st",
+  "tags": [
+   "总线",
+   "循环时间",
+   "报文"
+  ],
+  "acc": "代入 rBits=1200、rKbaud=500、rNodes=8、rLatUs=200 → 19.4（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BusCycleTimeEstimate",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_BitmapWordCount",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_BitmapWordCount.st",
+  "tags": [
+   "位图",
+   "字数",
+   "打包"
+  ],
+  "acc": "代入 rBits=100、rReserve=2 → 9（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BitmapWordCount",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_RollingStdDevWindow",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_RollingStdDevWindow.st",
+  "tags": [
+   "滚动",
+   "标准差",
+   "窗口"
+  ],
+  "acc": "代入 rSum=500、rSumSq=5000、rN=100 → 5（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RollingStdDevWindow",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_ExponentialSmoothAlpha",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_ExponentialSmoothAlpha.st",
+  "tags": [
+   "指数平滑",
+   "系数",
+   "响应"
+  ],
+  "acc": "代入 rAlpha=0.2、rTsMs=100 → 0.5（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ExponentialSmoothAlpha",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_TimerPresetRounding",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_TimerPresetRounding.st",
+  "tags": [
+   "定时器",
+   "预设",
+   "取整"
+  ],
+  "acc": "代入 rPresetMs=250、rBaseMs=10 → 0（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TimerPresetRounding",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_ScalingOverflowCheck",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_ScalingOverflowCheck.st",
+  "tags": [
+   "标定",
+   "溢出",
+   "检查"
+  ],
+  "acc": "代入 rRawMax=27648、rRawNow=20000、rEngMax=100 → 27.662037（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ScalingOverflowCheck",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_ArrayBoundGuard",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_ArrayBoundGuard.st",
+  "tags": [
+   "数组",
+   "越界",
+   "防护"
+  ],
+  "acc": "代入 rIdx=90、rSize=100、rGuardN=4 → 6（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ArrayBoundGuard",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_StructCopyCost",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_StructCopyCost.st",
+  "tags": [
+   "结构体",
+   "拷贝",
+   "开销"
+  ],
+  "acc": "代入 rBytes=256、rCalls=20、rCycleMs=10 → 512000（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_StructCopyCost",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_BypassAuditTrail",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_BypassAuditTrail.st",
+  "tags": [
+   "旁路",
+   "审计",
+   "记录"
+  ],
+  "acc": "代入 rLoggedH=46.5、rTotalH=48、rBypassCnt=6 → 96.875（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BypassAuditTrail",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_ChangeoverDuration",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_ChangeoverDuration.st",
+  "tags": [
+   "换型",
+   "时长",
+   "停机"
+  ],
+  "acc": "代入 rTotalMin=480、rCleanMin=25、rSetupMin=18 → 8.958333（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ChangeoverDuration",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_OeeLossBreakdown",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_OeeLossBreakdown.st",
+  "tags": [
+   "OEE",
+   "损失",
+   "分解"
+  ],
+  "acc": "代入 rAvailPct=92、rPerfPct=88、rQualPct=97 → 78.5312（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OeeLossBreakdown",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_MtbfEstimate",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MtbfEstimate.st",
+  "tags": [
+   "MTBF",
+   "估计",
+   "故障"
+  ],
+  "acc": "代入 rRunH=8760、rFailures=4 → 2190（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MtbfEstimate",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_MttrTrend",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_MttrTrend.st",
+  "tags": [
+   "MTTR",
+   "趋势",
+   "维修"
+  ],
+  "acc": "代入 rRepairMin=1260、rCount=9、rPrevMin=120 → 140（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_MttrTrend",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_PmScheduleInterval",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_PmScheduleInterval.st",
+  "tags": [
+   "预防维护",
+   "周期",
+   "磨损"
+  ],
+  "acc": "代入 rAllowPct=15、rDegPctDay=1.2、rMtbfDay=18 → 12.5（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_PmScheduleInterval",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_SinterGasFlowPerM2",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SinterGasFlowPerM2.st",
+  "tags": [
+   "烧结",
+   "风量",
+   "单位面积"
+  ],
+  "acc": "代入 rFlowM3min=7600、rAreaM2=90、rSpeedMmin=2 → 84.444444（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SinterGasFlowPerM2",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_BofOffgasRecovery",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BofOffgasRecovery.st",
+  "tags": [
+   "转炉",
+   "煤气回收",
+   "吨钢"
+  ],
+  "acc": "代入 rSteelT=100、rRecNm3t=110、rLossPct=12 → 9680（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BofOffgasRecovery",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_SteelBilletCutLength",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SteelBilletCutLength.st",
+  "tags": [
+   "连铸",
+   "定尺",
+   "切割"
+  ],
+  "acc": "代入 rStrandMmin=2.2、rCutLenM=12 → 11（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SteelBilletCutLength",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_AodBlowRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AodBlowRatio.st",
+  "tags": [
+   "AOD",
+   "吹炼",
+   "氧氩比"
+  ],
+  "acc": "代入 rO2Nm3h=1800、rArNm3h=600 → 3（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AodBlowRatio",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_AmmoniaConverterHotspot",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AmmoniaConverterHotspot.st",
+  "tags": [
+   "合成",
+   "塔温",
+   "热点"
+  ],
+  "acc": "代入 rHotC=505、rInletC=380、rMaxC=530 → 125（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_AmmoniaConverterHotspot",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_MdeaRegeneratorDuty",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MdeaRegeneratorDuty.st",
+  "tags": [
+   "脱碳",
+   "再生塔",
+   "热耗"
+  ],
+  "acc": "代入 rSteamKgh=2000、rLatKjkg=2100、rSolM3h=30 → 1166.666667（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_MdeaRegeneratorDuty",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_SulfuricAcidAbsorption",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SulfuricAcidAbsorption.st",
+  "tags": [
+   "硫酸",
+   "吸收",
+   "转化率"
+  ],
+  "acc": "代入 rInPct=8.5、rOutPct=0.15 → 98.235294（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SulfuricAcidAbsorption",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_VcmPurgeRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_VcmPurgeRatio.st",
+  "tags": [
+   "氯乙烯",
+   "精馏",
+   "尾气"
+  ],
+  "acc": "代入 rPurgeKgh=120、rFeedKgh=8000、rVcmPct=65 → 1.5（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_VcmPurgeRatio",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_ResinGelTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ResinGelTime.st",
+  "tags": [
+   "树脂",
+   "凝胶",
+   "固化"
+  ],
+  "acc": "代入 rGelS=420、rTotalS=1800 → 23.333333（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ResinGelTime",
+  "fam": "_r211_a3"
+ },
+ {
+  "name": "FC_DL_FuseI2tCheck",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FuseI2tCheck.st",
+  "tags": [
+   "熔断器",
+   "焦耳积分",
+   "选择性"
+  ],
+  "acc": "代入 rDownI2t=12000、rUpI2t=50000 → 0.24（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FuseI2tCheck",
+  "fam": "_r211_a3"
+ }
+]

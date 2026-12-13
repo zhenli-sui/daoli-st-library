@@ -1,0 +1,464 @@
+[
+ {
+  "name": "FC_DL_OrificeSizingDp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_OrificeSizingDp.st",
+  "tags": [
+   "孔板",
+   "选型",
+   "差压"
+  ],
+  "acc": "代入 rQ=60、rQmax=100、rDpmaxKpa=100 → 36（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_OrificeSizingDp",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_TankStrapVolume",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TankStrapVolume.st",
+  "tags": [
+   "储罐",
+   "计量",
+   "容积表"
+  ],
+  "acc": "代入 rDiaM=6、rLevelM=8.5、rTableM3=239 → 0.557254（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TankStrapVolume",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_InterfaceLevelRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_InterfaceLevelRatio.st",
+  "tags": [
+   "界位",
+   "油水",
+   "密度差"
+  ],
+  "acc": "代入 rDpKpa=25、rRhoL=700、rRhoH=1000、rTotalM=3 → 1.494733（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_InterfaceLevelRatio",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_RadarBeamFootprint",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RadarBeamFootprint.st",
+  "tags": [
+   "雷达",
+   "波束",
+   "安装"
+  ],
+  "acc": "代入 rHeightM=12、rBeamDeg=8 → 1.678243（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RadarBeamFootprint",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_ThermowellResonance",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ThermowellResonance.st",
+  "tags": [
+   "热电偶",
+   "套管",
+   "共振"
+  ],
+  "acc": "代入 rStrouhal=0.2、rVelMs=30、rDiaMm=20、rFnHz=900 → 0.333333（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ThermowellResonance",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_RtdLeadCompensation",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RtdLeadCompensation.st",
+  "tags": [
+   "热电阻",
+   "引线",
+   "补偿"
+  ],
+  "acc": "代入 rLeadOhm=0.5、rR0Ohm=100、rAlpha=0.00385 → 2.597403（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RtdLeadCompensation",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_GaugeBlockExpansion",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GaugeBlockExpansion.st",
+  "tags": [
+   "量块",
+   "热膨胀",
+   "校准"
+  ],
+  "acc": "代入 rLenMm=100、rAlphaPpm=11.5、rDtK=3 → 3.45（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_GaugeBlockExpansion",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_FlowStraightLength",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FlowStraightLength.st",
+  "tags": [
+   "流量计",
+   "直管段",
+   "长度"
+  ],
+  "acc": "代入 rDiaMm=100、rUpK=10、rDownK=5 → 1500（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FlowStraightLength",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_PumpEfficiencyPoint",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PumpEfficiencyPoint.st",
+  "tags": [
+   "泵",
+   "效率",
+   "工况点"
+  ],
+  "acc": "代入 rFlowM3h=200、rHeadM=50、rPowerKw=40 → 68.125（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PumpEfficiencyPoint",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_ValveKvSizing",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ValveKvSizing.st",
+  "tags": [
+   "阀门",
+   "Kv",
+   "流量"
+  ],
+  "acc": "代入 rFlowM3h=20、rSg=0.9、rDpBar=2、rKvRated=40 → 13.416408（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ValveKvSizing",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_ValveChokedFlowLimit",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ValveChokedFlowLimit.st",
+  "tags": [
+   "阀门",
+   "阻塞流",
+   "压差"
+  ],
+  "acc": "代入 rFl=0.9、rP1Bar=10、rFf=0.96、rPvBar=2、rDpBar=4 → 0.611172（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ValveChokedFlowLimit",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_FanStaticEfficiency",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_FanStaticEfficiency.st",
+  "tags": [
+   "风机",
+   "静压效率",
+   "功率"
+  ],
+  "acc": "代入 rFlowM3h=20000、rPsPa=800、rPowerKw=6 → 74.074074（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_FanStaticEfficiency",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_CompressorPolytropicHead",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CompressorPolytropicHead.st",
+  "tags": [
+   "压缩机",
+   "多变",
+   "压头"
+  ],
+  "acc": "代入 rN=1.3、rZ=0.95、rRGas=518、rT1K=300、rP1Bar=1、rP2Bar=9 → 422.470563（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CompressorPolytropicHead",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_PipeDarcyFriction",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PipeDarcyFriction.st",
+  "tags": [
+   "管道",
+   "摩擦",
+   "达西"
+  ],
+  "acc": "代入 rLambda=0.02、rLenM=100、rDiaM=0.1、rRho=1000、rVelMs=2 → 40（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PipeDarcyFriction",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_PipeThermalStress",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PipeThermalStress.st",
+  "tags": [
+   "管道",
+   "热应力",
+   "约束"
+  ],
+  "acc": "代入 rEMpa=206000、rAlphaPpm=12、rDtK=100 → 247.2（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PipeThermalStress",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_ExpansionJointTravel",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ExpansionJointTravel.st",
+  "tags": [
+   "膨胀节",
+   "位移",
+   "预拉伸"
+  ],
+  "acc": "代入 rAlphaPpm=12、rLenM=80、rDtK=150、rRatedMm=200 → 72（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ExpansionJointTravel",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_OrificeWearError",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_OrificeWearError.st",
+  "tags": [
+   "孔板",
+   "磨损",
+   "误差"
+  ],
+  "acc": "代入 rDmm=60、rWearMm=0.6 → 1.970395（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_OrificeWearError",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_ChainSpeedLimit",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ChainSpeedLimit.st",
+  "tags": [
+   "链条",
+   "速度",
+   "极限"
+  ],
+  "acc": "代入 rTeeth=19、rPitchMm=25.4、rRpm=60、rMaxMs=12 → 4.021667（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ChainSpeedLimit",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_BearingPvLimit",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BearingPvLimit.st",
+  "tags": [
+   "轴承",
+   "PV",
+   "极限"
+  ],
+  "acc": "代入 rForceN=5000、rDiaMm=40、rWidthMm=20、rRpm=100 → 1.308997（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BearingPvLimit",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_BallscrewBuckling",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BallscrewBuckling.st",
+  "tags": [
+   "丝杠",
+   "压杆",
+   "失稳"
+  ],
+  "acc": "代入 rEMpa=206000、rImm4=20000、rLenMm=1200、rKFactor=1 → 28.238035（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_BallscrewBuckling",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_ServoInertiaMatch",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_ServoInertiaMatch.st",
+  "tags": [
+   "伺服",
+   "惯量",
+   "匹配"
+  ],
+  "acc": "代入 rJload=0.02、rJmotor=0.0002、rRatioI=10 → 1（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ServoInertiaMatch",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_CouplingTorqueMargin",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CouplingTorqueMargin.st",
+  "tags": [
+   "联轴器",
+   "扭矩",
+   "裕量"
+  ],
+  "acc": "代入 rRatedNm=500、rTorqueNm=300、rSf=1.5 → 11.111111（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CouplingTorqueMargin",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_BrakeHoldingTorque",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_BrakeHoldingTorque.st",
+  "tags": [
+   "制动器",
+   "保持扭矩",
+   "坡道"
+  ],
+  "acc": "代入 rMassKg=2000、rSlopeDeg=5、rRadiusM=0.1、rRatioI=10、rRatedNm=30 → 17.099957（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_BrakeHoldingTorque",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_ClutchSlipEnergy",
+  "cat": "DL_Motion",
+  "path": "C:\\Library\\DL_Motion\\FC_DL_ClutchSlipEnergy.st",
+  "tags": [
+   "离合器",
+   "滑摩",
+   "能量"
+  ],
+  "acc": "代入 rTorqueNm=200、rRpm1=1500、rRpm2=0、rEngageS=1.5 → 23.561945（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ClutchSlipEnergy",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_HardenabilityIndex",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_HardenabilityIndex.st",
+  "tags": [
+   "淬透性",
+   "硬度",
+   "合金"
+  ],
+  "acc": "代入 rC=0.2、rMn=1、rCr=0.5、rMo=0.2、rNi=0.3、rCu=0.2 → 0.54（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_HardenabilityIndex",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_TemperSoakTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TemperSoakTime.st",
+  "tags": [
+   "回火",
+   "保温",
+   "时间"
+  ],
+  "acc": "代入 rThickMm=30、rRateMinMm=1.2、rBaseMin=30 → 66（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TemperSoakTime",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_CastSolidificationTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CastSolidificationTime.st",
+  "tags": [
+   "铸造",
+   "凝固",
+   "时间"
+  ],
+  "acc": "代入 rKMin=0.06、rModulusMm=20 → 24（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CastSolidificationTime",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_RiserFeedingVolume",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RiserFeedingVolume.st",
+  "tags": [
+   "冒口",
+   "补缩",
+   "体积"
+  ],
+  "acc": "代入 rCastVolL=100、rShrinkPct=6、rYieldPct=30 → 20（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RiserFeedingVolume",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_SandMoldHardness",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SandMoldHardness.st",
+  "tags": [
+   "型砂",
+   "紧实",
+   "硬度"
+  ],
+  "acc": "代入 rHardness=86、rTarget=85、rMoistPct=3.2 → 1.176471（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_SandMoldHardness",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_ForgingReductionRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ForgingReductionRatio.st",
+  "tags": [
+   "锻造",
+   "锻造比",
+   "变形"
+  ],
+  "acc": "代入 rA0Mm2=40000、rA1Mm2=10000 → 4（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ForgingReductionRatio",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_TemperColorTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TemperColorTemp.st",
+  "tags": [
+   "回火",
+   "色温",
+   "估温"
+  ],
+  "acc": "代入 rHv0=600、rTemperC=400、rK=0.9 → 375（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_TemperColorTemp",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_PowderCoatingCoverage",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PowderCoatingCoverage.st",
+  "tags": [
+   "粉末",
+   "覆盖率",
+   "静电"
+  ],
+  "acc": "代入 rPowderG=3000、rAreaM2=20、rTransferPct=65、rRho=1.5 → 65（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_PowderCoatingCoverage",
+  "fam": "_r211_a4"
+ },
+ {
+  "name": "FC_DL_ShotBlastCoverage",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ShotBlastCoverage.st",
+  "tags": [
+   "抛丸",
+   "覆盖率",
+   "时间"
+  ],
+  "acc": "代入 rK=0.02、rTimeS=120 → 90.928205（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ShotBlastCoverage",
+  "fam": "_r211_a4"
+ }
+]

@@ -1,0 +1,450 @@
+[
+ {
+  "name": "FC_DL_OvercurrentCoordination",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_OvercurrentCoordination.st",
+  "tags": [
+   "过流",
+   "配合",
+   "时间级差"
+  ],
+  "acc": "代入 rTupS=0.5、rTdownS=0.1、rCbTimeS=0.05 → 0.35（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OvercurrentCoordination",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_EarthFaultLoopImpedance",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_EarthFaultLoopImpedance.st",
+  "tags": [
+   "接地故障",
+   "回路阻抗",
+   "脱扣"
+  ],
+  "acc": "代入 rU0V=230、rIaA=160、rZeOhm=0.8 → 30.434783（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_EarthFaultLoopImpedance",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_VfdCableLengthLimit",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_VfdCableLengthLimit.st",
+  "tags": [
+   "变频",
+   "电缆",
+   "长度"
+  ],
+  "acc": "代入 rDvV=11、rIA=50、rRperm=0.0005、rLenM=150 → 59.045455（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_VfdCableLengthLimit",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_TransformerTapVoltage",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_TransformerTapVoltage.st",
+  "tags": [
+   "变压器",
+   "分接",
+   "电压"
+  ],
+  "acc": "代入 rU1V=10500、rTapsUp=2、rStepPct=1.25 → 2.5（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TransformerTapVoltage",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_EthernetFrameOverhead",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_EthernetFrameOverhead.st",
+  "tags": [
+   "以太网",
+   "帧",
+   "开销"
+  ],
+  "acc": "代入 rPayloadB=100、rHeaderB=38、rIfgB=20 → 36.708861（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_EthernetFrameOverhead",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_ModbusRegisterOffset",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_ModbusRegisterOffset.st",
+  "tags": [
+   "Modbus",
+   "偏移",
+   "寻址"
+  ],
+  "acc": "代入 rDocAddr=40100、rBase=40001 → 198（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ModbusRegisterOffset",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_OpcUaPublishingRate",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_OpcUaPublishingRate.st",
+  "tags": [
+   "OPC UA",
+   "订阅",
+   "周期"
+  ],
+  "acc": "代入 rSampleMs=100、rQueueN=5、rPublishMs=500 → 0.5（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_OpcUaPublishingRate",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_ProfibusRetryCount",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_ProfibusRetryCount.st",
+  "tags": [
+   "Profibus",
+   "重试",
+   "计数"
+  ],
+  "acc": "代入 rFrameB=30、rKbaud=1500、rRetry=1、rCycleMs=10 → 3.2（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ProfibusRetryCount",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_CanArbitrationLoss",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_CanArbitrationLoss.st",
+  "tags": [
+   "CAN",
+   "仲裁",
+   "丢失"
+  ],
+  "acc": "代入 rLoadPct=40 → 55.067104（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_CanArbitrationLoss",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_IoRefreshRatio",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_IoRefreshRatio.st",
+  "tags": [
+   "IO",
+   "刷新",
+   "扫描"
+  ],
+  "acc": "代入 rScanMs=10、rModuleN=8、rBusMs=0.5 → 28（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_IoRefreshRatio",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_SignalGroundingScheme",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_SignalGroundingScheme.st",
+  "tags": [
+   "信号",
+   "接地",
+   "屏蔽"
+  ],
+  "acc": "代入 rGroundDiffV=1、rShieldOhmKm=10、rCableKm=0.2 → 500（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SignalGroundingScheme",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_AnalogOutputLoadLimit",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_AnalogOutputLoadLimit.st",
+  "tags": [
+   "模拟输出",
+   "负载",
+   "限值"
+  ],
+  "acc": "代入 rSupplyV=24、rMinV=10、rIoutMa=20、rActualOhm=500 → 71.428571（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_AnalogOutputLoadLimit",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_NamurSensorCurrent",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_NamurSensorCurrent.st",
+  "tags": [
+   "本安",
+   "传感器",
+   "电流"
+  ],
+  "acc": "代入 rCurrentMa=1.6 → 44.444444（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_NamurSensorCurrent",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_SafeTorqueOffTime",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_SafeTorqueOffTime.st",
+  "tags": [
+   "STO",
+   "时间",
+   "停机"
+  ],
+  "acc": "代入 rDetectMs=20、rStoMs=30、rSpeedMs=1.5 → 75（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_SafeTorqueOffTime",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_TwoHandControlSync",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_TwoHandControlSync.st",
+  "tags": [
+   "双手",
+   "同步",
+   "时间"
+  ],
+  "acc": "代入 rT1Ms=120、rT2Ms=180、rLimitMs=500 → 60（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_TwoHandControlSync",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_RuptureDiscTolerance",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_RuptureDiscTolerance.st",
+  "tags": [
+   "爆破片",
+   "公差",
+   "压力"
+  ],
+  "acc": "代入 rBurstBar=10、rTolPct=5、rDesignBar=12 → 87.5（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_RuptureDiscTolerance",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_ExplosionVentArea",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_ExplosionVentArea.st",
+  "tags": [
+   "泄爆",
+   "面积",
+   "容器"
+  ],
+  "acc": "代入 rVolM3=100、rKFactor=0.15 → 3.231653（脚本回代 R211.py，非手写）",
+  "origin": "original-author",
+  "sid": "VS-FC_DL_ExplosionVentArea",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_UfBackwashInterval",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_UfBackwashInterval.st",
+  "tags": [
+   "超滤",
+   "反洗",
+   "周期"
+  ],
+  "acc": "代入 rRiseKpaH=8、rAllowKpa=60 → 450（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_UfBackwashInterval",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_OzoneDoseCt",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_OzoneDoseCt.st",
+  "tags": [
+   "臭氧",
+   "CT 值",
+   "消毒"
+  ],
+  "acc": "代入 rConcMgL=2、rContactMin=10、rCtTarget=20 → 1（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_OzoneDoseCt",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_CoolingLoadEnvelope",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CoolingLoadEnvelope.st",
+  "tags": [
+   "冷负荷",
+   "围护",
+   "传热"
+  ],
+  "acc": "代入 rKWm2k=0.8、rAreaM2=500、rDtK=15 → 6（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CoolingLoadEnvelope",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_VentHeatRecoveryEff",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_VentHeatRecoveryEff.st",
+  "tags": [
+   "新风",
+   "热回收",
+   "效率"
+  ],
+  "acc": "代入 rEffPct=60、rFlowM3h=5000、rDtK=12 → 12.06（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_VentHeatRecoveryEff",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_ChillerCondenserFlow",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ChillerCondenserFlow.st",
+  "tags": [
+   "冷机",
+   "冷却水",
+   "流量"
+  ],
+  "acc": "代入 rCoolKw=350、rCop=4.5、rDtK=5 → 73.561022（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ChillerCondenserFlow",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_ThermalWheelPurge",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ThermalWheelPurge.st",
+  "tags": [
+   "转轮",
+   "吹扫",
+   "扇区"
+  ],
+  "acc": "代入 rPurgePct=5、rRpm=12、rEffPct=75 → 71.25（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_ThermalWheelPurge",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_RetortComeUpTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RetortComeUpTime.st",
+  "tags": [
+   "杀菌釜",
+   "升温",
+   "时间"
+  ],
+  "acc": "代入 rT1C=60、rT2C=121、rRateCmin=2.5、rSteamKgMin=40 → 24.4（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_RetortComeUpTime",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_LabelAdhesiveCoat",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LabelAdhesiveCoat.st",
+  "tags": [
+   "标签",
+   "胶层",
+   "克重"
+  ],
+  "acc": "代入 rGlueG=360、rAreaM2=20、rTargetGm2=18 → 18（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LabelAdhesiveCoat",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_CartonFoldingForce",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CartonFoldingForce.st",
+  "tags": [
+   "纸盒",
+   "折痕",
+   "力"
+  ],
+  "acc": "代入 rThickMm=0.5、rWidthMm=0.8、rK=30 → 9.375（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_CartonFoldingForce",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_KnittingYarnFeedRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_KnittingYarnFeedRate.st",
+  "tags": [
+   "针织",
+   "送纱",
+   "速率"
+  ],
+  "acc": "代入 rLoopMm=12、rRpm=30、rSystems=4 → 1.44（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_KnittingYarnFeedRate",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_LoomWeftInsertion",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LoomWeftInsertion.st",
+  "tags": [
+   "织机",
+   "引纬",
+   "时间"
+  ],
+  "acc": "代入 rWidthM=1.9、rWeftVelMs=30 → 0.063333（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LoomWeftInsertion",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_LeatherShrinkageTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LeatherShrinkageTemp.st",
+  "tags": [
+   "皮革",
+   "收缩",
+   "温度"
+  ],
+  "acc": "代入 rTsC=105、rUseC=80 → 25（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_LeatherShrinkageTemp",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_NonwovenBondingTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_NonwovenBondingTemp.st",
+  "tags": [
+   "无纺布",
+   "热粘",
+   "温度"
+  ],
+  "acc": "代入 rTmC=165、rBondC=145、rMinC=130 → 20（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_NonwovenBondingTemp",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_GravureEngravingDepth",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GravureEngravingDepth.st",
+  "tags": [
+   "凹印",
+   "版辊",
+   "雕刻"
+  ],
+  "acc": "代入 rDepthUm=40、rAreaMm2=0.02、rCellPct=60 → 0.48（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_GravureEngravingDepth",
+  "fam": "_r211_a5"
+ },
+ {
+  "name": "FC_DL_DotGainCurve",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DotGainCurve.st",
+  "tags": [
+   "网点",
+   "增益",
+   "曲线"
+  ],
+  "acc": "代入 rMeasPct=65、rNomPct=50 → 15（脚本回代 R211.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "VS-FC_DL_DotGainCurve",
+  "fam": "_r211_a5"
+ }
+]
