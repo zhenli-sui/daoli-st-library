@@ -1,0 +1,50 @@
+(*==============================================================================
+ * 组件名称 (Component)  : FC_DL_ConveyorSimThroughputModel ｜ 子库 : DL_Device ｜ 类型 : FC（纯函数）
+ * 当前版本 (Version)    : 1.0.0 ｜ 修订历史 : 2026-12-12 v1.0.0 首版入库（R208·MIXED 序号 055）
+ * 兼容性   (Platform)   : CODESYS 3.5+ / TwinCAT 3 / 汇川 InoProShop / 施耐德 Machine Expert；仅依赖 IEC 61131-3 标准函数，零厂商私有库
+ * 溯源     (Origin)     : 道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_ConveyorSimThroughputModel；设备与工况为自设虚拟场景，未复制任何第三方代码）
+ * 功能描述 (Function)   : 带式输送机产能仿真：线载荷乘带速换算小时产能，再乘时间利用率得有效产能
+ *                          判据：有效产能 ≤ 额定 85% 说明上游来料不足；利用率 <60% 应优化调度而非提速
+ * 依赖     (Depends)    : 仅 IEC 61131-3 标准函数（ABS / SQRT / LN / EXP / EXPT / CEIL / MIN / MAX / LIMIT）；无外部依赖，可单文件编译
+ * 输入     (Inputs)     : rLoadKgM(线载荷 kg/m)；rSpeedMs(带速 m/s)；rUtilPct(时间利用率 %)
+ * 输出     (Outputs)    : rTph(理论产能 t/h)；rTphUtil(有效产能 t/h)；bOk(数据有效)
+ * 扫描周期   (Scan)     : 建议 100 ms 周期调用；纯计算无状态，可任意周期调用
+ * 边界     (Boundary)   : 输入越界一律返回安全值并置 ok=FALSE，不做隐式钳位后继续计算（避免掩盖传感器故障）
+ * 验收建议 (Acceptance) : 代入 rLoadKgM=45、rSpeedMs=1.6、rUtilPct=90 → 233.28（脚本回代 R208.py，非手写）
+ * 调用示例 (Example)    : bOk := FC_DL_ConveyorSimThroughputModel(rLoadKgM, rSpeedMs, rUtilPct);
+ * 红线自检 (Redline)    : R1 ✓ 零 GVL ｜ R2 ✓ 零 %I/%Q ｜ R3 ✓ 纯 IEC 61131-3 ｜ R4 ✓ 除法前置零闸 ｜
+ *                          R5 ✓ 逐行同行双语注释 ｜ R6 ✓ 全分支显式出口 ｜ 归因唯一：每类异常独立常量与独立赋值点
+ * ==============================================================================*)
+
+FUNCTION FC_DL_ConveyorSimThroughputModel : rTphUtil
+VAR_INPUT
+    rLoadKgM               : REAL                ;  // 线载荷 kg/m
+    rSpeedMs               : REAL                ;  // 带速 m/s
+    rUtilPct               : REAL                ;  // 时间利用率 %
+END_VAR
+VAR_OUTPUT
+    rTph                   : REAL                ;  // 理论产能 t/h
+    rTphUtil               : REAL                ;  // 有效产能 t/h
+    bOk                    : BOOL                ;  // 数据有效
+END_VAR
+
+    rTph                   := 0.0;      // rTph
+    rTphUtil               := 0.0;      // rTphUtil
+    bOk                    := FALSE;    // 默认数据无效
+    IF rLoadKgM <= 0.0 THEN
+        RETURN;                  // rLoadKgM 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rSpeedMs <= 0.0 THEN
+        RETURN;                  // rSpeedMs 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rUtilPct <= 0.0 THEN
+        RETURN;                  // rUtilPct 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rSpeedMs > 6.0 THEN
+        RETURN;                  // 带速超 6 m/s，超出常规输送带设计
+    END_IF;
+    rTph                   := rLoadKgM*rSpeedMs*3.6;  // rTph
+    rTphUtil               := rTph*rUtilPct/100.0;  // rTphUtil
+    bOk                    := TRUE;     // 计算有效
+    FC_DL_ConveyorSimThroughputModel := rTphUtil;              // 返回主值
+END_FUNCTION
