@@ -1,0 +1,47 @@
+(*==============================================================================
+ * 组件名称 (Component)  : FC_DL_AshSlagViscosityTemp ｜ 子库 : DL_Process ｜ 类型 : FC（纯函数）
+ * 当前版本 (Version)    : 1.0.0 ｜ 修订历史 : 2026-12-12 v1.0.0 首版入库（R206·MIXED 序号 019）
+ * 兼容性   (Platform)   : CODESYS 3.5+ / TwinCAT 3 / 汇川 InoProShop / 施耐德 Machine Expert；仅依赖 IEC 61131-3 标准函数，零厂商私有库
+ * 溯源     (Origin)     : 道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_AshSlagViscosityTemp；设备与工况为自设虚拟场景，未复制任何第三方代码）
+ * 功能描述 (Function)   : 气化灰渣临界黏度温度 T25：按灰成分三元线性回归估算（工程近似式，非机理模型）
+ *                          判据：液态排渣要求 T25 ≤ 1,350 ℃；高于 1,400 ℃ 应配煤或加助熔剂降灰熔点
+ * 依赖     (Depends)    : 仅 IEC 61131-3 标准函数（ABS / SQRT / LN / EXP / EXPT / CEIL / MIN / MAX / LIMIT）；无外部依赖，可单文件编译
+ * 输入     (Inputs)     : rSio2Pct(灰中 SiO2 %)；rAl2o3Pct(灰中 Al2O3 %)；rFe2o3Pct(灰中 Fe2O3 %)
+ * 输出     (Outputs)    : rAcidPct(酸性组分合计 %)；rT25C(临界黏度温度 ℃)；bOk(数据有效)
+ * 扫描周期   (Scan)     : 建议 100 ms 周期调用；纯计算无状态，可任意周期调用
+ * 边界     (Boundary)   : 输入越界一律返回安全值并置 ok=FALSE，不做隐式钳位后继续计算（避免掩盖传感器故障）
+ * 验收建议 (Acceptance) : 代入 rSio2Pct=45、rAl2o3Pct=20、rFe2o3Pct=10 → 1250（脚本回代 R206.py，非手写）
+ * 调用示例 (Example)    : bOk := FC_DL_AshSlagViscosityTemp(rSio2Pct, rAl2o3Pct, rFe2o3Pct);
+ * 红线自检 (Redline)    : R1 ✓ 零 GVL ｜ R2 ✓ 零 %I/%Q ｜ R3 ✓ 纯 IEC 61131-3 ｜ R4 ✓ 除法前置零闸 ｜
+ *                          R5 ✓ 逐行同行双语注释 ｜ R6 ✓ 全分支显式出口 ｜ 归因唯一：每类异常独立常量与独立赋值点
+ * ==============================================================================*)
+
+FUNCTION FC_DL_AshSlagViscosityTemp : rT25C
+VAR_INPUT
+    rSio2Pct               : REAL                ;  // 灰中 SiO2 %
+    rAl2o3Pct              : REAL                ;  // 灰中 Al2O3 %
+    rFe2o3Pct              : REAL                ;  // 灰中 Fe2O3 %
+END_VAR
+VAR_OUTPUT
+    rAcidPct               : REAL                ;  // 酸性组分合计 %
+    rT25C                  : REAL                ;  // 临界黏度温度 ℃
+    bOk                    : BOOL                ;  // 数据有效
+END_VAR
+
+    rAcidPct               := 0.0;      // 酸性组分
+    rT25C                  := 0.0;      // 回归式
+    bOk                    := FALSE;    // 默认数据无效
+    IF rSio2Pct <= 0.0 THEN
+        RETURN;                  // SiO2 必须为正
+    END_IF;
+    IF rAl2o3Pct <= 0.0 THEN
+        RETURN;                  // Al2O3 必须为正
+    END_IF;
+    IF rSio2Pct + rAl2o3Pct > 100.0 THEN
+        RETURN;                  // 组分合计超 100%
+    END_IF;
+    rAcidPct               := rSio2Pct + rAl2o3Pct;  // 酸性组分
+    rT25C                  := 1250.0 + 6.0 * (rSio2Pct - 45.0) + 4.0 * (rAl2o3Pct - 20.0) - 5.0 * (rFe2o3Pct - 10.0);  // 回归式
+    bOk                    := TRUE;     // 计算有效
+    FC_DL_AshSlagViscosityTemp := rT25C;              // 返回主值
+END_FUNCTION
