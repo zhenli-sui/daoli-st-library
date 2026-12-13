@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
- "version": "v3.35.1",
- "total_components": 8261,
- "last_updated": "2026-12-13T12:10:16+08:00",
+ "version": "v3.35.2",
+ "total_components": 8281,
+ "last_updated": "2026-12-13T13:07:42+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -224521,6 +224521,546 @@
    "description": "R194-MIXED-D 件：FC_DL_BatchLotCheckDigit（批处理、批次）",
    "_key": "FCDLBATCHLOTCHECKDIGIT",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SteamEjectorEntrainRatio",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SteamEjectorEntrainRatio.st",
+   "function_tags": [
+    "蒸汽喷射器",
+    "引射系数",
+    "真空",
+    "热力压缩",
+    "乏汽回收"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_SteamEjectorEntrainRatio；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_SteamEjectorEntrainRatio（蒸汽喷射器、引射系数）",
+   "_key": "FCDLSTEAMEJECTORENTRAINRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MolecularSieveRegenHeatTime",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MolecularSieveRegenHeatTime.st",
+   "function_tags": [
+    "分子筛",
+    "再生",
+    "加热时间",
+    "吸附",
+    "露点"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_MolecularSieveRegenHeatTime；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_MolecularSieveRegenHeatTime（分子筛、再生）",
+   "_key": "FCDLMOLECULARSIEVEREGENHEATTIME",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RotaryKilnFillDegree",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RotaryKilnFillDegree.st",
+   "function_tags": [
+    "回转窑",
+    "填充率",
+    "物料存量",
+    "截面负荷",
+    "窑况"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_RotaryKilnFillDegree；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_RotaryKilnFillDegree（回转窑、填充率）",
+   "_key": "FCDLROTARYKILNFILLDEGREE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ColdStoreDefrostInterval",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ColdStoreDefrostInterval.st",
+   "function_tags": [
+    "冷库",
+    "蒸发器",
+    "除霜周期",
+    "霜层",
+    "析湿"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_ColdStoreDefrostInterval；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_ColdStoreDefrostInterval（冷库、蒸发器）",
+   "_key": "FCDLCOLDSTOREDEFROSTINTERVAL",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CycloneCutDiameter",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CycloneCutDiameter.st",
+   "function_tags": [
+    "旋风除尘",
+    "分割粒径",
+    "分离效率",
+    "含尘气流",
+    "选型"
+   ],
+   "complexity": "C1",
+   "lines": 46,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_CycloneCutDiameter；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_CycloneCutDiameter（旋风除尘、分割粒径）",
+   "_key": "FCDLCYCLONECUTDIAMETER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PumpVfdStaticHeadShare",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PumpVfdStaticHeadShare.st",
+   "function_tags": [
+    "水泵",
+    "变频调速",
+    "静扬程占比",
+    "相似定律",
+    "节能量"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_PumpVfdStaticHeadShare；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_PumpVfdStaticHeadShare（水泵、变频调速）",
+   "_key": "FCDLPUMPVFDSTATICHEADSHARE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BoilerStackLossQ2",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BoilerStackLossQ2.st",
+   "function_tags": [
+    "锅炉",
+    "排烟热损失",
+    "反平衡",
+    "热效率",
+    "排烟温度"
+   ],
+   "complexity": "C1",
+   "lines": 48,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_BoilerStackLossQ2；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_BoilerStackLossQ2（锅炉、排烟热损失）",
+   "_key": "FCDLBOILERSTACKLOSSQ2",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FlashFurnaceMatteGrade",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FlashFurnaceMatteGrade.st",
+   "function_tags": [
+    "铜冶炼",
+    "闪速熔炼",
+    "冰铜品位",
+    "硫氧平衡",
+    "配料"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_FlashFurnaceMatteGrade；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_FlashFurnaceMatteGrade（铜冶炼、闪速熔炼）",
+   "_key": "FCDLFLASHFURNACEMATTEGRADE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BucketElevatorShaftPower",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BucketElevatorShaftPower.st",
+   "function_tags": [
+    "斗式提升机",
+    "轴功率",
+    "提升高度",
+    "单位电耗",
+    "输送"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_BucketElevatorShaftPower；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_BucketElevatorShaftPower（斗式提升机、轴功率）",
+   "_key": "FCDLBUCKETELEVATORSHAFTPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CoolingTowerDriftLoss",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CoolingTowerDriftLoss.st",
+   "function_tags": [
+    "冷却塔",
+    "风吹损失",
+    "飘滴",
+    "补水率",
+    "浓缩倍数"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_CoolingTowerDriftLoss；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_CoolingTowerDriftLoss（冷却塔、风吹损失）",
+   "_key": "FCDLCOOLINGTOWERDRIFTLOSS",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EspSpecificCollectArea",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EspSpecificCollectArea.st",
+   "function_tags": [
+    "电除尘器",
+    "比集尘面积",
+    "Deutsch",
+    "驱进速度",
+    "除尘效率"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_EspSpecificCollectArea；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_EspSpecificCollectArea（电除尘器、比集尘面积）",
+   "_key": "FCDLESPSPECIFICCOLLECTAREA",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GasHolderSealOilRate",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GasHolderSealOilRate.st",
+   "function_tags": [
+    "煤气柜",
+    "密封油",
+    "稀油密封",
+    "柜位",
+    "消耗量"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_GasHolderSealOilRate；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_GasHolderSealOilRate（煤气柜、密封油）",
+   "_key": "FCDLGASHOLDERSEALOILRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SlurryPumpSettlingVelocity",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SlurryPumpSettlingVelocity.st",
+   "function_tags": [
+    "浆液泵",
+    "临界流速",
+    "固液两相",
+    "管道沉积",
+    "Durand"
+   ],
+   "complexity": "C1",
+   "lines": 43,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_SlurryPumpSettlingVelocity；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_SlurryPumpSettlingVelocity（浆液泵、临界流速）",
+   "_key": "FCDLSLURRYPUMPSETTLINGVELOCITY",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InductionFurnaceMeltPower",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_InductionFurnaceMeltPower.st",
+   "function_tags": [
+    "中频炉",
+    "熔炼功率",
+    "熔化率",
+    "单位电耗",
+    "铸铁"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-FC_DL_InductionFurnaceMeltPower；设备与工况为自设虚拟场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-C"
+   },
+   "round": "R195-MIXED-C",
+   "description": "R195-MIXED-C 件：FC_DL_InductionFurnaceMeltPower（中频炉、熔炼功率）",
+   "_key": "FCDLINDUCTIONFURNACEMELTPOWER",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CtrlGainSchedBilinear",
+   "category": "DL_Control",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Control\\FC_DL_CtrlGainSchedBilinear.st",
+   "function_tags": [
+    "增益调度",
+    "双线性插值",
+    "变工况",
+    "控制器参数",
+    "调度变量"
+   ],
+   "complexity": "C2",
+   "lines": 63,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-D"
+   },
+   "round": "R195-MIXED-D",
+   "description": "R195-MIXED-D 件：FC_DL_CtrlGainSchedBilinear（增益调度、双线性插值）",
+   "_key": "FCDLCTRLGAINSCHEDBILINEAR",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BatchSeqWindowDedup",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_BatchSeqWindowDedup.st",
+   "function_tags": [
+    "批序号",
+    "去重窗口",
+    "乱序",
+    "滑窗",
+    "幂等"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-D"
+   },
+   "round": "R195-MIXED-D",
+   "description": "R195-MIXED-D 件：FC_DL_BatchSeqWindowDedup（批序号、去重窗口）",
+   "_key": "FCDLBATCHSEQWINDOWDEDUP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SifProofTestCoverageGap",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_SifProofTestCoverageGap.st",
+   "function_tags": [
+    "安全仪表",
+    "检验覆盖",
+    "检出延迟",
+    "SIL",
+    "PFDavg"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-D"
+   },
+   "round": "R195-MIXED-D",
+   "description": "R195-MIXED-D 件：FC_DL_SifProofTestCoverageGap（安全仪表、检验覆盖）",
+   "_key": "FCDLSIFPROOFTESTCOVERAGEGAP",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AlarmFloodSuppressWindow",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_AlarmFloodSuppressWindow.st",
+   "function_tags": [
+    "报警洪水",
+    "抑制窗口",
+    "洪峰",
+    "报警率",
+    "泛滥治理"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-D"
+   },
+   "round": "R195-MIXED-D",
+   "description": "R195-MIXED-D 件：FC_DL_AlarmFloodSuppressWindow（报警洪水、抑制窗口）",
+   "_key": "FCDLALARMFLOODSUPPRESSWINDOW",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AbsEncoderTurnOverflow",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_AbsEncoderTurnOverflow.st",
+   "function_tags": [
+    "绝对值编码器",
+    "多圈溢出",
+    "圈数",
+    "位置连续性",
+    "回绕"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-D"
+   },
+   "round": "R195-MIXED-D",
+   "description": "R195-MIXED-D 件：FC_DL_AbsEncoderTurnOverflow（绝对值编码器、多圈溢出）",
+   "_key": "FCDLABSENCODERTURNOVERFLOW",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ValveStictionDescribingFn",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_ValveStictionDescribingFn.st",
+   "function_tags": [
+    "阀门粘滞",
+    "描述函数",
+    "极限环",
+    "振荡幅值",
+    "摩擦"
+   ],
+   "complexity": "C1",
+   "lines": 45,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T13:07:42+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 · clean-room 自写（自研件 original-author；按公开工程算法与行业惯例独立实现，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R195-MIXED-D"
+   },
+   "round": "R195-MIXED-D",
+   "description": "R195-MIXED-D 件：FC_DL_ValveStictionDescribingFn（阀门粘滞、描述函数）",
+   "_key": "FCDLVALVESTICTIONDESCRIBINGFN",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -224528,11 +225068,12 @@
   "DL_MathData": 1002,
   "DL_Algo": 731,
   "DL_Device": 1304,
-  "DL_Motion": 523,
-  "DL_Process": 2546,
-  "DL_Comm": 267,
-  "DL_Diag": 86,
-  "DL_Types": 116
+  "DL_Motion": 524,
+  "DL_Process": 2560,
+  "DL_Comm": 268,
+  "DL_Diag": 89,
+  "DL_Types": 116,
+  "DL_Control": 1
  },
  "provenance": {
   "version": 1,
@@ -224542,5 +225083,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8261
+ "total": 8281
 }
