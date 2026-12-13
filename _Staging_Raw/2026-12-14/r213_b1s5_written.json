@@ -1,0 +1,254 @@
+[
+ {
+  "name": "FC_DL_ClinkerCoolerAirSplit",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ClinkerCoolerAirSplit.st",
+  "tags": [
+   "篦冷机",
+   "风量分配",
+   "二次风"
+  ],
+  "acc": "代入 rQ2Nm3kg=1.2、rQ3Nm3kg=0.4、rQExNm3kg=0.5 → 76.190476（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ClinkerCoolerAirSplit",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_CeramicKilnFiringCycle",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CeramicKilnFiringCycle.st",
+  "tags": [
+   "陶瓷",
+   "烧成",
+   "周期"
+  ],
+  "acc": "代入 rLenM=80、rPushMmMin=60、rCarM=2 → 1333.333333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CeramicKilnFiringCycle",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_RefractoryErosionRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RefractoryErosionRate.st",
+  "tags": [
+   "耐火材料",
+   "侵蚀",
+   "速率"
+  ],
+  "acc": "代入 rThick0Mm=230、rThick1Mm=180、rHours=12000 → 4.166667（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RefractoryErosionRate",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_SmelterElectrodeImmersion",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SmelterElectrodeImmersion.st",
+  "tags": [
+   "矿热炉",
+   "电极",
+   "插入深度"
+  ],
+  "acc": "代入 rLengthMm=1800、rExposeMm=700、rBurdenGapMm=200 → 900（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SmelterElectrodeImmersion",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_ExtrusionPressCapacity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ExtrusionPressCapacity.st",
+  "tags": [
+   "挤压机",
+   "挤压力",
+   "坯料"
+  ],
+  "acc": "代入 rBilletMm2=4000、rProductMm2=200、rFlowMpa=400、rRatedKn=5000 → 239.658582（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ExtrusionPressCapacity",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_ForgingHammerBlow",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ForgingHammerBlow.st",
+  "tags": [
+   "锻锤",
+   "打击能量",
+   "落下"
+  ],
+  "acc": "代入 rRamKg=2000、rStrokeM=1.2、rCycleS=3 → 23.544（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ForgingHammerBlow",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_GearHobbingTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_GearHobbingTime.st",
+  "tags": [
+   "滚齿",
+   "加工时间",
+   "进给"
+  ],
+  "acc": "代入 rLenMm=60、rApproachMm=10、rOverrunMm=3、rTeeth=30、rFeedMmRev=1.5、rRpm=300 → 4.866667（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GearHobbingTime",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_EdmFlushingPressure",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_EdmFlushingPressure.st",
+  "tags": [
+   "电火花",
+   "冲液",
+   "压力"
+  ],
+  "acc": "代入 rPressBar=1、rRhoKgM3=850、rHoleMm=2 → 15.3393（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_EdmFlushingPressure",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_HoningStonePressure",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HoningStonePressure.st",
+  "tags": [
+   "珩磨",
+   "油石",
+   "压力"
+  ],
+  "acc": "代入 rRadialN=200、rWidthMm=10、rLenMm=100、rCount=2 → 0.1（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_HoningStonePressure",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_RotaryValveLeakRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RotaryValveLeakRate.st",
+  "tags": [
+   "旋转阀",
+   "漏风",
+   "间隙"
+  ],
+  "acc": "代入 rGapMm=0.3、rDiaMm=400、rDpPa=5000、rFlowM3H=5000 → 1.587282（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RotaryValveLeakRate",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_BeltScaleAccuracy",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BeltScaleAccuracy.st",
+  "tags": [
+   "皮带秤",
+   "计量误差",
+   "标定"
+  ],
+  "acc": "代入 rTotalT=1005、rActualT=1000、rAllowPct=0.5 → 0.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BeltScaleAccuracy",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_DeaeratorStorageCapacity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DeaeratorStorageCapacity.st",
+  "tags": [
+   "除氧器",
+   "水箱",
+   "容积"
+  ],
+  "acc": "代入 rEvapTh=200、rStoreMin=10、rRhoKgM3=900 → 37.037037（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_DeaeratorStorageCapacity",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_BoilerDrumMetalTempRise",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BoilerDrumMetalTempRise.st",
+  "tags": [
+   "汽包",
+   "壁温",
+   "升压"
+  ],
+  "acc": "代入 rTempStartC=100、rTempEndC=250、rHours=4 → 37.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BoilerDrumMetalTempRise",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_EconomizerAcidProtect",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_EconomizerAcidProtect.st",
+  "tags": [
+   "省煤器",
+   "壁温",
+   "酸露点"
+  ],
+  "acc": "代入 rWallC=145、rDewC=130、rFeedC=150 → 15（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_EconomizerAcidProtect",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_EspCollectionEfficiency",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_EspCollectionEfficiency.st",
+  "tags": [
+   "电除尘",
+   "除尘效率",
+   "比集尘"
+  ],
+  "acc": "代入 rDriftMs=0.1、rAreaM2=4000、rFlowM3S=200 → 86.466472（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_EspCollectionEfficiency",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_SncrReagentStoich",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SncrReagentStoich.st",
+  "tags": [
+   "SNCR",
+   "还原剂",
+   "当量比"
+  ],
+  "acc": "代入 rNh3KmolH=120、rNoxKmolH=100、rSlipFactor=50 → 1.2（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SncrReagentStoich",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_StackGasVelocity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_StackGasVelocity.st",
+  "tags": [
+   "烟囱",
+   "流速",
+   "内径"
+  ],
+  "acc": "代入 rFlowM3H=200000、rDiaM=3 → 7.859503（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_StackGasVelocity",
+  "fam": "_r213_s5"
+ },
+ {
+  "name": "FC_DL_AshHandlingWaterRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AshHandlingWaterRate.st",
+  "tags": [
+   "除渣",
+   "冲渣水",
+   "灰量"
+  ],
+  "acc": "代入 rWaterM3H=300、rAshTh=20、rDesignM3T=12 → 15（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AshHandlingWaterRate",
+  "fam": "_r213_s5"
+ }
+]

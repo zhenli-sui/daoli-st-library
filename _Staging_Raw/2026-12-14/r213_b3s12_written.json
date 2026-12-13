@@ -1,0 +1,464 @@
+[
+ {
+  "name": "FC_DL_DesizingRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DesizingRate.st",
+  "tags": [
+   "退浆",
+   "退浆率",
+   "酶"
+  ],
+  "acc": "代入 rBeforePct=8、rAfterPct=0.6、rTargetPct=85 → 92.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_DesizingRate",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_MercerizingAlkali",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_MercerizingAlkali.st",
+  "tags": [
+   "丝光",
+   "碱浓度",
+   "烧碱"
+  ],
+  "acc": "代入 rNaohGL=255、rLowGL=240、rHighGL=280 → 37.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MercerizingAlkali",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_LhdProductivity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LhdProductivity.st",
+  "tags": [
+   "铲运机",
+   "效率",
+   "运距"
+  ],
+  "acc": "代入 rCycleMin=6、rBucketM3=6、rFillFactor=0.9、rUtilPct=75 → 40.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_LhdProductivity",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_BackfillStrength",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BackfillStrength.st",
+  "tags": [
+   "胶结充填",
+   "强度",
+   "灰砂"
+  ],
+  "acc": "代入 rCementPct=12、rReqMpa=4 → 9.3（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BackfillStrength",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_FlotationFrothDepth",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FlotationFrothDepth.st",
+  "tags": [
+   "浮选",
+   "泡沫层",
+   "刮量"
+  ],
+  "acc": "代入 rDepthMm=120、rRiseMms=1.2、rMinResidenceS=90 → 100（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FlotationFrothDepth",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_MagneticFieldIntensity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MagneticFieldIntensity.st",
+  "tags": [
+   "磁选",
+   "场强",
+   "回收"
+  ],
+  "acc": "代入 rFieldKaM=120、rK=0.02、rMinPct=85 → 90.928205（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MagneticFieldIntensity",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_ThickenerUnderflowConc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ThickenerUnderflowConc.st",
+  "tags": [
+   "浓缩机",
+   "底流浓度",
+   "絮凝"
+  ],
+  "acc": "代入 rFeedM3H=500、rFeedPct=15、rUnderM3H=90 → 83.333333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ThickenerUnderflowConc",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_TailingsSeepageLine",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TailingsSeepageLine.st",
+  "tags": [
+   "尾矿库",
+   "浸润线",
+   "安全"
+  ],
+  "acc": "代入 rDamHm=30、rWaterHm=22、rMinFreeM=3 → 8（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TailingsSeepageLine",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_VentilationNetworkResist",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_VentilationNetworkResist.st",
+  "tags": [
+   "通风网络",
+   "阻力",
+   "风量"
+  ],
+  "acc": "代入 rResistNs2m8=0.02、rAirM3S=60、rFanPa=2000 → 72（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_VentilationNetworkResist",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_PaintOvenTemp",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PaintOvenTemp.st",
+  "tags": [
+   "涂装",
+   "烘炉",
+   "固化"
+  ],
+  "acc": "代入 rTempC=165、rTimeMin=25、rStdCmin=3000 → 1.375（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PaintOvenTemp",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_StampingDieClearance",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_StampingDieClearance.st",
+  "tags": [
+   "冲压",
+   "模具间隙",
+   "毛刺"
+  ],
+  "acc": "代入 rThickMm=1.2、rClearMm=0.12、rLoPct=8、rHiPct=12 → 10（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_StampingDieClearance",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_AssemblyTorqueAudit",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AssemblyTorqueAudit.st",
+  "tags": [
+   "总装",
+   "扭矩",
+   "抽检"
+  ],
+  "acc": "代入 rSamples=50、rFail=0、rTargetNm=45 → 100（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AssemblyTorqueAudit",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_BrakeRollerTest",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BrakeRollerTest.st",
+  "tags": [
+   "制动台",
+   "制动力",
+   "检测"
+  ],
+  "acc": "代入 rBrakeN=12000、rAxleN=20000、rMinPct=60 → 60（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BrakeRollerTest",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_WheelAlignmentTol",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_WheelAlignmentTol.st",
+  "tags": [
+   "四轮定位",
+   "前束",
+   "公差"
+  ],
+  "acc": "代入 rToeMm=3、rWheelDiaMm=640、rLimitDeg=0.3 → 0.268574（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_WheelAlignmentTol",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_FanPerformancePoint",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FanPerformancePoint.st",
+  "tags": [
+   "风机",
+   "性能曲线",
+   "工况点"
+  ],
+  "acc": "代入 rQNeedM3H=80000、rQRatedM3H=100000、rPRatedPa=2500、rNRated=980 → 784（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FanPerformancePoint",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_PipeSupportSpacing",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PipeSupportSpacing.st",
+  "tags": [
+   "管道",
+   "支吊架",
+   "间距"
+  ],
+  "acc": "代入 rEGpa=206、rIcm4=2000、rWNm=300、rDeflMm=5 → 8.521711（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PipeSupportSpacing",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_ValveLeakClassCheck",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ValveLeakClassCheck.st",
+  "tags": [
+   "阀门",
+   "泄漏等级",
+   "密封"
+  ],
+  "acc": "代入 rRatedM3H=100、rLeakLh=60、rAllowPct=0.1 → 0.6（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ValveLeakClassCheck",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_TankVentSizing",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TankVentSizing.st",
+  "tags": [
+   "储罐",
+   "呼吸阀",
+   "通气量"
+  ],
+  "acc": "代入 rPumpM3H=50、rThermalM3H=8、rVentM3H=70 → 58（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TankVentSizing",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_VfdOutputHarmonic",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_VfdOutputHarmonic.st",
+  "tags": [
+   "变频器",
+   "输出谐波",
+   "dvdt"
+  ],
+  "acc": "代入 rMotorKw=30、rThdPct=8 → 0.384（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_VfdOutputHarmonic",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_MotorTurnInsulation",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_MotorTurnInsulation.st",
+  "tags": [
+   "电机",
+   "匝间绝缘",
+   "冲击"
+  ],
+  "acc": "代入 rUnV=380、rStdMinV=1500 → 1760（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_MotorTurnInsulation",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_SoftStartCurrentLimit",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_SoftStartCurrentLimit.st",
+  "tags": [
+   "软启动",
+   "限流",
+   "启动"
+  ],
+  "acc": "代入 rJkgm2=5、rRpm=1480、rTstartNm=300、rTloadNm=150 → 5.166175（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_SoftStartCurrentLimit",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_CapBankSwitchingInrush",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_CapBankSwitchingInrush.st",
+  "tags": [
+   "电容器",
+   "投切",
+   "涌流"
+  ],
+  "acc": "代入 rSscMva=50、rQcMvar=2 → 7.071068（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_CapBankSwitchingInrush",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_FftLeakageError",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_FftLeakageError.st",
+  "tags": [
+   "FFT",
+   "泄漏",
+   "窗"
+  ],
+  "acc": "代入 rFsHz=1000、rN=1024、rTargetHz=50 → 0.976562（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_FftLeakageError",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_PidDerivativeKick",
+  "cat": "DL_Control",
+  "path": "C:\\Library\\DL_Control\\FC_DL_PidDerivativeKick.st",
+  "tags": [
+   "PID",
+   "微分冲击",
+   "设定"
+  ],
+  "acc": "代入 rKd=2、rStepPct=10、rDtS=0.1、rLimitPct=5 → 200（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_PidDerivativeKick",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_KalmanCovarianceTrace",
+  "cat": "DL_Algo",
+  "path": "C:\\Library\\DL_Algo\\FC_DL_KalmanCovarianceTrace.st",
+  "tags": [
+   "卡尔曼",
+   "协方差",
+   "收敛"
+  ],
+  "acc": "代入 rPprior=4、rK=0.6、rIter=10 → 1.6（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_KalmanCovarianceTrace",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_TimeSeriesDetrend",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_TimeSeriesDetrend.st",
+  "tags": [
+   "时间序列",
+   "去趋势",
+   "斜率"
+  ],
+  "acc": "代入 rFirst=12、rLast=18、rN=25、rLimit=0.2 → 0.25（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_TimeSeriesDetrend",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_SprayDryerOutletTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SprayDryerOutletTemp.st",
+  "tags": [
+   "喷雾干燥",
+   "出口温度",
+   "粘壁"
+  ],
+  "acc": "代入 rOutletC=95、rTgC=55、rMinGapK=20 → 40（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SprayDryerOutletTemp",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_FluidBedGranulatorAir",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FluidBedGranulatorAir.st",
+  "tags": [
+   "流化床制粒",
+   "风量",
+   "流化"
+  ],
+  "acc": "代入 rAirM3H=3000、rBedAreaM2=0.8、rUmfMs=0.15 → 6.944444（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FluidBedGranulatorAir",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_BucketChainTension",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BucketChainTension.st",
+  "tags": [
+   "斗链",
+   "张紧",
+   "伸长"
+  ],
+  "acc": "代入 rSpanM=8、rChainKgM=12、rTensionN=16000、rMaxSagMm=60 → 58.86（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BucketChainTension",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_TubeBundleVibration",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TubeBundleVibration.st",
+  "tags": [
+   "管束",
+   "振动",
+   "跨距"
+  ],
+  "acc": "代入 rVelMs=8、rDiaMm=25、rSt=0.2 → 64（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TubeBundleVibration",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_FurnaceDraftBalance",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FurnaceDraftBalance.st",
+  "tags": [
+   "炉膛",
+   "风压",
+   "平衡"
+  ],
+  "acc": "代入 rFdM3H=50000、rIdM3H=52000、rLimitPct=5 → 4（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FurnaceDraftBalance",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_SiloAirPadPressure",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SiloAirPadPressure.st",
+  "tags": [
+   "气力卸料",
+   "气压",
+   "流化"
+  ],
+  "acc": "代入 rMatKg=8000、rPadAreaM2=2、rFactor=1.15 → 45.126（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SiloAirPadPressure",
+  "fam": "_r213_s12"
+ },
+ {
+  "name": "FC_DL_SteamHeaderDrainLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SteamHeaderDrainLoss.st",
+  "tags": [
+   "母管",
+   "疏水",
+   "损失"
+  ],
+  "acc": "代入 rPipeM=120、rHeatWmK=1.2、rDeltaTK=160、rHfgKjKg=2100、rSteamKgH=20000 → 39.497143（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SteamHeaderDrainLoss",
+  "fam": "_r213_s12"
+ }
+]

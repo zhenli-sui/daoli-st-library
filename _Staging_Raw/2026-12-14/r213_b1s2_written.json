@@ -1,0 +1,422 @@
+[
+ {
+  "name": "FC_DL_ChilledWaterFlowCalc",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ChilledWaterFlowCalc.st",
+  "tags": [
+   "冷冻水",
+   "流量",
+   "温差"
+  ],
+  "acc": "代入 rCoolKw=350、rDeltaK=5、rRhoKgM3=1000、rCpKjKgK=4.18 → 60.287081（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ChilledWaterFlowCalc",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_CoilBypassFactor",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CoilBypassFactor.st",
+  "tags": [
+   "表冷器",
+   "旁通系数",
+   "露点"
+  ],
+  "acc": "代入 rInC=26、rOutC=17、rAdpC=12 → 0.357143（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CoilBypassFactor",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_PumpHeadEstimate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PumpHeadEstimate.st",
+  "tags": [
+   "水泵",
+   "扬程",
+   "水系统"
+  ],
+  "acc": "代入 rStaticM=30、rPipeKpa=120、rTermKpa=60、rFlowM3H=60、rEff=0.7 → 48.348624（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PumpHeadEstimate",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_AhuFanSfp",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AhuFanSfp.st",
+  "tags": [
+   "空调箱",
+   "单位风量耗功",
+   "风机"
+  ],
+  "acc": "代入 rFanKw=7.5、rFlowM3H=20000、rPressPa=800 → 1350（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AhuFanSfp",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_HotWaterStorageVolume",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HotWaterStorageVolume.st",
+  "tags": [
+   "生活热水",
+   "储热",
+   "容积"
+  ],
+  "acc": "代入 rDayL=5000、rColdC=10、rUseC=60、rStoreC=65 → 4545.454545（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_HotWaterStorageVolume",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_StairVentLeakArea",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_StairVentLeakArea.st",
+  "tags": [
+   "楼梯间",
+   "加压送风",
+   "漏风面积"
+  ],
+  "acc": "代入 rFlowM3H=30000、rDpPa=50 → 1.425044（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_StairVentLeakArea",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_GritChamberDetention",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GritChamberDetention.st",
+  "tags": [
+   "沉砂池",
+   "停留时间",
+   "水平流速"
+  ],
+  "acc": "代入 rVolumeM3=60、rFlowM3H=1000、rWidthM=2.5、rDepthM=1 → 3.6（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GritChamberDetention",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_OzoneCtValue",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_OzoneCtValue.st",
+  "tags": [
+   "臭氧",
+   "CT值",
+   "接触池"
+  ],
+  "acc": "代入 rOzoneMgL=2、rContactMin=10、rDecayK=0.15 → 10.358265（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_OzoneCtValue",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_SludgeCakeMass",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SludgeCakeMass.st",
+  "tags": [
+   "污泥脱水",
+   "泥饼",
+   "含水率"
+  ],
+  "acc": "代入 rDryKgH=500、rCakePct=80、rCakeRho=1100 → 2500（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SludgeCakeMass",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_ChemicalMeteringStroke",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ChemicalMeteringStroke.st",
+  "tags": [
+   "加药",
+   "计量泵",
+   "行程"
+  ],
+  "acc": "代入 rDoseLh=12、rPumpMaxLh=30 → 40（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ChemicalMeteringStroke",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_StormRetentionVolume",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_StormRetentionVolume.st",
+  "tags": [
+   "调蓄池",
+   "径流",
+   "容积"
+  ],
+  "acc": "代入 rRunoffPsi=0.85、rRainMm=40、rAreaHa=2 → 680（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_StormRetentionVolume",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_FilterRunHours",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FilterRunHours.st",
+  "tags": [
+   "滤池",
+   "过滤周期",
+   "水头损失"
+  ],
+  "acc": "代入 rHeadAllowM=1.8、rRateMh=8、rTurbNtu=5、rKHead=0.0015 → 30（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FilterRunHours",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_CuttingSpecificForce",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CuttingSpecificForce.st",
+  "tags": [
+   "切削",
+   "比切削力",
+   "车削"
+  ],
+  "acc": "代入 rFcN=1200、rApMm=2、rFeedMm=0.25、rSpeedMmin=180 → 2400（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CuttingSpecificForce",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_BearingDnValue",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BearingDnValue.st",
+  "tags": [
+   "轴承",
+   "dn值",
+   "温升"
+  ],
+  "acc": "代入 rBoreMm=40、rOdMm=80、rRpm=3000、rDnLimit=300000 → 180000（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BearingDnValue",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_VbeltWrapAngle",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_VbeltWrapAngle.st",
+  "tags": [
+   "皮带",
+   "包角",
+   "中心距"
+  ],
+  "acc": "代入 rBigMm=200、rSmallMm=100、rCenterMm=500 → 168.540844（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_VbeltWrapAngle",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_LinearMotorThrustNeed",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LinearMotorThrustNeed.st",
+  "tags": [
+   "直线电机",
+   "推力",
+   "加速度"
+  ],
+  "acc": "代入 rMassKg=50、rAccMs2=20、rFricN=100、rSafety=1.3、rRatedN=2000 → 1430（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_LinearMotorThrustNeed",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_CoolantFlowHeat",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CoolantFlowHeat.st",
+  "tags": [
+   "切削液",
+   "流量",
+   "热平衡"
+  ],
+  "acc": "代入 rSpindleKw=15、rHeatRatio=0.8、rDeltaK=5、rCpKjKgK=4.18 → 34.449761（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CoolantFlowHeat",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_FixtureClampForce",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_FixtureClampForce.st",
+  "tags": [
+   "夹具",
+   "夹紧力",
+   "摩擦"
+  ],
+  "acc": "代入 rCutForceN=3000、rFricCoef=0.2、rClampCount=2、rSafety=2 → 15000（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FixtureClampForce",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_WaferDieCount",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_WaferDieCount.st",
+  "tags": [
+   "晶圆",
+   "管芯数",
+   "划片"
+  ],
+  "acc": "代入 rWaferMm=300、rEdgeMm=3、rDieAreaMm2=100、rUtil=0.9 → 610.980081（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_WaferDieCount",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_ThermalViaResistance",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ThermalViaResistance.st",
+  "tags": [
+   "热过孔",
+   "热阻",
+   "封装"
+  ],
+  "acc": "代入 rLenMm=1.6、rDiaMm=0.3、rKwmK=400、rCount=4 → 14.147106（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ThermalViaResistance",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_BatteryCapacitySpread",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BatteryCapacitySpread.st",
+  "tags": [
+   "电芯",
+   "容量极差",
+   "一致性"
+  ],
+  "acc": "代入 rMaxAh=102、rMinAh=98、rAvgAh=100、rAllowPct=3 → 4（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BatteryCapacitySpread",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_IonicContaminationLevel",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_IonicContaminationLevel.st",
+  "tags": [
+   "离子污染",
+   "清洗",
+   "当量"
+  ],
+  "acc": "代入 rCondUs=0.8、rVolMl=50、rAreaCm2=100、rLimitUgm2=1.56 → 0.4（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_IonicContaminationLevel",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_ComponentDeratingPct",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ComponentDeratingPct.st",
+  "tags": [
+   "器件",
+   "降额",
+   "裕度"
+  ],
+  "acc": "代入 rStress=60、rRated=100、rAllowPct=70 → 60（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ComponentDeratingPct",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_PlankFreezingTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PlankFreezingTime.st",
+  "tags": [
+   "冻结",
+   "Plank",
+   "时间"
+  ],
+  "acc": "代入 rRhoKgM3=1000、rLatJkg=334000、rDeltaK=20、rHalfM=0.025、rHWm2k=20、rKWmK=1.5 → 11307.291667（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PlankFreezingTime",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_RiceMillingYield",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RiceMillingYield.st",
+  "tags": [
+   "碾米",
+   "出米率",
+   "加工"
+  ],
+  "acc": "代入 rPaddyKg=1000、rRiceKg=680、rHuskKg=200 → 68（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RiceMillingYield",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_MilkPasteurEnergy",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MilkPasteurEnergy.st",
+  "tags": [
+   "巴氏杀菌",
+   "单位能耗",
+   "换热"
+  ],
+  "acc": "代入 rDeltaK=60、rRecoveryPct=90、rCpKjKgK=3.9、rSteamKjKg=2200 → 23.4（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MilkPasteurEnergy",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_JuiceConcentrationRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_JuiceConcentrationRatio.st",
+  "tags": [
+   "果汁",
+   "浓缩比",
+   "固形物"
+  ],
+  "acc": "代入 rFeedBx=12、rConcBx=65 → 0.815385（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_JuiceConcentrationRatio",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_AquacultureFeedRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AquacultureFeedRate.st",
+  "tags": [
+   "水产",
+   "投饵率",
+   "体重"
+  ],
+  "acc": "代入 rStock=10000、rAvgWeightG=250、rFeedPct=3 → 75（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AquacultureFeedRate",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_OrchardIrrigationInterval",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_OrchardIrrigationInterval.st",
+  "tags": [
+   "果园",
+   "灌水间隔",
+   "耗水"
+  ],
+  "acc": "代入 rFcPct=30、rWpPct=12、rRootMm=600、rEtMmD=5、rEffPct=80 → 17.28（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_OrchardIrrigationInterval",
+  "fam": "_r213_s2"
+ },
+ {
+  "name": "FC_DL_SilageDmLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SilageDmLoss.st",
+  "tags": [
+   "青贮",
+   "干物质损失",
+   "发酵"
+  ],
+  "acc": "代入 rInDmT=100、rOutDmT=88、rDays=180 → 12（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SilageDmLoss",
+  "fam": "_r213_s2"
+ }
+]

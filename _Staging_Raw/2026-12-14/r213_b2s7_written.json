@@ -1,0 +1,506 @@
+[
+ {
+  "name": "FC_DL_RawMillBlendingRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RawMillBlendingRatio.st",
+  "tags": [
+   "生料",
+   "配料比",
+   "石灰石"
+  ],
+  "acc": "代入 rLimeTh=800、rClayTh=150、rIronTh=30 → 81.632653（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RawMillBlendingRatio",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_KilnO2Control",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_KilnO2Control.st",
+  "tags": [
+   "回转窑",
+   "氧含量",
+   "燃烧"
+  ],
+  "acc": "代入 rO2Pct=3、rCoPpm=200 → 1.166667（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_KilnO2Control",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_GypsumDehydrationTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GypsumDehydrationTemp.st",
+  "tags": [
+   "石膏",
+   "脱水温度",
+   "二水"
+  ],
+  "acc": "代入 rCw0Pct=20.9、rCw1Pct=6、rTempC=160 → 71.291866（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GypsumDehydrationTemp",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_AacAutoclaveCycle",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AacAutoclaveCycle.st",
+  "tags": [
+   "加气砖",
+   "蒸压釜",
+   "周期"
+  ],
+  "acc": "代入 rHeatMin=120、rHoldMin=480、rCoolMin=120、rCarsPerCycle=6 → 720（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AacAutoclaveCycle",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_MoldCoolingDeltaT",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MoldCoolingDeltaT.st",
+  "tags": [
+   "结晶器",
+   "冷却水温差",
+   "铜板"
+  ],
+  "acc": "代入 rHeatMw=2、rFlowM3H=250、rRhoKgM3=1000、rCpKjKgK=4.18 → 6.889952（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MoldCoolingDeltaT",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_BilletHomogenizingTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BilletHomogenizingTime.st",
+  "tags": [
+   "均质化",
+   "铸坯",
+   "保温"
+  ],
+  "acc": "代入 rDiaMm=200、rKCoef=0.02 → 800（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BilletHomogenizingTime",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_TitaniumVarMeltRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TitaniumVarMeltRate.st",
+  "tags": [
+   "真空自耗",
+   "熔速",
+   "钛"
+  ],
+  "acc": "代入 rCurrentKa=8、rKkgMinKa=0.6、rDiaMm=300、rRhoKgM3=4500 → 15.090246（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TitaniumVarMeltRate",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_GoldElectrolysisCurrent",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GoldElectrolysisCurrent.st",
+  "tags": [
+   "金电解",
+   "电流效率",
+   "精炼"
+  ],
+  "acc": "代入 rCurrentA=1000、rHours=24、rActualKg=55 → 93.547012（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GoldElectrolysisCurrent",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_VanadiumTitaniumGrade",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_VanadiumTitaniumGrade.st",
+  "tags": [
+   "钒钛",
+   "品位",
+   "磁选"
+  ],
+  "acc": "代入 rConcT=100、rMetalT=48、rFeedT=400、rFeedGradePct=13 → 48（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_VanadiumTitaniumGrade",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_IronPelletBinderRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_IronPelletBinderRate.st",
+  "tags": [
+   "球团",
+   "粘结剂",
+   "配比"
+  ],
+  "acc": "代入 rBinderKgH=300、rDryTph=100、rPriceYuanKg=2.5 → 0.3（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_IronPelletBinderRate",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_UreaConversionRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_UreaConversionRate.st",
+  "tags": [
+   "尿素",
+   "转化率",
+   "合成塔"
+  ],
+  "acc": "代入 rUreaTh=50、rCo2Th=40、rTheoRatio=1.364 → 91.642229（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_UreaConversionRate",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_MethanolLoopRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MethanolLoopRatio.st",
+  "tags": [
+   "甲醇",
+   "循环比",
+   "合成"
+  ],
+  "acc": "代入 rLoopNm3h=250000、rFreshNm3h=50000、rInertPct=12 → 5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MethanolLoopRatio",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_EthyleneQuenchWater",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_EthyleneQuenchWater.st",
+  "tags": [
+   "乙烯",
+   "急冷",
+   "水量"
+  ],
+  "acc": "代入 rGasTh=100、rCpKjKgK=2.2、rT1C=400、rT2C=100、rWaterDeltaK=20 → 789.473684（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_EthyleneQuenchWater",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_PpMeltIndexBlend",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PpMeltIndexBlend.st",
+  "tags": [
+   "聚丙烯",
+   "熔指",
+   "掺配"
+  ],
+  "acc": "代入 rMi1=2、rMi2=20、rW1Pct=70 → 3.990525（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PpMeltIndexBlend",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_RubberCureTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RubberCureTime.st",
+  "tags": [
+   "硫化",
+   "正硫化",
+   "时间"
+  ],
+  "acc": "代入 rT0C=150、rT1C=160、rT90Min=20、rEaKjMol=80 → 11.831279（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RubberCureTime",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_CatalystRegenBurnCarbon",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CatalystRegenBurnCarbon.st",
+  "tags": [
+   "再生",
+   "烧碳",
+   "催化剂"
+  ],
+  "acc": "代入 rCarbonKgH=50、rStoichAir=11.5、rExcessPct=30 → 747.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CatalystRegenBurnCarbon",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_SourWaterStripperRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SourWaterStripperRatio.st",
+  "tags": [
+   "汽提",
+   "酸性水",
+   "回流比"
+  ],
+  "acc": "代入 rSteamTh=3、rWaterTh=100、rH2sInPpm=5000 → 0.03（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SourWaterStripperRatio",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_CondenserCleanFactor",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CondenserCleanFactor.st",
+  "tags": [
+   "凝汽器",
+   "清洁系数",
+   "传热"
+  ],
+  "acc": "代入 rActualKwk=2.8、rCleanKwk=3.4 → 0.823529（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CondenserCleanFactor",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_FeedPumpRecircFlow",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FeedPumpRecircFlow.st",
+  "tags": [
+   "给水泵",
+   "再循环",
+   "最小流量"
+  ],
+  "acc": "代入 rRatedM3H=800、rMinPct=30、rActualM3H=200 → 40（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FeedPumpRecircFlow",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_DeaeratorSlidingPressure",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DeaeratorSlidingPressure.st",
+  "tags": [
+   "除氧器",
+   "滑压",
+   "压力"
+  ],
+  "acc": "代入 rExtractBar=8、rSlipRatio=1、rLoadPct=80 → 8（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_DeaeratorSlidingPressure",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_ExcitationVoltageCeiling",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_ExcitationVoltageCeiling.st",
+  "tags": [
+   "励磁",
+   "顶值",
+   "强励"
+  ],
+  "acc": "代入 rCeilingV=900、rRatedV=400、rResponseRatio=2 → 2.25（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ExcitationVoltageCeiling",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_UpsInverterEfficiency",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_UpsInverterEfficiency.st",
+  "tags": [
+   "UPS",
+   "逆变",
+   "效率"
+  ],
+  "acc": "代入 rOutKw=90、rInKw=95、rLoadPct=60 → 94.736842（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_UpsInverterEfficiency",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_DcBusRippleFactor",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_DcBusRippleFactor.st",
+  "tags": [
+   "直流母线",
+   "纹波",
+   "滤波"
+  ],
+  "acc": "代入 rRippleV=12、rDcV=540、rLoadA=50、rFreqHz=300 → 2.222222（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_DcBusRippleFactor",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_CableSheathCirculation",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_CableSheathCirculation.st",
+  "tags": [
+   "电缆",
+   "护层",
+   "环流"
+  ],
+  "acc": "代入 rSheathA=40、rLoadA=600、rSheathOhmKm=0.05、rLenKm=2 → 6.666667（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CableSheathCirculation",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_ArresterLeakageCurrent",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_ArresterLeakageCurrent.st",
+  "tags": [
+   "避雷器",
+   "泄漏电流",
+   "阻性"
+  ],
+  "acc": "代入 rTotalMa=600、rResistiveMa=120、rRatedMa=300 → 20（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ArresterLeakageCurrent",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_GisGasDensity",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_GisGasDensity.st",
+  "tags": [
+   "GIS",
+   "六氟化硫",
+   "密度"
+  ],
+  "acc": "代入 rPressBar=6、rTempC=30、rRated20Bar=6 → -3.30033（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GisGasDensity",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_BatteryInternalResistance",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_BatteryInternalResistance.st",
+  "tags": [
+   "蓄电池",
+   "内阻",
+   "容量"
+  ],
+  "acc": "代入 rV1=12.6、rV2=12.3、rI1A=0、rI2A=100、rRatedMohm=3 → 3（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BatteryInternalResistance",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_WindTurbinePowerCurve",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_WindTurbinePowerCurve.st",
+  "tags": [
+   "风机",
+   "功率曲线",
+   "偏差"
+  ],
+  "acc": "代入 rActualKw=1850、rTheoryKw=2000、rWindMs=9 → -7.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_WindTurbinePowerCurve",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_MillingFeedSpeed",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_MillingFeedSpeed.st",
+  "tags": [
+   "铣削",
+   "进给",
+   "每齿"
+  ],
+  "acc": "代入 rVfMmMin=600、rTeeth=4、rRpm=2000、rApMm=2、rAeMm=10 → 0.075（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MillingFeedSpeed",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_GuidewayStickSlip",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_GuidewayStickSlip.st",
+  "tags": [
+   "导轨",
+   "爬行",
+   "摩擦"
+  ],
+  "acc": "代入 rStaticN=120、rKineticN=90、rDampNsM=800、rWorkMms=100 → 37.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GuidewayStickSlip",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_BeltSlipCheck",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BeltSlipCheck.st",
+  "tags": [
+   "皮带",
+   "打滑",
+   "摩擦"
+  ],
+  "acc": "代入 rTightN=1800、rSlackN=900、rMu=0.3、rWrapRad=2.94 → 82.790835（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BeltSlipCheck",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_SmtPlacementSpeed",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SmtPlacementSpeed.st",
+  "tags": [
+   "贴片",
+   "速度",
+   "CPH"
+  ],
+  "acc": "代入 rPlaceS=0.08、rHeads=8、rEffPct=70、rPointsPerBoard=400 → 252000（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SmtPlacementSpeed",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_WaveSolderDrossRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_WaveSolderDrossRate.st",
+  "tags": [
+   "波峰焊",
+   "锡渣",
+   "氧化"
+  ],
+  "acc": "代入 rDrossKg=12、rSolderKg=100、rPriceYuanKg=200 → 12（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_WaveSolderDrossRate",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_ReflowO2Level",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ReflowO2Level.st",
+  "tags": [
+   "回流焊",
+   "氧含量",
+   "氮气"
+  ],
+  "acc": "代入 rO2Ppm=800、rSolderAreaCm2=200、rKOxidGcm2h=0.02 → 3.2（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ReflowO2Level",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_CleanerConcentration",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CleanerConcentration.st",
+  "tags": [
+   "清洗剂",
+   "浓度",
+   "电导"
+  ],
+  "acc": "代入 rCondUs=1200、rKUsPerPct=400、rTankL=500、rDragLh=5 → 3（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CleanerConcentration",
+  "fam": "_r213_s7"
+ },
+ {
+  "name": "FC_DL_ProbeContactResistance",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ProbeContactResistance.st",
+  "tags": [
+   "探针",
+   "接触电阻",
+   "测试"
+  ],
+  "acc": "代入 rMillivolt=200、rMilliamp=1000、rLimitOhm=1 → 0.2（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ProbeContactResistance",
+  "fam": "_r213_s7"
+ }
+]

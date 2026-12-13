@@ -1,0 +1,282 @@
+[
+ {
+  "name": "FC_DL_TorpedoCarTempDrop",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TorpedoCarTempDrop.st",
+  "tags": [
+   "鱼雷罐",
+   "温降",
+   "铁水"
+  ],
+  "acc": "代入 rUaKwK=1.5、rDeltaK=200、rMassT=200、rCpKjKgK=0.75 → 7.2（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TorpedoCarTempDrop",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_AnnealingPurgeTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AnnealingPurgeTime.st",
+  "tags": [
+   "退火",
+   "吹扫",
+   "换气"
+  ],
+  "acc": "代入 rVolumeM3=200、rFlowM3Min=50、rO2StartPct=21、rO2TargetPct=0.5 → 14.950678（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AnnealingPurgeTime",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_MillSpringGapSetup",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MillSpringGapSetup.st",
+  "tags": [
+   "轧机",
+   "弹跳",
+   "辊缝"
+  ],
+  "acc": "代入 rZeroGapMm=2、rForceKn=18000、rStiffKnMm=6000 → 5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MillSpringGapSetup",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_StrandElongationRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_StrandElongationRate.st",
+  "tags": [
+   "连铸",
+   "拉矫",
+   "延伸率"
+  ],
+  "acc": "代入 rMoldSpeedMmin=1.2、rExitSpeedMmin=1.215 → 1.25（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_StrandElongationRate",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_ZincLeachResidueRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ZincLeachResidueRate.st",
+  "tags": [
+   "锌浸出",
+   "渣率",
+   "浸出"
+  ],
+  "acc": "代入 rFeedTd=1000、rResidueTd=220 → 22（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ZincLeachResidueRate",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_CopperAnodeRemnantRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CopperAnodeRemnantRate.st",
+  "tags": [
+   "铜电解",
+   "残极率",
+   "阳极"
+  ],
+  "acc": "代入 rAnodeKg=380、rRemnantKg=45 → 11.842105（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CopperAnodeRemnantRate",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_WireRodScaleLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_WireRodScaleLoss.st",
+  "tags": [
+   "线材",
+   "氧化铁皮",
+   "烧损"
+  ],
+  "acc": "代入 rBilletT=2000、rProductT=1950 → 2.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_WireRodScaleLoss",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_RefluxCondenserDuty",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RefluxCondenserDuty.st",
+  "tags": [
+   "精馏",
+   "回流",
+   "冷凝负荷"
+  ],
+  "acc": "代入 rRefluxRatio=2.5、rDistKmolH=100、rLatKjMol=35000、rKwm2k=800、rLmtdK=40 → 3402.777778（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RefluxCondenserDuty",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_CatalystMassVelocity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CatalystMassVelocity.st",
+  "tags": [
+   "催化剂",
+   "质量空速",
+   "装填"
+  ],
+  "acc": "代入 rFeedKgH=5000、rCatKg=8000 → 0.625（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CatalystMassVelocity",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_CompressorStageRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CompressorStageRatio.st",
+  "tags": [
+   "压缩机",
+   "级压比",
+   "多级"
+  ],
+  "acc": "代入 rP1Bar=1、rP2Bar=16、rStages=3、rInletC=40 → 2.519842（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CompressorStageRatio",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_ReactorCoolingRise",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ReactorCoolingRise.st",
+  "tags": [
+   "反应釜",
+   "冷却水",
+   "温升"
+  ],
+  "acc": "代入 rHeatKw=500、rFlowM3H=20、rRhoKgM3=1000、rCpKjKgK=4.18 → 21.5311（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ReactorCoolingRise",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_NeutralizationAcidDose",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_NeutralizationAcidDose.st",
+  "tags": [
+   "中和",
+   "加酸量",
+   "碱度"
+  ],
+  "acc": "代入 rAlkMgL=200、rFlowM3H=100、rAcidDensity=1.84 → 19.6（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_NeutralizationAcidDose",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_FluidBedDryerHeatDuty",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FluidBedDryerHeatDuty.st",
+  "tags": [
+   "流化床干燥",
+   "热负荷",
+   "蒸发"
+  ],
+  "acc": "代入 rFeedKgH=1000、rW1Pct=20、rW2Pct=2、rLatKjKg=2400 → 183.673469（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FluidBedDryerHeatDuty",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_CondenserWaterRise",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CondenserWaterRise.st",
+  "tags": [
+   "凝汽器",
+   "冷却水温升",
+   "循环水"
+  ],
+  "acc": "代入 rHeatMw=300、rFlowM3H=40000、rRhoKgM3=1000、rCpKjKgK=4.18 → 6.45933（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CondenserWaterRise",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_BatteryRoundTripEff",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_BatteryRoundTripEff.st",
+  "tags": [
+   "储能",
+   "往返效率",
+   "充放"
+  ],
+  "acc": "代入 rChargeMwh=100、rDischargeMwh=88 → 88（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BatteryRoundTripEff",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_PvCurtailLossRate",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_PvCurtailLossRate.st",
+  "tags": [
+   "光伏",
+   "限功率",
+   "弃光"
+  ],
+  "acc": "代入 rAvailMwh=120、rActualMwh=112 → 6.666667（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PvCurtailLossRate",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_ShuntCapReactiveOut",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_ShuntCapReactiveOut.st",
+  "tags": [
+   "电容器",
+   "无功输出",
+   "容量"
+  ],
+  "acc": "代入 rVoltKv=10、rCapUf=1、rFreqHz=50 → 31415.926536（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ShuntCapReactiveOut",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_MotorStartVoltageDip",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_MotorStartVoltageDip.st",
+  "tags": [
+   "电机启动",
+   "母线压降",
+   "阻抗"
+  ],
+  "acc": "代入 rMotorKw=500、rStartK=6、rSscMva=100、rPfStart=0.35 → 2.912621（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MotorStartVoltageDip",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_HvdcLossRate",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_HvdcLossRate.st",
+  "tags": [
+   "直流输电",
+   "损耗率",
+   "换流"
+  ],
+  "acc": "代入 rSendMw=3000、rRecvMw=2850、rPoles=2 → 5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_HvdcLossRate",
+  "fam": "_r213_s1"
+ },
+ {
+  "name": "FC_DL_CtRatioMargin",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_CtRatioMargin.st",
+  "tags": [
+   "电流互感器",
+   "变比",
+   "保护"
+  ],
+  "acc": "代入 rPrimaryA=480、rCtPrimaryA=600、rSecRatedA=5 → 80（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CtRatioMargin",
+  "fam": "_r213_s1"
+ }
+]

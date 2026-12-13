@@ -1,0 +1,142 @@
+[
+ {
+  "name": "FC_DL_SlakerLimeDosing",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SlakerLimeDosing.st",
+  "tags": [
+   "石灰乳",
+   "消化",
+   "投加"
+  ],
+  "acc": "代入 rLimeKgH=500、rWaterM3H=5、rDoseLh=4000 → 9.090909（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SlakerLimeDosing",
+  "fam": "_r213_s9"
+ },
+ {
+  "name": "FC_DL_ScrubberPackingWetting",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ScrubberPackingWetting.st",
+  "tags": [
+   "填料塔",
+   "润湿率",
+   "喷淋"
+  ],
+  "acc": "代入 rSprayM3H=120、rAreaM2=6、rMinDensity=15 → 20（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ScrubberPackingWetting",
+  "fam": "_r213_s9"
+ },
+ {
+  "name": "FC_DL_BearingGreaseInterval",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_BearingGreaseInterval.st",
+  "tags": [
+   "轴承",
+   "加脂",
+   "周期"
+  ],
+  "acc": "代入 rBaseH=8000、rTempC=70、rRpm=1500、rRpmRef=1000 → 7000.794942（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BearingGreaseInterval",
+  "fam": "_r213_s9"
+ },
+ {
+  "name": "FC_DL_CompressorUnloadCycle",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CompressorUnloadCycle.st",
+  "tags": [
+   "空压机",
+   "加卸载",
+   "周期"
+  ],
+  "acc": "代入 rTankM3=6、rP1Bar=6、rP2Bar=8、rProdNm3Min=10、rUseNm3Min=5 → 2.4（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CompressorUnloadCycle",
+  "fam": "_r213_s9"
+ },
+ {
+  "name": "FC_DL_ChillerCondenserFouling",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ChillerCondenserFouling.st",
+  "tags": [
+   "冷水机组",
+   "冷凝器",
+   "污垢"
+  ],
+  "acc": "代入 rKActW=1600、rKCleanW=2200 → 0.170455（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ChillerCondenserFouling",
+  "fam": "_r213_s9"
+ },
+ {
+  "name": "FC_DL_BlowdownRateControl",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BlowdownRateControl.st",
+  "tags": [
+   "排污率",
+   "炉水",
+   "含盐"
+  ],
+  "acc": "代入 rFeedTds=150、rLimitTds=3500、rEvapTh=200 → 4.477612（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BlowdownRateControl",
+  "fam": "_r213_s9"
+ },
+ {
+  "name": "FC_DL_ScrewAirEndEfficiency",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ScrewAirEndEfficiency.st",
+  "tags": [
+   "螺杆",
+   "比功率",
+   "排气量"
+  ],
+  "acc": "代入 rShaftKw=45、rFlowNm3Min=7、rPressBar=8 → 6.428571（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ScrewAirEndEfficiency",
+  "fam": "_r213_s9"
+ },
+ {
+  "name": "FC_DL_CokeBreezeBlendRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CokeBreezeBlendRatio.st",
+  "tags": [
+   "焦粉",
+   "配比",
+   "烧结"
+  ],
+  "acc": "代入 rBreezeTh=15、rCoalTh=45、rFixedCokPct=84、rFixedCoalPct=78 → 25（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CokeBreezeBlendRatio",
+  "fam": "_r213_s9"
+ },
+ {
+  "name": "FC_DL_LimeKilnRingJudgement",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LimeKilnRingJudgement.st",
+  "tags": [
+   "石灰窑",
+   "结圈",
+   "判据"
+  ],
+  "acc": "代入 rPressNowKpa=-1.2、rPressBaseKpa=-0.9、rHours=8 → 4.166667（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_LimeKilnRingJudgement",
+  "fam": "_r213_s9"
+ },
+ {
+  "name": "FC_DL_SlabScarfingDepth",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SlabScarfingDepth.st",
+  "tags": [
+   "板坯",
+   "火焰清理",
+   "深度"
+  ],
+  "acc": "代入 rDefectMm=2、rMarginMm=1.5、rThickMm=220、rSpeedMmin=8、rLenM=10 → 3.181818（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SlabScarfingDepth",
+  "fam": "_r213_s9"
+ }
+]

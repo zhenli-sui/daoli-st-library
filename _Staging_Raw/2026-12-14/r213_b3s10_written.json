@@ -1,0 +1,478 @@
+[
+ {
+  "name": "FC_DL_GlassMeltFiningTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GlassMeltFiningTemp.st",
+  "tags": [
+   "玻璃熔窑",
+   "澄清温度",
+   "气泡"
+  ],
+  "acc": "代入 rFiningC=1550、rLiquidusC=1050、rSetC=1500 → 500（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GlassMeltFiningTemp",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_TinBathAtmosphereDew",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TinBathAtmosphereDew.st",
+  "tags": [
+   "锡槽",
+   "保护气",
+   "露点"
+  ],
+  "acc": "代入 rDewC=-45、rLimitC=-40、rH2Pct=5 → 5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TinBathAtmosphereDew",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_KilnFurnitureLife",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_KilnFurnitureLife.st",
+  "tags": [
+   "窑具",
+   "寿命",
+   "周转"
+  ],
+  "acc": "代入 rAllowMm=3、rWarpMm=0.012、rCyclesD=6 → 250（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_KilnFurnitureLife",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_GlassAnnealingLehrCurve",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GlassAnnealingLehrCurve.st",
+  "tags": [
+   "退火窑",
+   "退火曲线",
+   "应力"
+  ],
+  "acc": "代入 rT1C=560、rT2C=80、rLenM=60、rSpeedMmin=4 → 32（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GlassAnnealingLehrCurve",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_CeramicDryPressPressure",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CeramicDryPressPressure.st",
+  "tags": [
+   "干压成型",
+   "压制压力",
+   "坯体"
+  ],
+  "acc": "代入 rForceKn=1200、rAreaCm2=300、rThickMm=20 → 0.004（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CeramicDryPressPressure",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_GlazeGlossUnit",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_GlazeGlossUnit.st",
+  "tags": [
+   "釉面",
+   "光泽度",
+   "反射"
+  ],
+  "acc": "代入 rReflect=82、rIncident=100、rTargetGu=80 → 82（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GlazeGlossUnit",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_SlagBlendRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SlagBlendRatio.st",
+  "tags": [
+   "矿渣掺量",
+   "水泥",
+   "混合材"
+  ],
+  "acc": "代入 rSlagT=30、rClinkerT=70、rSlagActivityPct=95 → 30（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SlagBlendRatio",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_RetarderDoseCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RetarderDoseCalc.st",
+  "tags": [
+   "缓凝剂",
+   "掺量",
+   "凝结时间"
+  ],
+  "acc": "代入 rDoseKg=1.5、rBinderKg=1000、rExtendMin=90 → 0.15（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RetarderDoseCalc",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_FormworkPressureCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FormworkPressureCalc.st",
+  "tags": [
+   "模板",
+   "侧压力",
+   "浇筑"
+  ],
+  "acc": "代入 rHeightM=3、rRhoKgM3=2400、rPourRateMh=2、rDesignedKpa=80 → 70.632（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FormworkPressureCalc",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_RebarLapLength",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RebarLapLength.st",
+  "tags": [
+   "钢筋",
+   "搭接长度",
+   "锚固"
+  ],
+  "acc": "代入 rAnchorMm=600、rLapFactor=1.4、rMinMm=750 → 840（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RebarLapLength",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_LadleSlideGateBore",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LadleSlideGateBore.st",
+  "tags": [
+   "钢包",
+   "滑板",
+   "孔径"
+  ],
+  "acc": "代入 rSteelT=200、rBoreMm=60、rVelMs=1.6、rRhoKgM3=7000 → 105.261206（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_LadleSlideGateBore",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_TundishSuperheat",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TundishSuperheat.st",
+  "tags": [
+   "中间包",
+   "过热度",
+   "拉速"
+  ],
+  "acc": "代入 rTempC=1540、rLiquidusC=1515、rTargetK=25 → 25（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TundishSuperheat",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_MoldEmsCurrent",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MoldEmsCurrent.st",
+  "tags": [
+   "电磁搅拌",
+   "电流",
+   "结晶"
+  ],
+  "acc": "代入 rCurrentA=350、rTurns=40、rWidthMm=1500、rTargetIdx=9.33 → 9.333333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MoldEmsCurrent",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_CoilingTempControl",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CoilingTempControl.st",
+  "tags": [
+   "卷取温度",
+   "层流冷却",
+   "带钢"
+  ],
+  "acc": "代入 rThickMm=3、rWidthMm=1200、rSpeedMmin=600、rT1C=850、rT2C=600、rRhoKgM3=7850 → 4259.282297（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CoilingTempControl",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_AcidRegenRoastTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AcidRegenRoastTemp.st",
+  "tags": [
+   "酸再生",
+   "焙烧温度",
+   "氧化铁"
+  ],
+  "acc": "代入 rSetC=780、rLimitC=850、rFe2O3Pct=98.5 → 70（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AcidRegenRoastTemp",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_CoatingAdhesionTest",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CoatingAdhesionTest.st",
+  "tags": [
+   "镀层",
+   "附着力",
+   "弯曲"
+  ],
+  "acc": "代入 rThickMm=1、rKFactor=2、rTestRadiusMm=3 → 2（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CoatingAdhesionTest",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_LevellerIntermesh",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LevellerIntermesh.st",
+  "tags": [
+   "拉矫",
+   "压下量",
+   "板形"
+  ],
+  "acc": "代入 rIntermeshMm=0.2、rThickMm=3、rKFactor=0.06 → 0.8（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_LevellerIntermesh",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_BofSlagIronLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BofSlagIronLoss.st",
+  "tags": [
+   "转炉",
+   "渣中铁损",
+   "吹炼"
+  ],
+  "acc": "代入 rSlagT=15、rTfePct=18、rSteelT=200 → 1.35（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BofSlagIronLoss",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_ContinuousCasterBulge",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ContinuousCasterBulge.st",
+  "tags": [
+   "连铸",
+   "鼓肚量",
+   "辊间距"
+  ],
+  "acc": "代入 rRollPitchMm=300、rThickMm=60、rKCoef=5e-10 → 1.875e-05（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ContinuousCasterBulge",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_ColumnFloodingMargin",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ColumnFloodingMargin.st",
+  "tags": [
+   "填料塔",
+   "液泛",
+   "气速"
+  ],
+  "acc": "代入 rOpVelMs=1.6、rFloodVelMs=2.2 → 27.272727（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ColumnFloodingMargin",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_HxPressureDropCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_HxPressureDropCalc.st",
+  "tags": [
+   "换热器",
+   "压降",
+   "管程"
+  ],
+  "acc": "代入 rLenM=6、rDiaMm=20、rVelMs=1.5、rRhoKgM3=1000、rFriction=0.03、rFlowM3H=1.7 → 10.125（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_HxPressureDropCalc",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_DryerOutletDewPoint",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DryerOutletDewPoint.st",
+  "tags": [
+   "干燥",
+   "出口露点",
+   "尾气"
+  ],
+  "acc": "代入 rDewC=-20、rLimitC=-10、rTempC=60 → 10（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_DryerOutletDewPoint",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_AbsorptionEfficiency",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_AbsorptionEfficiency.st",
+  "tags": [
+   "吸收",
+   "吸收率",
+   "贫富液"
+  ],
+  "acc": "代入 rInPct=8、rOutPct=0.2、rTargetPct=95 → 97.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AbsorptionEfficiency",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_CoolingWaterCoc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CoolingWaterCoc.st",
+  "tags": [
+   "循环水",
+   "浓缩倍数",
+   "补水量"
+  ],
+  "acc": "代入 rCycleTds=1500、rMakeupTds=400、rEvapM3H=8 → 3.75（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CoolingWaterCoc",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_TempSensitivityConversion",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TempSensitivityConversion.st",
+  "tags": [
+   "反应",
+   "温度敏感",
+   "转化率"
+  ],
+  "acc": "代入 rX1Pct=80、rX2Pct=88、rT1C=200、rT2C=210 → 0.8（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TempSensitivityConversion",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_PsvBackPressure",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PsvBackPressure.st",
+  "tags": [
+   "安全阀",
+   "背压",
+   "泄放"
+  ],
+  "acc": "代入 rBackBar=0.5、rSetBar=10、rAllowPct=10 → 5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PsvBackPressure",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_GasLiquidSeparatorSize",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GasLiquidSeparatorSize.st",
+  "tags": [
+   "气液分离",
+   "分离器",
+   "气速"
+  ],
+  "acc": "代入 rGasM3S=0.5、rVelMs=0.2、rPressBar=8 → 1.784124（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GasLiquidSeparatorSize",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_ScrubberPressureDropHp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ScrubberPressureDropHp.st",
+  "tags": [
+   "洗涤塔",
+   "压降",
+   "风机"
+  ],
+  "acc": "代入 rFlowM3S=50、rDpKpa=1.5、rEff=0.7 → 107.142857（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ScrubberPressureDropHp",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_TurbineExhaustEnthalpy",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TurbineExhaustEnthalpy.st",
+  "tags": [
+   "汽轮机",
+   "排汽焓",
+   "真空"
+  ],
+  "acc": "代入 rHfKj=2400、rHfgKj=2400、rX=0.9 → 4560（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TurbineExhaustEnthalpy",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_FeedwaterHeaterTtd",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FeedwaterHeaterTtd.st",
+  "tags": [
+   "给水加热器",
+   "端差",
+   "抽汽"
+  ],
+  "acc": "代入 rSatC=250、rFeedOutC=248、rLimitK=3 → 2（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FeedwaterHeaterTtd",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_CondenserVacuumDeg",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CondenserVacuumDeg.st",
+  "tags": [
+   "凝汽器",
+   "真空度",
+   "背压"
+  ],
+  "acc": "代入 rAbsKpa=6、rAtmKpa=101.3、rTargetPct=92 → 94.076999（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CondenserVacuumDeg",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_MainTransformerOilTemp",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_MainTransformerOilTemp.st",
+  "tags": [
+   "主变",
+   "油温",
+   "负荷"
+  ],
+  "acc": "代入 rOilC=75、rAmbC=30、rLimitK=55、rLoadPct=80 → 45（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_MainTransformerOilTemp",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_BusbarTempRise",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_BusbarTempRise.st",
+  "tags": [
+   "母排",
+   "温升",
+   "载流"
+  ],
+  "acc": "代入 rCurrentA=800、rRatedA=1000、rRatedRiseK=50 → 32（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_BusbarTempRise",
+  "fam": "_r213_s10"
+ },
+ {
+  "name": "FC_DL_AgcRampRate",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_AgcRampRate.st",
+  "tags": [
+   "AGC",
+   "调节速率",
+   "负荷"
+  ],
+  "acc": "代入 rDeltaMw=60、rSec=120、rRatedMw=300 → 10（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_AgcRampRate",
+  "fam": "_r213_s10"
+ }
+]

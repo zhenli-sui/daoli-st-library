@@ -1,0 +1,338 @@
+[
+ {
+  "name": "FC_DL_FanCoilUnitCapacity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_FanCoilUnitCapacity.st",
+  "tags": [
+   "风机盘管",
+   "冷量",
+   "水量"
+  ],
+  "acc": "代入 rFlowLh=600、rDeltaK=5、rCpKjKgK=4.18、rAreaM2=25 → 3.483333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FanCoilUnitCapacity",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_OutdoorAirRatio",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_OutdoorAirRatio.st",
+  "tags": [
+   "新风比",
+   "回风",
+   "焓值"
+  ],
+  "acc": "代入 rMixH=58、rReturnH=48、rOutH=88、rFlowM3H=20000 → 25（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_OutdoorAirRatio",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_AhuFilterFinalDrop",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AhuFilterFinalDrop.st",
+  "tags": [
+   "过滤器",
+   "终阻力",
+   "更换"
+  ],
+  "acc": "代入 rFieldPa=180、rFinalPa=250、rInitPa=80 → 72（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AhuFilterFinalDrop",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_CoolingTowerMakeup",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CoolingTowerMakeup.st",
+  "tags": [
+   "冷却塔",
+   "补水",
+   "蒸发"
+  ],
+  "acc": "代入 rFlowM3H=1000、rRangeK=6、rCoc=4、rDriftPct=0.1 → 1.38（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CoolingTowerMakeup",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_HeatMeterAllocation",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HeatMeterAllocation.st",
+  "tags": [
+   "热计量",
+   "分摊",
+   "面积"
+  ],
+  "acc": "代入 rTotalGj=500、rUnitPrice=45、rAreaM2=90、rTotalAreaM2=6000 → 337.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_HeatMeterAllocation",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_RoomCo2Ventilation",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RoomCo2Ventilation.st",
+  "tags": [
+   "CO2",
+   "需风量",
+   "人员"
+  ],
+  "acc": "代入 rPersonCount=40、rCo2PerPersonLh=22、rCo2InPpm=420、rCo2LimitPpm=1000 → 1517.241379（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RoomCo2Ventilation",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_ChlorineDoseCalc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ChlorineDoseCalc.st",
+  "tags": [
+   "加氯",
+   "投加量",
+   "余氯"
+  ],
+  "acc": "代入 rFlowM3H=500、rDoseMgL=3、rAvailablePct=10 → 15（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ChlorineDoseCalc",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_CoagulationPhWindow",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_CoagulationPhWindow.st",
+  "tags": [
+   "混凝",
+   "pH",
+   "碱度"
+  ],
+  "acc": "代入 rPhRaw=6.2、rAlkMgL=45、rAlkNeedMgL=80、rFlowM3H=800 → 20.72（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CoagulationPhWindow",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_FilterMediaExpansion",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FilterMediaExpansion.st",
+  "tags": [
+   "滤料",
+   "膨胀率",
+   "反洗"
+  ],
+  "acc": "代入 rStaticMm=1200、rExpandedMm=1450、rRateMh=40 → 20.833333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FilterMediaExpansion",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_MembraneTempCorrection",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MembraneTempCorrection.st",
+  "tags": [
+   "膜",
+   "温度校正",
+   "通量"
+  ],
+  "acc": "代入 rFluxLmh=45、rTempC=20、rFlux25Lmh=55 → 52.167333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MembraneTempCorrection",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_PumpStationEnergy",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PumpStationEnergy.st",
+  "tags": [
+   "泵站",
+   "单位能耗",
+   "千吨水"
+  ],
+  "acc": "代入 rKwh=9000、rVolumeM3=25000、rLiftM=32 → 0.36（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PumpStationEnergy",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_PipeRoughnessHeadLoss",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_PipeRoughnessHeadLoss.st",
+  "tags": [
+   "管道",
+   "粗糙度",
+   "水头损失"
+  ],
+  "acc": "代入 rLenM=500、rDiaM=0.3、rVelMs=1.5、rFriction=0.02 → 3.82263（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PipeRoughnessHeadLoss",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_MeterLossRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MeterLossRate.st",
+  "tags": [
+   "水表",
+   "计量损失",
+   "产销差"
+  ],
+  "acc": "代入 rProducedM3=100000、rSoldM3=88000、rMeterErrPct=-2 → 12（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MeterLossRate",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_SludgeBulkingSvi",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SludgeBulkingSvi.st",
+  "tags": [
+   "污泥膨胀",
+   "SVI",
+   "沉降"
+  ],
+  "acc": "代入 rSv30MlL=300、rMlssMgL=3000、rReturnRatio=0.6 → 100（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SludgeBulkingSvi",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_DewateringPolymerDose",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_DewateringPolymerDose.st",
+  "tags": [
+   "脱水",
+   "絮凝剂",
+   "投加"
+  ],
+  "acc": "代入 rDryTh=2、rDoseKgT=3、rSolutionPct=0.2 → 6（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_DewateringPolymerDose",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_LiftStationPumpCycle",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_LiftStationPumpCycle.st",
+  "tags": [
+   "提升泵站",
+   "启停",
+   "周期"
+  ],
+  "acc": "代入 rWetWellM3=40、rInflowM3H=100、rPumpM3H=300 → 12（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_LiftStationPumpCycle",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_SewerInfiltrationRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_SewerInfiltrationRate.st",
+  "tags": [
+   "污水管",
+   "入渗",
+   "外来水"
+  ],
+  "acc": "代入 rDryFlowM3D=12000、rNightFlowM3H=300、rPipeKm=100 → 48（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SewerInfiltrationRate",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_IncinerationSteamRate",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_IncinerationSteamRate.st",
+  "tags": [
+   "焚烧",
+   "蒸汽产量",
+   "热值"
+  ],
+  "acc": "代入 rWasteTh=20、rLhvKjKg=8000、rEffPct=80、rSteamEnthalpy=2800 → 45.714286（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_IncinerationSteamRate",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_FlueGasQuenchTime",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FlueGasQuenchTime.st",
+  "tags": [
+   "急冷",
+   "停留时间",
+   "降温"
+  ],
+  "acc": "代入 rVolM3=10、rFlowM3S=15、rT1C=500、rT2C=200 → 0.666667（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FlueGasQuenchTime",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_BagFilterPulseInterval",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BagFilterPulseInterval.st",
+  "tags": [
+   "布袋",
+   "脉冲",
+   "间隔"
+  ],
+  "acc": "代入 rPulsesPerH=720、rValveCount=12、rAirPerPulseM3=0.3 → 60（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BagFilterPulseInterval",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_OdorScrubberStage",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_OdorScrubberStage.st",
+  "tags": [
+   "除臭",
+   "洗涤",
+   "级数"
+  ],
+  "acc": "代入 rCinPpm=50、rCoutPpm=2、rStageEffPct=80 → 2（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_OdorScrubberStage",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_BearingOilFlowNeed",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BearingOilFlowNeed.st",
+  "tags": [
+   "轴承",
+   "供油",
+   "流量"
+  ],
+  "acc": "代入 rLossKw=5、rRhoKgM3=900、rCpJkgK=1900、rDeltaK=10 → 17.54386（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BearingOilFlowNeed",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_SealFlushPressure",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SealFlushPressure.st",
+  "tags": [
+   "机械密封",
+   "冲洗",
+   "压力"
+  ],
+  "acc": "代入 rChamberBar=6、rProductBar=10、rMarginBar=2 → 8（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SealFlushPressure",
+  "fam": "_r213_s6"
+ },
+ {
+  "name": "FC_DL_VibrationVelocityRms",
+  "cat": "DL_Diag",
+  "path": "C:\\Library\\DL_Diag\\FC_DL_VibrationVelocityRms.st",
+  "tags": [
+   "振动",
+   "速度有效值",
+   "频谱"
+  ],
+  "acc": "代入 rPeakMms=5.5、rLimitMms=4.5、rRpm=1500 → 3.889087（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_VibrationVelocityRms",
+  "fam": "_r213_s6"
+ }
+]

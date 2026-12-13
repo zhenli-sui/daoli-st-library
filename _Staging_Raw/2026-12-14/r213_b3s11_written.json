@@ -1,0 +1,478 @@
+[
+ {
+  "name": "FC_DL_AvcVoltageDeviation",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_AvcVoltageDeviation.st",
+  "tags": [
+   "AVC",
+   "电压偏差",
+   "无功"
+  ],
+  "acc": "代入 rVmeasKv=10.04、rVtargetKv=10、rDeadbandPct=1 → 0.4（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_AvcVoltageDeviation",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_FaultRecorderSamplingRate",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_FaultRecorderSamplingRate.st",
+  "tags": [
+   "故障录波",
+   "采样率",
+   "谐波"
+  ],
+  "acc": "代入 rFundHz=50、rMaxHarmonic=50、rSampleKhz=10 → 200（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_FaultRecorderSamplingRate",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_UpsBatteryEqualize",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_UpsBatteryEqualize.st",
+  "tags": [
+   "UPS",
+   "均充",
+   "电池组"
+  ],
+  "acc": "代入 rCapAh=100、rChargeA=10、rEffPct=90、rTopupH=2 → 13.111111（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_UpsBatteryEqualize",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_TransformerTopOilRise",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_TransformerTopOilRise.st",
+  "tags": [
+   "变压器",
+   "顶层油温升",
+   "负载"
+  ],
+  "acc": "代入 rRiseRatedK=55、rLoadPu=1、rLossRatioR=6、rExpX=0.8、rLimitK=65 → 55（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_TransformerTopOilRise",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_PrimaryPumpVariableFlow",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PrimaryPumpVariableFlow.st",
+  "tags": [
+   "一次泵",
+   "变流量",
+   "旁通"
+  ],
+  "acc": "代入 rFlowM3H=60、rDesignM3H=100、rPumpKw=45、rMinRatio=0.4 → 0.6（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PrimaryPumpVariableFlow",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_AhuFrostProtection",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AhuFrostProtection.st",
+  "tags": [
+   "新风机组",
+   "防冻",
+   "盘管"
+  ],
+  "acc": "代入 rFreshC=-15、rReturnC=20、rFreshPct=20、rSetC=5 → 13（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AhuFrostProtection",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_CondensateBackPressure",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CondensateBackPressure.st",
+  "tags": [
+   "凝结水",
+   "背压",
+   "回收"
+  ],
+  "acc": "代入 rTankKpa=50、rStaticKpa=30、rPipeKpa=20、rSatKpa=80 → 20（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CondensateBackPressure",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_HydronicPressurization",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HydronicPressurization.st",
+  "tags": [
+   "水系统",
+   "定压",
+   "膨胀"
+  ],
+  "acc": "代入 rWaterM3=50、rDeltaTK=40、rExpCoefPerK=0.0004、rStaticM=20、rVesselEff=0.35 → 2.285714（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_HydronicPressurization",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_SmokeExhaustFanFlow",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SmokeExhaustFanFlow.st",
+  "tags": [
+   "排烟风机",
+   "风量",
+   "换气"
+  ],
+  "acc": "代入 rRoomM3=3000、rAchPerH=12、rLeakPct=10、rFanM3H=45000 → 13.636364（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SmokeExhaustFanFlow",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_CoolingCoilRowCount",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CoolingCoilRowCount.st",
+  "tags": [
+   "表冷器",
+   "排数",
+   "换热量"
+  ],
+  "acc": "代入 rFaceAreaM2=2、rAirM3H=7200、rRows=6、rNtuPerRow=0.35 → 87.754357（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CoolingCoilRowCount",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_MillingChatterFrequency",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_MillingChatterFrequency.st",
+  "tags": [
+   "铣削",
+   "颤振",
+   "频率"
+  ],
+  "acc": "代入 rSpindleRpm=3000、rTeeth=4、rChatterHz=250 → 25（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MillingChatterFrequency",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_DrillLifeHoles",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DrillLifeHoles.st",
+  "tags": [
+   "钻头",
+   "寿命",
+   "孔数"
+  ],
+  "acc": "代入 rVcMMin=25、rFeedMmRev=0.1、rDiameterMm=8、rTaylorC=60、rTaylorN=0.25、rDepthMm=30 → 110.007897（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_DrillLifeHoles",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_TapTorqueCalc",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TapTorqueCalc.st",
+  "tags": [
+   "丝锥",
+   "扭矩",
+   "攻丝"
+  ],
+  "acc": "代入 rKcNmm2=1800、rPitchMm=1.25、rDiameterMm=8、rSpindleRpm=300、rTapCapNm=6 → 60（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TapTorqueCalc",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_BearingClearanceSelect",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BearingClearanceSelect.st",
+  "tags": [
+   "轴承",
+   "游隙",
+   "配合"
+  ],
+  "acc": "代入 rBoreMm=50、rInterferenceUm=20、rTempRiseK=40、rAlphaPerK=1.15e-05、rOrigClearUm=60 → 17（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BearingClearanceSelect",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_GuidewayPreloadForce",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_GuidewayPreloadForce.st",
+  "tags": [
+   "导轨",
+   "预紧",
+   "刚度"
+  ],
+  "acc": "代入 rDynLoadKn=20、rPreloadPct=5、rBlocks=4、rMaxPreloadKn=2 → 4（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GuidewayPreloadForce",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_TimingBeltLength",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TimingBeltLength.st",
+  "tags": [
+   "同步带",
+   "带长",
+   "中心距"
+  ],
+  "acc": "代入 rCenterMm=300、rP1Mm=60、rP2Mm=120、rPitchMm=5、rIntTeeth=180 → 885.743339（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TimingBeltLength",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_ClutchTorqueCapacity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ClutchTorqueCapacity.st",
+  "tags": [
+   "离合器",
+   "转矩",
+   "容量"
+  ],
+  "acc": "代入 rMu=0.3、rSurfaces=4、rSpringN=2000、rMeanRadiusMm=80、rLoadNm=100、rSafetyReq=1.5 → 192（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ClutchTorqueCapacity",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_SmtSqueegeePressure",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SmtSqueegeePressure.st",
+  "tags": [
+   "锡膏印刷",
+   "刮刀压力",
+   "钢网"
+  ],
+  "acc": "代入 rForceN=120、rBladeLenMm=300、rLimitNmm=0.6 → 66.666667（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SmtSqueegeePressure",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_StencilAspectRatio",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_StencilAspectRatio.st",
+  "tags": [
+   "钢网",
+   "面积比",
+   "脱模"
+  ],
+  "acc": "代入 rOpenWMm=0.4、rOpenLMm=0.4、rFoilMm=0.12 → 0.833333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_StencilAspectRatio",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_WaveSolderPreheat",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_WaveSolderPreheat.st",
+  "tags": [
+   "波峰焊",
+   "预热",
+   "助焊剂"
+  ],
+  "acc": "代入 rEntryC=25、rPreheatC=110、rPreheatS=60、rRateLimitKs=2 → 70.833333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_WaveSolderPreheat",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_AoiFalseCallRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AoiFalseCallRate.st",
+  "tags": [
+   "AOI",
+   "误判率",
+   "检出"
+  ],
+  "acc": "代入 rFalseCalls=40、rBoardsPcs=500、rJudgePoints=1200、rRepairMin=1.5 → 3.333333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AoiFalseCallRate",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_IctCoveragePct",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_IctCoveragePct.st",
+  "tags": [
+   "ICT",
+   "覆盖率",
+   "测试点"
+  ],
+  "acc": "代入 rNodesTotal=2000、rNodesTestable=1980、rNodesAccessible=1940 → 97（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_IctCoveragePct",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_BurnInTemperature",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_BurnInTemperature.st",
+  "tags": [
+   "老化",
+   "温度",
+   "时间"
+  ],
+  "acc": "代入 rEaEv=0.7、rTuseK=313、rTstressK=358、rHoursStress=48 → 1253.287092（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BurnInTemperature",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_PackagingMaterialUse",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PackagingMaterialUse.st",
+  "tags": [
+   "包装",
+   "材料用量",
+   "缓冲"
+  ],
+  "acc": "代入 rLmm=400、rWmm=300、rHmm=200、rUnits=1000、rWastePct=8 → 561.6（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PackagingMaterialUse",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_RetortHeatDistribution",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RetortHeatDistribution.st",
+  "tags": [
+   "杀菌釜",
+   "热分布",
+   "冷点"
+  ],
+  "acc": "代入 rSetC=121、rColdC=119.5、rHoldMin=20、rComeUpMin=8 → 14.158916（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RetortHeatDistribution",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_OvenZoneTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_OvenZoneTemp.st",
+  "tags": [
+   "烘焙炉",
+   "温区",
+   "上火"
+  ],
+  "acc": "代入 rTopC=208、rBottomC=192、rTolK=10 → 200（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_OvenZoneTemp",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_KojiBedTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_KojiBedTemp.st",
+  "tags": [
+   "制曲",
+   "品温",
+   "通风"
+  ],
+  "acc": "代入 rBedKg=3000、rHeatKjKgH=2.5、rAirM3H=6000、rInC=28、rCpKjM3K=1.2 → 29.041667（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_KojiBedTemp",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_FillingTempControl",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FillingTempControl.st",
+  "tags": [
+   "灌装",
+   "温度",
+   "微生物"
+  ],
+  "acc": "代入 rFillC=75、rTargetC=85、rDValueMin=1.5、rZk=10 → 1.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FillingTempControl",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_GrainStorageAeration",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GrainStorageAeration.st",
+  "tags": [
+   "仓储",
+   "通风",
+   "粮温"
+  ],
+  "acc": "代入 rAirM3H=8000、rGrainT=2000、rUnitLimit=8 → 4（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GrainStorageAeration",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_PelletMillRingDie",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PelletMillRingDie.st",
+  "tags": [
+   "制粒",
+   "环模",
+   "压缩比"
+  ],
+  "acc": "代入 rHoleDiaMm=4、rEffLenMm=40、rHoleCount=600、rDieOdMm=400 → 6（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PelletMillRingDie",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_EvaporatorFrostCycle",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_EvaporatorFrostCycle.st",
+  "tags": [
+   "蒸发器",
+   "结霜",
+   "除霜"
+  ],
+  "acc": "代入 rFrostKgH=0.4、rMaxFrostKg=2、rDefrostMin=8、rCycleMin=300 → 300（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_EvaporatorFrostCycle",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_SizingElongation",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SizingElongation.st",
+  "tags": [
+   "浆纱",
+   "伸长率",
+   "张力"
+  ],
+  "acc": "代入 rInMLen=6000、rOutMLen=6080、rLimitPct=1.5 → 1.333333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SizingElongation",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_OrePassBlockage",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_OrePassBlockage.st",
+  "tags": [
+   "溜井",
+   "堵塞",
+   "判据"
+  ],
+  "acc": "代入 rLevelPct=30、rDrawTh=120、rCapacityTh=150、rMinLevelPct=20 → 25（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_OrePassBlockage",
+  "fam": "_r213_s11"
+ },
+ {
+  "name": "FC_DL_LoomWarpLinePosition",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LoomWarpLinePosition.st",
+  "tags": [
+   "织机",
+   "经位置线",
+   "打纬"
+  ],
+  "acc": "代入 rBackRestMm=60、rWarpLineMm=45、rLimitMm=20 → 33.333333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_LoomWarpLinePosition",
+  "fam": "_r213_s11"
+ }
+]

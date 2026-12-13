@@ -1,0 +1,296 @@
+[
+ {
+  "name": "FC_DL_WarpBreakRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_WarpBreakRate.st",
+  "tags": [
+   "织造",
+   "断经率",
+   "经纱"
+  ],
+  "acc": "代入 rEnds=6000、rBreaks=24、rWeftWan=100 → 0.24（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_WarpBreakRate",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_ReelTrimLoss",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ReelTrimLoss.st",
+  "tags": [
+   "复卷",
+   "切边损失",
+   "幅宽"
+  ],
+  "acc": "代入 rTrimMm=20、rWidthMm=1600、rWeightT=8 → 1.25（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ReelTrimLoss",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_PaperCaliperCalc",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PaperCaliperCalc.st",
+  "tags": [
+   "纸张",
+   "厚度",
+   "紧度"
+  ],
+  "acc": "代入 rGrammageGm2=80、rDensityGcm3=0.8 → 0.1（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PaperCaliperCalc",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_KnitStitchDensity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_KnitStitchDensity.st",
+  "tags": [
+   "纬编",
+   "密度",
+   "针距"
+  ],
+  "acc": "代入 rWales=1200、rCourses=900、rWidthCm=60、rLenCm=30 → 600（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_KnitStitchDensity",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_HoistCycleTime",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_HoistCycleTime.st",
+  "tags": [
+   "提升机",
+   "循环时间",
+   "装卸"
+  ],
+  "acc": "代入 rDepthM=400、rSpeedMs=8、rLoadS=30、rUnloadS=25 → 155（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_HoistCycleTime",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_ShovelTruckMatch",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ShovelTruckMatch.st",
+  "tags": [
+   "铲装",
+   "车铲比",
+   "斗容"
+  ],
+  "acc": "代入 rTruckCycleMin=24、rLoadMin=6、rBuckets=4 → 4（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ShovelTruckMatch",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_QuayCraneRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_QuayCraneRate.st",
+  "tags": [
+   "岸桥",
+   "装卸效率",
+   "箱量"
+  ],
+  "acc": "代入 rMoves=240、rHours=8、rCraneCount=2 → 15（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_QuayCraneRate",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_CrusherMotorLoad",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_CrusherMotorLoad.st",
+  "tags": [
+   "破碎机",
+   "电机负载率",
+   "功率"
+  ],
+  "acc": "代入 rActualKw=180、rRatedKw=250、rTph=300 → 72（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_CrusherMotorLoad",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_ConveyorStartTorque",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ConveyorStartTorque.st",
+  "tags": [
+   "输送机",
+   "启动转矩",
+   "惯量"
+  ],
+  "acc": "代入 rMassKg=5000、rAccMs2=0.3、rFricCoef=0.02 → 2481（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ConveyorStartTorque",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_ScreenUndersizePct",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_ScreenUndersizePct.st",
+  "tags": [
+   "筛分",
+   "筛下率",
+   "粒度"
+  ],
+  "acc": "代入 rUnderTph=45、rFeedTph=100、rFineFrac=0.5 → 90（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ScreenUndersizePct",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_RobotPaybackMonths",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_RobotPaybackMonths.st",
+  "tags": [
+   "机器人",
+   "回收期",
+   "投资"
+  ],
+  "acc": "代入 rInvestWan=60、rSaveWanY=25、rMaintWanY=3 → 32.727273（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RobotPaybackMonths",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_LineBufferCapacity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LineBufferCapacity.st",
+  "tags": [
+   "缓冲区",
+   "容量",
+   "节拍差"
+  ],
+  "acc": "代入 rTaktUpS=50、rTaktDownS=45、rRecoverS=3600 → 8（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_LineBufferCapacity",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_PressStrokeRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PressStrokeRate.st",
+  "tags": [
+   "压力机",
+   "行程次数",
+   "离合"
+  ],
+  "acc": "代入 rUpS=0.8、rDownS=0.6、rDwellS=0.1 → 40（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PressStrokeRate",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_DieCastShotWeight",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DieCastShotWeight.st",
+  "tags": [
+   "压铸",
+   "浇注重量",
+   "压室"
+  ],
+  "acc": "代入 rPartG=1200、rOverflowPct=25、rBiscuitG=300 → 1800（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_DieCastShotWeight",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_PaintBoothAirVolume",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PaintBoothAirVolume.st",
+  "tags": [
+   "喷漆室",
+   "排风量",
+   "风速"
+  ],
+  "acc": "代入 rFaceVelMs=0.5、rOpenAreaM2=6、rBoothM3=180 → 10800（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PaintBoothAirVolume",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_TorqueAngleTightening",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_TorqueAngleTightening.st",
+  "tags": [
+   "拧紧",
+   "扭矩转角",
+   "夹紧"
+  ],
+  "acc": "代入 rTorqueNm=120、rKFactor=0.2、rDiaMm=12、rStressAreaMm2=84.3 → 50（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TorqueAngleTightening",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_WeldSpotCount",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_WeldSpotCount.st",
+  "tags": [
+   "点焊",
+   "焊点数",
+   "节拍"
+  ],
+  "acc": "代入 rLenMm=1200、rPitchMm=40、rLayers=2、rSpotS=0.8、rTaktS=60 → 60（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_WeldSpotCount",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_FluidBedMinVelocity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FluidBedMinVelocity.st",
+  "tags": [
+   "流化床",
+   "最小流化速度",
+   "颗粒"
+  ],
+  "acc": "代入 rDpUm=200、rRhoS=2500、rRhoG=1.2、rMuPaS=18 → 33.014448（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FluidBedMinVelocity",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_BrakeResistorPower",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_BrakeResistorPower.st",
+  "tags": [
+   "制动电阻",
+   "功率",
+   "能耗"
+  ],
+  "acc": "代入 rInertiaKgm2=0.05、rRpmStart=3000、rBrakeS=0.5、rCycleS=10 → 4.934802（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BrakeResistorPower",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_LeakageProtectThreshold",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_LeakageProtectThreshold.st",
+  "tags": [
+   "漏电保护",
+   "动作电流",
+   "阈值"
+  ],
+  "acc": "代入 rRatedA=100、rLeakMa=300、rLimitMa=500 → 60（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_LeakageProtectThreshold",
+  "fam": "_r213_s3"
+ },
+ {
+  "name": "FC_DL_TransformerImpedanceDrop",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_TransformerImpedanceDrop.st",
+  "tags": [
+   "变压器",
+   "阻抗压降",
+   "短路"
+  ],
+  "acc": "代入 rUkPct=6、rLoadPct=80、rSecVoltV=400、rPfCos=0.9 → 4.8（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TransformerImpedanceDrop",
+  "fam": "_r213_s3"
+ }
+]

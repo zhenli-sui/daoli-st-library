@@ -1,0 +1,436 @@
+[
+ {
+  "name": "FC_DL_JunctionTempEstimate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_JunctionTempEstimate.st",
+  "tags": [
+   "结温",
+   "热阻",
+   "功耗"
+  ],
+  "acc": "代入 rTaC=40、rPowerW=30、rRthKcW=2、rLimitC=125 → 100（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_JunctionTempEstimate",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_ColdStoreEvapTemp",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_ColdStoreEvapTemp.st",
+  "tags": [
+   "冷库",
+   "蒸发温度",
+   "温差"
+  ],
+  "acc": "代入 rRoomC=-18、rEvapC=-25、rUaKwK=2、rCondC=40 → 14（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_ColdStoreEvapTemp",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_BakingSpecificVolume",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BakingSpecificVolume.st",
+  "tags": [
+   "烘焙",
+   "比容",
+   "体积"
+  ],
+  "acc": "代入 rVolMl=250、rMassG=100、rTargetSv=2.2 → 2.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BakingSpecificVolume",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_MilkPowderSolubility",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_MilkPowderSolubility.st",
+  "tags": [
+   "乳粉",
+   "溶解性",
+   "指数"
+  ],
+  "acc": "代入 rSampleG=25、rInsolG=0.15 → 99.4（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MilkPowderSolubility",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_BeerBitterness",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BeerBitterness.st",
+  "tags": [
+   "啤酒",
+   "苦味",
+   "IBU"
+  ],
+  "acc": "代入 rAbs=0.45、rDilution=1、rTargetIbu=22 → 22.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BeerBitterness",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_FeedGrindFineness",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FeedGrindFineness.st",
+  "tags": [
+   "饲料",
+   "粉碎",
+   "粒度"
+  ],
+  "acc": "代入 rPassG=88、rTotalG=100、rMeshUm=600 → 88（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FeedGrindFineness",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_DyeingHeatingRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_DyeingHeatingRate.st",
+  "tags": [
+   "染色",
+   "升温速率",
+   "染浴"
+  ],
+  "acc": "代入 rT1C=40、rT2C=98、rMin=30、rLiquorKg=2000 → 1.933333（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_DyeingHeatingRate",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_SettingTemp",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_SettingTemp.st",
+  "tags": [
+   "定型",
+   "温度",
+   "织物"
+  ],
+  "acc": "代入 rSetC=180、rLimitC=200、rSpeedMmin=40、rChamberM=30 → 45（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_SettingTemp",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_PrintPasteRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_PrintPasteRate.st",
+  "tags": [
+   "印花",
+   "给浆量",
+   "网版"
+  ],
+  "acc": "代入 rAreaM2h=600、rPasteGm2=60、rPasteRho=1.1 → 36（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_PrintPasteRate",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_NonwovenBondTemp",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_NonwovenBondTemp.st",
+  "tags": [
+   "非织造",
+   "热粘合",
+   "温度"
+  ],
+  "acc": "代入 rBondC=130、rMeltC=160、rSpeedMmin=120、rNipM=0.05 → 25（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_NonwovenBondTemp",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_LeatherFinishRate",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_LeatherFinishRate.st",
+  "tags": [
+   "皮革",
+   "涂饰",
+   "克重"
+  ],
+  "acc": "代入 rPasteG=15、rAreaDm2=25、rTargetGm2=60 → 60（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_LeatherFinishRate",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_BlastingPowderFactor",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_BlastingPowderFactor.st",
+  "tags": [
+   "爆破",
+   "单耗",
+   "炸药"
+  ],
+  "acc": "代入 rExplKg=240、rRockM3=400、rHoleCount=60、rPriceYuanKg=9 → 0.6（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_BlastingPowderFactor",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_FillingCementSandRatio",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FillingCementSandRatio.st",
+  "tags": [
+   "充填",
+   "灰砂比",
+   "尾砂"
+  ],
+  "acc": "代入 rCementT=1、rSandT=5、rSlurryPct=70 → 5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FillingCementSandRatio",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_FlotationReagentDose",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_FlotationReagentDose.st",
+  "tags": [
+   "浮选",
+   "药剂",
+   "单耗"
+  ],
+  "acc": "代入 rReagentKgH=8、rFeedTph=100、rPriceYuanKg=12 → 80（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_FlotationReagentDose",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_GrindingDensity",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_GrindingDensity.st",
+  "tags": [
+   "磨矿",
+   "浓度",
+   "矿浆"
+  ],
+  "acc": "代入 rSolidTph=100、rWaterM3H=40、rRhoKgM3=1000 → 71.428571（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_GrindingDensity",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_TailingsTransportConc",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_TailingsTransportConc.st",
+  "tags": [
+   "尾矿",
+   "输送",
+   "浓度"
+  ],
+  "acc": "代入 rSolidTph=100、rSlurryM3H=180、rSlurryRho=1.25 → 44.444444（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_TailingsTransportConc",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_MineDrainageCapacity",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_MineDrainageCapacity.st",
+  "tags": [
+   "排水",
+   "泵",
+   "能力"
+  ],
+  "acc": "代入 rInflowM3H=300、rFactor=1.2、rPumpM3H=200、rPumpCount=3 → 1.8（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_MineDrainageCapacity",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_StampingMaterialUse",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_StampingMaterialUse.st",
+  "tags": [
+   "冲压",
+   "材料利用率",
+   "排样"
+  ],
+  "acc": "代入 rPartKg=1.8、rBlankKg=2.2、rPriceYuanKg=6 → 81.818182（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_StampingMaterialUse",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_AssemblyStationBalance",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_AssemblyStationBalance.st",
+  "tags": [
+   "总装",
+   "工位",
+   "平衡"
+  ],
+  "acc": "代入 rSumS=420、rStations=8、rMaxS=60 → 87.5（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_AssemblyStationBalance",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_InspectionCycle",
+  "cat": "DL_Device",
+  "path": "C:\\Library\\DL_Device\\FC_DL_InspectionCycle.st",
+  "tags": [
+   "检测线",
+   "节拍",
+   "能力"
+  ],
+  "acc": "代入 rCycleS=85、rEffPct=85、rDesignPerH=36 → 36（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_InspectionCycle",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_RuptureDiscArea",
+  "cat": "DL_Process",
+  "path": "C:\\Library\\DL_Process\\FC_DL_RuptureDiscArea.st",
+  "tags": [
+   "爆破片",
+   "泄放",
+   "面积"
+  ],
+  "acc": "代入 rFlowM3H=36、rDpKpa=500、rRhoKgM3=1000、rDiscMm2=2000 → 510.044784（脚本回代 R213.py，非手写）",
+  "origin": "scenario-synth",
+  "sid": "CP-FC_DL_RuptureDiscArea",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_HarmonicFilterSize",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_HarmonicFilterSize.st",
+  "tags": [
+   "谐波",
+   "无源滤波",
+   "容量"
+  ],
+  "acc": "代入 rHarmA=60、rVoltV=400、rFreqHz=50、rOrderN=5 → 41.568（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_HarmonicFilterSize",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_DcLinkCapacitorLife",
+  "cat": "DL_Electric",
+  "path": "C:\\Library\\DL_Electric\\FC_DL_DcLinkCapacitorLife.st",
+  "tags": [
+   "电容",
+   "寿命",
+   "纹波"
+  ],
+  "acc": "代入 rL0H=100000、rT0C=85、rTaC=65、rVoltRatio=0.9 → 236196（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_DcLinkCapacitorLife",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_EventLogRingRetention",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_EventLogRingRetention.st",
+  "tags": [
+   "日志",
+   "环形",
+   "保留"
+  ],
+  "acc": "代入 rCapMb=4096、rEventsPerS=50、rBytesPer=256 → 93.206756（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_EventLogRingRetention",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_CronNextFireDrift",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_CronNextFireDrift.st",
+  "tags": [
+   "定时",
+   "漂移",
+   "周期"
+  ],
+  "acc": "代入 rIntervalS=60、rDriftMs=5、rCount=1000 → 8.333333（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_CronNextFireDrift",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_HistogramPercentileSkip",
+  "cat": "DL_MathData",
+  "path": "C:\\Library\\DL_MathData\\FC_DL_HistogramPercentileSkip.st",
+  "tags": [
+   "直方图",
+   "分位",
+   "误差"
+  ],
+  "acc": "代入 rBinW=2、rValue=120、rCount=100000 → 0.833333（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_HistogramPercentileSkip",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_UdpReorderWindow",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_UdpReorderWindow.st",
+  "tags": [
+   "UDP",
+   "重排",
+   "窗口"
+  ],
+  "acc": "代入 rJitterMs=15、rIntervalMs=5、rLatePct=1 → 6（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_UdpReorderWindow",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_TlsHandshakeRtt",
+  "cat": "DL_Comm",
+  "path": "C:\\Library\\DL_Comm\\FC_DL_TlsHandshakeRtt.st",
+  "tags": [
+   "TLS",
+   "握手",
+   "往返"
+  ],
+  "acc": "代入 rRttMs=30、rCryptoMs=12、rBudgetMs=200 → 72（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_TlsHandshakeRtt",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_DeadLetterQueueDepth",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_DeadLetterQueueDepth.st",
+  "tags": [
+   "死信队列",
+   "积压",
+   "深度"
+  ],
+  "acc": "代入 rArrivalPerS=100、rFailPct=0.5、rProcessPerS=1 → -1800（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_DeadLetterQueueDepth",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_SnapshotIsolationAge",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_SnapshotIsolationAge.st",
+  "tags": [
+   "快照",
+   "隔离",
+   "版本"
+  ],
+  "acc": "代入 rSnapAgeMin=30、rMaxAgeMin=120、rChangeRateMbMin=8 → 25（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_SnapshotIsolationAge",
+  "fam": "_r213_s8"
+ },
+ {
+  "name": "FC_DL_TimerCoalescingGain",
+  "cat": "DL_Base",
+  "path": "C:\\Library\\DL_Base\\FC_DL_TimerCoalescingGain.st",
+  "tags": [
+   "定时器",
+   "合并",
+   "唤醒"
+  ],
+  "acc": "代入 rTimers=1000、rFreqHz=10、rCostUs=5、rWindowMs=10 → 99（脚本回代 R213.py，非手写）",
+  "origin": "original-author",
+  "sid": "CP-FC_DL_TimerCoalescingGain",
+  "fam": "_r213_s8"
+ }
+]
