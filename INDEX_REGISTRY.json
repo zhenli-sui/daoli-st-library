@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.0",
- "total_components": 8161,
- "last_updated": "2026-12-13T07:06:02+08:00",
+ "total_components": 8181,
+ "last_updated": "2026-12-13T08:11:59+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -221781,6 +221781,526 @@
    "description": "R189-MIXED-D 件：FC_DL_CascadeLoopTimeSeparationChk（串级、时间分离）",
    "_key": "FCDLCASCADELOOPTIMESEPARATIONCHK",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SprayDryerHeatDutyCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SprayDryerHeatDutyCalc.st",
+   "function_tags": [
+    "洗涤剂",
+    "喷雾干燥",
+    "热负荷",
+    "蒸发量"
+   ],
+   "complexity": "C1",
+   "lines": 51,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_SprayDryerHeatDutyCalc（洗涤剂、喷雾干燥）",
+   "_key": "FCDLSPRAYDRYERHEATDUTYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VacuumSaltSteamDemandCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_VacuumSaltSteamDemandCalc.st",
+   "function_tags": [
+    "制盐",
+    "多效蒸发",
+    "蒸汽耗量",
+    "盐化工"
+   ],
+   "complexity": "C1",
+   "lines": 43,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_VacuumSaltSteamDemandCalc（制盐、多效蒸发）",
+   "_key": "FCDLVACUUMSALTSTEAMDEMANDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EspDeutschEfficiencyCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EspDeutschEfficiencyCalc.st",
+   "function_tags": [
+    "电除尘",
+    "Deutsch",
+    "收尘效率",
+    "环保"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_EspDeutschEfficiencyCalc（电除尘、Deutsch）",
+   "_key": "FCDLESPDEUTSCHEFFICIENCYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AsuOxygenRecoveryCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AsuOxygenRecoveryCalc.st",
+   "function_tags": [
+    "提取率",
+    "精馏",
+    "深冷",
+    "物料平衡"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_AsuOxygenRecoveryCalc（提取率、精馏）",
+   "_key": "FCDLASUOXYGENRECOVERYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ScrAmmoniaSlipCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ScrAmmoniaSlipCalc.st",
+   "function_tags": [
+    "SCR",
+    "氨逃逸",
+    "脱硝",
+    "环保"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_ScrAmmoniaSlipCalc（SCR、氨逃逸）",
+   "_key": "FCDLSCRAMMONIASLIPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GensetFuelSpecificCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GensetFuelSpecificCalc.st",
+   "function_tags": [
+    "柴油机",
+    "发电机组",
+    "比油耗",
+    "内燃机"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_GensetFuelSpecificCalc（柴油机、发电机组）",
+   "_key": "FCDLGENSETFUELSPECIFICCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GasTurbineHeatRateCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GasTurbineHeatRateCalc.st",
+   "function_tags": [
+    "燃气轮机",
+    "热耗率",
+    "循环效率",
+    "能源"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_GasTurbineHeatRateCalc（燃气轮机、热耗率）",
+   "_key": "FCDLGASTURBINEHEATRATECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GearContactStressCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GearContactStressCalc.st",
+   "function_tags": [
+    "齿轮",
+    "接触应力",
+    "赫兹",
+    "许用值"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_GearContactStressCalc（齿轮、接触应力）",
+   "_key": "FCDLGEARCONTACTSTRESSCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MechSealPvCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MechSealPvCalc.st",
+   "function_tags": [
+    "机械密封",
+    "PV值",
+    "线速度",
+    "机械"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_MechSealPvCalc（机械密封、PV值）",
+   "_key": "FCDLMECHSEALPVCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VacuumGripperHoldingForceCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_VacuumGripperHoldingForceCalc.st",
+   "function_tags": [
+    "真空吸盘",
+    "吸附力",
+    "抓取",
+    "气动"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_VacuumGripperHoldingForceCalc（真空吸盘、吸附力）",
+   "_key": "FCDLVACUUMGRIPPERHOLDINGFORCECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RailThermalForceCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_RailThermalForceCalc.st",
+   "function_tags": [
+    "钢轨",
+    "温度力",
+    "无缝线路",
+    "轨道交通"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_RailThermalForceCalc（钢轨、温度力）",
+   "_key": "FCDLRAILTHERMALFORCECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CableThermalStabilitySectionCalc",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_CableThermalStabilitySectionCalc.st",
+   "function_tags": [
+    "电缆",
+    "热稳定",
+    "短路",
+    "配电"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_CableThermalStabilitySectionCalc（电缆、热稳定）",
+   "_key": "FCDLCABLETHERMALSTABILITYSECTIONCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BlankShearForceCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BlankShearForceCalc.st",
+   "function_tags": [
+    "冲裁",
+    "剪切力",
+    "吨位",
+    "压机"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_BlankShearForceCalc（冲裁、剪切力）",
+   "_key": "FCDLBLANKSHEARFORCECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InfusionDripRateConvertCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_InfusionDripRateConvertCalc.st",
+   "function_tags": [
+    "输液",
+    "滴速",
+    "换算",
+    "医疗"
+   ],
+   "complexity": "C1",
+   "lines": 43,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:58+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-C"
+   },
+   "round": "R190-MIXED-C",
+   "description": "R190-MIXED-C 件：FC_DL_InfusionDripRateConvertCalc（输液、滴速）",
+   "_key": "FCDLINFUSIONDRIPRATECONVERTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_StaticFeedforwardGainTune",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_StaticFeedforwardGainTune.st",
+   "function_tags": [
+    "前馈",
+    "增益整定",
+    "扰动",
+    "控制"
+   ],
+   "complexity": "C1",
+   "lines": 42,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:59+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-D"
+   },
+   "round": "R190-MIXED-D",
+   "description": "R190-MIXED-D 件：FC_DL_StaticFeedforwardGainTune（前馈、增益整定）",
+   "_key": "FCDLSTATICFEEDFORWARDGAINTUNE",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LoopPhaseMarginCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_LoopPhaseMarginCalc.st",
+   "function_tags": [
+    "相位裕度",
+    "频域",
+    "整定",
+    "稳定"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:59+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-D"
+   },
+   "round": "R190-MIXED-D",
+   "description": "R190-MIXED-D 件：FC_DL_LoopPhaseMarginCalc（相位裕度、频域）",
+   "_key": "FCDLLOOPPHASEMARGINCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SisResponseTimeBudgetChk",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_SisResponseTimeBudgetChk.st",
+   "function_tags": [
+    "功能安全",
+    "响应时间",
+    "SIS",
+    "预算"
+   ],
+   "complexity": "C1",
+   "lines": 47,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:59+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-D"
+   },
+   "round": "R190-MIXED-D",
+   "description": "R190-MIXED-D 件：FC_DL_SisResponseTimeBudgetChk（功能安全、响应时间）",
+   "_key": "FCDLSISRESPONSETIMEBUDGETCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BatchHeatAreaScaleupCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_BatchHeatAreaScaleupCalc.st",
+   "function_tags": [
+    "放大",
+    "传热面积",
+    "批处理",
+    "相似"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:59+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-D"
+   },
+   "round": "R190-MIXED-D",
+   "description": "R190-MIXED-D 件：FC_DL_BatchHeatAreaScaleupCalc（放大、传热面积）",
+   "_key": "FCDLBATCHHEATAREASCALEUPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HashSlotProbeIndexCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_HashSlotProbeIndexCalc.st",
+   "function_tags": [
+    "哈希",
+    "开放寻址",
+    "数据结构",
+    "槽位"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:59+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-D"
+   },
+   "round": "R190-MIXED-D",
+   "description": "R190-MIXED-D 件：FC_DL_HashSlotProbeIndexCalc（哈希、开放寻址）",
+   "_key": "FCDLHASHSLOTPROBEINDEXCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ValveStrokeDegradeTrendCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ValveStrokeDegradeTrendCalc.st",
+   "function_tags": [
+    "行程时间",
+    "退化",
+    "趋势外推",
+    "执行机构"
+   ],
+   "complexity": "C1",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T08:11:59+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R190-MIXED-D"
+   },
+   "round": "R190-MIXED-D",
+   "description": "R190-MIXED-D 件：FC_DL_ValveStrokeDegradeTrendCalc（行程时间、退化）",
+   "_key": "FCDLVALVESTROKEDEGRADETRENDCALC",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -221802,5 +222322,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8161
+ "total": 8181
 }
