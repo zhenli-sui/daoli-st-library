@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.0",
- "total_components": 8221,
- "last_updated": "2026-12-13T10:21:14+08:00",
+ "total_components": 8241,
+ "last_updated": "2026-12-13T11:11:29+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -223421,6 +223421,566 @@
    "description": "R192-MIXED 件：FC_DL_DiagDcBusRippleChk（诊断、母线）",
    "_key": "FCDLDIAGDCBUSRIPPLECHK",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PenstockWaterHammerCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PenstockWaterHammerCalc.st",
+   "function_tags": [
+    "电力",
+    "压力钢管",
+    "水锤",
+    "波速",
+    "water hammer",
+    "joukowsky"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_PenstockWaterHammerCalc（电力、压力钢管）",
+   "_key": "FCDLPENSTOCKWATERHAMMERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OverheadLineSagCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_OverheadLineSagCalc.st",
+   "function_tags": [
+    "电力",
+    "架空线",
+    "弧垂",
+    "档距",
+    "sag",
+    "overhead line"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_OverheadLineSagCalc（电力、架空线）",
+   "_key": "FCDLOVERHEADLINESAGCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_AlkylationAcidConsumptionCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_AlkylationAcidConsumptionCalc.st",
+   "function_tags": [
+    "炼油",
+    "烷基化",
+    "酸耗",
+    "烷烯比",
+    "alkylation",
+    "sulfuric"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_AlkylationAcidConsumptionCalc（炼油、烷基化）",
+   "_key": "FCDLALKYLATIONACIDCONSUMPTIONCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LithoDepthOfFocusCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LithoDepthOfFocusCalc.st",
+   "function_tags": [
+    "半导体",
+    "光刻",
+    "焦深",
+    "数值孔径",
+    "lithography",
+    "numerical aperture"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_LithoDepthOfFocusCalc（半导体、光刻）",
+   "_key": "FCDLLITHODEPTHOFFOCUSCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_EtchRateSelectivityCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_EtchRateSelectivityCalc.st",
+   "function_tags": [
+    "半导体",
+    "刻蚀",
+    "选择比",
+    "刻蚀速率",
+    "etch",
+    "selectivity"
+   ],
+   "complexity": "C1",
+   "lines": 60,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_EtchRateSelectivityCalc（半导体、刻蚀）",
+   "_key": "FCDLETCHRATESELECTIVITYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PcbDrillStackCountCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_PcbDrillStackCountCalc.st",
+   "function_tags": [
+    "半导体",
+    "钻孔叠板",
+    "长径比",
+    "数控钻",
+    "drill stack",
+    "aspect ratio"
+   ],
+   "complexity": "C1",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_PcbDrillStackCountCalc（半导体、钻孔叠板）",
+   "_key": "FCDLPCBDRILLSTACKCOUNTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LcdOdfDropVolumeCalc",
+   "category": "DL_Device",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Device\\FC_DL_LcdOdfDropVolumeCalc.st",
+   "function_tags": [
+    "显示",
+    "液晶滴下",
+    "盒厚",
+    "odf",
+    "cell gap",
+    "drop volume"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_LcdOdfDropVolumeCalc（显示、液晶滴下）",
+   "_key": "FCDLLCDODFDROPVOLUMECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_InvestmentShellBuildCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_InvestmentShellBuildCalc.st",
+   "function_tags": [
+    "铸造",
+    "熔模",
+    "型壳",
+    "制壳",
+    "investment casting",
+    "shell"
+   ],
+   "complexity": "C1",
+   "lines": 59,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_InvestmentShellBuildCalc（铸造、熔模）",
+   "_key": "FCDLINVESTMENTSHELLBUILDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SandCastPourTimeCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SandCastPourTimeCalc.st",
+   "function_tags": [
+    "铸造",
+    "砂型",
+    "浇注时间",
+    "浇注速度",
+    "sand casting",
+    "pouring"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_SandCastPourTimeCalc（铸造、砂型）",
+   "_key": "FCDLSANDCASTPOURTIMECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ColdDrawForceCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ColdDrawForceCalc.st",
+   "function_tags": [
+    "冶金",
+    "冷拔",
+    "钢管",
+    "拔制力",
+    "cold drawing",
+    "tube"
+   ],
+   "complexity": "C2",
+   "lines": 66,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_ColdDrawForceCalc（冶金、冷拔）",
+   "_key": "FCDLCOLDDRAWFORCECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_MeltSpinDrawRatioCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_MeltSpinDrawRatioCalc.st",
+   "function_tags": [
+    "纺织",
+    "熔融纺丝",
+    "拉伸比",
+    "纤度",
+    "melt spinning",
+    "draw ratio"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_MeltSpinDrawRatioCalc（纺织、熔融纺丝）",
+   "_key": "FCDLMELTSPINDRAWRATIOCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SizingAddOnCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SizingAddOnCalc.st",
+   "function_tags": [
+    "纺织",
+    "浆纱",
+    "上浆率",
+    "织造",
+    "sizing",
+    "warp yarn"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_SizingAddOnCalc（纺织、浆纱）",
+   "_key": "FCDLSIZINGADDONCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VulcanizationEquivalentTimeCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_VulcanizationEquivalentTimeCalc.st",
+   "function_tags": [
+    "橡塑",
+    "硫化",
+    "等效时间",
+    "阿伦尼乌斯",
+    "vulcanization",
+    "arrhenius"
+   ],
+   "complexity": "C1",
+   "lines": 58,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_VulcanizationEquivalentTimeCalc（橡塑、硫化）",
+   "_key": "FCDLVULCANIZATIONEQUIVALENTTIMECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FrictionStirHeatInputCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FrictionStirHeatInputCalc.st",
+   "function_tags": [
+    "焊接",
+    "搅拌摩擦焊",
+    "固相连接",
+    "搅拌头",
+    "friction stir",
+    "fs welding"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:28+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_FrictionStirHeatInputCalc（焊接、搅拌摩擦焊）",
+   "_key": "FCDLFRICTIONSTIRHEATINPUTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_RelayFeedbackTuneCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_RelayFeedbackTuneCalc.st",
+   "function_tags": [
+    "自整定",
+    "继电反馈",
+    "临界增益",
+    "振荡周期",
+    "relay feedback",
+    "autotune"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:29+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_RelayFeedbackTuneCalc（自整定、继电反馈）",
+   "_key": "FCDLRELAYFEEDBACKTUNECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TwoLoopRgaPairingCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_TwoLoopRgaPairingCalc.st",
+   "function_tags": [
+    "相对增益",
+    "回路配对",
+    "解耦",
+    "耦合",
+    "rga",
+    "pairing"
+   ],
+   "complexity": "C1",
+   "lines": 55,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:29+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_TwoLoopRgaPairingCalc（相对增益、回路配对）",
+   "_key": "FCDLTWOLOOPRGAPAIRINGCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CascadeScanRatioChk",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_CascadeScanRatioChk.st",
+   "function_tags": [
+    "串级控制",
+    "扫描周期",
+    "时间常数",
+    "采样",
+    "cascade",
+    "scan time"
+   ],
+   "complexity": "C1",
+   "lines": 52,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:29+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_CascadeScanRatioChk（串级控制、扫描周期）",
+   "_key": "FCDLCASCADESCANRATIOCHK",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SisProofTestIntervalOptCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_SisProofTestIntervalOptCalc.st",
+   "function_tags": [
+    "安全仪表",
+    "证明测试间隔",
+    "测试成本",
+    "经济优化",
+    "proof test",
+    "interval"
+   ],
+   "complexity": "C2",
+   "lines": 64,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:29+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_SisProofTestIntervalOptCalc（安全仪表、证明测试间隔）",
+   "_key": "FCDLSISPROOFTESTINTERVALOPTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ActuatorStepResponseDiag",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_ActuatorStepResponseDiag.st",
+   "function_tags": [
+    "诊断",
+    "执行器体检",
+    "阶跃响应",
+    "时间常数",
+    "step response",
+    "travel gain"
+   ],
+   "complexity": "C2",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:29+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_ActuatorStepResponseDiag（诊断、执行器体检）",
+   "_key": "FCDLACTUATORSTEPRESPONSEDIAG",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_HoltDoubleExpTrendCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_HoltDoubleExpTrendCalc.st",
+   "function_tags": [
+    "双指数平滑",
+    "趋势外推",
+    "时间序列",
+    "残差",
+    "holt",
+    "smoothing"
+   ],
+   "complexity": "C1",
+   "lines": 54,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T11:11:29+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R193-MIXED"
+   },
+   "round": "R193-MIXED",
+   "description": "R193-MIXED 件：FC_DL_HoltDoubleExpTrendCalc（双指数平滑、趋势外推）",
+   "_key": "FCDLHOLTDOUBLEEXPTRENDCALC",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -223442,5 +224002,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8221
+ "total": 8241
 }
