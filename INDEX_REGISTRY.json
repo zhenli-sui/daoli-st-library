@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.0",
- "total_components": 8201,
- "last_updated": "2026-12-13T09:24:21+08:00",
+ "total_components": 8221,
+ "last_updated": "2026-12-13T10:21:14+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -222861,6 +222861,566 @@
    "description": "R191-MIXED-B1 件：FC_DL_AdcEnobFromSinadCalc（有效位数、量化台阶）",
    "_key": "FCDLADCENOBFROMSINADCALC",
    "_t": "T2"
+  },
+  {
+   "name": "FC_DL_VisbreakerConversionCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_VisbreakerConversionCalc.st",
+   "function_tags": [
+    "炼油",
+    "减粘裂化",
+    "转化率",
+    "等效温度",
+    "visbreaking",
+    "arrhenius"
+   ],
+   "complexity": "C2",
+   "lines": 69,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_VisbreakerConversionCalc（炼油、减粘裂化）",
+   "_key": "FCDLVISBREAKERCONVERSIONCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_KetoneDewaxingWaxYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_KetoneDewaxingWaxYieldCalc.st",
+   "function_tags": [
+    "炼油",
+    "溶剂脱蜡",
+    "酮苯",
+    "蜡收率",
+    "dewaxing",
+    "filtration"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_KetoneDewaxingWaxYieldCalc（炼油、溶剂脱蜡）",
+   "_key": "FCDLKETONEDEWAXINGWAXYIELDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_FurfuralRefiningYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_FurfuralRefiningYieldCalc.st",
+   "function_tags": [
+    "炼油",
+    "糠醛精制",
+    "溶剂比",
+    "回收率",
+    "furfural",
+    "refining"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_FurfuralRefiningYieldCalc（炼油、糠醛精制）",
+   "_key": "FCDLFURFURALREFININGYIELDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LngLiquefactionSpecificPowerCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LngLiquefactionSpecificPowerCalc.st",
+   "function_tags": [
+    "化工",
+    "天然气液化",
+    "比功耗",
+    "lng",
+    "liquefaction",
+    "compressor"
+   ],
+   "complexity": "C1",
+   "lines": 49,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_LngLiquefactionSpecificPowerCalc（化工、天然气液化）",
+   "_key": "FCDLLNGLIQUEFACTIONSPECIFICPOWERCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_BogReliquefierLngFlowCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_BogReliquefierLngFlowCalc.st",
+   "function_tags": [
+    "化工",
+    "蒸发气",
+    "再冷凝",
+    "回流比",
+    "bog",
+    "reliquefaction"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_BogReliquefierLngFlowCalc（化工、蒸发气）",
+   "_key": "FCDLBOGRELIQUEFIERLNGFLOWCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_LysineFermentAcidYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_LysineFermentAcidYieldCalc.st",
+   "function_tags": [
+    "发酵",
+    "赖氨酸",
+    "糖酸比",
+    "比生产率",
+    "lysine",
+    "ferment"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_LysineFermentAcidYieldCalc（发酵、赖氨酸）",
+   "_key": "FCDLLYSINEFERMENTACIDYIELDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_SulfateTio2DigestionYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_SulfateTio2DigestionYieldCalc.st",
+   "function_tags": [
+    "化工",
+    "酸解",
+    "硫酸法",
+    "酸矿比",
+    "titanium",
+    "hydrolysis"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_SulfateTio2DigestionYieldCalc（化工、酸解）",
+   "_key": "FCDLSULFATETIO2DIGESTIONYIELDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CrushingScreeningEfficiencyCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CrushingScreeningEfficiencyCalc.st",
+   "function_tags": [
+    "矿山",
+    "筛分",
+    "破碎",
+    "筛面负荷",
+    "screening",
+    "crushing"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_CrushingScreeningEfficiencyCalc（矿山、筛分）",
+   "_key": "FCDLCRUSHINGSCREENINGEFFICIENCYCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ShaleBrickTunnelKilnHeatCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_ShaleBrickTunnelKilnHeatCalc.st",
+   "function_tags": [
+    "窑",
+    "隧道窑",
+    "页岩砖",
+    "单位热耗",
+    "tunnel kiln",
+    "brick"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_ShaleBrickTunnelKilnHeatCalc（窑、隧道窑）",
+   "_key": "FCDLSHALEBRICKTUNNELKILNHEATCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_TissuePaperDryingSteamCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_TissuePaperDryingSteamCalc.st",
+   "function_tags": [
+    "造纸",
+    "卫生纸",
+    "干燥",
+    "汽水比",
+    "tissue",
+    "yankee"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_TissuePaperDryingSteamCalc（造纸、卫生纸）",
+   "_key": "FCDLTISSUEPAPERDRYINGSTEAMCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DenseMediumCoalEpCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_DenseMediumCoalEpCalc.st",
+   "function_tags": [
+    "矿山",
+    "重介",
+    "洗煤",
+    "可能偏差",
+    "dense medium",
+    "coal"
+   ],
+   "complexity": "C1",
+   "lines": 57,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_DenseMediumCoalEpCalc（矿山、重介）",
+   "_key": "FCDLDENSEMEDIUMCOALEPCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_CassavaEthanolConversionCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_CassavaEthanolConversionCalc.st",
+   "function_tags": [
+    "发酵",
+    "燃料乙醇",
+    "木薯",
+    "糊化",
+    "ethanol",
+    "starch"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_CassavaEthanolConversionCalc（发酵、燃料乙醇）",
+   "_key": "FCDLCASSAVAETHANOLCONVERSIONCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_GlucoseCrystallizationYieldCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_GlucoseCrystallizationYieldCalc.st",
+   "function_tags": [
+    "食品",
+    "葡萄糖",
+    "煮糖",
+    "母液纯度",
+    "glucose",
+    "crystal"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_GlucoseCrystallizationYieldCalc（食品、葡萄糖）",
+   "_key": "FCDLGLUCOSECRYSTALLIZATIONYIELDCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_OilseedExtractionMealResidualCalc",
+   "category": "DL_Process",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Process\\FC_DL_OilseedExtractionMealResidualCalc.st",
+   "function_tags": [
+    "食品",
+    "浸出",
+    "粕残油",
+    "溶剂单耗",
+    "oilseed",
+    "extraction"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:13+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅原创 · 虚拟场景生成（场景规格自设，零代码复制）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_OilseedExtractionMealResidualCalc（食品、浸出）",
+   "_key": "FCDLOILSEEDEXTRACTIONMEALRESIDUALCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_PredictorParamMismatchIdxCalc",
+   "category": "DL_Algo",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Algo\\FC_DL_PredictorParamMismatchIdxCalc.st",
+   "function_tags": [
+    "控制",
+    "史密斯预估",
+    "失配",
+    "滞后失配",
+    "smith predictor",
+    "mismatch"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:14+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_PredictorParamMismatchIdxCalc（控制、史密斯预估）",
+   "_key": "FCDLPREDICTORPARAMMISMATCHIDXCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ServoPulseEqFreqCalc",
+   "category": "DL_Motion",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Motion\\FC_DL_ServoPulseEqFreqCalc.st",
+   "function_tags": [
+    "运动",
+    "电子齿轮",
+    "脉冲当量",
+    "进给",
+    "pulse",
+    "gear ratio"
+   ],
+   "complexity": "C1",
+   "lines": 56,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:14+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_ServoPulseEqFreqCalc（运动、电子齿轮）",
+   "_key": "FCDLSERVOPULSEEQFREQCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_WeightedLinearFitCalc",
+   "category": "DL_MathData",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_MathData\\FC_DL_WeightedLinearFitCalc.st",
+   "function_tags": [
+    "数学",
+    "加权",
+    "最小二乘",
+    "拟合",
+    "leastsquares",
+    "regression"
+   ],
+   "complexity": "C2",
+   "lines": 79,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:14+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_WeightedLinearFitCalc（数学、加权）",
+   "_key": "FCDLWEIGHTEDLINEARFITCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_Can_BitTimingSamplePointCalc",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_Can_BitTimingSamplePointCalc.st",
+   "function_tags": [
+    "通信",
+    "位定时",
+    "采样点",
+    "预分频",
+    "baudrate",
+    "tq"
+   ],
+   "complexity": "C2",
+   "lines": 62,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:14+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_Can_BitTimingSamplePointCalc（通信、位定时）",
+   "_key": "FCDLCANBITTIMINGSAMPLEPOINTCALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_ProfibusDpSerialSlotTimeCalc",
+   "category": "DL_Comm",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Comm\\FC_DL_ProfibusDpSerialSlotTimeCalc.st",
+   "function_tags": [
+    "通信",
+    "槽时间",
+    "循环时间",
+    "profibus",
+    "serial",
+    "response"
+   ],
+   "complexity": "C1",
+   "lines": 53,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:14+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_ProfibusDpSerialSlotTimeCalc（通信、槽时间）",
+   "_key": "FCDLPROFIBUSDPSERIALSLOTTIMECALC",
+   "_t": "T2"
+  },
+  {
+   "name": "FC_DL_DiagDcBusRippleChk",
+   "category": "DL_Diag",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Diag\\FC_DL_DiagDcBusRippleChk.st",
+   "function_tags": [
+    "诊断",
+    "母线",
+    "纹波",
+    "电容衰减",
+    "dcbus",
+    "ripple"
+   ],
+   "complexity": "C1",
+   "lines": 50,
+   "l2_status": "l2-pass",
+   "registered_at": "2026-12-13T10:21:14+08:00",
+   "origin": {
+    "mode": "original-author",
+    "source": "道莅自研 clean-room（零代码复制，数值脚本回代）",
+    "license": "MIT",
+    "ref_tag": "R192-MIXED"
+   },
+   "round": "R192-MIXED",
+   "description": "R192-MIXED 件：FC_DL_DiagDcBusRippleChk（诊断、母线）",
+   "_key": "FCDLDIAGDCBUSRIPPLECHK",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -222882,5 +223442,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 8201
+ "total": 8221
 }
