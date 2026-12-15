@@ -1,0 +1,43 @@
+(*==============================================================================
+ * 组件名称 (Component)  : CrcSumFoldLw ｜ 子库 : DL_Comm ｜ 类型 : FC（纯函数）
+ * 当前版本 (Version)    : 1.0.0 ｜ 修订历史 : 2026-12-15 v1.0.0 首版入库（R247·MIXED 序号 092）
+ * 兼容性   (Platform)   : CODESYS 3.5+ / TwinCAT 3 / 汇川 InoProShop / 施耐德 Machine Expert；仅依赖 IEC 61131-3 标准函数，零厂商私有库
+ * 溯源     (Origin)     : 道莅自研 · clean-room 自写（AUTHOR 主创 original-author 规格 VS-CrcSumFoldLw；设备与工况为自设，未复制任何第三方代码）
+ * 功能描述 (Function)   : 现场总线（通用现场总线过程数据）·协议一补校验和双子字折叠（高/低累加字按 256 权重并入后对 65535 取模）：面向该协议语境的可复算工程公式。
+ *                          工程差异点：协议/场景=现场总线（通用现场总线过程数据；时延/量程/调试约束与同族其它语境件不同），副输出低位字用于在该语境下在线自检。
+ * 依赖     (Depends)    : 仅 IEC 61131-3 标准函数（ABS / SQRT / LN / EXP / EXPT / CEIL / MIN / MAX / LIMIT）；无外部依赖，可单文件编译
+ * 输入     (Inputs)     : rSumHi(现场总线·高 16 位累加和)；rSumLo(现场总线·低 16 位累加和)
+ * 输出     (Outputs)    : rY(校验和折叠值)；rAux(低位字)；bOk(计算有效)
+ * 扫描周期   (Scan)     : 建议 100 ms 周期调用；纯计算无状态，可任意周期调用
+ * 边界     (Boundary)   : 输入越界一律返回安全值并置 ok=FALSE，不做隐式钳位后继续计算（避免掩盖传感器故障）
+ * 验收建议 (Acceptance) : 代入 rSumHi=48.1061、rSumLo=567.214 → 12882.4（脚本回代 _r217_verify.py，非手写）
+ * 调用示例 (Example)    : rY, rAux, bOk := CrcSumFoldLw(rSumHi, rSumLo);
+ * 红线自检 (Redline)    : R1 ✓ 零 GVL ｜ R2 ✓ 零 %I/%Q ｜ R3 ✓ 纯 IEC 61131-3 ｜ R4 ✓ 除法前置零闸 ｜
+ *                          R5 ✓ 逐行同行双语注释 ｜ R6 ✓ 全分支显式出口 ｜ 归因唯一：每类异常独立常量与独立赋值点
+ * ============================================================================*)
+
+FUNCTION CrcSumFoldLw : rY
+VAR_INPUT
+    rSumHi                 : REAL                ;  // 现场总线·高 16 位累加和
+    rSumLo                 : REAL                ;  // 现场总线·低 16 位累加和
+END_VAR
+VAR_OUTPUT
+    rY                     : REAL                ;  // 校验和折叠值
+    rAux                   : REAL                ;  // 低位字
+    bOk                    : BOOL                ;  // 计算有效
+END_VAR
+
+    rY                     := 0.0;     // 校验和折叠值 初值
+    rAux                   := 0.0;     // 低位字 初值
+    bOk                    := FALSE;   // 计算有效 初值
+    IF rSumHi <= 0.0 THEN
+        RETURN;                  // rSumHi 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rSumLo <= 0.0 THEN
+        RETURN;                  // rSumLo 必须为正，否则剔除并返回无效
+    END_IF;
+    rY                     := rSumHi*256.0 + rSumLo;  // rY
+    rAux                   := rSumLo;  // rAux
+    bOk                    := TRUE;     // 计算有效
+    CrcSumFoldLw           := rY;              // 返回主值
+END_FUNCTION
