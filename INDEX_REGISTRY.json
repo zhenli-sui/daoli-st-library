@@ -1,8 +1,8 @@
 {
  "library": "Daoli-ST-Library",
  "version": "v3.35.8",
- "total_components": 35548,
- "last_updated": "2026-12-15T21:09:19+08:00",
+ "total_components": 35848,
+ "last_updated": "2026-12-15T22:06:41+08:00",
  "components": [
   {
    "name": "FB_DL_SignalDebounce",
@@ -776161,6 +776161,6006 @@
    },
    "_key": "DOSINGHTPOWERFROME",
    "_t": "T2"
+  },
+  {
+   "name": "DosingHtFirstOrderStep",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\DosingHtFirstOrderStep.st",
+   "function_tags": [
+    "自动加药系统高温高压",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DosingHtFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DOSINGHTFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "BlastFurnHtSqrtScale",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\BlastFurnHtSqrtScale.st",
+   "function_tags": [
+    "炼铁高炉高温高压",
+    "SqrtScale"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BlastFurnHtSqrtScale；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BLASTFURNHTSQRTSCALE",
+   "_t": "T2"
+  },
+  {
+   "name": "PumpBldHsMovingRms",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\PumpBldHsMovingRms.st",
+   "function_tags": [
+    "楼宇循环水泵高速重载",
+    "MovingRms"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PumpBldHsMovingRms；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PUMPBLDHSMOVINGRMS",
+   "_t": "T2"
+  },
+  {
+   "name": "SemicondSanNoiseBandSigma",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\SemicondSanNoiseBandSigma.st",
+   "function_tags": [
+    "晶圆产线卫生洁净",
+    "NoiseBandSigma"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SemicondSanNoiseBandSigma；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SEMICONDSANNOISEBANDSIGMA",
+   "_t": "T2"
+  },
+  {
+   "name": "RollingHsEwmaAlpha",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\RollingHsEwmaAlpha.st",
+   "function_tags": [
+    "热连轧机高速重载",
+    "EwmaAlpha"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 RollingHsEwmaAlpha；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ROLLINGHSEWMAALPHA",
+   "_t": "T2"
+  },
+  {
+   "name": "PowerGridVfdSetpointRamp",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\PowerGridVfdSetpointRamp.st",
+   "function_tags": [
+    "配电网变频调速",
+    "SetpointRamp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PowerGridVfdSetpointRamp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "POWERGRIDVFDSETPOINTRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "InverterSanFeedforwardGain",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\InverterSanFeedforwardGain.st",
+   "function_tags": [
+    "光伏逆变器卫生洁净",
+    "FeedforwardGain"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 InverterSanFeedforwardGain；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "INVERTERSANFEEDFORWARDGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "CleanExCascadeRatio",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\CleanExCascadeRatio.st",
+   "function_tags": [
+    "晶圆清洗机防爆防腐",
+    "CascadeRatio"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CleanExCascadeRatio；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CLEANEXCASCADERATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "InverterSanSnrDb",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\InverterSanSnrDb.st",
+   "function_tags": [
+    "光伏逆变器卫生洁净",
+    "SnrDb"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 InverterSanSnrDb；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "INVERTERSANSNRDB",
+   "_t": "T2"
+  },
+  {
+   "name": "WeldExQuantStep",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\WeldExQuantStep.st",
+   "function_tags": [
+    "弧焊机器人防爆防腐",
+    "QuantStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WeldExQuantStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WELDEXQUANTSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "WindExFeedforwardGain",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\WindExFeedforwardGain.st",
+   "function_tags": [
+    "风力发电机组防爆防腐",
+    "FeedforwardGain"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WindExFeedforwardGain；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WINDEXFEEDFORWARDGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FlotatExBumplessTransfer",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\FlotatExBumplessTransfer.st",
+   "function_tags": [
+    "浮选机防爆防腐",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FlotatExBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FLOTATEXBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "TextileHsFlowOrifice",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\TextileHsFlowOrifice.st",
+   "function_tags": [
+    "喷气织机高速重载",
+    "FlowOrifice"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 TextileHsFlowOrifice；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "TEXTILEHSFLOWORIFICE",
+   "_t": "T2"
+  },
+  {
+   "name": "AerationHtLogDecay",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\AerationHtLogDecay.st",
+   "function_tags": [
+    "鼓风曝气池高温高压",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AerationHtLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "AERATIONHTLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "PressMVfdDiffAbs",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PressMVfdDiffAbs.st",
+   "function_tags": [
+    "液压压力机变频调速",
+    "DiffAbs"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PressMVfdDiffAbs；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRESSMVFDDIFFABS",
+   "_t": "T2"
+  },
+  {
+   "name": "UpsExDiffAbs",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\UpsExDiffAbs.st",
+   "function_tags": [
+    "在线式UPS防爆防腐",
+    "DiffAbs"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UpsExDiffAbs；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UPSEXDIFFABS",
+   "_t": "T2"
+  },
+  {
+   "name": "TransformerVfdPressureDrop",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\TransformerVfdPressureDrop.st",
+   "function_tags": [
+    "电力变压器变频调速",
+    "PressureDrop"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 TransformerVfdPressureDrop；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "TRANSFORMERVFDPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "WaterLtLogDecay",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\WaterLtLogDecay.st",
+   "function_tags": [
+    "污水处理厂低温深冷",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WaterLtLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WATERLTLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "ElevBldHtClampPct",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\ElevBldHtClampPct.st",
+   "function_tags": [
+    "乘客电梯高温高压",
+    "ClampPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ElevBldHtClampPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ELEVBLDHTCLAMPPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "CvdHsFlowOrifice",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\CvdHsFlowOrifice.st",
+   "function_tags": [
+    "化学气相沉积高速重载",
+    "FlowOrifice"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CvdHsFlowOrifice；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CVDHSFLOWORIFICE",
+   "_t": "T2"
+  },
+  {
+   "name": "LaserVfdTauFromTwoSamples",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LaserVfdTauFromTwoSamples.st",
+   "function_tags": [
+    "激光切割机变频调速",
+    "TauFromTwoSamples"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LaserVfdTauFromTwoSamples；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LASERVFDTAUFROMTWOSAMPLES",
+   "_t": "T2"
+  },
+  {
+   "name": "DyeHsFlowOrifice",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DyeHsFlowOrifice.st",
+   "function_tags": [
+    "溢流染色机高速重载",
+    "FlowOrifice"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DyeHsFlowOrifice；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DYEHSFLOWORIFICE",
+   "_t": "T2"
+  },
+  {
+   "name": "ExtractHtSetpointRamp",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\ExtractHtSetpointRamp.st",
+   "function_tags": [
+    "萃取塔高温高压",
+    "SetpointRamp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ExtractHtSetpointRamp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "EXTRACTHTSETPOINTRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "FillExSetpointRamp",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\FillExSetpointRamp.st",
+   "function_tags": [
+    "旋转灌装机防爆防腐",
+    "SetpointRamp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FillExSetpointRamp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FILLEXSETPOINTRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "PaperExQuantStep",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PaperExQuantStep.st",
+   "function_tags": [
+    "造纸机防爆防腐",
+    "QuantStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PaperExQuantStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PAPEREXQUANTSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "UfExDbRatio",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\UfExDbRatio.st",
+   "function_tags": [
+    "超滤膜组件防爆防腐",
+    "DbRatio"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UfExDbRatio；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UFEXDBRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "InverterHtCylinderForce",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\InverterHtCylinderForce.st",
+   "function_tags": [
+    "光伏逆变器高温高压",
+    "CylinderForce"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 InverterHtCylinderForce；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "INVERTERHTCYLINDERFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "UfHsGainFromTwoPts",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\UfHsGainFromTwoPts.st",
+   "function_tags": [
+    "超滤膜组件高速重载",
+    "GainFromTwoPts"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UfHsGainFromTwoPts；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UFHSGAINFROMTWOPTS",
+   "_t": "T2"
+  },
+  {
+   "name": "PrintSanRatioPct",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PrintSanRatioPct.st",
+   "function_tags": [
+    "凹版印刷机卫生洁净",
+    "RatioPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PrintSanRatioPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRINTSANRATIOPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "DyeExLogDecay",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DyeExLogDecay.st",
+   "function_tags": [
+    "溢流染色机防爆防腐",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DyeExLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DYEEXLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "AhuVfdClampPct",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\AhuVfdClampPct.st",
+   "function_tags": [
+    "组合式空调箱变频调速",
+    "ClampPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AhuVfdClampPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "AHUVFDCLAMPPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "ProbeSanClampPct",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\ProbeSanClampPct.st",
+   "function_tags": [
+    "自动探针台卫生洁净",
+    "ClampPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ProbeSanClampPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PROBESANCLAMPPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "ProbeSanFeedforwardGain",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\ProbeSanFeedforwardGain.st",
+   "function_tags": [
+    "自动探针台卫生洁净",
+    "FeedforwardGain"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ProbeSanFeedforwardGain；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PROBESANFEEDFORWARDGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "FreezeSanSlopeLimit",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\FreezeSanSlopeLimit.st",
+   "function_tags": [
+    "螺旋速冻机卫生洁净",
+    "SlopeLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FreezeSanSlopeLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FREEZESANSLOPELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "BoilerPwrVfdPowerFromE",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\BoilerPwrVfdPowerFromE.st",
+   "function_tags": [
+    "燃煤锅炉变频调速",
+    "PowerFromE"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BoilerPwrVfdPowerFromE；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BOILERPWRVFDPOWERFROME",
+   "_t": "T2"
+  },
+  {
+   "name": "UfExFeedforwardGain",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\UfExFeedforwardGain.st",
+   "function_tags": [
+    "超滤膜组件防爆防腐",
+    "FeedforwardGain"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UfExFeedforwardGain；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UFEXFEEDFORWARDGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "ElevBldSanBumplessTransfer",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\ElevBldSanBumplessTransfer.st",
+   "function_tags": [
+    "乘客电梯卫生洁净",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ElevBldSanBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ELEVBLDSANBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "EtchExOvershootZeta",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\EtchExOvershootZeta.st",
+   "function_tags": [
+    "等离子刻蚀机防爆防腐",
+    "OvershootZeta"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 EtchExOvershootZeta；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ETCHEXOVERSHOOTZETA",
+   "_t": "T2"
+  },
+  {
+   "name": "ConveyMineLtFirstOrderStep",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\ConveyMineLtFirstOrderStep.st",
+   "function_tags": [
+    "矿用皮带低温深冷",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ConveyMineLtFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CONVEYMINELTFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "WeighVfdBumplessTransfer",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\WeighVfdBumplessTransfer.st",
+   "function_tags": [
+    "多头组合秤变频调速",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WeighVfdBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WEIGHVFDBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "PumpBldHsNoiseBandSigma",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\PumpBldHsNoiseBandSigma.st",
+   "function_tags": [
+    "楼宇循环水泵高速重载",
+    "NoiseBandSigma"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PumpBldHsNoiseBandSigma；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PUMPBLDHSNOISEBANDSIGMA",
+   "_t": "T2"
+  },
+  {
+   "name": "HvacHtEfficiency",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\HvacHtEfficiency.st",
+   "function_tags": [
+    "中央空调机组高温高压",
+    "Efficiency"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 HvacHtEfficiency；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "HVACHTEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "MiningHsWeightedAvg",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\MiningHsWeightedAvg.st",
+   "function_tags": [
+    "露天矿高速重载",
+    "WeightedAvg"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 MiningHsWeightedAvg；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "MININGHSWEIGHTEDAVG",
+   "_t": "T2"
+  },
+  {
+   "name": "EtchExMovingRms",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\EtchExMovingRms.st",
+   "function_tags": [
+    "等离子刻蚀机防爆防腐",
+    "MovingRms"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 EtchExMovingRms；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ETCHEXMOVINGRMS",
+   "_t": "T2"
+  },
+  {
+   "name": "ColdChainHsLogDecay",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ColdChainHsLogDecay.st",
+   "function_tags": [
+    "冷库制冷高速重载",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ColdChainHsLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "COLDCHAINHSLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "TransformerHtExpDecay",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\TransformerHtExpDecay.st",
+   "function_tags": [
+    "电力变压器高温高压",
+    "ExpDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 TransformerHtExpDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "TRANSFORMERHTEXPDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "BatteryExSlopeLimit",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\BatteryExSlopeLimit.st",
+   "function_tags": [
+    "储能电池簇防爆防腐",
+    "SlopeLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BatteryExSlopeLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BATTERYEXSLOPELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "UpsExCylinderForce",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\UpsExCylinderForce.st",
+   "function_tags": [
+    "在线式UPS防爆防腐",
+    "CylinderForce"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UpsExCylinderForce；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UPSEXCYLINDERFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "LatheVfdDerivativeKick",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LatheVfdDerivativeKick.st",
+   "function_tags": [
+    "数控车床变频调速",
+    "DerivativeKick"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LatheVfdDerivativeKick；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LATHEVFDDERIVATIVEKICK",
+   "_t": "T2"
+  },
+  {
+   "name": "CastingHtScanPhaseLag",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\CastingHtScanPhaseLag.st",
+   "function_tags": [
+    "板坯连铸机高温高压",
+    "ScanPhaseLag"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CastingHtScanPhaseLag；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CASTINGHTSCANPHASELAG",
+   "_t": "T2"
+  },
+  {
+   "name": "PressMLtAreaCircle",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PressMLtAreaCircle.st",
+   "function_tags": [
+    "液压压力机低温深冷",
+    "AreaCircle"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PressMLtAreaCircle；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRESSMLTAREACIRCLE",
+   "_t": "T2"
+  },
+  {
+   "name": "SewerHsBumplessTransfer",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\SewerHsBumplessTransfer.st",
+   "function_tags": [
+    "排水管网高速重载",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SewerHsBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SEWERHSBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "UfLtPowerFromE",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\UfLtPowerFromE.st",
+   "function_tags": [
+    "超滤膜组件低温深冷",
+    "PowerFromE"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UfLtPowerFromE；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UFLTPOWERFROME",
+   "_t": "T2"
+  },
+  {
+   "name": "AerationSanEwmaAlpha",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\AerationSanEwmaAlpha.st",
+   "function_tags": [
+    "鼓风曝气池卫生洁净",
+    "EwmaAlpha"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AerationSanEwmaAlpha；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "AERATIONSANEWMAALPHA",
+   "_t": "T2"
+  },
+  {
+   "name": "PumpBldHtGainFromTwoPts",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\PumpBldHtGainFromTwoPts.st",
+   "function_tags": [
+    "楼宇循环水泵高温高压",
+    "GainFromTwoPts"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PumpBldHtGainFromTwoPts；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PUMPBLDHTGAINFROMTWOPTS",
+   "_t": "T2"
+  },
+  {
+   "name": "BoilerPwrVfdSnrDb",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\BoilerPwrVfdSnrDb.st",
+   "function_tags": [
+    "燃煤锅炉变频调速",
+    "SnrDb"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BoilerPwrVfdSnrDb；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BOILERPWRVFDSNRDB",
+   "_t": "T2"
+  },
+  {
+   "name": "TransformerHsRmsTwo",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\TransformerHsRmsTwo.st",
+   "function_tags": [
+    "电力变压器高速重载",
+    "RmsTwo"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 TransformerHsRmsTwo；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "TRANSFORMERHSRMSTWO",
+   "_t": "T2"
+  },
+  {
+   "name": "SinterLtInvResistance",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\SinterLtInvResistance.st",
+   "function_tags": [
+    "带式烧结机低温深冷",
+    "InvResistance"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SinterLtInvResistance；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SINTERLTINVRESISTANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "GeneratorHsNoiseBandSigma",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\GeneratorHsNoiseBandSigma.st",
+   "function_tags": [
+    "同步发电机高速重载",
+    "NoiseBandSigma"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 GeneratorHsNoiseBandSigma；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "GENERATORHSNOISEBANDSIGMA",
+   "_t": "T2"
+  },
+  {
+   "name": "PowerGridLtRmsTwo",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\PowerGridLtRmsTwo.st",
+   "function_tags": [
+    "配电网低温深冷",
+    "RmsTwo"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PowerGridLtRmsTwo；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "POWERGRIDLTRMSTWO",
+   "_t": "T2"
+  },
+  {
+   "name": "CleanLtMovingRms",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\CleanLtMovingRms.st",
+   "function_tags": [
+    "晶圆清洗机低温深冷",
+    "MovingRms"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CleanLtMovingRms；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CLEANLTMOVINGRMS",
+   "_t": "T2"
+  },
+  {
+   "name": "DairyExSlopeLimit",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DairyExSlopeLimit.st",
+   "function_tags": [
+    "巴氏杀菌机防爆防腐",
+    "SlopeLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DairyExSlopeLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DAIRYEXSLOPELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "UpsHtFirstOrderStep",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\UpsHtFirstOrderStep.st",
+   "function_tags": [
+    "在线式UPS高温高压",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UpsHtFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UPSHTFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "BatteryLtSlopePct",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\BatteryLtSlopePct.st",
+   "function_tags": [
+    "储能电池簇低温深冷",
+    "SlopePct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BatteryLtSlopePct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BATTERYLTSLOPEPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "ExtractLtGainFromTwoPts",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\ExtractLtGainFromTwoPts.st",
+   "function_tags": [
+    "萃取塔低温深冷",
+    "GainFromTwoPts"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ExtractLtGainFromTwoPts；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "EXTRACTLTGAINFROMTWOPTS",
+   "_t": "T2"
+  },
+  {
+   "name": "BrewLtOvershootZeta",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\BrewLtOvershootZeta.st",
+   "function_tags": [
+    "啤酒糖化罐低温深冷",
+    "OvershootZeta"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BrewLtOvershootZeta；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BREWLTOVERSHOOTZETA",
+   "_t": "T2"
+  },
+  {
+   "name": "FlotatHtLinearInterp",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\FlotatHtLinearInterp.st",
+   "function_tags": [
+    "浮选机高温高压",
+    "LinearInterp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FlotatHtLinearInterp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FLOTATHTLINEARINTERP",
+   "_t": "T2"
+  },
+  {
+   "name": "WeighHsTimeToLimit",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\WeighHsTimeToLimit.st",
+   "function_tags": [
+    "多头组合秤高速重载",
+    "TimeToLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WeighHsTimeToLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WEIGHHSTIMETOLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "PowerGridVfdSlopeLimit",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\PowerGridVfdSlopeLimit.st",
+   "function_tags": [
+    "配电网变频调速",
+    "SlopeLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PowerGridVfdSlopeLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "POWERGRIDVFDSLOPELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "RollingHsQuantStep",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\RollingHsQuantStep.st",
+   "function_tags": [
+    "热连轧机高速重载",
+    "QuantStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 RollingHsQuantStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ROLLINGHSQUANTSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "ElevBldLtSetpointRamp",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\ElevBldLtSetpointRamp.st",
+   "function_tags": [
+    "乘客电梯低温深冷",
+    "SetpointRamp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ElevBldLtSetpointRamp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ELEVBLDLTSETPOINTRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "ChemExFlowOrifice",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\ChemExFlowOrifice.st",
+   "function_tags": [
+    "化工装置防爆防腐",
+    "FlowOrifice"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ChemExFlowOrifice；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CHEMEXFLOWORIFICE",
+   "_t": "T2"
+  },
+  {
+   "name": "LaserHsPowerFromE",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LaserHsPowerFromE.st",
+   "function_tags": [
+    "激光切割机高速重载",
+    "PowerFromE"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LaserHsPowerFromE；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LASERHSPOWERFROME",
+   "_t": "T2"
+  },
+  {
+   "name": "ThickenHtSlopePct",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\ThickenHtSlopePct.st",
+   "function_tags": [
+    "浓密机高温高压",
+    "SlopePct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ThickenHtSlopePct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "THICKENHTSLOPEPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "FlotatExSetpointRamp",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\FlotatExSetpointRamp.st",
+   "function_tags": [
+    "浮选机防爆防腐",
+    "SetpointRamp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FlotatExSetpointRamp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FLOTATEXSETPOINTRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "DyeVfdDbRatio",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DyeVfdDbRatio.st",
+   "function_tags": [
+    "溢流染色机变频调速",
+    "DbRatio"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DyeVfdDbRatio；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DYEVFDDBRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "AerationVfdFeedforwardGain",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\AerationVfdFeedforwardGain.st",
+   "function_tags": [
+    "鼓风曝气池变频调速",
+    "FeedforwardGain"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AerationVfdFeedforwardGain；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "AERATIONVFDFEEDFORWARDGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "AbsorbLtScanPhaseLag",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\AbsorbLtScanPhaseLag.st",
+   "function_tags": [
+    "填料吸收塔低温深冷",
+    "ScanPhaseLag"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AbsorbLtScanPhaseLag；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ABSORBLTSCANPHASELAG",
+   "_t": "T2"
+  },
+  {
+   "name": "DairySanGainFromTwoPts",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DairySanGainFromTwoPts.st",
+   "function_tags": [
+    "巴氏杀菌机卫生洁净",
+    "GainFromTwoPts"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DairySanGainFromTwoPts；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DAIRYSANGAINFROMTWOPTS",
+   "_t": "T2"
+  },
+  {
+   "name": "SewerHtCylinderForce",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\SewerHtCylinderForce.st",
+   "function_tags": [
+    "排水管网高温高压",
+    "CylinderForce"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SewerHtCylinderForce；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SEWERHTCYLINDERFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "SterilExPidIntegral",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\SterilExPidIntegral.st",
+   "function_tags": [
+    "超高温灭菌机防爆防腐",
+    "PidIntegral"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SterilExPidIntegral；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "STERILEXPIDINTEGRAL",
+   "_t": "T2"
+  },
+  {
+   "name": "DosingVfdLinearInterp",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\DosingVfdLinearInterp.st",
+   "function_tags": [
+    "自动加药系统变频调速",
+    "LinearInterp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DosingVfdLinearInterp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DOSINGVFDLINEARINTERP",
+   "_t": "T2"
+  },
+  {
+   "name": "DairyHsMovingAvg",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DairyHsMovingAvg.st",
+   "function_tags": [
+    "巴氏杀菌机高速重载",
+    "MovingAvg"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DairyHsMovingAvg；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DAIRYHSMOVINGAVG",
+   "_t": "T2"
+  },
+  {
+   "name": "GeneratorLtPercentChange",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\GeneratorLtPercentChange.st",
+   "function_tags": [
+    "同步发电机低温深冷",
+    "PercentChange"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 GeneratorLtPercentChange；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "GENERATORLTPERCENTCHANGE",
+   "_t": "T2"
+  },
+  {
+   "name": "PackSanFlowOrifice",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PackSanFlowOrifice.st",
+   "function_tags": [
+    "枕式包装机卫生洁净",
+    "FlowOrifice"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PackSanFlowOrifice；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PACKSANFLOWORIFICE",
+   "_t": "T2"
+  },
+  {
+   "name": "CastingHtTimeToLimit",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\CastingHtTimeToLimit.st",
+   "function_tags": [
+    "板坯连铸机高温高压",
+    "TimeToLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CastingHtTimeToLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CASTINGHTTIMETOLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "FreezeHtMovingAvg",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\FreezeHtMovingAvg.st",
+   "function_tags": [
+    "螺旋速冻机高温高压",
+    "MovingAvg"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FreezeHtMovingAvg；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FREEZEHTMOVINGAVG",
+   "_t": "T2"
+  },
+  {
+   "name": "FillVfdBumplessTransfer",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\FillVfdBumplessTransfer.st",
+   "function_tags": [
+    "旋转灌装机变频调速",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FillVfdBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FILLVFDBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "WindSanDiffAbs",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\WindSanDiffAbs.st",
+   "function_tags": [
+    "风力发电机组卫生洁净",
+    "DiffAbs"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WindSanDiffAbs；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WINDSANDIFFABS",
+   "_t": "T2"
+  },
+  {
+   "name": "ClarifierHtRatioPct",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\ClarifierHtRatioPct.st",
+   "function_tags": [
+    "辐流式沉淀池高温高压",
+    "RatioPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ClarifierHtRatioPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CLARIFIERHTRATIOPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "BrewVfdNoiseBandSigma",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\BrewVfdNoiseBandSigma.st",
+   "function_tags": [
+    "啤酒糖化罐变频调速",
+    "NoiseBandSigma"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BrewVfdNoiseBandSigma；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BREWVFDNOISEBANDSIGMA",
+   "_t": "T2"
+  },
+  {
+   "name": "SewerExBumplessTransfer",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\SewerExBumplessTransfer.st",
+   "function_tags": [
+    "排水管网防爆防腐",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SewerExBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SEWEREXBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "HoistLtPercentChange",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\HoistLtPercentChange.st",
+   "function_tags": [
+    "矿井提升机低温深冷",
+    "PercentChange"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 HoistLtPercentChange；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "HOISTLTPERCENTCHANGE",
+   "_t": "T2"
+  },
+  {
+   "name": "SlaughterVfdAreaCircle",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\SlaughterVfdAreaCircle.st",
+   "function_tags": [
+    "屠宰冷却线变频调速",
+    "AreaCircle"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SlaughterVfdAreaCircle；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SLAUGHTERVFDAREACIRCLE",
+   "_t": "T2"
+  },
+  {
+   "name": "PressMSanSqrtScale",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PressMSanSqrtScale.st",
+   "function_tags": [
+    "液压压力机卫生洁净",
+    "SqrtScale"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PressMSanSqrtScale；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRESSMSANSQRTSCALE",
+   "_t": "T2"
+  },
+  {
+   "name": "AerationVfdGainFromTwoPts",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\AerationVfdGainFromTwoPts.st",
+   "function_tags": [
+    "鼓风曝气池变频调速",
+    "GainFromTwoPts"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AerationVfdGainFromTwoPts；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "AERATIONVFDGAINFROMTWOPTS",
+   "_t": "T2"
+  },
+  {
+   "name": "GeneratorSanFillLevel",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\GeneratorSanFillLevel.st",
+   "function_tags": [
+    "同步发电机卫生洁净",
+    "FillLevel"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 GeneratorSanFillLevel；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "GENERATORSANFILLLEVEL",
+   "_t": "T2"
+  },
+  {
+   "name": "FreezeHtLogDecay",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\FreezeHtLogDecay.st",
+   "function_tags": [
+    "螺旋速冻机高温高压",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FreezeHtLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FREEZEHTLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "PrintExSqrtScale",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PrintExSqrtScale.st",
+   "function_tags": [
+    "凹版印刷机防爆防腐",
+    "SqrtScale"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PrintExSqrtScale；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRINTEXSQRTSCALE",
+   "_t": "T2"
+  },
+  {
+   "name": "FlotatLtBumplessTransfer",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\FlotatLtBumplessTransfer.st",
+   "function_tags": [
+    "浮选机低温深冷",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:03:55+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FlotatLtBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FLOTATLTBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "AbsorbLtEwmaAlpha",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\AbsorbLtEwmaAlpha.st",
+   "function_tags": [
+    "填料吸收塔低温深冷",
+    "EwmaAlpha"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AbsorbLtEwmaAlpha；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ABSORBLTEWMAALPHA",
+   "_t": "T2"
+  },
+  {
+   "name": "UfHsFilterAttenuation",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\UfHsFilterAttenuation.st",
+   "function_tags": [
+    "超滤膜组件高速重载",
+    "FilterAttenuation"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UfHsFilterAttenuation；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UFHSFILTERATTENUATION",
+   "_t": "T2"
+  },
+  {
+   "name": "TowerSanTempComp",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\TowerSanTempComp.st",
+   "function_tags": [
+    "机械通风冷却塔卫生洁净",
+    "TempComp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 TowerSanTempComp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "TOWERSANTEMPCOMP",
+   "_t": "T2"
+  },
+  {
+   "name": "FlotatSanLogDecay",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\FlotatSanLogDecay.st",
+   "function_tags": [
+    "浮选机卫生洁净",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FlotatSanLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FLOTATSANLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "PackLtAreaCircle",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PackLtAreaCircle.st",
+   "function_tags": [
+    "枕式包装机低温深冷",
+    "AreaCircle"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PackLtAreaCircle；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PACKLTAREACIRCLE",
+   "_t": "T2"
+  },
+  {
+   "name": "WeighVfdMovingRms",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\WeighVfdMovingRms.st",
+   "function_tags": [
+    "多头组合秤变频调速",
+    "MovingRms"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WeighVfdMovingRms；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WEIGHVFDMOVINGRMS",
+   "_t": "T2"
+  },
+  {
+   "name": "PolymerVfdPidIntegral",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\PolymerVfdPidIntegral.st",
+   "function_tags": [
+    "聚合反应釜变频调速",
+    "PidIntegral"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PolymerVfdPidIntegral；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "POLYMERVFDPIDINTEGRAL",
+   "_t": "T2"
+  },
+  {
+   "name": "ExtrudeVfdSlopePct",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ExtrudeVfdSlopePct.st",
+   "function_tags": [
+    "单螺杆挤出机变频调速",
+    "SlopePct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ExtrudeVfdSlopePct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "EXTRUDEVFDSLOPEPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "MiningVfdPowerFromE",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\MiningVfdPowerFromE.st",
+   "function_tags": [
+    "露天矿变频调速",
+    "PowerFromE"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 MiningVfdPowerFromE；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "MININGVFDPOWERFROME",
+   "_t": "T2"
+  },
+  {
+   "name": "PrintVfdSqrtScale",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PrintVfdSqrtScale.st",
+   "function_tags": [
+    "凹版印刷机变频调速",
+    "SqrtScale"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PrintVfdSqrtScale；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRINTVFDSQRTSCALE",
+   "_t": "T2"
+  },
+  {
+   "name": "CvdHsRmsTwo",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\CvdHsRmsTwo.st",
+   "function_tags": [
+    "化学气相沉积高速重载",
+    "RmsTwo"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CvdHsRmsTwo；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CVDHSRMSTWO",
+   "_t": "T2"
+  },
+  {
+   "name": "HoistVfdTauFromTwoSamples",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\HoistVfdTauFromTwoSamples.st",
+   "function_tags": [
+    "矿井提升机变频调速",
+    "TauFromTwoSamples"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 HoistVfdTauFromTwoSamples；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "HOISTVFDTAUFROMTWOSAMPLES",
+   "_t": "T2"
+  },
+  {
+   "name": "PumpBldSanClampPct",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\PumpBldSanClampPct.st",
+   "function_tags": [
+    "楼宇循环水泵卫生洁净",
+    "ClampPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PumpBldSanClampPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PUMPBLDSANCLAMPPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "PressMHsSnrDb",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PressMHsSnrDb.st",
+   "function_tags": [
+    "液压压力机高速重载",
+    "SnrDb"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PressMHsSnrDb；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRESSMHSSNRDB",
+   "_t": "T2"
+  },
+  {
+   "name": "SlaughterHtRatioPct",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\SlaughterHtRatioPct.st",
+   "function_tags": [
+    "屠宰冷却线高温高压",
+    "RatioPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SlaughterHtRatioPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SLAUGHTERHTRATIOPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "PolymerVfdThermalOverload",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\PolymerVfdThermalOverload.st",
+   "function_tags": [
+    "聚合反应釜变频调速",
+    "ThermalOverload"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PolymerVfdThermalOverload；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "POLYMERVFDTHERMALOVERLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "DyeVfdFirstOrderStep",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DyeVfdFirstOrderStep.st",
+   "function_tags": [
+    "溢流染色机变频调速",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DyeVfdFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DYEVFDFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "ConveyMineLtBumplessTransfer",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\ConveyMineLtBumplessTransfer.st",
+   "function_tags": [
+    "矿用皮带低温深冷",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ConveyMineLtBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CONVEYMINELTBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "FlotatHtPressureDrop",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\FlotatHtPressureDrop.st",
+   "function_tags": [
+    "浮选机高温高压",
+    "PressureDrop"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FlotatHtPressureDrop；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FLOTATHTPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "BlastFurnVfdLotYieldRate",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\BlastFurnVfdLotYieldRate.st",
+   "function_tags": [
+    "炼铁高炉变频调速",
+    "LotYieldRate"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BlastFurnVfdLotYieldRate；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BLASTFURNVFDLOTYIELDRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "DairyExGainFromTwoPts",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DairyExGainFromTwoPts.st",
+   "function_tags": [
+    "巴氏杀菌机防爆防腐",
+    "GainFromTwoPts"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DairyExGainFromTwoPts；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DAIRYEXGAINFROMTWOPTS",
+   "_t": "T2"
+  },
+  {
+   "name": "DairySanDiffAbs",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DairySanDiffAbs.st",
+   "function_tags": [
+    "巴氏杀菌机卫生洁净",
+    "DiffAbs"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DairySanDiffAbs；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DAIRYSANDIFFABS",
+   "_t": "T2"
+  },
+  {
+   "name": "CastingHsInvResistance",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\CastingHsInvResistance.st",
+   "function_tags": [
+    "板坯连铸机高速重载",
+    "InvResistance"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CastingHsInvResistance；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CASTINGHSINVRESISTANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "ExtrudeHtMovingRms",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ExtrudeHtMovingRms.st",
+   "function_tags": [
+    "单螺杆挤出机高温高压",
+    "MovingRms"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ExtrudeHtMovingRms；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "EXTRUDEHTMOVINGRMS",
+   "_t": "T2"
+  },
+  {
+   "name": "DairyVfdSlopeLimit",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DairyVfdSlopeLimit.st",
+   "function_tags": [
+    "巴氏杀菌机变频调速",
+    "SlopeLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DairyVfdSlopeLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DAIRYVFDSLOPELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "SinterExSnrDb",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\SinterExSnrDb.st",
+   "function_tags": [
+    "带式烧结机防爆防腐",
+    "SnrDb"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SinterExSnrDb；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SINTEREXSNRDB",
+   "_t": "T2"
+  },
+  {
+   "name": "BoilerPwrHsTimeToLimit",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\BoilerPwrHsTimeToLimit.st",
+   "function_tags": [
+    "燃煤锅炉高速重载",
+    "TimeToLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BoilerPwrHsTimeToLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BOILERPWRHSTIMETOLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "WeldSanPressureDrop",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\WeldSanPressureDrop.st",
+   "function_tags": [
+    "弧焊机器人卫生洁净",
+    "PressureDrop"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WeldSanPressureDrop；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WELDSANPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "LaserExPercentChange",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LaserExPercentChange.st",
+   "function_tags": [
+    "激光切割机防爆防腐",
+    "PercentChange"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LaserExPercentChange；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LASEREXPERCENTCHANGE",
+   "_t": "T2"
+  },
+  {
+   "name": "PumpBldExSlopePct",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\PumpBldExSlopePct.st",
+   "function_tags": [
+    "楼宇循环水泵防爆防腐",
+    "SlopePct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PumpBldExSlopePct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PUMPBLDEXSLOPEPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "SlaughterVfdRmsTwo",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\SlaughterVfdRmsTwo.st",
+   "function_tags": [
+    "屠宰冷却线变频调速",
+    "RmsTwo"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SlaughterVfdRmsTwo；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SLAUGHTERVFDRMSTWO",
+   "_t": "T2"
+  },
+  {
+   "name": "AerationSanBumplessTransfer",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\AerationSanBumplessTransfer.st",
+   "function_tags": [
+    "鼓风曝气池卫生洁净",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AerationSanBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "AERATIONSANBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "HvacSanFirstOrderStep",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\HvacSanFirstOrderStep.st",
+   "function_tags": [
+    "中央空调机组卫生洁净",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 HvacSanFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "HVACSANFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "GreenhseHsPidIntegral",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\GreenhseHsPidIntegral.st",
+   "function_tags": [
+    "智能温室高速重载",
+    "PidIntegral"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 GreenhseHsPidIntegral；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "GREENHSEHSPIDINTEGRAL",
+   "_t": "T2"
+  },
+  {
+   "name": "SterilExEfficiency",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\SterilExEfficiency.st",
+   "function_tags": [
+    "超高温灭菌机防爆防腐",
+    "Efficiency"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SterilExEfficiency；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "STERILEXEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "VentilateExOvershootZeta",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\VentilateExOvershootZeta.st",
+   "function_tags": [
+    "矿井通风机防爆防腐",
+    "OvershootZeta"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 VentilateExOvershootZeta；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "VENTILATEEXOVERSHOOTZETA",
+   "_t": "T2"
+  },
+  {
+   "name": "SewerLtRatioPct",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\SewerLtRatioPct.st",
+   "function_tags": [
+    "排水管网低温深冷",
+    "RatioPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SewerLtRatioPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SEWERLTRATIOPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "CoolingPwrHtWeightedAvg",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\CoolingPwrHtWeightedAvg.st",
+   "function_tags": [
+    "核岛冷却高温高压",
+    "WeightedAvg"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CoolingPwrHtWeightedAvg；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "COOLINGPWRHTWEIGHTEDAVG",
+   "_t": "T2"
+  },
+  {
+   "name": "SinterExDbRatio",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\SinterExDbRatio.st",
+   "function_tags": [
+    "带式烧结机防爆防腐",
+    "DbRatio"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SinterExDbRatio；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SINTEREXDBRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "DosingHtFilterAttenuation",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\DosingHtFilterAttenuation.st",
+   "function_tags": [
+    "自动加药系统高温高压",
+    "FilterAttenuation"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DosingHtFilterAttenuation；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DOSINGHTFILTERATTENUATION",
+   "_t": "T2"
+  },
+  {
+   "name": "ThickenHsSlopeLimit",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\ThickenHsSlopeLimit.st",
+   "function_tags": [
+    "浓密机高速重载",
+    "SlopeLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ThickenHsSlopeLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "THICKENHSSLOPELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "ProbeHsTempComp",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\ProbeHsTempComp.st",
+   "function_tags": [
+    "自动探针台高速重载",
+    "TempComp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ProbeHsTempComp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PROBEHSTEMPCOMP",
+   "_t": "T2"
+  },
+  {
+   "name": "TransformerHtFirstOrderStep",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\TransformerHtFirstOrderStep.st",
+   "function_tags": [
+    "电力变压器高温高压",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 TransformerHtFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "TRANSFORMERHTFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "ExtractSanCylinderForce",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\ExtractSanCylinderForce.st",
+   "function_tags": [
+    "萃取塔卫生洁净",
+    "CylinderForce"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ExtractSanCylinderForce；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "EXTRACTSANCYLINDERFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "BoilerPwrExFeedforwardGain",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\BoilerPwrExFeedforwardGain.st",
+   "function_tags": [
+    "燃煤锅炉防爆防腐",
+    "FeedforwardGain"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BoilerPwrExFeedforwardGain；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BOILERPWREXFEEDFORWARDGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "UfLtEwmaAlpha",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\UfLtEwmaAlpha.st",
+   "function_tags": [
+    "超滤膜组件低温深冷",
+    "EwmaAlpha"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UfLtEwmaAlpha；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UFLTEWMAALPHA",
+   "_t": "T2"
+  },
+  {
+   "name": "CastingVfdEfficiency",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\CastingVfdEfficiency.st",
+   "function_tags": [
+    "板坯连铸机变频调速",
+    "Efficiency"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CastingVfdEfficiency；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CASTINGVFDEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "ColdChainHtLinearInterp",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ColdChainHtLinearInterp.st",
+   "function_tags": [
+    "冷库制冷高温高压",
+    "LinearInterp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ColdChainHtLinearInterp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "COLDCHAINHTLINEARINTERP",
+   "_t": "T2"
+  },
+  {
+   "name": "BlastFurnHsPressureDrop",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\BlastFurnHsPressureDrop.st",
+   "function_tags": [
+    "炼铁高炉高速重载",
+    "PressureDrop"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BlastFurnHsPressureDrop；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BLASTFURNHSPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "CncExBumplessTransfer",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\CncExBumplessTransfer.st",
+   "function_tags": [
+    "数控加工中心防爆防腐",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CncExBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CNCEXBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "ConverterHsGainFromTwoPts",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\ConverterHsGainFromTwoPts.st",
+   "function_tags": [
+    "顶吹转炉高速重载",
+    "GainFromTwoPts"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ConverterHsGainFromTwoPts；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CONVERTERHSGAINFROMTWOPTS",
+   "_t": "T2"
+  },
+  {
+   "name": "InverterLtPressureDrop",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\InverterLtPressureDrop.st",
+   "function_tags": [
+    "光伏逆变器低温深冷",
+    "PressureDrop"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 InverterLtPressureDrop；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "INVERTERLTPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "ElevBldExTempComp",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\ElevBldExTempComp.st",
+   "function_tags": [
+    "乘客电梯防爆防腐",
+    "TempComp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ElevBldExTempComp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ELEVBLDEXTEMPCOMP",
+   "_t": "T2"
+  },
+  {
+   "name": "PrintSanFillLevel",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PrintSanFillLevel.st",
+   "function_tags": [
+    "凹版印刷机卫生洁净",
+    "FillLevel"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PrintSanFillLevel；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRINTSANFILLLEVEL",
+   "_t": "T2"
+  },
+  {
+   "name": "LightHsFirstOrderStep",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\LightHsFirstOrderStep.st",
+   "function_tags": [
+    "智能照明系统高速重载",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LightHsFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LIGHTHSFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "CrackerExEwmaAlpha",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\CrackerExEwmaAlpha.st",
+   "function_tags": [
+    "乙烯裂解炉防爆防腐",
+    "EwmaAlpha"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CrackerExEwmaAlpha；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CRACKEREXEWMAALPHA",
+   "_t": "T2"
+  },
+  {
+   "name": "ConverterLtRmsTwo",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\ConverterLtRmsTwo.st",
+   "function_tags": [
+    "顶吹转炉低温深冷",
+    "RmsTwo"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ConverterLtRmsTwo；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CONVERTERLTRMSTWO",
+   "_t": "T2"
+  },
+  {
+   "name": "DyeVfdClampPct",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DyeVfdClampPct.st",
+   "function_tags": [
+    "溢流染色机变频调速",
+    "ClampPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DyeVfdClampPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DYEVFDCLAMPPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "TextileSanPowerFromE",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\TextileSanPowerFromE.st",
+   "function_tags": [
+    "喷气织机卫生洁净",
+    "PowerFromE"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 TextileSanPowerFromE；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "TEXTILESANPOWERFROME",
+   "_t": "T2"
+  },
+  {
+   "name": "LithoLtMovingAvg",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\LithoLtMovingAvg.st",
+   "function_tags": [
+    "步进式光刻机低温深冷",
+    "MovingAvg"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LithoLtMovingAvg；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LITHOLTMOVINGAVG",
+   "_t": "T2"
+  },
+  {
+   "name": "PackSanBumplessTransfer",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PackSanBumplessTransfer.st",
+   "function_tags": [
+    "枕式包装机卫生洁净",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PackSanBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PACKSANBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "DyeExSetpointRamp",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DyeExSetpointRamp.st",
+   "function_tags": [
+    "溢流染色机防爆防腐",
+    "SetpointRamp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DyeExSetpointRamp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DYEEXSETPOINTRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "SinterHtTimeToLimit",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\SinterHtTimeToLimit.st",
+   "function_tags": [
+    "带式烧结机高温高压",
+    "TimeToLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SinterHtTimeToLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SINTERHTTIMETOLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "LithoExCylinderForce",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\LithoExCylinderForce.st",
+   "function_tags": [
+    "步进式光刻机防爆防腐",
+    "CylinderForce"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LithoExCylinderForce；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LITHOEXCYLINDERFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "CastingLtExpDecay",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\CastingLtExpDecay.st",
+   "function_tags": [
+    "板坯连铸机低温深冷",
+    "ExpDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CastingLtExpDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CASTINGLTEXPDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "ColdChainVfdInverseTime",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ColdChainVfdInverseTime.st",
+   "function_tags": [
+    "冷库制冷变频调速",
+    "InverseTime"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ColdChainVfdInverseTime；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "COLDCHAINVFDINVERSETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "AhuHtMovingAvg",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\AhuHtMovingAvg.st",
+   "function_tags": [
+    "组合式空调箱高温高压",
+    "MovingAvg"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AhuHtMovingAvg；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "AHUHTMOVINGAVG",
+   "_t": "T2"
+  },
+  {
+   "name": "LaserLtGainFromTwoPts",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LaserLtGainFromTwoPts.st",
+   "function_tags": [
+    "激光切割机低温深冷",
+    "GainFromTwoPts"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LaserLtGainFromTwoPts；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LASERLTGAINFROMTWOPTS",
+   "_t": "T2"
+  },
+  {
+   "name": "PackLtExpDecay",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PackLtExpDecay.st",
+   "function_tags": [
+    "枕式包装机低温深冷",
+    "ExpDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PackLtExpDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PACKLTEXPDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "PolymerHsFirstOrderStep",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\PolymerHsFirstOrderStep.st",
+   "function_tags": [
+    "聚合反应釜高速重载",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PolymerHsFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "POLYMERHSFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "WeighHtBumplessTransfer",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\WeighHtBumplessTransfer.st",
+   "function_tags": [
+    "多头组合秤高温高压",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WeighHtBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WEIGHHTBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "FreezeLtPercentChange",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\FreezeLtPercentChange.st",
+   "function_tags": [
+    "螺旋速冻机低温深冷",
+    "PercentChange"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FreezeLtPercentChange；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FREEZELTPERCENTCHANGE",
+   "_t": "T2"
+  },
+  {
+   "name": "FurnaceSanSnrDb",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\FurnaceSanSnrDb.st",
+   "function_tags": [
+    "步进式加热炉卫生洁净",
+    "SnrDb"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FurnaceSanSnrDb；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FURNACESANSNRDB",
+   "_t": "T2"
+  },
+  {
+   "name": "FreezeSanEwmaAlpha",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\FreezeSanEwmaAlpha.st",
+   "function_tags": [
+    "螺旋速冻机卫生洁净",
+    "EwmaAlpha"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FreezeSanEwmaAlpha；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FREEZESANEWMAALPHA",
+   "_t": "T2"
+  },
+  {
+   "name": "TransformerHsTauFromTwoSamples",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\TransformerHsTauFromTwoSamples.st",
+   "function_tags": [
+    "电力变压器高速重载",
+    "TauFromTwoSamples"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 TransformerHsTauFromTwoSamples；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "TRANSFORMERHSTAUFROMTWOSAMPLES",
+   "_t": "T2"
+  },
+  {
+   "name": "SewerExSetpointRamp",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\SewerExSetpointRamp.st",
+   "function_tags": [
+    "排水管网防爆防腐",
+    "SetpointRamp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SewerExSetpointRamp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SEWEREXSETPOINTRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "PaperExDiffAbs",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PaperExDiffAbs.st",
+   "function_tags": [
+    "造纸机防爆防腐",
+    "DiffAbs"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PaperExDiffAbs；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PAPEREXDIFFABS",
+   "_t": "T2"
+  },
+  {
+   "name": "BrewLtSlopeLimit",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\BrewLtSlopeLimit.st",
+   "function_tags": [
+    "啤酒糖化罐低温深冷",
+    "SlopeLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BrewLtSlopeLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BREWLTSLOPELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "PrintHtFirstOrderStep",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PrintHtFirstOrderStep.st",
+   "function_tags": [
+    "凹版印刷机高温高压",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PrintHtFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRINTHTFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "SterilExTauFromTwoSamples",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\SterilExTauFromTwoSamples.st",
+   "function_tags": [
+    "超高温灭菌机防爆防腐",
+    "TauFromTwoSamples"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SterilExTauFromTwoSamples；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "STERILEXTAUFROMTWOSAMPLES",
+   "_t": "T2"
+  },
+  {
+   "name": "CvdLtQuantStep",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\CvdLtQuantStep.st",
+   "function_tags": [
+    "化学气相沉积低温深冷",
+    "QuantStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CvdLtQuantStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CVDLTQUANTSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "BrewExFeedforwardGain",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\BrewExFeedforwardGain.st",
+   "function_tags": [
+    "啤酒糖化罐防爆防腐",
+    "FeedforwardGain"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BrewExFeedforwardGain；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BREWEXFEEDFORWARDGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "WeighHtTimeToLimit",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\WeighHtTimeToLimit.st",
+   "function_tags": [
+    "多头组合秤高温高压",
+    "TimeToLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WeighHtTimeToLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WEIGHHTTIMETOLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "ClarifierHtQuantStep",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\ClarifierHtQuantStep.st",
+   "function_tags": [
+    "辐流式沉淀池高温高压",
+    "QuantStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ClarifierHtQuantStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CLARIFIERHTQUANTSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "LatheLtWeightedAvg",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LatheLtWeightedAvg.st",
+   "function_tags": [
+    "数控车床低温深冷",
+    "WeightedAvg"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LatheLtWeightedAvg；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LATHELTWEIGHTEDAVG",
+   "_t": "T2"
+  },
+  {
+   "name": "InverterHsSetpointRamp",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\InverterHsSetpointRamp.st",
+   "function_tags": [
+    "光伏逆变器高速重载",
+    "SetpointRamp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 InverterHsSetpointRamp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "INVERTERHSSETPOINTRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "ConveyMineSanSnrDb",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\ConveyMineSanSnrDb.st",
+   "function_tags": [
+    "矿用皮带卫生洁净",
+    "SnrDb"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ConveyMineSanSnrDb；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CONVEYMINESANSNRDB",
+   "_t": "T2"
+  },
+  {
+   "name": "UpsHtRatioPct",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\UpsHtRatioPct.st",
+   "function_tags": [
+    "在线式UPS高温高压",
+    "RatioPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UpsHtRatioPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UPSHTRATIOPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "PrintHtSnrDb",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PrintHtSnrDb.st",
+   "function_tags": [
+    "凹版印刷机高温高压",
+    "SnrDb"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PrintHtSnrDb；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRINTHTSNRDB",
+   "_t": "T2"
+  },
+  {
+   "name": "ExtractExSnrDb",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\ExtractExSnrDb.st",
+   "function_tags": [
+    "萃取塔防爆防腐",
+    "SnrDb"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ExtractExSnrDb；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "EXTRACTEXSNRDB",
+   "_t": "T2"
+  },
+  {
+   "name": "EtchExTimeToLimit",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\EtchExTimeToLimit.st",
+   "function_tags": [
+    "等离子刻蚀机防爆防腐",
+    "TimeToLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 EtchExTimeToLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ETCHEXTIMETOLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "WeldHsThermalOverload",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\WeldHsThermalOverload.st",
+   "function_tags": [
+    "弧焊机器人高速重载",
+    "ThermalOverload"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WeldHsThermalOverload；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WELDHSTHERMALOVERLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "CrackerLtInverseTime",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\CrackerLtInverseTime.st",
+   "function_tags": [
+    "乙烯裂解炉低温深冷",
+    "InverseTime"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CrackerLtInverseTime；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CRACKERLTINVERSETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "ColdChainVfdPidIntegral",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ColdChainVfdPidIntegral.st",
+   "function_tags": [
+    "冷库制冷变频调速",
+    "PidIntegral"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ColdChainVfdPidIntegral；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "COLDCHAINVFDPIDINTEGRAL",
+   "_t": "T2"
+  },
+  {
+   "name": "HvacSanTauFromTwoSamples",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\HvacSanTauFromTwoSamples.st",
+   "function_tags": [
+    "中央空调机组卫生洁净",
+    "TauFromTwoSamples"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 HvacSanTauFromTwoSamples；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "HVACSANTAUFROMTWOSAMPLES",
+   "_t": "T2"
+  },
+  {
+   "name": "PumpBldVfdFilterAttenuation",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\PumpBldVfdFilterAttenuation.st",
+   "function_tags": [
+    "楼宇循环水泵变频调速",
+    "FilterAttenuation"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PumpBldVfdFilterAttenuation；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PUMPBLDVFDFILTERATTENUATION",
+   "_t": "T2"
+  },
+  {
+   "name": "AerationSanTempComp",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\AerationSanTempComp.st",
+   "function_tags": [
+    "鼓风曝气池卫生洁净",
+    "TempComp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AerationSanTempComp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "AERATIONSANTEMPCOMP",
+   "_t": "T2"
+  },
+  {
+   "name": "UfExPowerFromE",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\UfExPowerFromE.st",
+   "function_tags": [
+    "超滤膜组件防爆防腐",
+    "PowerFromE"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UfExPowerFromE；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UFEXPOWERFROME",
+   "_t": "T2"
+  },
+  {
+   "name": "ConverterHsCylinderForce",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\ConverterHsCylinderForce.st",
+   "function_tags": [
+    "顶吹转炉高速重载",
+    "CylinderForce"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ConverterHsCylinderForce；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CONVERTERHSCYLINDERFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "FillHsFirstOrderStep",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\FillHsFirstOrderStep.st",
+   "function_tags": [
+    "旋转灌装机高速重载",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:05:20+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FillHsFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FILLHSFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "PackExTempComp",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PackExTempComp.st",
+   "function_tags": [
+    "枕式包装机防爆防腐",
+    "TempComp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PackExTempComp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PACKEXTEMPCOMP",
+   "_t": "T2"
+  },
+  {
+   "name": "DosingHsRatioPct",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\DosingHsRatioPct.st",
+   "function_tags": [
+    "自动加药系统高速重载",
+    "RatioPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DosingHsRatioPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DOSINGHSRATIOPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "LightHsBumplessTransfer",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\LightHsBumplessTransfer.st",
+   "function_tags": [
+    "智能照明系统高速重载",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LightHsBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LIGHTHSBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "AerationLtFeedforwardGain",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\AerationLtFeedforwardGain.st",
+   "function_tags": [
+    "鼓风曝气池低温深冷",
+    "FeedforwardGain"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AerationLtFeedforwardGain；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "AERATIONLTFEEDFORWARDGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "ExtrudeExBumplessTransfer",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ExtrudeExBumplessTransfer.st",
+   "function_tags": [
+    "单螺杆挤出机防爆防腐",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ExtrudeExBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "EXTRUDEEXBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "TransformerVfdExpDecay",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\TransformerVfdExpDecay.st",
+   "function_tags": [
+    "电力变压器变频调速",
+    "ExpDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 TransformerVfdExpDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "TRANSFORMERVFDEXPDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "SteelSanSetpointRamp",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\SteelSanSetpointRamp.st",
+   "function_tags": [
+    "钢铁产线卫生洁净",
+    "SetpointRamp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SteelSanSetpointRamp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "STEELSANSETPOINTRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "DairyExPercentChange",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DairyExPercentChange.st",
+   "function_tags": [
+    "巴氏杀菌机防爆防腐",
+    "PercentChange"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DairyExPercentChange；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DAIRYEXPERCENTCHANGE",
+   "_t": "T2"
+  },
+  {
+   "name": "CrackerVfdMovingAvg",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\CrackerVfdMovingAvg.st",
+   "function_tags": [
+    "乙烯裂解炉变频调速",
+    "MovingAvg"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CrackerVfdMovingAvg；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CRACKERVFDMOVINGAVG",
+   "_t": "T2"
+  },
+  {
+   "name": "AhuExDbRatio",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\AhuExDbRatio.st",
+   "function_tags": [
+    "组合式空调箱防爆防腐",
+    "DbRatio"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AhuExDbRatio；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "AHUEXDBRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "LatheSanPressureDrop",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LatheSanPressureDrop.st",
+   "function_tags": [
+    "数控车床卫生洁净",
+    "PressureDrop"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LatheSanPressureDrop；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LATHESANPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "BoilerPwrLtEfficiency",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\BoilerPwrLtEfficiency.st",
+   "function_tags": [
+    "燃煤锅炉低温深冷",
+    "Efficiency"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BoilerPwrLtEfficiency；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BOILERPWRLTEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "SteelExTempComp",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\SteelExTempComp.st",
+   "function_tags": [
+    "钢铁产线防爆防腐",
+    "TempComp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SteelExTempComp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "STEELEXTEMPCOMP",
+   "_t": "T2"
+  },
+  {
+   "name": "PressMExDbRatio",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PressMExDbRatio.st",
+   "function_tags": [
+    "液压压力机防爆防腐",
+    "DbRatio"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PressMExDbRatio；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRESSMEXDBRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "SinterExEfficiency",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\SinterExEfficiency.st",
+   "function_tags": [
+    "带式烧结机防爆防腐",
+    "Efficiency"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SinterExEfficiency；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SINTEREXEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "CncVfdSqrtScale",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\CncVfdSqrtScale.st",
+   "function_tags": [
+    "数控加工中心变频调速",
+    "SqrtScale"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CncVfdSqrtScale；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CNCVFDSQRTSCALE",
+   "_t": "T2"
+  },
+  {
+   "name": "FlotatExFeedforwardGain",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\FlotatExFeedforwardGain.st",
+   "function_tags": [
+    "浮选机防爆防腐",
+    "FeedforwardGain"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FlotatExFeedforwardGain；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FLOTATEXFEEDFORWARDGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "LatheHsSlopeLimit",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LatheHsSlopeLimit.st",
+   "function_tags": [
+    "数控车床高速重载",
+    "SlopeLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LatheHsSlopeLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LATHEHSSLOPELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "UpsSanLogDecay",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\UpsSanLogDecay.st",
+   "function_tags": [
+    "在线式UPS卫生洁净",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UpsSanLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UPSSANLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "LatheVfdCylinderForce",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LatheVfdCylinderForce.st",
+   "function_tags": [
+    "数控车床变频调速",
+    "CylinderForce"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LatheVfdCylinderForce；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LATHEVFDCYLINDERFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "PaperHtFirstOrderStep",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PaperHtFirstOrderStep.st",
+   "function_tags": [
+    "造纸机高温高压",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PaperHtFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PAPERHTFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "BatteryLtFeedforwardGain",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\BatteryLtFeedforwardGain.st",
+   "function_tags": [
+    "储能电池簇低温深冷",
+    "FeedforwardGain"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BatteryLtFeedforwardGain；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BATTERYLTFEEDFORWARDGAIN",
+   "_t": "T2"
+  },
+  {
+   "name": "ElevBldExBumplessTransfer",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\ElevBldExBumplessTransfer.st",
+   "function_tags": [
+    "乘客电梯防爆防腐",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ElevBldExBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ELEVBLDEXBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "UpsLtFilterAttenuation",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\UpsLtFilterAttenuation.st",
+   "function_tags": [
+    "在线式UPS低温深冷",
+    "FilterAttenuation"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UpsLtFilterAttenuation；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UPSLTFILTERATTENUATION",
+   "_t": "T2"
+  },
+  {
+   "name": "ExtrudeHsRatioPct",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ExtrudeHsRatioPct.st",
+   "function_tags": [
+    "单螺杆挤出机高速重载",
+    "RatioPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ExtrudeHsRatioPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "EXTRUDEHSRATIOPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "ThickenLtLogDecay",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\ThickenLtLogDecay.st",
+   "function_tags": [
+    "浓密机低温深冷",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ThickenLtLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "THICKENLTLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "AbsorbSanNoiseBandSigma",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\AbsorbSanNoiseBandSigma.st",
+   "function_tags": [
+    "填料吸收塔卫生洁净",
+    "NoiseBandSigma"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 AbsorbSanNoiseBandSigma；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ABSORBSANNOISEBANDSIGMA",
+   "_t": "T2"
+  },
+  {
+   "name": "DyeLtGainFromTwoPts",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DyeLtGainFromTwoPts.st",
+   "function_tags": [
+    "溢流染色机低温深冷",
+    "GainFromTwoPts"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DyeLtGainFromTwoPts；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DYELTGAINFROMTWOPTS",
+   "_t": "T2"
+  },
+  {
+   "name": "CleanHsSnrDb",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\CleanHsSnrDb.st",
+   "function_tags": [
+    "晶圆清洗机高速重载",
+    "SnrDb"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CleanHsSnrDb；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CLEANHSSNRDB",
+   "_t": "T2"
+  },
+  {
+   "name": "ThickenHsInvResistance",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\ThickenHsInvResistance.st",
+   "function_tags": [
+    "浓密机高速重载",
+    "InvResistance"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ThickenHsInvResistance；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "THICKENHSINVRESISTANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "InjectionVfdLinearInterp",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\InjectionVfdLinearInterp.st",
+   "function_tags": [
+    "注塑机变频调速",
+    "LinearInterp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 InjectionVfdLinearInterp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "INJECTIONVFDLINEARINTERP",
+   "_t": "T2"
+  },
+  {
+   "name": "ProbeExThermalOverload",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\ProbeExThermalOverload.st",
+   "function_tags": [
+    "自动探针台防爆防腐",
+    "ThermalOverload"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ProbeExThermalOverload；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PROBEEXTHERMALOVERLOAD",
+   "_t": "T2"
+  },
+  {
+   "name": "ExtrudeExRmsTwo",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ExtrudeExRmsTwo.st",
+   "function_tags": [
+    "单螺杆挤出机防爆防腐",
+    "RmsTwo"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ExtrudeExRmsTwo；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "EXTRUDEEXRMSTWO",
+   "_t": "T2"
+  },
+  {
+   "name": "InverterVfdMovingRms",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\InverterVfdMovingRms.st",
+   "function_tags": [
+    "光伏逆变器变频调速",
+    "MovingRms"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 InverterVfdMovingRms；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "INVERTERVFDMOVINGRMS",
+   "_t": "T2"
+  },
+  {
+   "name": "GeneratorHtCascadeRatio",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\GeneratorHtCascadeRatio.st",
+   "function_tags": [
+    "同步发电机高温高压",
+    "CascadeRatio"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 GeneratorHtCascadeRatio；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "GENERATORHTCASCADERATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "ElevBldLtTauFromTwoSamples",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\ElevBldLtTauFromTwoSamples.st",
+   "function_tags": [
+    "乘客电梯低温深冷",
+    "TauFromTwoSamples"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ElevBldLtTauFromTwoSamples；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ELEVBLDLTTAUFROMTWOSAMPLES",
+   "_t": "T2"
+  },
+  {
+   "name": "LatheVfdPressureDrop",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LatheVfdPressureDrop.st",
+   "function_tags": [
+    "数控车床变频调速",
+    "PressureDrop"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LatheVfdPressureDrop；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LATHEVFDPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "WeighSanPressureDrop",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\WeighSanPressureDrop.st",
+   "function_tags": [
+    "多头组合秤卫生洁净",
+    "PressureDrop"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WeighSanPressureDrop；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WEIGHSANPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "GreenhseHsMovingAvg",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\GreenhseHsMovingAvg.st",
+   "function_tags": [
+    "智能温室高速重载",
+    "MovingAvg"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 GreenhseHsMovingAvg；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "GREENHSEHSMOVINGAVG",
+   "_t": "T2"
+  },
+  {
+   "name": "CncHsDerivativeKick",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\CncHsDerivativeKick.st",
+   "function_tags": [
+    "数控加工中心高速重载",
+    "DerivativeKick"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CncHsDerivativeKick；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CNCHSDERIVATIVEKICK",
+   "_t": "T2"
+  },
+  {
+   "name": "LithoHtFilterAttenuation",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\LithoHtFilterAttenuation.st",
+   "function_tags": [
+    "步进式光刻机高温高压",
+    "FilterAttenuation"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LithoHtFilterAttenuation；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LITHOHTFILTERATTENUATION",
+   "_t": "T2"
+  },
+  {
+   "name": "DyeLtInvResistance",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DyeLtInvResistance.st",
+   "function_tags": [
+    "溢流染色机低温深冷",
+    "InvResistance"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DyeLtInvResistance；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DYELTINVRESISTANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "BlastFurnSanPercentChange",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\BlastFurnSanPercentChange.st",
+   "function_tags": [
+    "炼铁高炉卫生洁净",
+    "PercentChange"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BlastFurnSanPercentChange；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BLASTFURNSANPERCENTCHANGE",
+   "_t": "T2"
+  },
+  {
+   "name": "DairyHtOvershootZeta",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DairyHtOvershootZeta.st",
+   "function_tags": [
+    "巴氏杀菌机高温高压",
+    "OvershootZeta"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DairyHtOvershootZeta；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DAIRYHTOVERSHOOTZETA",
+   "_t": "T2"
+  },
+  {
+   "name": "ThickenVfdFirstOrderStep",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\ThickenVfdFirstOrderStep.st",
+   "function_tags": [
+    "浓密机变频调速",
+    "FirstOrderStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ThickenVfdFirstOrderStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "THICKENVFDFIRSTORDERSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "ColdChainExTimeToLimit",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ColdChainExTimeToLimit.st",
+   "function_tags": [
+    "冷库制冷防爆防腐",
+    "TimeToLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ColdChainExTimeToLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "COLDCHAINEXTIMETOLIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "LightVfdTempComp",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\LightVfdTempComp.st",
+   "function_tags": [
+    "智能照明系统变频调速",
+    "TempComp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LightVfdTempComp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LIGHTVFDTEMPCOMP",
+   "_t": "T2"
+  },
+  {
+   "name": "EtchSanFlowOrifice",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\EtchSanFlowOrifice.st",
+   "function_tags": [
+    "等离子刻蚀机卫生洁净",
+    "FlowOrifice"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 EtchSanFlowOrifice；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ETCHSANFLOWORIFICE",
+   "_t": "T2"
+  },
+  {
+   "name": "WindSanGainFromTwoPts",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\WindSanGainFromTwoPts.st",
+   "function_tags": [
+    "风力发电机组卫生洁净",
+    "GainFromTwoPts"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WindSanGainFromTwoPts；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WINDSANGAINFROMTWOPTS",
+   "_t": "T2"
+  },
+  {
+   "name": "LaserLtPressureDrop",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LaserLtPressureDrop.st",
+   "function_tags": [
+    "激光切割机低温深冷",
+    "PressureDrop"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LaserLtPressureDrop；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LASERLTPRESSUREDROP",
+   "_t": "T2"
+  },
+  {
+   "name": "LaserVfdScanPhaseLag",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LaserVfdScanPhaseLag.st",
+   "function_tags": [
+    "激光切割机变频调速",
+    "ScanPhaseLag"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LaserVfdScanPhaseLag；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LASERVFDSCANPHASELAG",
+   "_t": "T2"
+  },
+  {
+   "name": "TransformerVfdEnergyKwh",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\TransformerVfdEnergyKwh.st",
+   "function_tags": [
+    "电力变压器变频调速",
+    "EnergyKwh"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 TransformerVfdEnergyKwh；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "TRANSFORMERVFDENERGYKWH",
+   "_t": "T2"
+  },
+  {
+   "name": "TransformerHtBumplessTransfer",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\TransformerHtBumplessTransfer.st",
+   "function_tags": [
+    "电力变压器高温高压",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 TransformerHtBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "TRANSFORMERHTBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "RoHsTauFromTwoSamples",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\RoHsTauFromTwoSamples.st",
+   "function_tags": [
+    "反渗透膜堆高速重载",
+    "TauFromTwoSamples"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 RoHsTauFromTwoSamples；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "ROHSTAUFROMTWOSAMPLES",
+   "_t": "T2"
+  },
+  {
+   "name": "WeighVfdLinearInterp",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\WeighVfdLinearInterp.st",
+   "function_tags": [
+    "多头组合秤变频调速",
+    "LinearInterp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WeighVfdLinearInterp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WEIGHVFDLINEARINTERP",
+   "_t": "T2"
+  },
+  {
+   "name": "DosingHtTauFromTwoSamples",
+   "category": "DL_Water",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Water\\DosingHtTauFromTwoSamples.st",
+   "function_tags": [
+    "自动加药系统高温高压",
+    "TauFromTwoSamples"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DosingHtTauFromTwoSamples；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DOSINGHTTAUFROMTWOSAMPLES",
+   "_t": "T2"
+  },
+  {
+   "name": "LightLtFlowOrifice",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\LightLtFlowOrifice.st",
+   "function_tags": [
+    "智能照明系统低温深冷",
+    "FlowOrifice"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LightLtFlowOrifice；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LIGHTLTFLOWORIFICE",
+   "_t": "T2"
+  },
+  {
+   "name": "InverterSanLinearInterp",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\InverterSanLinearInterp.st",
+   "function_tags": [
+    "光伏逆变器卫生洁净",
+    "LinearInterp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 InverterSanLinearInterp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "INVERTERSANLINEARINTERP",
+   "_t": "T2"
+  },
+  {
+   "name": "LaserHtPowerFromE",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LaserHtPowerFromE.st",
+   "function_tags": [
+    "激光切割机高温高压",
+    "PowerFromE"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LaserHtPowerFromE；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LASERHTPOWERFROME",
+   "_t": "T2"
+  },
+  {
+   "name": "ConverterHtEfficiency",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\ConverterHtEfficiency.st",
+   "function_tags": [
+    "顶吹转炉高温高压",
+    "Efficiency"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ConverterHtEfficiency；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CONVERTERHTEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "WeldHtFillLevel",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\WeldHtFillLevel.st",
+   "function_tags": [
+    "弧焊机器人高温高压",
+    "FillLevel"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WeldHtFillLevel；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WELDHTFILLLEVEL",
+   "_t": "T2"
+  },
+  {
+   "name": "DyeExPowerFromE",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DyeExPowerFromE.st",
+   "function_tags": [
+    "溢流染色机防爆防腐",
+    "PowerFromE"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DyeExPowerFromE；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DYEEXPOWERFROME",
+   "_t": "T2"
+  },
+  {
+   "name": "CrackerLtDerivativeKick",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\CrackerLtDerivativeKick.st",
+   "function_tags": [
+    "乙烯裂解炉低温深冷",
+    "DerivativeKick"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CrackerLtDerivativeKick；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CRACKERLTDERIVATIVEKICK",
+   "_t": "T2"
+  },
+  {
+   "name": "FlotatSanFillLevel",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\FlotatSanFillLevel.st",
+   "function_tags": [
+    "浮选机卫生洁净",
+    "FillLevel"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FlotatSanFillLevel；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FLOTATSANFILLLEVEL",
+   "_t": "T2"
+  },
+  {
+   "name": "CrackerSanLinearInterp",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\CrackerSanLinearInterp.st",
+   "function_tags": [
+    "乙烯裂解炉卫生洁净",
+    "LinearInterp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CrackerSanLinearInterp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CRACKERSANLINEARINTERP",
+   "_t": "T2"
+  },
+  {
+   "name": "PackLtSetpointRamp",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PackLtSetpointRamp.st",
+   "function_tags": [
+    "枕式包装机低温深冷",
+    "SetpointRamp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PackLtSetpointRamp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PACKLTSETPOINTRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "BatteryLtRmsTwo",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\BatteryLtRmsTwo.st",
+   "function_tags": [
+    "储能电池簇低温深冷",
+    "RmsTwo"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BatteryLtRmsTwo；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BATTERYLTRMSTWO",
+   "_t": "T2"
+  },
+  {
+   "name": "PrintExQuantStep",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PrintExQuantStep.st",
+   "function_tags": [
+    "凹版印刷机防爆防腐",
+    "QuantStep"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PrintExQuantStep；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRINTEXQUANTSTEP",
+   "_t": "T2"
+  },
+  {
+   "name": "PumpBldExClampPct",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\PumpBldExClampPct.st",
+   "function_tags": [
+    "楼宇循环水泵防爆防腐",
+    "ClampPct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PumpBldExClampPct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PUMPBLDEXCLAMPPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "ExtrudeExLogDecay",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ExtrudeExLogDecay.st",
+   "function_tags": [
+    "单螺杆挤出机防爆防腐",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ExtrudeExLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "EXTRUDEEXLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "BrewVfdDerivativeKick",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\BrewVfdDerivativeKick.st",
+   "function_tags": [
+    "啤酒糖化罐变频调速",
+    "DerivativeKick"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BrewVfdDerivativeKick；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BREWVFDDERIVATIVEKICK",
+   "_t": "T2"
+  },
+  {
+   "name": "HoistVfdEnergyKwh",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\HoistVfdEnergyKwh.st",
+   "function_tags": [
+    "矿井提升机变频调速",
+    "EnergyKwh"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 HoistVfdEnergyKwh；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "HOISTVFDENERGYKWH",
+   "_t": "T2"
+  },
+  {
+   "name": "BrewHtEfficiency",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\BrewHtEfficiency.st",
+   "function_tags": [
+    "啤酒糖化罐高温高压",
+    "Efficiency"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 BrewHtEfficiency；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "BREWHTEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "CoolingPwrSanLotYieldRate",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\CoolingPwrSanLotYieldRate.st",
+   "function_tags": [
+    "核岛冷却卫生洁净",
+    "LotYieldRate"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CoolingPwrSanLotYieldRate；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "COOLINGPWRSANLOTYIELDRATE",
+   "_t": "T2"
+  },
+  {
+   "name": "FurnaceExInverseTime",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\FurnaceExInverseTime.st",
+   "function_tags": [
+    "步进式加热炉防爆防腐",
+    "InverseTime"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FurnaceExInverseTime；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FURNACEEXINVERSETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "DyeExDiffAbs",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DyeExDiffAbs.st",
+   "function_tags": [
+    "溢流染色机防爆防腐",
+    "DiffAbs"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DyeExDiffAbs；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DYEEXDIFFABS",
+   "_t": "T2"
+  },
+  {
+   "name": "LithoLtSetpointRamp",
+   "category": "DL_Semi",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Semi\\LithoLtSetpointRamp.st",
+   "function_tags": [
+    "步进式光刻机低温深冷",
+    "SetpointRamp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LithoLtSetpointRamp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LITHOLTSETPOINTRAMP",
+   "_t": "T2"
+  },
+  {
+   "name": "InverterSanLogDecay",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\InverterSanLogDecay.st",
+   "function_tags": [
+    "光伏逆变器卫生洁净",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 InverterSanLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "INVERTERSANLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "FillHsSnrDb",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\FillHsSnrDb.st",
+   "function_tags": [
+    "旋转灌装机高速重载",
+    "SnrDb"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 FillHsSnrDb；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "FILLHSSNRDB",
+   "_t": "T2"
+  },
+  {
+   "name": "MiningSanTempComp",
+   "category": "DL_Mining",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Mining\\MiningSanTempComp.st",
+   "function_tags": [
+    "露天矿卫生洁净",
+    "TempComp"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 MiningSanTempComp；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "MININGSANTEMPCOMP",
+   "_t": "T2"
+  },
+  {
+   "name": "PressMHtCylinderForce",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PressMHtCylinderForce.st",
+   "function_tags": [
+    "液压压力机高温高压",
+    "CylinderForce"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PressMHtCylinderForce；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PRESSMHTCYLINDERFORCE",
+   "_t": "T2"
+  },
+  {
+   "name": "CrackerHsPercentChange",
+   "category": "DL_Chem",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Chem\\CrackerHsPercentChange.st",
+   "function_tags": [
+    "乙烯裂解炉高速重载",
+    "PercentChange"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 CrackerHsPercentChange；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CRACKERHSPERCENTCHANGE",
+   "_t": "T2"
+  },
+  {
+   "name": "SterilVfdPidIntegral",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\SterilVfdPidIntegral.st",
+   "function_tags": [
+    "超高温灭菌机变频调速",
+    "PidIntegral"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SterilVfdPidIntegral；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "STERILVFDPIDINTEGRAL",
+   "_t": "T2"
+  },
+  {
+   "name": "ExtrudeHsInverseTime",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ExtrudeHsInverseTime.st",
+   "function_tags": [
+    "单螺杆挤出机高速重载",
+    "InverseTime"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ExtrudeHsInverseTime；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "EXTRUDEHSINVERSETIME",
+   "_t": "T2"
+  },
+  {
+   "name": "SterilHtDbRatio",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\SterilHtDbRatio.st",
+   "function_tags": [
+    "超高温灭菌机高温高压",
+    "DbRatio"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SterilHtDbRatio；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "STERILHTDBRATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "GreenhseVfdSlopeLimit",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\GreenhseVfdSlopeLimit.st",
+   "function_tags": [
+    "智能温室变频调速",
+    "SlopeLimit"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 GreenhseVfdSlopeLimit；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "GREENHSEVFDSLOPELIMIT",
+   "_t": "T2"
+  },
+  {
+   "name": "ConverterSanEfficiency",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\ConverterSanEfficiency.st",
+   "function_tags": [
+    "顶吹转炉卫生洁净",
+    "Efficiency"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ConverterSanEfficiency；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CONVERTERSANEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "PumpBldVfdCascadeRatio",
+   "category": "DL_Building",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Building\\PumpBldVfdCascadeRatio.st",
+   "function_tags": [
+    "楼宇循环水泵变频调速",
+    "CascadeRatio"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PumpBldVfdCascadeRatio；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PUMPBLDVFDCASCADERATIO",
+   "_t": "T2"
+  },
+  {
+   "name": "WindLtLogDecay",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\WindLtLogDecay.st",
+   "function_tags": [
+    "风力发电机组低温深冷",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WindLtLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WINDLTLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "ConverterExPowerFromE",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\ConverterExPowerFromE.st",
+   "function_tags": [
+    "顶吹转炉防爆防腐",
+    "PowerFromE"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ConverterExPowerFromE；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CONVERTEREXPOWERFROME",
+   "_t": "T2"
+  },
+  {
+   "name": "DairyHtInvResistance",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\DairyHtInvResistance.st",
+   "function_tags": [
+    "巴氏杀菌机高温高压",
+    "InvResistance"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 DairyHtInvResistance；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "DAIRYHTINVRESISTANCE",
+   "_t": "T2"
+  },
+  {
+   "name": "SterilHsEwmaAlpha",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\SterilHsEwmaAlpha.st",
+   "function_tags": [
+    "超高温灭菌机高速重载",
+    "EwmaAlpha"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SterilHsEwmaAlpha；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "STERILHSEWMAALPHA",
+   "_t": "T2"
+  },
+  {
+   "name": "ConverterVfdLogDecay",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\ConverterVfdLogDecay.st",
+   "function_tags": [
+    "顶吹转炉变频调速",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ConverterVfdLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "CONVERTERVFDLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "UpsVfdSqrtScale",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\UpsVfdSqrtScale.st",
+   "function_tags": [
+    "在线式UPS变频调速",
+    "SqrtScale"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 UpsVfdSqrtScale；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "UPSVFDSQRTSCALE",
+   "_t": "T2"
+  },
+  {
+   "name": "ColdChainLtBumplessTransfer",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\ColdChainLtBumplessTransfer.st",
+   "function_tags": [
+    "冷库制冷低温深冷",
+    "BumplessTransfer"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 ColdChainLtBumplessTransfer；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "COLDCHAINLTBUMPLESSTRANSFER",
+   "_t": "T2"
+  },
+  {
+   "name": "LaserVfdEfficiency",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\LaserVfdEfficiency.st",
+   "function_tags": [
+    "激光切割机变频调速",
+    "Efficiency"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 LaserVfdEfficiency；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "LASERVFDEFFICIENCY",
+   "_t": "T2"
+  },
+  {
+   "name": "InjectionLtSlopePct",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\InjectionLtSlopePct.st",
+   "function_tags": [
+    "注塑机低温深冷",
+    "SlopePct"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 InjectionLtSlopePct；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "INJECTIONLTSLOPEPCT",
+   "_t": "T2"
+  },
+  {
+   "name": "WindHtLogDecay",
+   "category": "DL_Power",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Power\\WindHtLogDecay.st",
+   "function_tags": [
+    "风力发电机组高温高压",
+    "LogDecay"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 WindHtLogDecay；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "WINDHTLOGDECAY",
+   "_t": "T2"
+  },
+  {
+   "name": "SinterVfdDiffAbs",
+   "category": "DL_Metall",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Metall\\SinterVfdDiffAbs.st",
+   "function_tags": [
+    "带式烧结机变频调速",
+    "DiffAbs"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 SinterVfdDiffAbs；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "SINTERVFDDIFFABS",
+   "_t": "T2"
+  },
+  {
+   "name": "PackVfdFillLevel",
+   "category": "DL_Machine",
+   "type": "FC",
+   "file_path": "C:\\Library\\DL_Machine\\PackVfdFillLevel.st",
+   "function_tags": [
+    "枕式包装机变频调速",
+    "FillLevel"
+   ],
+   "complexity": 3,
+   "registered_at": "2026-12-15T22:06:41+08:00",
+   "origin": {
+    "mode": "scenario-synth",
+    "source": "道莅自研 clean-room 自写（R246 四路径·C 虚拟场景，设备工况 PackVfdFillLevel；工程差异点已在文件头载明，量纲与公式为自设场景，未复制任何第三方代码）",
+    "license": "MIT",
+    "ref_tag": "R246"
+   },
+   "_key": "PACKVFDFILLLEVEL",
+   "_t": "T2"
   }
  ],
  "counts": {
@@ -776178,20 +782178,20 @@
   "DL_Electric": 213,
   "DL_Batch": 21,
   "DL_Auto": 897,
-  "DL_Building": 1386,
+  "DL_Building": 1414,
   "DL_Cement": 299,
   "DL_Ceramic": 299,
-  "DL_Chem": 1033,
-  "DL_Machine": 2302,
-  "DL_Metall": 1082,
-  "DL_Mining": 1017,
-  "DL_Power": 1231,
-  "DL_Water": 1057,
+  "DL_Chem": 1050,
+  "DL_Machine": 2413,
+  "DL_Metall": 1110,
+  "DL_Mining": 1040,
+  "DL_Power": 1277,
+  "DL_Water": 1085,
   "DL_Glass": 270,
   "DL_Light": 270,
   "DL_Paper": 270,
   "DL_Pharma": 540,
-  "DL_Semi": 1028,
+  "DL_Semi": 1047,
   "DL_Solar": 270,
   "DL_Textile": 270,
   "DL_Wood": 270
@@ -776204,5 +782204,5 @@
   "coverage": "100% (all components carry origin object)"
  },
  "library_version": "3.31.0",
- "total": 35548
+ "total": 35848
 }
