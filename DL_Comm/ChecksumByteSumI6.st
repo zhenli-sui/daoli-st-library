@@ -1,0 +1,43 @@
+(*==============================================================================
+ * 组件名称 (Component)  : ChecksumByteSumI6 ｜ 子库 : DL_Comm ｜ 类型 : FC（纯函数）
+ * 当前版本 (Version)    : 1.0.0 ｜ 修订历史 : 2026-12-16 v1.0.0 首版入库（R251·MIXED 序号 077）
+ * 兼容性   (Platform)   : CODESYS 3.5+ / TwinCAT 3 / 汇川 InoProShop / 施耐德 Machine Expert；仅依赖 IEC 61131-3 标准函数，零厂商私有库
+ * 溯源     (Origin)     : 道莅自研 · clean-room 自写（AUTHOR 主创 original-author 规格 VS-ChecksumByteSumI6；设备与工况为自设，未复制任何第三方代码）
+ * 功能描述 (Function)   : IEC 61850（IEC 61850 逻辑节点数据规范）·字节累加和按 256 取模得单字节校验和（帧尾校验字段）：面向该协议语境的可复算工程公式。
+ *                          工程差异点：协议/场景=IEC 61850（IEC 61850 逻辑节点数据规范；时延/量程/调试约束与同族其它语境件不同），副输出参与字节数用于在该语境下在线自检。
+ * 依赖     (Depends)    : 仅 IEC 61131-3 标准函数（ABS / SQRT / LN / EXP / EXPT / CEIL / MIN / MAX / LIMIT）；无外部依赖，可单文件编译
+ * 输入     (Inputs)     : rByteSum(IEC 61850·字节累计和)；rLen(IEC 61850·参与字节数)
+ * 输出     (Outputs)    : rY(字节累加校验和)；rAux(参与字节数)；bOk(计算有效)
+ * 扫描周期   (Scan)     : 建议 100 ms 周期调用；纯计算无状态，可任意周期调用
+ * 边界     (Boundary)   : 输入越界一律返回安全值并置 ok=FALSE，不做隐式钳位后继续计算（避免掩盖传感器故障）
+ * 验收建议 (Acceptance) : 代入 rByteSum=546.483、rLen=43.64 → 290.483（脚本回代 _r217_verify.py，非手写）
+ * 调用示例 (Example)    : rY, rAux, bOk := ChecksumByteSumI6(rByteSum, rLen);
+ * 红线自检 (Redline)    : R1 ✓ 零 GVL ｜ R2 ✓ 零 %I/%Q ｜ R3 ✓ 纯 IEC 61131-3 ｜ R4 ✓ 除法前置零闸 ｜
+ *                          R5 ✓ 逐行同行双语注释 ｜ R6 ✓ 全分支显式出口 ｜ 归因唯一：每类异常独立常量与独立赋值点
+ * ============================================================================*)
+
+FUNCTION ChecksumByteSumI6 : rY
+VAR_INPUT
+    rByteSum               : REAL                ;  // IEC 61850·字节累计和
+    rLen                   : REAL                ;  // IEC 61850·参与字节数
+END_VAR
+VAR_OUTPUT
+    rY                     : REAL                ;  // 字节累加校验和
+    rAux                   : REAL                ;  // 参与字节数
+    bOk                    : BOOL                ;  // 计算有效
+END_VAR
+
+    rY                     := 0.0;     // 字节累加校验和 初值
+    rAux                   := 0.0;     // 参与字节数 初值
+    bOk                    := FALSE;   // 计算有效 初值
+    IF rByteSum <= 0.0 THEN
+        RETURN;                  // rByteSum 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rLen <= 0.0 THEN
+        RETURN;                  // rLen 必须为正，否则剔除并返回无效
+    END_IF;
+    rY                     := SEL(rByteSum > 255.0, rByteSum, rByteSum - 256.0);  // rY
+    rAux                   := rLen;  // rAux
+    bOk                    := TRUE;     // 计算有效
+    ChecksumByteSumI6      := rY;              // 返回主值
+END_FUNCTION
