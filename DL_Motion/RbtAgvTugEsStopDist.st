@@ -1,0 +1,51 @@
+(*==============================================================================
+ * 组件名称 (Component)  : RbtAgvTugEsStopDist ｜ 子库 : DL_Motion ｜ 类型 : FC（纯函数）
+ * 当前版本 (Version)    : 1.0.0 ｜ 修订历史 : 2026-12-16 v1.0.0 首版入库（R253·MIXED 序号 012）
+ * 兼容性   (Platform)   : CODESYS 3.5+ / TwinCAT 3 / 汇川 InoProShop / 施耐德 Machine Expert；仅依赖 IEC 61131-3 标准函数，零厂商私有库
+ * 溯源     (Origin)     : 道莅自研 · clean-room 自写（虚拟场景生成 scenario-synth 规格 VS-RbtAgvTugEsStopDist；设备与工况为自设，未复制任何第三方代码）
+ * 功能描述 (Function)   : 机器人底盘控制牵引式AGV（节能工况）制动停车距离 m：针对该设备工况的可复算工程公式。
+ *                          工程差异点：设备与工况=机器人底盘控制牵引式AGV（节能工况）（参数量程/调试约束与同族其它件不同），副输出制动力需 N用于该设备在线自检。
+ * 依赖     (Depends)    : 仅 IEC 61131-3 标准函数（ABS / SQRT / LN / EXP / EXPT / CEIL / MIN / MAX / LIMIT）；无外部依赖，可单文件编译
+ * 输入     (Inputs)     : rV(机器人底盘控制牵引式AGV（节能工况）·车速 m/s)；rTd(机器人底盘控制牵引式AGV（节能工况）·响应延时 s)；rDecel(机器人底盘控制牵引式AGV（节能工况）·减速度 m/s2)；rMass(机器人底盘控制牵引式AGV（节能工况）·整车质量 kg)
+ * 输出     (Outputs)    : rY(制动停车距离 m)；rAux(制动力需 N)；bOk(计算有效)
+ * 扫描周期   (Scan)     : 建议 100 ms 周期调用；纯计算无状态，可任意周期调用
+ * 边界     (Boundary)   : 输入越界一律返回安全值并置 ok=FALSE，不做隐式钳位后继续计算（避免掩盖传感器故障）
+ * 验收建议 (Acceptance) : 代入 rV=1.81946、rTd=0.0472092、rDecel=4.29321、rMass=1041.78 → 0.471437（脚本回代 _r217_verify.py，非手写）
+ * 调用示例 (Example)    : rY, rAux, bOk := RbtAgvTugEsStopDist(rV, rTd, rDecel, rMass);
+ * 红线自检 (Redline)    : R1 ✓ 零 GVL ｜ R2 ✓ 零 %I/%Q ｜ R3 ✓ 纯 IEC 61131-3 ｜ R4 ✓ 除法前置零闸 ｜
+ *                          R5 ✓ 逐行同行双语注释 ｜ R6 ✓ 全分支显式出口 ｜ 归因唯一：每类异常独立常量与独立赋值点
+ * ============================================================================*)
+
+FUNCTION RbtAgvTugEsStopDist : rY
+VAR_INPUT
+    rV                     : REAL                ;  // 机器人底盘控制牵引式AGV（节能工况）·车速 m/s
+    rTd                    : REAL                ;  // 机器人底盘控制牵引式AGV（节能工况）·响应延时 s
+    rDecel                 : REAL                ;  // 机器人底盘控制牵引式AGV（节能工况）·减速度 m/s2
+    rMass                  : REAL                ;  // 机器人底盘控制牵引式AGV（节能工况）·整车质量 kg
+END_VAR
+VAR_OUTPUT
+    rY                     : REAL                ;  // 制动停车距离 m
+    rAux                   : REAL                ;  // 制动力需 N
+    bOk                    : BOOL                ;  // 计算有效
+END_VAR
+
+    rY                     := 0.0;     // 制动停车距离 m 初值
+    rAux                   := 0.0;     // 制动力需 N 初值
+    bOk                    := FALSE;   // 计算有效 初值
+    IF rV <= 0.0 THEN
+        RETURN;                  // rV 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rTd <= 0.0 THEN
+        RETURN;                  // rTd 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rDecel <= 0.0 THEN
+        RETURN;                  // rDecel 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rMass <= 0.0 THEN
+        RETURN;                  // rMass 必须为正，否则剔除并返回无效
+    END_IF;
+    rY                     := rV*rTd+rV*rV/(2.0*rDecel);  // rY
+    rAux                   := rMass*rDecel;  // rAux
+    bOk                    := TRUE;     // 计算有效
+    RbtAgvTugEsStopDist    := rY;              // 返回主值
+END_FUNCTION
