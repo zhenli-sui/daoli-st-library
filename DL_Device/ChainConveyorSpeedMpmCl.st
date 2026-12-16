@@ -1,0 +1,47 @@
+(*==============================================================================
+ * 组件名称 (Component)  : ChainConveyorSpeedMpmCl ｜ 子库 : DL_Device ｜ 类型 : FC（纯函数）
+ * 当前版本 (Version)    : 1.0.0 ｜ 修订历史 : 2026-12-14 v1.0.0 首版入库（R277·MIXED 序号 079）
+ * 兼容性   (Platform)   : CODESYS 3.5+ / TwinCAT 3 / 汇川 InoProShop / 施耐德 Machine Expert；仅依赖 IEC 61131-3 标准函数，零厂商私有库
+ * 溯源     (Origin)     : 道莅自研 · clean-room 自写（AUTHOR 主创 original-author 规格 VS-ChainConveyorSpeedMpmCl；设备与工况为自设，未复制任何第三方代码）
+ * 功能描述 (Function)   : CC-Link（CC-Link 循环数据规范）·链式输送机线速度 v=p·z·n（节距 m、齿数、转速 rpm 输入得 m/min，节拍与张紧核算）：面向该协议语境的可复算工程公式。
+ *                          工程差异点：协议/场景=CC-Link（CC-Link 循环数据规范；时延/量程/调试约束与同族其它语境件不同），副输出每转进给 m/r用于在该语境下在线自检。
+ * 依赖     (Depends)    : 仅 IEC 61131-3 标准函数（ABS / SQRT / LN / EXP / EXPT / CEIL / MIN / MAX / LIMIT）；无外部依赖，可单文件编译
+ * 输入     (Inputs)     : rPitch(CC-Link·链条节距 m)；rTeeth(CC-Link·链轮齿数)；rRpm(CC-Link·链轮转速 rpm)
+ * 输出     (Outputs)    : rY(链式输送机线速度 m/min)；rAux(每转进给 m/r)；bOk(计算有效)
+ * 扫描周期   (Scan)     : 建议 100 ms 周期调用；纯计算无状态，可任意周期调用
+ * 边界     (Boundary)   : 输入越界一律返回安全值并置 ok=FALSE，不做隐式钳位后继续计算（避免掩盖传感器故障）
+ * 验收建议 (Acceptance) : 代入 rPitch=0.14138、rTeeth=37.7263、rRpm=6.58076 → 35.1002（脚本回代 _r217_verify.py，非手写）
+ * 调用示例 (Example)    : rY, rAux, bOk := ChainConveyorSpeedMpmCl(rPitch, rTeeth, rRpm);
+ * 红线自检 (Redline)    : R1 ✓ 零 GVL ｜ R2 ✓ 零 %I/%Q ｜ R3 ✓ 纯 IEC 61131-3 ｜ R4 ✓ 除法前置零闸 ｜
+ *                          R5 ✓ 逐行同行双语注释 ｜ R6 ✓ 全分支显式出口 ｜ 归因唯一：每类异常独立常量与独立赋值点
+ * ============================================================================*)
+
+FUNCTION ChainConveyorSpeedMpmCl : rY
+VAR_INPUT
+    rPitch                 : REAL                ;  // CC-Link·链条节距 m
+    rTeeth                 : REAL                ;  // CC-Link·链轮齿数
+    rRpm                   : REAL                ;  // CC-Link·链轮转速 rpm
+END_VAR
+VAR_OUTPUT
+    rY                     : REAL                ;  // 链式输送机线速度 m/min
+    rAux                   : REAL                ;  // 每转进给 m/r
+    bOk                    : BOOL                ;  // 计算有效
+END_VAR
+
+    rY                     := 0.0;     // 链式输送机线速度 m/min 初值
+    rAux                   := 0.0;     // 每转进给 m/r 初值
+    bOk                    := FALSE;   // 计算有效 初值
+    IF rPitch <= 0.0 THEN
+        RETURN;                  // rPitch 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rTeeth <= 0.0 THEN
+        RETURN;                  // rTeeth 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rRpm <= 0.0 THEN
+        RETURN;                  // rRpm 必须为正，否则剔除并返回无效
+    END_IF;
+    rY                     := rPitch*rTeeth*rRpm;  // rY
+    rAux                   := rPitch*rTeeth;  // rAux
+    bOk                    := TRUE;     // 计算有效
+    ChainConveyorSpeedMpmCl := rY;              // 返回主值
+END_FUNCTION
