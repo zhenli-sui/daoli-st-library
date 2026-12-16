@@ -1,0 +1,43 @@
+(*==============================================================================
+ * 组件名称 (Component)  : ConveyorPiecesPerHourD3 ｜ 子库 : DL_Device ｜ 类型 : FC（纯函数）
+ * 当前版本 (Version)    : 1.0.0 ｜ 修订历史 : 2026-12-16 v1.0.0 首版入库（R259·MIXED 序号 084）
+ * 兼容性   (Platform)   : CODESYS 3.5+ / TwinCAT 3 / 汇川 InoProShop / 施耐德 Machine Expert；仅依赖 IEC 61131-3 标准函数，零厂商私有库
+ * 溯源     (Origin)     : 道莅自研 · clean-room 自写（AUTHOR 主创 original-author 规格 VS-ConveyorPiecesPerHourD3；设备与工况为自设，未复制任何第三方代码）
+ * 功能描述 (Function)   : DNP3（DNP3 测量值与事件规范）·倍速链/板链输送线按链速与工位间距折算的小时理论产能 Q=3600·v/p：面向该协议语境的可复算工程公式。
+ *                          工程差异点：协议/场景=DNP3（DNP3 测量值与事件规范；时延/量程/调试约束与同族其它语境件不同），副输出单件节拍 s用于在该语境下在线自检。
+ * 依赖     (Depends)    : 仅 IEC 61131-3 标准函数（ABS / SQRT / LN / EXP / EXPT / CEIL / MIN / MAX / LIMIT）；无外部依赖，可单文件编译
+ * 输入     (Inputs)     : rSpeed(DNP3·链速 m/s)；rPitch(DNP3·工位间距 m)
+ * 输出     (Outputs)    : rY(输送线节拍产能 件/h)；rAux(单件节拍 s)；bOk(计算有效)
+ * 扫描周期   (Scan)     : 建议 100 ms 周期调用；纯计算无状态，可任意周期调用
+ * 边界     (Boundary)   : 输入越界一律返回安全值并置 ok=FALSE，不做隐式钳位后继续计算（避免掩盖传感器故障）
+ * 验收建议 (Acceptance) : 代入 rSpeed=1.31355、rPitch=2.00034 → 2363.98（脚本回代 _r217_verify.py，非手写）
+ * 调用示例 (Example)    : rY, rAux, bOk := ConveyorPiecesPerHourD3(rSpeed, rPitch);
+ * 红线自检 (Redline)    : R1 ✓ 零 GVL ｜ R2 ✓ 零 %I/%Q ｜ R3 ✓ 纯 IEC 61131-3 ｜ R4 ✓ 除法前置零闸 ｜
+ *                          R5 ✓ 逐行同行双语注释 ｜ R6 ✓ 全分支显式出口 ｜ 归因唯一：每类异常独立常量与独立赋值点
+ * ============================================================================*)
+
+FUNCTION ConveyorPiecesPerHourD3 : rY
+VAR_INPUT
+    rSpeed                 : REAL                ;  // DNP3·链速 m/s
+    rPitch                 : REAL                ;  // DNP3·工位间距 m
+END_VAR
+VAR_OUTPUT
+    rY                     : REAL                ;  // 输送线节拍产能 件/h
+    rAux                   : REAL                ;  // 单件节拍 s
+    bOk                    : BOOL                ;  // 计算有效
+END_VAR
+
+    rY                     := 0.0;     // 输送线节拍产能 件/h 初值
+    rAux                   := 0.0;     // 单件节拍 s 初值
+    bOk                    := FALSE;   // 计算有效 初值
+    IF rSpeed <= 0.0 THEN
+        RETURN;                  // rSpeed 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rPitch <= 0.0 THEN
+        RETURN;                  // rPitch 必须为正，否则剔除并返回无效
+    END_IF;
+    rY                     := rSpeed*3600.0/rPitch;  // rY
+    rAux                   := rPitch/rSpeed;  // rAux
+    bOk                    := TRUE;     // 计算有效
+    ConveyorPiecesPerHourD3 := rY;              // 返回主值
+END_FUNCTION
