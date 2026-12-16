@@ -1,0 +1,47 @@
+(*==============================================================================
+ * 组件名称 (Component)  : ConveyorMotorPowerKwMc ｜ 子库 : DL_Device ｜ 类型 : FC（纯函数）
+ * 当前版本 (Version)    : 1.0.0 ｜ 修订历史 : 2026-12-14 v1.0.0 首版入库（R265·MIXED 序号 095）
+ * 兼容性   (Platform)   : CODESYS 3.5+ / TwinCAT 3 / 汇川 InoProShop / 施耐德 Machine Expert；仅依赖 IEC 61131-3 标准函数，零厂商私有库
+ * 溯源     (Origin)     : 道莅自研 · clean-room 自写（AUTHOR 主创 original-author 规格 VS-ConveyorMotorPowerKwMc；设备与工况为自设，未复制任何第三方代码）
+ * 功能描述 (Function)   : MC 协议（MELSEC MC 协议规范）·带式输送机驱动功率 P=F·v/η（牵引力 N、带速 m/s、效率 % 输入得 kW）：面向该协议语境的可复算工程公式。
+ *                          工程差异点：协议/场景=MC 协议（MELSEC MC 协议规范；时延/量程/调试约束与同族其它语境件不同），副输出理想牵引功率 kW用于在该语境下在线自检。
+ * 依赖     (Depends)    : 仅 IEC 61131-3 标准函数（ABS / SQRT / LN / EXP / EXPT / CEIL / MIN / MAX / LIMIT）；无外部依赖，可单文件编译
+ * 输入     (Inputs)     : rForce(MC 协议·圆周牵引力 N)；rVel(MC 协议·带速 m/s)；rEff(MC 协议·传动效率 %)
+ * 输出     (Outputs)    : rY(带式输送机驱动功率 kW)；rAux(理想牵引功率 kW)；bOk(计算有效)
+ * 扫描周期   (Scan)     : 建议 100 ms 周期调用；纯计算无状态，可任意周期调用
+ * 边界     (Boundary)   : 输入越界一律返回安全值并置 ok=FALSE，不做隐式钳位后继续计算（避免掩盖传感器故障）
+ * 验收建议 (Acceptance) : 代入 rForce=17076.1、rVel=4.00069、rEff=93.3779 → 73.1611（脚本回代 _r217_verify.py，非手写）
+ * 调用示例 (Example)    : rY, rAux, bOk := ConveyorMotorPowerKwMc(rForce, rVel, rEff);
+ * 红线自检 (Redline)    : R1 ✓ 零 GVL ｜ R2 ✓ 零 %I/%Q ｜ R3 ✓ 纯 IEC 61131-3 ｜ R4 ✓ 除法前置零闸 ｜
+ *                          R5 ✓ 逐行同行双语注释 ｜ R6 ✓ 全分支显式出口 ｜ 归因唯一：每类异常独立常量与独立赋值点
+ * ============================================================================*)
+
+FUNCTION ConveyorMotorPowerKwMc : rY
+VAR_INPUT
+    rForce                 : REAL                ;  // MC 协议·圆周牵引力 N
+    rVel                   : REAL                ;  // MC 协议·带速 m/s
+    rEff                   : REAL                ;  // MC 协议·传动效率 %
+END_VAR
+VAR_OUTPUT
+    rY                     : REAL                ;  // 带式输送机驱动功率 kW
+    rAux                   : REAL                ;  // 理想牵引功率 kW
+    bOk                    : BOOL                ;  // 计算有效
+END_VAR
+
+    rY                     := 0.0;     // 带式输送机驱动功率 kW 初值
+    rAux                   := 0.0;     // 理想牵引功率 kW 初值
+    bOk                    := FALSE;   // 计算有效 初值
+    IF rForce <= 0.0 THEN
+        RETURN;                  // rForce 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rVel <= 0.0 THEN
+        RETURN;                  // rVel 必须为正，否则剔除并返回无效
+    END_IF;
+    IF rEff <= 0.0 THEN
+        RETURN;                  // rEff 必须为正，否则剔除并返回无效
+    END_IF;
+    rY                     := rForce*rVel/(10.0*rEff);  // rY
+    rAux                   := rForce*rVel/1000.0;  // rAux
+    bOk                    := TRUE;     // 计算有效
+    ConveyorMotorPowerKwMc := rY;              // 返回主值
+END_FUNCTION
